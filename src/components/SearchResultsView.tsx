@@ -159,8 +159,24 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   };
 
   const copyAllResults = async () => {
+    let copyTitle = result.title;
+    if (result.type === 'reference' && result.verses.length > 1) {
+      const first = result.verses[0];
+      const isConsecutive = result.verses.every(
+        (v, idx) =>
+          v.bookIndex === first.bookIndex &&
+          v.chapter === first.chapter &&
+          (idx === 0 || v.verse === result.verses[idx - 1].verse + 1)
+      );
+      if (isConsecutive) {
+        const last = result.verses[result.verses.length - 1];
+        const sep = result.verses.length === 2 ? ',' : '-';
+        copyTitle = `${first.bookName} ${first.chapter}:${first.verse}${sep}${last.verse}`;
+      }
+    }
+
     await copyRichScripture(
-      result.title,
+      copyTitle,
       result.verses.map((v) => ({ verse: v.verse, text: v.text }))
     );
     alert(`Copied all ${result.verses.length} verses with formatting to clipboard!`);
