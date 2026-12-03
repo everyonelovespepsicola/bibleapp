@@ -6,7 +6,6 @@ import { searchEgwComments } from '../utils/egwService';
 import strongsKjvMap from '../utils/strongsKjvMap.json';
 import {
   Copy,
-  Check,
   BookOpen,
   ChevronLeft,
   ChevronRight,
@@ -152,24 +151,10 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
     return displayedVerses.slice(start, start + PAGE_SIZE);
   }, [displayedVerses, currentPage]);
 
-  const [copiedKey, setCopiedKey] = useState<string | null>(null);
-  const copyTimerRef = useRef<number | null>(null);
-
-  const triggerCopied = (key: string) => {
-    setCopiedKey(key);
-    if (copyTimerRef.current) {
-      window.clearTimeout(copyTimerRef.current);
-    }
-    copyTimerRef.current = window.setTimeout(() => {
-      setCopiedKey(null);
-    }, 2000);
-  };
-
   const copyVerse = async (verse: FlatVerse) => {
     await copyRichScripture(verse.reference, [
       { verse: verse.verse, text: verse.text },
     ]);
-    triggerCopied(verse.reference);
   };
 
   const copyAllResults = async () => {
@@ -193,7 +178,6 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
       copyTitle,
       result.verses.map((v) => ({ verse: v.verse, text: v.text }))
     );
-    triggerCopied('all');
   };
 
   const copyCurrentPageResults = async () => {
@@ -201,7 +185,6 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
       `${result.title} (Page ${currentPage} of ${totalPages})`,
       paginatedVerses.map((v) => ({ verse: v.verse, text: v.text }))
     );
-    triggerCopied('page');
   };
 
   const handlePageChange = (page: number) => {
@@ -283,17 +266,8 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                 className="flex items-center space-x-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs font-medium transition border border-slate-700"
                 title="Copy current page verses"
               >
-                {copiedKey === 'page' ? (
-                  <>
-                    <Check className="w-3.5 h-3.5 text-emerald-400" />
-                    <span className="text-emerald-400">Copied!</span>
-                  </>
-                ) : (
-                  <>
-                    <Copy className="w-3.5 h-3.5 text-sky-400" />
-                    <span>Copy Page</span>
-                  </>
-                )}
+                <Copy className="w-3.5 h-3.5 text-sky-400" />
+                <span>Copy Page</span>
               </button>
             )}
             <button
@@ -301,17 +275,8 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
               className="flex items-center space-x-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-xs font-medium transition border border-slate-700"
               title="Copy all matching verses across all pages for PowerPoint/Word"
             >
-              {copiedKey === 'all' ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-emerald-400" />
-                  <span className="text-emerald-400">Copied!</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Copy All ({totalVerses.toLocaleString()})</span>
-                </>
-              )}
+              <Copy className="w-3.5 h-3.5 text-amber-400" />
+              <span>Copy All ({totalVerses.toLocaleString()})</span>
             </button>
           </div>
         )}
@@ -558,11 +523,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                   className="p-1.5 text-slate-400 hover:text-amber-400 rounded-lg hover:bg-slate-800 transition"
                   title="Copy verse for PowerPoint/Word"
                 >
-                  {copiedKey === v.reference ? (
-                    <Check className="w-4 h-4 text-emerald-400" />
-                  ) : (
-                    <Copy className="w-4 h-4" />
-                  )}
+                  <Copy className="w-4 h-4" />
                 </button>
               </div>
             </div>
