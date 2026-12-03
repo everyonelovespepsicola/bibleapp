@@ -108,7 +108,7 @@ export async function copyRichScripture(
     const versePlainText = toCleanPlainText(v.text);
 
     html += `<p style="margin-bottom: 8pt;"><sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
-    plain += `[${v.verse}] ${versePlainText}\n`;
+    plain += `${v.verse} ${versePlainText}\n`;
   });
   html += `</div>`;
 
