@@ -90,19 +90,79 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
 }
 
 /**
- * Parses multi-reference queries separated by semicolons, commas, or line breaks:
+ * Parses multi-reference queries separated by semicolons, commas, line breaks, or spaces:
  * e.g. "mat 13 12; joh 1 13; rom 8 28; gen 1 1"
+ *      "Matthew 7:13, 14"
+ *      "Matthew 7:13 14"
+ *      "Matthew 7:13, 14-16, 8:1"
+ *      "Matthew 7:13 John 3:16"
  */
 export function parseMultipleReferences(input: string): VerseReferenceQuery[] {
   const delimiterRegex = /[;\n\r]+|(?<=\d)\s*,\s*(?=[0-9a-zA-Z])/;
-  const parts = input.split(delimiterRegex).map((p) => p.trim()).filter(Boolean);
+  const rawParts = input.split(delimiterRegex).map((p) => p.trim()).filter(Boolean);
+
+  // Expand any part that contains space-separated verse continuations or multiple references
+  // (e.g. "Matthew 7:13 14", "14 15", "Matthew 7:13 John 3:16") when it isn't a single valid reference.
+  const parts: string[] = [];
+  for (const rawPart of rawParts) {
+    if (parseVerseReference(rawPart)) {
+      parts.push(rawPart);
+      continue;
+    }
+    const subParts = rawPart
+      .split(/(?<=\d)\s+(?=\d+(?:\s*[-–—]\s*\d+)?(?:\s|$))|(?<=\d)\s+(?=(?:[1-3]\s+)?[a-zA-Z]+\s+\d+)/)
+      .map((p) => p.trim())
+      .filter(Boolean);
+    parts.push(...subParts);
+  }
+
   if (parts.length <= 1) return [];
 
   const parsedList: VerseReferenceQuery[] = [];
+  let lastParsed: VerseReferenceQuery | null = null;
+
   for (const part of parts) {
     const parsed = parseVerseReference(part);
     if (parsed) {
       parsedList.push(parsed);
+      lastParsed = parsed;
+      continue;
+    }
+
+    if (lastParsed && lastParsed.startVerse !== undefined) {
+      // Continuation verse or verse range in the same book & chapter: e.g. "14" or "14-16"
+      const verseContMatch = part.match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+      if (verseContMatch) {
+        const startVerse = parseInt(verseContMatch[1], 10);
+        const endVerse = verseContMatch[2] ? parseInt(verseContMatch[2], 10) : startVerse;
+        const contRef: VerseReferenceQuery = {
+          bookName: lastParsed.bookName,
+          matchedBookIndex: lastParsed.matchedBookIndex,
+          chapter: lastParsed.chapter,
+          startVerse: Math.min(startVerse, endVerse),
+          endVerse: Math.max(startVerse, endVerse),
+        };
+        parsedList.push(contRef);
+        lastParsed = contRef;
+        continue;
+      }
+
+      // Continuation chapter:verse(-verse) in the same book: e.g. "8:1" or "8:1-3"
+      const chapVerseContMatch = part.match(/^(\d+):(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+      if (chapVerseContMatch) {
+        const chapter = parseInt(chapVerseContMatch[1], 10);
+        const startVerse = parseInt(chapVerseContMatch[2], 10);
+        const endVerse = chapVerseContMatch[3] ? parseInt(chapVerseContMatch[3], 10) : startVerse;
+        const contRef: VerseReferenceQuery = {
+          bookName: lastParsed.bookName,
+          matchedBookIndex: lastParsed.matchedBookIndex,
+          chapter,
+          startVerse: Math.min(startVerse, endVerse),
+          endVerse: Math.max(startVerse, endVerse),
+        };
+        parsedList.push(contRef);
+        lastParsed = contRef;
+      }
     }
   }
 
