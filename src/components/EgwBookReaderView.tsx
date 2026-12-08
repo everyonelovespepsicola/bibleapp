@@ -53,9 +53,9 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     loadEgwBook(bookAbbrev).then((book) => {
       if (active && book && Array.isArray(book.chapters)) {
         setChapters(
-          book.chapters.map((c: { number: number; title: string }) => ({
-            number: c.number,
-            title: c.title,
+          book.chapters.map((c: { chapterNumber?: number; number?: number; chapterTitle?: string; title?: string }, idx: number) => ({
+            number: c.chapterNumber ?? c.number ?? idx + 1,
+            title: c.chapterTitle ?? c.title ?? `Chapter ${idx + 1}`,
           }))
         );
       }
