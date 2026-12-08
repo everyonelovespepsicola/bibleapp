@@ -254,10 +254,11 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
         <article className="space-y-6">
           {/* Chapter Title Banner */}
           <div className="bg-gradient-to-r from-amber-950/40 via-slate-900 to-amber-900/30 border border-amber-500/30 rounded-2xl p-6 sm:p-8 shadow-xl">
-            <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">
               <BookOpen className="w-4 h-4" />
               <span>{chapterData.bookTitle}</span>
               {meta?.year && <span className="text-slate-400">• {meta.year}</span>}
+              <span className="text-slate-400">• Chapter {chapterData.chapterNumber}</span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-slate-100 tracking-tight leading-tight">
               {chapterData.chapterTitle}
