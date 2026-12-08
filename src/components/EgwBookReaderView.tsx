@@ -174,7 +174,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                 >
                   <p className="indent-6 sm:indent-10 text-justify">
                     {renderFormattedText(p.text, highlightQuery)}
-                    <span className="ml-2.5 inline-block font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50 select-none">
+                    <span className="ml-2.5 inline-block font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50">
                       {chapterData.bookAbbrev} {p.pageRef}
                     </span>
                   </p>
