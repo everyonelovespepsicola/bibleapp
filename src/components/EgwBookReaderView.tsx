@@ -1,13 +1,16 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import type { EgwChapterData } from '../types/egw';
-import { getEgwChapter, getEgwChapterAsync } from '../utils/egwService';
+import { getEgwChapter, getEgwChapterAsync, loadEgwBook } from '../utils/egwService';
 import {
   ArrowLeft,
   ChevronLeft,
   ChevronRight,
+  ChevronDown,
   BookOpen,
   Bookmark,
   Library,
+  Search,
+  X,
 } from 'lucide-react';
 import egwBookMetaRaw from '../utils/egwBookMeta.json';
 
@@ -33,12 +36,46 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   const [currentChapterNum, setCurrentChapterNum] = useState<number>(initialChapterNumber);
   const [activePageRef, setActivePageRef] = useState<string | undefined>(initialPageRef);
   const [chapterData, setChapterData] = useState<EgwChapterData | null>(null);
+  const [chapters, setChapters] = useState<Array<{ number: number; title: string }>>([]);
+  const [isChapterPickerOpen, setIsChapterPickerOpen] = useState<boolean>(false);
+  const [chapterSearch, setChapterSearch] = useState<string>('');
+  const pickerRef = useRef<HTMLDivElement>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   const [scrollTarget, setScrollTarget] = useState<'top' | 'bottom' | null>(null);
 
   const meta = (egwBookMetaRaw as any)[bookAbbrev.toLowerCase()];
   const displayTitle = meta?.title || bookAbbrev.toUpperCase();
+
+  // Load full chapter list for quick chapter lookup
+  useEffect(() => {
+    let active = true;
+    loadEgwBook(bookAbbrev).then((book) => {
+      if (active && book && Array.isArray(book.chapters)) {
+        setChapters(
+          book.chapters.map((c: { number: number; title: string }) => ({
+            number: c.number,
+            title: c.title,
+          }))
+        );
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [bookAbbrev]);
+
+  // Close chapter picker when clicking outside
+  useEffect(() => {
+    if (!isChapterPickerOpen) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (pickerRef.current && !pickerRef.current.contains(e.target as Node)) {
+        setIsChapterPickerOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [isChapterPickerOpen]);
 
   // Load chapter data whenever currentChapterNum changes
   useEffect(() => {
@@ -129,11 +166,81 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
           </button>
         </div>
 
-        {/* Book & Chapter Indicator */}
-        <div className="flex items-center space-x-2">
-          <span className="text-xs font-mono font-bold text-yellow-400 bg-amber-950/40 px-3 py-1 rounded-full border border-yellow-600/50">
-            {bookAbbrev.toUpperCase()} • Ch. {currentChapterNum}
-          </span>
+        {/* Book & Chapter Lookup */}
+        <div className="relative" ref={pickerRef}>
+          <button
+            onClick={() => {
+              setIsChapterPickerOpen((prev) => !prev);
+              setChapterSearch('');
+            }}
+            className="flex items-center space-x-1.5 text-xs font-mono font-bold text-yellow-400 bg-amber-950/40 hover:bg-amber-950/70 px-3 py-1 rounded-full border border-yellow-600/50 transition cursor-pointer"
+            title="Jump to chapter"
+          >
+            <span>
+              {bookAbbrev.toUpperCase()} • Ch. {currentChapterNum}
+            </span>
+            <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isChapterPickerOpen ? 'rotate-180' : ''}`} />
+          </button>
+
+          {isChapterPickerOpen && (
+            <div className="absolute right-0 mt-2 w-80 sm:w-96 bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl z-50 overflow-hidden">
+              <div className="p-3 border-b border-slate-800 flex items-center gap-2">
+                <Search className="w-4 h-4 text-slate-400 shrink-0" />
+                <input
+                  type="text"
+                  autoFocus
+                  value={chapterSearch}
+                  onChange={(e) => setChapterSearch(e.target.value)}
+                  placeholder="Filter chapters by number or title..."
+                  className="w-full bg-transparent text-sm text-slate-100 placeholder-slate-500 focus:outline-none"
+                />
+                {chapterSearch && (
+                  <button
+                    onClick={() => setChapterSearch('')}
+                    className="text-slate-400 hover:text-slate-200 cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                )}
+              </div>
+
+              <div className="max-h-80 overflow-y-auto p-2 space-y-1">
+                {chapters
+                  .filter((c) => {
+                    const q = chapterSearch.trim().toLowerCase();
+                    if (!q) return true;
+                    return (
+                      String(c.number).includes(q) ||
+                      c.title.toLowerCase().includes(q)
+                    );
+                  })
+                  .map((c) => {
+                    const isCurrent = c.number === currentChapterNum;
+                    return (
+                      <button
+                        key={c.number}
+                        onClick={() => {
+                          setScrollTarget('top');
+                          setCurrentChapterNum(c.number);
+                          setActivePageRef(undefined);
+                          setIsChapterPickerOpen(false);
+                        }}
+                        className={`w-full text-left px-3 py-2 rounded-xl text-xs sm:text-sm flex items-center gap-3 transition cursor-pointer ${
+                          isCurrent
+                            ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40 font-semibold'
+                            : 'text-slate-300 hover:bg-slate-800 hover:text-slate-100'
+                        }`}
+                      >
+                        <span className="font-mono text-xs text-amber-400 w-8 shrink-0">
+                          {c.number}.
+                        </span>
+                        <span className="truncate">{c.title}</span>
+                      </button>
+                    );
+                  })}
+              </div>
+            </div>
+          )}
         </div>
       </div>
 
