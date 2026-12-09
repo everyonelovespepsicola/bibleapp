@@ -1,6 +1,7 @@
 export interface Verse {
   verse: number;
   text: string;
+  originalText?: string; // e.g. 1395 Middle English for Wycliffe parallel view
   strongsText?: string; // e.g. "In[G1722] the beginning[G746]..."
   isParagraphStart?: boolean;
 }

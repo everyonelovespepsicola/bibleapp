@@ -145,6 +145,22 @@ export function App() {
           }
         }
 
+        // Ensure Wycliffe (1395 / Modernized) is loaded
+        const existingWyc = stored.find((t) => t.id === 'wycliffe');
+        if (!existingWyc) {
+          try {
+            const respWyc = await fetch(`${base}wycliffe.json`);
+            if (respWyc.ok) {
+              const wycData = await respWyc.json();
+              if (wycData) {
+                await saveTranslation(wycData);
+              }
+            }
+          } catch (errWyc) {
+            console.warn('Could not preload Wycliffe:', errWyc);
+          }
+        }
+
         const freshList = await getAllTranslations();
         setTranslations(freshList);
 
