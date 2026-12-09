@@ -37,6 +37,7 @@ import {
 export function App() {
   const [translations, setTranslations] = useState<BibleTranslation[]>([]);
   const [activeTranslationId, setActiveTranslationId] = useState<string>('kjv');
+  const [compareTranslationId, setCompareTranslationId] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   // Navigation State
@@ -751,6 +752,17 @@ export function App() {
               isStudyMode={isStudyMode}
               onWordClick={handleWordClick}
               onVerseSelect={handleVerseSelect}
+              translations={translations}
+              activeTranslationId={activeTranslationId}
+              compareTranslationId={compareTranslationId}
+              onSelectCompareTranslation={setCompareTranslationId}
+              compareVerses={
+                compareTranslationId
+                  ? translations
+                      .find((t) => t.id === compareTranslationId)
+                      ?.books[currentBookIndex]?.chapters.find((c) => c.chapter === currentChapter)?.verses || []
+                  : undefined
+              }
             />
           )}
         </main>

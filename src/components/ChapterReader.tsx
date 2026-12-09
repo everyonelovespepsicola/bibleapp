@@ -1,6 +1,6 @@
 import React from 'react';
-import { Copy, Check, AlignLeft, List } from 'lucide-react';
-import type { Verse } from '../types/bible';
+import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X } from 'lucide-react';
+import type { Verse, BibleTranslation } from '../types/bible';
 import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
 
 interface ChapterReaderProps {
@@ -15,6 +15,11 @@ interface ChapterReaderProps {
   isStudyMode?: boolean;
   onWordClick?: (word: string, strongsId: string, verseContext?: { bookName: string; chapter: number; verse: number; text: string }) => void;
   onVerseSelect?: (verse: { bookName: string; chapter: number; verse: number; text: string }) => void;
+  translations?: BibleTranslation[];
+  activeTranslationId?: string;
+  compareTranslationId?: string | null;
+  onSelectCompareTranslation?: (id: string | null) => void;
+  compareVerses?: Verse[];
 }
 
 export const ChapterReader: React.FC<ChapterReaderProps> = ({
@@ -29,9 +34,35 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   isStudyMode,
   onWordClick,
   onVerseSelect,
+  translations = [],
+  activeTranslationId,
+  compareTranslationId,
+  onSelectCompareTranslation,
+  compareVerses,
 }) => {
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
+  const [isCompareMenuOpen, setIsCompareMenuOpen] = React.useState<boolean>(false);
+  const compareMenuRef = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    if (!isCompareMenuOpen) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (compareMenuRef.current && !compareMenuRef.current.contains(e.target as Node)) {
+        setIsCompareMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [isCompareMenuOpen]);
+
+  const compareTranslation = compareTranslationId
+    ? translations.find((t) => t.id === compareTranslationId)
+    : undefined;
+  const activeTranslation = activeTranslationId
+    ? translations.find((t) => t.id === activeTranslationId)
+    : undefined;
+  const isComparing = Boolean(compareTranslation && compareVerses);
 
   const copySingleVerse = async (verseNum: number, text: string) => {
     await copyRichScripture(`${bookName} ${chapterNumber}:${verseNum}`, [
@@ -123,7 +154,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   };
 
   return (
-    <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto py-6 px-4 sm:px-6">
+    <div className={`${isComparing ? 'max-w-7xl' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl'} mx-auto py-6 px-4 sm:px-6`}>
       {/* Chapter Header & Controls */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-slate-800 mb-8 gap-4">
         <div>
@@ -134,6 +165,76 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
           </h1>
         </div>
+
+        {/* Center Compare Button & Dropdown */}
+        {translations.length > 1 && onSelectCompareTranslation && (
+          <div className="relative" ref={compareMenuRef}>
+            <button
+              onClick={() => setIsCompareMenuOpen((prev) => !prev)}
+              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border text-xs font-medium transition cursor-pointer ${
+                isComparing
+                  ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
+                  : 'bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border-slate-700/60'
+              }`}
+              title="Compare side-by-side with another Bible"
+            >
+              <Columns2 className="w-3.5 h-3.5 text-amber-400" />
+              <span>{isComparing ? `vs. ${compareTranslation?.abbreviation}` : 'Compare'}</span>
+              <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isCompareMenuOpen ? 'rotate-180' : ''}`} />
+            </button>
+
+            {isCompareMenuOpen && (
+              <div className="absolute left-1/2 -translate-x-1/2 mt-2 w-72 bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl z-50 py-2">
+                <div className="px-3 py-1.5 text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center justify-between">
+                  <span>Compare With</span>
+                  {isComparing && (
+                    <button
+                      onClick={() => {
+                        onSelectCompareTranslation(null);
+                        setIsCompareMenuOpen(false);
+                      }}
+                      className="text-amber-400 hover:text-amber-300 flex items-center gap-1 normal-case font-medium cursor-pointer"
+                    >
+                      <X className="w-3 h-3" />
+                      <span>Off</span>
+                    </button>
+                  )}
+                </div>
+                <div className="max-h-72 overflow-y-auto">
+                  {translations
+                    .filter((t) => t.id !== activeTranslationId)
+                    .map((t) => {
+                      const fallbackYear: Record<string, string> = {
+                        kjv: '1611',
+                        web: '2000',
+                        wycliffe: '2010',
+                      };
+                      const yearSuffix = !/\(\d{4}\)$/.test(t.name) && fallbackYear[t.id] ? ` (${fallbackYear[t.id]})` : '';
+                      const isSelected = compareTranslationId === t.id;
+                      return (
+                        <button
+                          key={t.id}
+                          onClick={() => {
+                            onSelectCompareTranslation(isSelected ? null : t.id);
+                            setIsCompareMenuOpen(false);
+                          }}
+                          className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 ${
+                            isSelected ? 'bg-amber-500/10 text-amber-300 font-semibold' : 'text-slate-300'
+                          }`}
+                        >
+                          <div className="truncate pr-2">
+                            <span className="font-bold mr-1.5">{t.abbreviation}:</span>
+                            <span>{t.name}{yearSuffix}</span>
+                          </div>
+                          {isSelected && <Check className="w-3.5 h-3.5 text-amber-400 shrink-0" />}
+                        </button>
+                      );
+                    })}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
 
         <div className="flex items-center space-x-2 self-start sm:self-auto">
           {/* Paragraph vs Verse View Toggle */}
@@ -175,8 +276,72 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
         </div>
       </div>
 
-      {/* Render: Paragraph Flow Mode */}
-      {layoutMode === 'paragraph' ? (
+      {/* Render: Side-by-Side Comparison Mode */}
+      {isComparing ? (
+        <div className="space-y-4 font-serif text-[1.15rem] sm:text-[1.25rem] leading-8 text-slate-100">
+          {/* Column Headers (Desktop) */}
+          <div className="hidden md:grid md:grid-cols-2 gap-6 px-3 pb-2 border-b border-slate-800/80 text-xs font-sans font-bold uppercase tracking-wider text-amber-400">
+            <div>{activeTranslation?.abbreviation || 'Primary'} — {activeTranslation?.name}</div>
+            <div>{compareTranslation?.abbreviation} — {compareTranslation?.name}</div>
+          </div>
+
+          {verses.map((v) => {
+            const isHighlighted =
+              highlightRange?.start !== undefined &&
+              v.verse >= highlightRange.start &&
+              v.verse <= (highlightRange.end ?? highlightRange.start);
+            const comparedVerse = compareVerses?.find((cv) => cv.verse === v.verse);
+
+            return (
+              <div
+                key={v.verse}
+                id={`verse-${v.verse}`}
+                className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
+                  isHighlighted
+                    ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
+                    : 'hover:bg-slate-800/40'
+                }`}
+              >
+                {/* Left Column: Active Translation */}
+                <div className="flex items-baseline gap-3 md:border-r md:border-slate-800/80 md:pr-5">
+                  <span
+                    onClick={(e) => {
+                      if (onVerseSelect) {
+                        e.stopPropagation();
+                        onVerseSelect({
+                          bookName,
+                          chapter: chapterNumber,
+                          verse: v.verse,
+                          text: v.text,
+                        });
+                      }
+                    }}
+                    className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
+                    title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
+                  >
+                    {v.verse}
+                  </span>
+                  <div className="flex-1 selection:bg-amber-400 selection:text-slate-950">
+                    {renderVerseContent(v)}
+                  </div>
+                </div>
+
+                {/* Right Column: Compared Translation */}
+                <div className="flex items-baseline gap-3 pt-2 md:pt-0 border-t border-slate-800/60 md:border-t-0">
+                  <span className="md:hidden text-[10px] font-sans font-bold uppercase tracking-wider text-amber-400/80 w-10 text-right flex-shrink-0">
+                    {compareTranslation?.abbreviation}
+                  </span>
+                  <div className="flex-1 text-slate-200 selection:bg-amber-400 selection:text-slate-950">
+                    {comparedVerse ? renderFormattedText(comparedVerse.text) : (
+                      <span className="text-slate-500 italic text-sm">—</span>
+                    )}
+                  </div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      ) : layoutMode === 'paragraph' ? (
         <div className="space-y-7 font-serif text-[1.28rem] sm:text-[1.38rem] leading-[2.3] text-slate-100">
           {paragraphs.map((para, pIdx) => (
             <p key={pIdx} className="indent-6 sm:indent-10 text-justify">
