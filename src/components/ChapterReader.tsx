@@ -154,7 +154,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   };
 
   return (
-    <div className={`${isComparing ? 'max-w-7xl' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl'} mx-auto py-6 px-4 sm:px-6`}>
+    <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto py-6`}>
       {/* Chapter Header & Controls */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-slate-800 mb-8 gap-4">
         <div>
