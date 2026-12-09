@@ -611,7 +611,6 @@ export function App() {
       const def = item.description || '';
       if (wordRegex.test(def)) {
         results.push(item);
-        if (results.length >= 20) break;
       }
     }
     return results;

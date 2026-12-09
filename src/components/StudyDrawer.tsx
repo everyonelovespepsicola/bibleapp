@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import type { StrongsEntry } from '../types/bible';
 import type { EgwComment, EgwChapterData, StudyDrawerTab } from '../types/egw';
 import { getEgwChapter, getEgwChapterAsync } from '../utils/egwService';
-import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, BookOpen, Feather, ArrowLeft } from 'lucide-react';
+import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft } from 'lucide-react';
 import { LexiconBody } from './LexiconBody';
 import { EgwNotesBody } from './EgwNotesBody';
 import { EgwChapterReader } from './EgwChapterReader';
@@ -55,6 +55,11 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   otherWordEntries = [],
 }) => {
   // Reading chapter state for EGW books
+  const [showAllOtherEntries, setShowAllOtherEntries] = useState<boolean>(false);
+  useEffect(() => {
+    setShowAllOtherEntries(false);
+  }, [entry?.number, selectedWord]);
+
   const [readingChapterTarget, setReadingChapterTarget] = useState<{
     bookAbbrev: string;
     chapterNumber: number;
@@ -318,6 +323,20 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                 </div>
               )}
 
+              {/* Concordance Search Button */}
+              <div className="pt-2">
+                <button
+                  onClick={() => onSearchStrongs(entry.number)}
+                  className="w-full flex items-center justify-center space-x-2 px-4 py-3 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer"
+                >
+                  <Search className="w-4 h-4" />
+                  <span>Find All Verses with {entry.number} in Bible</span>
+                </button>
+                <p className="text-[11px] text-center text-slate-500 mt-2">
+                  Deep search scans the entire Old and New Testament for this root.
+                </p>
+              </div>
+
               {/* Other Strong's Entries for the same English word */}
               {otherWordEntries.length > 0 && (
                 <div className="space-y-2.5 pt-3 border-t border-slate-800/80">
@@ -325,7 +344,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                     Other Strong's entries for "{selectedWord}" ({otherWordEntries.length})
                   </div>
                   <div className="space-y-2">
-                    {otherWordEntries.map((other) => (
+                    {(showAllOtherEntries ? otherWordEntries : otherWordEntries.slice(0, 20)).map((other) => (
                       <button
                         key={other.number}
                         type="button"
@@ -356,22 +375,27 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                       </button>
                     ))}
                   </div>
+                  {otherWordEntries.length > 20 && (
+                    <button
+                      type="button"
+                      onClick={() => setShowAllOtherEntries((prev) => !prev)}
+                      className="w-full flex items-center justify-center gap-1.5 py-2 text-xs font-medium text-amber-400 hover:text-amber-300 bg-slate-900/60 hover:bg-slate-800 border border-slate-800 rounded-xl transition cursor-pointer"
+                    >
+                      {showAllOtherEntries ? (
+                        <>
+                          <ChevronUp className="w-3.5 h-3.5" />
+                          <span>Show fewer</span>
+                        </>
+                      ) : (
+                        <>
+                          <ChevronDown className="w-3.5 h-3.5" />
+                          <span>Show all {otherWordEntries.length} entries</span>
+                        </>
+                      )}
+                    </button>
+                  )}
                 </div>
               )}
-
-              {/* Concordance Search Button */}
-              <div className="pt-2">
-                <button
-                  onClick={() => onSearchStrongs(entry.number)}
-                  className="w-full flex items-center justify-center space-x-2 px-4 py-3 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer"
-                >
-                  <Search className="w-4 h-4" />
-                  <span>Find All Verses with {entry.number} in Bible</span>
-                </button>
-                <p className="text-[11px] text-center text-slate-500 mt-2">
-                  Deep search scans the entire Old and New Testament for this root.
-                </p>
-              </div>
             </>
           )
         ) : readingChapterTarget && activeEgwChapterData ? (
