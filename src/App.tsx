@@ -120,8 +120,14 @@ export function App() {
     pageRef?: string;
   } | null>(null);
 
+  const isRandomJumpRef = React.useRef<boolean>(false);
+
   // Save last open Bible & EGW positions to localStorage
   useEffect(() => {
+    if (isRandomJumpRef.current) {
+      isRandomJumpRef.current = false;
+      return;
+    }
     try {
       localStorage.setItem(
         'scriptureflow_last_bible',
@@ -340,6 +346,7 @@ export function App() {
                 if (bIdx !== -1) {
                   const vText =
                     kjvTranslation.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
+                  isRandomJumpRef.current = true;
                   setCurrentBookIndex(bIdx);
                   setCurrentChapter(chNum);
                   setHighlightRange({ start: vNum, end: vNum });
@@ -464,6 +471,7 @@ export function App() {
     const bIdx = targetTrans.books.findIndex((b) => b.name.toLowerCase() === bName.toLowerCase());
     if (bIdx === -1) return;
     const vText = targetTrans.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
+    isRandomJumpRef.current = true;
     setSearchResult(null);
     setActiveEgwBook(null);
     setCurrentBookIndex(bIdx);
