@@ -1289,6 +1289,14 @@ export function App() {
                 currentVerseReference={selectedVerseRef}
                 currentVerseText={selectedVerseText}
                 egwComments={currentEgwComments}
+                onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
+                  setActiveEgwBook({
+                    bookAbbrev,
+                    chapterNumber,
+                    pageRef,
+                  });
+                  setViewMode('egw-book');
+                }}
               />
             )}
           </aside>
