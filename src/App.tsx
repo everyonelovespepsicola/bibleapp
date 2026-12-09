@@ -124,6 +124,88 @@ export function App() {
 
   const isRandomJumpRef = React.useRef<boolean>(false);
 
+  interface RecentLookupItem {
+    id: string;
+    label: string;
+    type: 'bible' | 'egw' | 'search';
+    bible?: {
+      bookIndex: number;
+      chapter: number;
+      highlightRange?: { start?: number; end?: number };
+    };
+    egw?: {
+      bookAbbrev: string;
+      chapterNumber: number;
+      pageRef?: string;
+    };
+    query?: string;
+  }
+
+  const [recentLookups, setRecentLookups] = useState<RecentLookupItem[]>(() => {
+    try {
+      const raw = localStorage.getItem('scriptureflow_recent_lookups');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  });
+  const recentStripRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('scriptureflow_recent_lookups', JSON.stringify(recentLookups));
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [recentLookups]);
+
+  const addRecentLookup = (item: Omit<RecentLookupItem, 'id'>) => {
+    setRecentLookups((prev) => {
+      const filtered = prev.filter((x) => !(x.type === item.type && x.label === item.label));
+      return [{ ...item, id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}` }, ...filtered].slice(0, 25);
+    });
+  };
+
+  const hasMountedRecentRef = useRef(false);
+  useEffect(() => {
+    if (!hasMountedRecentRef.current) {
+      hasMountedRecentRef.current = true;
+      return;
+    }
+    const bookName = currentBook?.name;
+    if (!bookName) return;
+    const versePart =
+      highlightRange?.start !== undefined
+        ? `:${highlightRange.start}${
+            highlightRange.end && highlightRange.end !== highlightRange.start
+              ? `-${highlightRange.end}`
+              : ''
+          }`
+        : '';
+    addRecentLookup({
+      type: 'bible',
+      label: `${bookName} ${currentChapter}${versePart}`,
+      bible: {
+        bookIndex: currentBookIndex,
+        chapter: currentChapter,
+        highlightRange: highlightRange ? { ...highlightRange } : undefined,
+      },
+    });
+  }, [currentBookIndex, currentChapter, highlightRange?.start, highlightRange?.end]);
+
+  useEffect(() => {
+    if (!activeEgwBook?.bookAbbrev) return;
+    const label = `${activeEgwBook.bookAbbrev}${
+      activeEgwBook.pageRef ? ` ${activeEgwBook.pageRef}` : ` ch.${activeEgwBook.chapterNumber}`
+    }`;
+    addRecentLookup({
+      type: 'egw',
+      label,
+      egw: { ...activeEgwBook },
+    });
+  }, [activeEgwBook?.bookAbbrev, activeEgwBook?.chapterNumber, activeEgwBook?.pageRef]);
+
   interface BookmarkItem {
     id: string;
     label: string;
@@ -926,45 +1008,84 @@ export function App() {
           </div>
         </div>
 
-        {/* Quick Examples Helper Strip */}
-        <div className="bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 flex items-center justify-between overflow-x-auto">
-          <div className="flex items-center space-x-2 flex-shrink-0">
+        {/* Recent Lookups Strip */}
+        <div className="bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 flex items-center gap-2">
+          <div className="flex items-center space-x-1.5 flex-shrink-0">
             <Sparkles className="w-3 h-3 text-amber-400" />
-            <span className="font-medium text-slate-300">Try quick lookups:</span>
+            <span className="font-medium text-slate-300">Recent:</span>
           </div>
-          <div className="flex items-center space-x-2 overflow-x-auto pl-3">
-            {[
-              'John 3:4-10',
-              'John 3 4-10',
-              'Genesis 1:1-5',
-              'H7225',
-              'G3056',
-              'Psalm 23',
-              'light of the world',
-            ].map((eg) => (
+
+          {recentLookups.length === 0 ? (
+            <span className="text-slate-500 italic flex-1">Looked-up verses and EGW pages will appear here</span>
+          ) : (
+            <>
               <button
-                key={eg}
-                onClick={() => {
-                  setSearchQuery(eg);
-                  const ref = parseVerseReference(eg);
-                  const result = searchBible(activeTranslation, eg);
-                  setSearchResult(result);
-                  setSubmittedQuery(eg);
-                  if (ref && result.type === 'reference' && ref.startVerse === undefined) {
-                    setCurrentBookIndex(ref.matchedBookIndex);
-                    setCurrentChapter(ref.chapter);
-                    setHighlightRange(undefined);
-                    setViewMode('reader');
-                  } else {
-                    setViewMode('search');
-                  }
-                }}
-                className="hover:text-amber-300 bg-slate-800/80 hover:bg-slate-700 px-2 py-0.5 rounded text-[11px] whitespace-nowrap transition cursor-pointer"
+                onClick={() => recentStripRef.current?.scrollBy({ left: -220, behavior: 'smooth' })}
+                className="p-1 text-slate-400 hover:text-amber-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
+                title="Scroll left"
               >
-                {eg}
+                <ChevronLeft className="w-3.5 h-3.5" />
               </button>
-            ))}
-          </div>
+
+              <div
+                ref={recentStripRef}
+                className="flex items-center space-x-1.5 overflow-x-auto flex-1 min-w-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              >
+                {recentLookups.map((item) => (
+                  <div
+                    key={item.id}
+                    onClick={() => {
+                      if (item.type === 'bible' && item.bible) {
+                        setSearchResult(null);
+                        setViewMode('reader');
+                        setPrimaryFocus('bible');
+                        setCurrentBookIndex(item.bible.bookIndex);
+                        setCurrentChapter(item.bible.chapter);
+                        setHighlightRange(item.bible.highlightRange);
+                      } else if (item.type === 'egw' && item.egw) {
+                        setActiveEgwBook(item.egw);
+                      } else if (item.type === 'search' && item.query) {
+                        setSearchQuery(item.query);
+                        const result = searchBible(activeTranslation, item.query);
+                        setSearchResult(result);
+                        setSubmittedQuery(item.query);
+                        setViewMode('search');
+                      }
+                    }}
+                    className="group flex items-center gap-1 px-2 py-0.5 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 hover:text-amber-300 rounded-md border border-slate-700/60 transition cursor-pointer flex-shrink-0"
+                  >
+                    <span>{item.label}</span>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setRecentLookups((prev) => prev.filter((x) => x.id !== item.id));
+                      }}
+                      className="opacity-0 group-hover:opacity-100 text-slate-400 hover:text-rose-400 transition cursor-pointer"
+                      title="Remove"
+                    >
+                      <X className="w-3 h-3" />
+                    </button>
+                  </div>
+                ))}
+              </div>
+
+              <button
+                onClick={() => recentStripRef.current?.scrollBy({ left: 220, behavior: 'smooth' })}
+                className="p-1 text-slate-400 hover:text-amber-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
+                title="Scroll right"
+              >
+                <ChevronRight className="w-3.5 h-3.5" />
+              </button>
+
+              <button
+                onClick={() => setRecentLookups([])}
+                className="px-2 py-0.5 text-slate-400 hover:text-rose-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
+                title="Clear recent lookups"
+              >
+                Clear
+              </button>
+            </>
+          )}
           {viewMode === 'search' && (
             <button
               onClick={() => setViewMode('reader')}
