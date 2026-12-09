@@ -15,6 +15,8 @@ import {
   ArrowRightLeft,
   Shuffle,
   Bookmark,
+  Plus,
+  X,
 } from 'lucide-react';
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
@@ -122,33 +124,52 @@ export function App() {
 
   const isRandomJumpRef = React.useRef<boolean>(false);
 
-  // Save last open Bible & EGW positions to localStorage
-  useEffect(() => {
-    if (isRandomJumpRef.current) {
-      isRandomJumpRef.current = false;
-      return;
-    }
+  interface BookmarkItem {
+    id: string;
+    label: string;
+    bible: {
+      bookIndex: number;
+      chapter: number;
+      translationId: string;
+    };
+    egw?: {
+      bookAbbrev: string;
+      chapterNumber: number;
+      pageRef?: string;
+    } | null;
+    createdAt: number;
+  }
+
+  const [bookmarks, setBookmarks] = useState<BookmarkItem[]>(() => {
     try {
-      localStorage.setItem(
-        'scriptureflow_last_bible',
-        JSON.stringify({ bookIndex: currentBookIndex, chapter: currentChapter, translationId: activeTranslationId })
-      );
+      const raw = localStorage.getItem('scriptureflow_bookmarks');
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
     } catch {
-      // Ignore storage quota errors
+      return [];
     }
-  }, [currentBookIndex, currentChapter, activeTranslationId]);
+  });
+  const [isBookmarkMenuOpen, setIsBookmarkMenuOpen] = useState<boolean>(false);
+  const bookmarkMenuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     try {
-      if (activeEgwBook) {
-        localStorage.setItem('scriptureflow_last_egw', JSON.stringify(activeEgwBook));
-      } else {
-        localStorage.removeItem('scriptureflow_last_egw');
-      }
+      localStorage.setItem('scriptureflow_bookmarks', JSON.stringify(bookmarks));
     } catch {
       // Ignore storage quota errors
     }
-  }, [activeEgwBook]);
+  }, [bookmarks]);
+
+  useEffect(() => {
+    if (!isBookmarkMenuOpen) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (bookmarkMenuRef.current && !bookmarkMenuRef.current.contains(e.target as Node)) {
+        setIsBookmarkMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [isBookmarkMenuOpen]);
 
   // Study Mode & Lexicon State
   const [isStudyMode, setIsStudyMode] = useState<boolean>(false);
@@ -430,30 +451,44 @@ export function App() {
     setIsStudyDrawerOpen(true);
   };
 
-  const handleRestoreBookmark = () => {
-    try {
-      const savedBible = localStorage.getItem('scriptureflow_last_bible');
-      if (savedBible) {
-        const parsed = JSON.parse(savedBible);
-        if (typeof parsed.bookIndex === 'number' && typeof parsed.chapter === 'number') {
-          setSearchResult(null);
-          setViewMode('reader');
-          setPrimaryFocus('bible');
-          setCurrentBookIndex(parsed.bookIndex);
-          setCurrentChapter(parsed.chapter);
-          if (parsed.translationId) setActiveTranslationId(parsed.translationId);
-        }
-      }
-      const savedEgw = localStorage.getItem('scriptureflow_last_egw');
-      if (savedEgw) {
-        const parsedEgw = JSON.parse(savedEgw);
-        if (parsedEgw?.bookAbbrev) {
-          setActiveEgwBook(parsedEgw);
-        }
-      }
-    } catch {
-      // Ignore malformed localStorage
+  const handleSaveBookmark = () => {
+    const bookName = currentBook?.name || `Book ${currentBookIndex + 1}`;
+    const bibleLabel = `${bookName} ${currentChapter}`;
+    const egwLabel = activeEgwBook
+      ? ` • ${activeEgwBook.bookAbbrev}${activeEgwBook.pageRef ? ` ${activeEgwBook.pageRef}` : ''}`
+      : '';
+    const newBookmark: BookmarkItem = {
+      id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+      label: `${bibleLabel}${egwLabel}`,
+      bible: {
+        bookIndex: currentBookIndex,
+        chapter: currentChapter,
+        translationId: activeTranslationId,
+      },
+      egw: activeEgwBook ? { ...activeEgwBook } : null,
+      createdAt: Date.now(),
+    };
+    setBookmarks((prev) => [newBookmark, ...prev]);
+  };
+
+  const handleRestoreBookmark = (bookmark: BookmarkItem) => {
+    setSearchResult(null);
+    setViewMode('reader');
+    setPrimaryFocus('bible');
+    setCurrentBookIndex(bookmark.bible.bookIndex);
+    setCurrentChapter(bookmark.bible.chapter);
+    if (bookmark.bible.translationId) {
+      setActiveTranslationId(bookmark.bible.translationId);
     }
+    if (bookmark.egw?.bookAbbrev) {
+      setActiveEgwBook(bookmark.egw);
+    }
+    setIsBookmarkMenuOpen(false);
+  };
+
+  const handleDeleteBookmark = (id: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    setBookmarks((prev) => prev.filter((b) => b.id !== id));
   };
 
   const handleRandomDevotional = async () => {
@@ -656,14 +691,53 @@ export function App() {
               <Shuffle className="w-4 h-4" />
             </button>
 
-            {/* Bookmark: Restore Last Open Pages */}
-            <button
-              onClick={handleRestoreBookmark}
-              className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center shrink-0"
-              title="Return to last bookmarked Bible & EGW pages"
-            >
-              <Bookmark className="w-4 h-4" />
-            </button>
+            {/* Bookmark Menu */}
+            <div className="relative shrink-0" ref={bookmarkMenuRef}>
+              <button
+                onClick={() => setIsBookmarkMenuOpen((prev) => !prev)}
+                className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center"
+                title="Bookmarks"
+              >
+                <Bookmark className="w-4 h-4" />
+              </button>
+
+              {isBookmarkMenuOpen && (
+                <div className="absolute right-0 mt-2 w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-xl z-50 overflow-hidden">
+                  <button
+                    onClick={handleSaveBookmark}
+                    className="w-full flex items-center space-x-2 px-3 py-2.5 text-sm font-medium text-amber-400 hover:bg-slate-800 border-b border-slate-800 transition cursor-pointer"
+                  >
+                    <Plus className="w-4 h-4 shrink-0" />
+                    <span>Save current</span>
+                  </button>
+
+                  {bookmarks.length === 0 ? (
+                    <div className="px-3 py-3 text-xs text-slate-400 text-center">
+                      No bookmarks saved yet
+                    </div>
+                  ) : (
+                    <div className="max-h-60 overflow-y-auto divide-y divide-slate-800/60">
+                      {bookmarks.map((bm) => (
+                        <div
+                          key={bm.id}
+                          onClick={() => handleRestoreBookmark(bm)}
+                          className="flex items-center justify-between px-3 py-2 text-sm text-slate-200 hover:bg-slate-800/80 cursor-pointer transition group"
+                        >
+                          <span className="truncate pr-2">{bm.label}</span>
+                          <button
+                            onClick={(e) => handleDeleteBookmark(bm.id, e)}
+                            className="p-1 text-slate-500 hover:text-rose-400 rounded transition cursor-pointer shrink-0"
+                            title="Delete bookmark"
+                          >
+                            <X className="w-3.5 h-3.5" />
+                          </button>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
 
             {/* Book & Chapter Picker Pill */}
             <button
