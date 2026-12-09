@@ -3,7 +3,7 @@ import type { BibleTranslation } from '../types/bible';
 import type { EgwChapterData } from '../types/egw';
 
 const DB_NAME = 'BibleAppDB';
-const DB_VERSION = 3; // Incremented to v3 for consolidated public domain books and index
+const DB_VERSION = 4; // Incremented to v4 to refresh kjv.json Strong's tags
 const STORE_TRANSLATIONS = 'translations';
 const STORE_METADATA = 'metadata';
 const STORE_EGW_BOOKS = 'egw_books';
