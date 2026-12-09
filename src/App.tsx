@@ -921,7 +921,7 @@ export function App() {
 
         {/* Companion EGW Book Card when Bible is in Center Focus */}
         {viewMode === 'reader' && activeEgwBook && (
-          <aside className="hidden xl:flex xl:flex-col w-[420px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
+          <aside className="hidden xl:flex xl:flex-col flex-1 min-w-[380px] max-w-2xl h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
             <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
               <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
                 <Library className="w-4 h-4" />
@@ -966,7 +966,7 @@ export function App() {
 
         {/* Companion Bible Card when EGW Book is in Center Focus */}
         {viewMode === 'egw-book' && activeEgwBook && (
-          <aside className="hidden xl:flex xl:flex-col w-[420px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
+          <aside className="hidden xl:flex xl:flex-col flex-1 min-w-[380px] max-w-2xl h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
             <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
               <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
                 <BookOpen className="w-4 h-4" />
@@ -997,7 +997,7 @@ export function App() {
 
         {/* Desktop Right/Left Pane: Lexicon / Study Drawer */}
         {isStudyMode && isStudyDrawerOpen && (
-          <aside className={`hidden md:flex md:w-[380px] lg:w-[460px] xl:w-[520px] flex-shrink-0 h-full min-h-0 overflow-hidden flex-col ${
+          <aside className={`hidden md:flex md:w-[380px] lg:flex-1 lg:min-w-[380px] lg:max-w-2xl flex-shrink-0 h-full min-h-0 overflow-hidden flex-col ${
             lexiconSide === 'left' ? 'order-first border-r border-slate-800' : 'order-last border-l border-slate-800'
           }`}>
             {studyLayoutOrientation === 'concordance-first' ? (
