@@ -47,9 +47,16 @@ export function App() {
   const [currentBookIndex, setCurrentBookIndex] = useState<number>(0); // Genesis
   const [currentChapter, setCurrentChapter] = useState<number>(1); // Chapter 1
   const [highlightRange, setHighlightRange] = useState<{ start?: number; end?: number } | undefined>(undefined);
-  const [navHistory, setNavHistory] = useState<Array<{ bookIndex: number; chapter: number; highlightRange?: { start?: number; end?: number } }>>([
-    { bookIndex: 0, chapter: 1 },
-  ]);
+  const [primaryFocus, setPrimaryFocus] = useState<'bible' | 'egw'>('bible');
+  const [lexiconSide, setLexiconSide] = useState<'left' | 'right'>('right');
+  const [navHistory, setNavHistory] = useState<
+    Array<{
+      bookIndex: number;
+      chapter: number;
+      highlightRange?: { start?: number; end?: number };
+      primaryFocus: 'bible' | 'egw';
+    }>
+  >([{ bookIndex: 0, chapter: 1, primaryFocus: 'bible' }]);
   const [navHistoryIndex, setNavHistoryIndex] = useState<number>(0);
   const isNavigatingHistoryRef = React.useRef<boolean>(false);
 
@@ -60,15 +67,20 @@ export function App() {
     }
     setNavHistory((prev) => {
       const current = prev[navHistoryIndex];
-      if (current && current.bookIndex === currentBookIndex && current.chapter === currentChapter) {
+      if (
+        current &&
+        current.bookIndex === currentBookIndex &&
+        current.chapter === currentChapter &&
+        current.primaryFocus === primaryFocus
+      ) {
         return prev;
       }
       const next = prev.slice(0, navHistoryIndex + 1);
-      next.push({ bookIndex: currentBookIndex, chapter: currentChapter, highlightRange });
+      next.push({ bookIndex: currentBookIndex, chapter: currentChapter, highlightRange, primaryFocus });
       setNavHistoryIndex(next.length - 1);
       return next;
     });
-  }, [currentBookIndex, currentChapter]);
+  }, [currentBookIndex, currentChapter, primaryFocus]);
 
   const handleNavBack = () => {
     if (navHistoryIndex <= 0) return;
@@ -80,6 +92,7 @@ export function App() {
     setCurrentBookIndex(entry.bookIndex);
     setCurrentChapter(entry.chapter);
     setHighlightRange(entry.highlightRange);
+    setPrimaryFocus(entry.primaryFocus);
   };
 
   const handleNavForward = () => {
@@ -92,6 +105,7 @@ export function App() {
     setCurrentBookIndex(entry.bookIndex);
     setCurrentChapter(entry.chapter);
     setHighlightRange(entry.highlightRange);
+    setPrimaryFocus(entry.primaryFocus);
   };
 
   // Search & Reader Mode State
@@ -742,13 +756,22 @@ export function App() {
           {/* Actions: Import & Drawer Toggle */}
           <div className="hidden sm:flex items-center space-x-2">
             {isStudyMode && (
-              <button
-                onClick={() => setIsStudyDrawerOpen(!isStudyDrawerOpen)}
-                className="p-2 text-slate-400 hover:text-amber-400 rounded-xl hover:bg-slate-800 transition border border-slate-800"
-                title={isStudyDrawerOpen ? 'Collapse Study Panel' : 'Expand Study Panel'}
-              >
-                {isStudyDrawerOpen ? <PanelRightClose className="w-4 h-4" /> : <PanelRightOpen className="w-4 h-4" />}
-              </button>
+              <>
+                <button
+                  onClick={() => setLexiconSide((prev) => (prev === 'right' ? 'left' : 'right'))}
+                  className="h-10 px-2.5 text-slate-400 hover:text-amber-400 rounded-xl hover:bg-slate-800 transition border border-slate-800 flex items-center justify-center cursor-pointer"
+                  title={`Move Lexicon panel to ${lexiconSide === 'right' ? 'left' : 'right'}`}
+                >
+                  <ArrowRightLeft className="w-4 h-4" />
+                </button>
+                <button
+                  onClick={() => setIsStudyDrawerOpen(!isStudyDrawerOpen)}
+                  className="h-10 px-2.5 text-slate-400 hover:text-amber-400 rounded-xl hover:bg-slate-800 transition border border-slate-800 flex items-center justify-center cursor-pointer"
+                  title={isStudyDrawerOpen ? 'Collapse Study Panel' : 'Expand Study Panel'}
+                >
+                  {isStudyDrawerOpen ? <PanelRightClose className="w-4 h-4" /> : <PanelRightOpen className="w-4 h-4" />}
+                </button>
+              </>
             )}
             <button
               onClick={() => setIsImporterOpen(true)}
@@ -896,9 +919,42 @@ export function App() {
           )}
         </main>
 
-        {/* Desktop Right Pane: Permanent Side-by-Side on Desktop/Tablets */}
+        {/* Companion Bible Card when EGW Book is in Center Focus */}
+        {viewMode === 'egw-book' && activeEgwBook && (
+          <aside className="hidden xl:flex xl:flex-col w-[420px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
+            <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
+              <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
+                <BookOpen className="w-4 h-4" />
+                <span>{currentBook?.name} {currentChapter}</span>
+              </div>
+              <button
+                onClick={() => {
+                  setViewMode('reader');
+                  setPrimaryFocus('bible');
+                }}
+                className="flex items-center space-x-1 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 text-xs font-medium transition cursor-pointer"
+                title="Bring Bible to center focus"
+              >
+                <ArrowRightLeft className="w-3.5 h-3.5" />
+                <span>Focus Bible</span>
+              </button>
+            </div>
+            <div className="flex-1 min-h-0 overflow-y-auto p-4 space-y-3 font-serif text-base leading-relaxed text-slate-200">
+              {(currentChapterObj?.verses || []).map((v) => (
+                <p key={v.verse} className="text-sm leading-7">
+                  <span className="font-sans font-bold text-amber-400/90 text-xs mr-1.5">{v.verse}</span>
+                  <span>{v.text}</span>
+                </p>
+              ))}
+            </div>
+          </aside>
+        )}
+
+        {/* Desktop Right/Left Pane: Lexicon / Study Drawer */}
         {isStudyMode && isStudyDrawerOpen && (
-          <aside className="hidden md:flex md:w-[380px] lg:w-[460px] xl:w-[520px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 overflow-hidden flex-col">
+          <aside className={`hidden md:flex md:w-[380px] lg:w-[460px] xl:w-[520px] flex-shrink-0 h-full min-h-0 overflow-hidden flex-col ${
+            lexiconSide === 'left' ? 'order-first border-r border-slate-800' : 'order-last border-l border-slate-800'
+          }`}>
             {studyLayoutOrientation === 'concordance-first' ? (
               <VersesStreamDrawer
                 strongsId={selectedStrongsEntry?.number || ''}
