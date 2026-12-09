@@ -507,18 +507,18 @@ export function App() {
               <button
                 onClick={handleNavBack}
                 disabled={navHistoryIndex <= 0}
-                className="h-full px-2.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
+                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
                 title="Back to previous passage"
               >
-                <ChevronLeft className="w-4 h-4" />
+                <ChevronLeft className="w-5 h-5" strokeWidth={2.75} />
               </button>
               <button
                 onClick={handleNavForward}
                 disabled={navHistoryIndex >= navHistory.length - 1}
-                className="h-full px-2.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
+                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
                 title="Forward to next passage"
               >
-                <ChevronRight className="w-4 h-4" />
+                <ChevronRight className="w-5 h-5" strokeWidth={2.75} />
               </button>
             </div>
 
