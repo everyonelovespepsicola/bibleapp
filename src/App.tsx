@@ -480,7 +480,14 @@ export function App() {
                   <div className="px-3 py-1.5 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
                     Available Translations
                   </div>
-                  {translations.map((t) => (
+                  {translations.map((t) => {
+                    const fallbackYear: Record<string, string> = {
+                      kjv: '1611',
+                      web: '2000',
+                      wycliffe: '2010',
+                    };
+                    const yearSuffix = !/\(\d{4}\)$/.test(t.name) && fallbackYear[t.id] ? ` (${fallbackYear[t.id]})` : '';
+                    return (
                     <div
                       key={t.id}
                       onClick={() => {
@@ -493,7 +500,7 @@ export function App() {
                     >
                       <div className="truncate pr-2">
                         <span className="font-bold mr-1.5">{t.abbreviation}:</span>
-                        <span>{t.name}</span>
+                        <span>{t.name}{yearSuffix}</span>
                       </div>
                       {t.isCustom && (
                         <button
@@ -505,7 +512,8 @@ export function App() {
                         </button>
                       )}
                     </div>
-                  ))}
+                    );
+                  })}
 
                   <div className="border-t border-slate-800 mt-2 pt-2 px-2">
                     <button
