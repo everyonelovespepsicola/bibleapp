@@ -13,6 +13,7 @@ import {
   PanelRightClose,
   PanelRightOpen,
   ArrowRightLeft,
+  Shuffle,
 } from 'lucide-react';
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
@@ -283,9 +284,34 @@ export function App() {
           console.warn('Failed to load Strongs Lexicon:', eLex);
         }
 
-        // Preload EGW Master Verse Index
+        // Preload EGW Master Verse Index & open a random EGW-linked passage
         try {
-          await loadMasterVerseIndex();
+          const egwIndex = await loadMasterVerseIndex();
+          const kjvTranslation = freshList.find((t) => t.id === 'kjv') || freshList[0];
+          if (egwIndex && kjvTranslation) {
+            const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
+            if (keys.length > 0) {
+              const randomRef = keys[Math.floor(Math.random() * keys.length)];
+              const m = randomRef.match(/^(.+?)\s+(\d+):(\d+)$/);
+              if (m) {
+                const [, bName, chStr, vStr] = m;
+                const chNum = parseInt(chStr, 10);
+                const vNum = parseInt(vStr, 10);
+                const bIdx = kjvTranslation.books.findIndex((b) => b.name.toLowerCase() === bName.toLowerCase());
+                if (bIdx !== -1) {
+                  const vText =
+                    kjvTranslation.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
+                  setCurrentBookIndex(bIdx);
+                  setCurrentChapter(chNum);
+                  setHighlightRange({ start: vNum, end: vNum });
+                  setSelectedVerseRef(randomRef);
+                  setSelectedVerseText(vText);
+                  setStudyDrawerTab('egw');
+                  setIsStudyDrawerOpen(true);
+                }
+              }
+            }
+          }
         } catch (eEgw) {
           console.warn('Failed to load EGW verse index:', eEgw);
         }
@@ -354,6 +380,32 @@ export function App() {
   const handleVerseSelect = (verse: { bookName: string; chapter: number; verse: number; text: string }) => {
     setSelectedVerseRef(`${verse.bookName} ${verse.chapter}:${verse.verse}`);
     setSelectedVerseText(verse.text);
+    setStudyDrawerTab('egw');
+    setIsStudyDrawerOpen(true);
+  };
+
+  const handleRandomDevotional = async () => {
+    const egwIndex = await loadMasterVerseIndex();
+    const targetTrans = activeTranslation || translations[0];
+    if (!egwIndex || !targetTrans) return;
+    const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
+    if (keys.length === 0) return;
+    const randomRef = keys[Math.floor(Math.random() * keys.length)];
+    const m = randomRef.match(/^(.+?)\s+(\d+):(\d+)$/);
+    if (!m) return;
+    const [, bName, chStr, vStr] = m;
+    const chNum = parseInt(chStr, 10);
+    const vNum = parseInt(vStr, 10);
+    const bIdx = targetTrans.books.findIndex((b) => b.name.toLowerCase() === bName.toLowerCase());
+    if (bIdx === -1) return;
+    const vText = targetTrans.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
+    setSearchResult(null);
+    setActiveEgwBook(null);
+    setCurrentBookIndex(bIdx);
+    setCurrentChapter(chNum);
+    setHighlightRange({ start: vNum, end: vNum });
+    setSelectedVerseRef(randomRef);
+    setSelectedVerseText(vText);
     setStudyDrawerTab('egw');
     setIsStudyDrawerOpen(true);
   };
@@ -521,6 +573,15 @@ export function App() {
                 <ChevronRight className="w-5 h-5" strokeWidth={2.75} />
               </button>
             </div>
+
+            {/* Random Bible + EGW Devotional Button */}
+            <button
+              onClick={handleRandomDevotional}
+              className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center shrink-0"
+              title="Open a random Bible verse & Ellen G. White quote"
+            >
+              <Shuffle className="w-4 h-4" />
+            </button>
 
             {/* Book & Chapter Picker Pill */}
             <button
