@@ -111,9 +111,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       return renderFormattedText(v.text);
     }
 
-    // Parse tokens like: "beginning[H7225]" or "God[H430]" or standard words
-    // Regex splits by: (word)?\[([HG]\d+)\]
-    const regex = /([a-zA-Z’'*\-]+)?\[([HG]\d+)\]/g;
+    // Parse tokens like: "beginning[H7225]" or "every[G1722][G3956]"
+    const regex = /([a-zA-Z’'*\-]+)?((?:\[[HG]\d+\])+)/g;
     const elements: React.ReactNode[] = [];
     let lastIndex = 0;
     let match: RegExpExecArray | null;
@@ -128,14 +127,15 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       }
 
       const word = (match[1] || '').replace(/\*/g, '');
-      const strongsId = match[2];
+      const strongsIds = Array.from(match[2].matchAll(/\[([HG]\d+)\]/g), (m) => m[1]);
+      const primaryId = strongsIds[0];
 
       elements.push(
         <button
-          key={`${matchIndex}-${strongsId}`}
+          key={`${matchIndex}-${strongsIds.join('-')}`}
           onClick={(e) => {
             e.stopPropagation();
-            onWordClick?.(word, strongsId, {
+            onWordClick?.(word, primaryId, {
               bookName,
               chapter: chapterNumber,
               verse: v.verse,
@@ -143,12 +143,30 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             });
           }}
           className="inline-flex items-baseline mx-0.5 px-1 py-0.5 rounded-md hover:bg-amber-500/20 text-slate-100 hover:text-amber-300 font-serif border-b border-dashed border-amber-500/40 hover:border-amber-400 transition cursor-pointer group"
-          title={`Click to inspect Strong's ${strongsId} (${word})`}
+          title={`Click to inspect Strong's ${strongsIds.join(', ')}${word ? ` (${word})` : ''}`}
         >
-          <span>{word}</span>
-          <sup className="text-[10px] font-sans font-bold text-amber-400/80 group-hover:text-amber-300 ml-0.5">
-            {strongsId}
-          </sup>
+          {word && <span>{word}</span>}
+          {strongsIds.map((id) => (
+            <sup
+              key={id}
+              onClick={
+                strongsIds.length > 1
+                  ? (e) => {
+                      e.stopPropagation();
+                      onWordClick?.(word, id, {
+                        bookName,
+                        chapter: chapterNumber,
+                        verse: v.verse,
+                        text: v.text,
+                      });
+                    }
+                  : undefined
+              }
+              className="text-[10px] font-sans font-bold text-amber-400/80 hover:text-amber-200 group-hover:text-amber-300 ml-0.5"
+            >
+              {id}
+            </sup>
+          ))}
         </button>
       );
 
