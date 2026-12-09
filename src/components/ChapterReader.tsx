@@ -258,18 +258,9 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 >
                   {v.verse}
                 </span>
-                {v.originalText ? (
-                  <div className="flex-1 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 text-slate-100 text-[1.15rem] sm:text-[1.25rem] leading-8 font-serif selection:bg-amber-400 selection:text-slate-950">
-                    <div className="text-amber-100/90 md:border-r md:border-slate-800/80 md:pr-5">
-                      {v.originalText}
-                    </div>
-                    <div>{renderVerseContent(v)}</div>
-                  </div>
-                ) : (
-                  <div className="flex-1 text-slate-100 text-[1.25rem] sm:text-[1.35rem] leading-9 font-serif selection:bg-amber-400 selection:text-slate-950">
-                    {renderVerseContent(v)}
-                  </div>
-                )}
+                <div className="flex-1 text-slate-100 text-[1.25rem] sm:text-[1.35rem] leading-9 font-serif selection:bg-amber-400 selection:text-slate-950">
+                  {renderVerseContent(v)}
+                </div>
 
                 <button
                   onClick={() => copySingleVerse(v.verse, v.text)}

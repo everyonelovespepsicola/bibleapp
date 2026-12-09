@@ -145,9 +145,9 @@ export function App() {
           }
         }
 
-        // Ensure Wycliffe (1395 / Modernized) is loaded
+        // Ensure Wycliffe (Modernized) is loaded
         const existingWyc = stored.find((t) => t.id === 'wycliffe');
-        if (!existingWyc) {
+        if (!existingWyc || existingWyc.abbreviation === 'WYC') {
           try {
             const respWyc = await fetch(`${base}wycliffe.json`);
             if (respWyc.ok) {
@@ -157,7 +157,23 @@ export function App() {
               }
             }
           } catch (errWyc) {
-            console.warn('Could not preload Wycliffe:', errWyc);
+            console.warn('Could not preload Wycliffe Modernized:', errWyc);
+          }
+        }
+
+        // Ensure Wycliffe (1395) is loaded
+        const existingWyc1395 = stored.find((t) => t.id === 'wycliffe1395');
+        if (!existingWyc1395) {
+          try {
+            const respWyc1395 = await fetch(`${base}wycliffe1395.json`);
+            if (respWyc1395.ok) {
+              const wyc1395Data = await respWyc1395.json();
+              if (wyc1395Data) {
+                await saveTranslation(wyc1395Data);
+              }
+            }
+          } catch (errWyc1395) {
+            console.warn('Could not preload Wycliffe 1395:', errWyc1395);
           }
         }
 
