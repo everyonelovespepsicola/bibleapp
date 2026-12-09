@@ -919,6 +919,51 @@ export function App() {
           )}
         </main>
 
+        {/* Companion EGW Book Card when Bible is in Center Focus */}
+        {viewMode === 'reader' && activeEgwBook && (
+          <aside className="hidden xl:flex xl:flex-col w-[420px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
+            <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
+              <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
+                <Library className="w-4 h-4" />
+                <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
+              </div>
+              <div className="flex items-center space-x-1.5">
+                <button
+                  onClick={() => {
+                    setViewMode('egw-book');
+                    setPrimaryFocus('egw');
+                  }}
+                  className="flex items-center space-x-1 px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 text-xs font-medium transition cursor-pointer"
+                  title="Bring EGW Book to center focus"
+                >
+                  <ArrowRightLeft className="w-3.5 h-3.5" />
+                  <span>Focus EGW</span>
+                </button>
+                <button
+                  onClick={() => setActiveEgwBook(null)}
+                  className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
+                  title="Close EGW panel"
+                >
+                  ✕
+                </button>
+              </div>
+            </div>
+            <div className="flex-1 min-h-0 overflow-y-auto">
+              <EgwBookReaderView
+                bookAbbrev={activeEgwBook.bookAbbrev}
+                initialChapterNumber={activeEgwBook.chapterNumber}
+                initialPageRef={activeEgwBook.pageRef}
+                highlightQuery={submittedQuery}
+                onBackToBible={() => {
+                  setViewMode('reader');
+                  setPrimaryFocus('bible');
+                }}
+                onOpenLibrary={() => setIsLibraryOpen(true)}
+              />
+            </div>
+          </aside>
+        )}
+
         {/* Companion Bible Card when EGW Book is in Center Focus */}
         {viewMode === 'egw-book' && activeEgwBook && (
           <aside className="hidden xl:flex xl:flex-col w-[420px] flex-shrink-0 h-full min-h-0 border-l border-slate-800 bg-slate-900/40 overflow-hidden">
