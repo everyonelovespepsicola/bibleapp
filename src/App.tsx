@@ -14,6 +14,7 @@ import {
   PanelRightOpen,
   ArrowRightLeft,
   Shuffle,
+  Bookmark,
 } from 'lucide-react';
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
@@ -322,35 +323,11 @@ export function App() {
           console.warn('Failed to load Strongs Lexicon:', eLex);
         }
 
-        // Restore saved bookmark if available; otherwise open a random EGW-linked passage
-        let restoredBookmark = false;
-        try {
-          const savedBible = localStorage.getItem('scriptureflow_last_bible');
-          if (savedBible) {
-            const parsed = JSON.parse(savedBible);
-            if (typeof parsed.bookIndex === 'number' && typeof parsed.chapter === 'number') {
-              setCurrentBookIndex(parsed.bookIndex);
-              setCurrentChapter(parsed.chapter);
-              if (parsed.translationId) setActiveTranslationId(parsed.translationId);
-              restoredBookmark = true;
-            }
-          }
-          const savedEgw = localStorage.getItem('scriptureflow_last_egw');
-          if (savedEgw) {
-            const parsedEgw = JSON.parse(savedEgw);
-            if (parsedEgw?.bookAbbrev) {
-              setActiveEgwBook(parsedEgw);
-            }
-          }
-        } catch {
-          // Ignore malformed localStorage
-        }
-
-        // Preload EGW Master Verse Index & open a random EGW-linked passage (if no bookmark)
+        // Preload EGW Master Verse Index & open a random EGW-linked passage on startup
         try {
           const egwIndex = await loadMasterVerseIndex();
           const kjvTranslation = freshList.find((t) => t.id === 'kjv') || freshList[0];
-          if (!restoredBookmark && egwIndex && kjvTranslation) {
+          if (egwIndex && kjvTranslation) {
             const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
             if (keys.length > 0) {
               const randomRef = keys[Math.floor(Math.random() * keys.length)];
@@ -444,6 +421,32 @@ export function App() {
     setSelectedVerseText(verse.text);
     setStudyDrawerTab('egw');
     setIsStudyDrawerOpen(true);
+  };
+
+  const handleRestoreBookmark = () => {
+    try {
+      const savedBible = localStorage.getItem('scriptureflow_last_bible');
+      if (savedBible) {
+        const parsed = JSON.parse(savedBible);
+        if (typeof parsed.bookIndex === 'number' && typeof parsed.chapter === 'number') {
+          setSearchResult(null);
+          setViewMode('reader');
+          setPrimaryFocus('bible');
+          setCurrentBookIndex(parsed.bookIndex);
+          setCurrentChapter(parsed.chapter);
+          if (parsed.translationId) setActiveTranslationId(parsed.translationId);
+        }
+      }
+      const savedEgw = localStorage.getItem('scriptureflow_last_egw');
+      if (savedEgw) {
+        const parsedEgw = JSON.parse(savedEgw);
+        if (parsedEgw?.bookAbbrev) {
+          setActiveEgwBook(parsedEgw);
+        }
+      }
+    } catch {
+      // Ignore malformed localStorage
+    }
   };
 
   const handleRandomDevotional = async () => {
@@ -643,6 +646,15 @@ export function App() {
               title="Open a random Bible verse & Ellen G. White quote"
             >
               <Shuffle className="w-4 h-4" />
+            </button>
+
+            {/* Bookmark: Restore Last Open Pages */}
+            <button
+              onClick={handleRestoreBookmark}
+              className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center shrink-0"
+              title="Return to last bookmarked Bible & EGW pages"
+            >
+              <Bookmark className="w-4 h-4" />
             </button>
 
             {/* Book & Chapter Picker Pill */}
