@@ -503,11 +503,11 @@ export function App() {
             </div>
 
             {/* Back / Forward History Buttons */}
-            <div className="flex items-center bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5">
+            <div className="flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
               <button
                 onClick={handleNavBack}
                 disabled={navHistoryIndex <= 0}
-                className="p-1.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default"
+                className="h-full px-2.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
                 title="Back to previous passage"
               >
                 <ChevronLeft className="w-4 h-4" />
@@ -515,7 +515,7 @@ export function App() {
               <button
                 onClick={handleNavForward}
                 disabled={navHistoryIndex >= navHistory.length - 1}
-                className="p-1.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default"
+                className="h-full px-2.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
                 title="Forward to next passage"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -525,7 +525,7 @@ export function App() {
             {/* Book & Chapter Picker Pill */}
             <button
               onClick={() => setIsNavigatorOpen(true)}
-              className="flex items-center space-x-2 px-3.5 py-1.5 bg-slate-800 hover:bg-slate-700/80 border border-slate-700 rounded-xl text-sm font-medium transition cursor-pointer text-slate-200"
+              className="h-10 flex items-center space-x-2 px-3.5 bg-slate-800 hover:bg-slate-700/80 border border-slate-700 rounded-xl text-sm font-medium transition cursor-pointer text-slate-200 whitespace-nowrap shrink-0"
             >
               <BookOpen className="w-4 h-4 text-amber-400" />
               <span>
@@ -538,7 +538,7 @@ export function App() {
             <div className="relative" ref={translationMenuRef}>
               <button
                 onClick={() => setIsTranslationMenuOpen(!isTranslationMenuOpen)}
-                className="flex items-center space-x-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700/80 border border-slate-700 rounded-xl text-xs font-semibold uppercase tracking-wider text-amber-400 transition cursor-pointer"
+                className="h-10 flex items-center space-x-1.5 px-3 bg-slate-800 hover:bg-slate-700/80 border border-slate-700 rounded-xl text-xs font-semibold uppercase tracking-wider text-amber-400 transition cursor-pointer whitespace-nowrap shrink-0"
               >
                 <span>{activeTranslation?.abbreviation || 'KJV'}</span>
                 <ChevronDown className="w-3 h-3 text-slate-400" />
@@ -603,7 +603,7 @@ export function App() {
             {/* Library / Reader Mode Selector Button */}
             <button
               onClick={() => setIsLibraryOpen(true)}
-              className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition cursor-pointer border bg-slate-800 hover:bg-slate-700/80 text-amber-300 border-slate-700 hover:border-amber-500/50"
+              className="h-10 flex items-center space-x-1.5 px-3.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition cursor-pointer border bg-slate-800 hover:bg-slate-700/80 text-amber-300 border-slate-700 hover:border-amber-500/50 whitespace-nowrap shrink-0"
               title="Open ScriptureFlow Library & Reader Mode (Strong's Concordance and Ellen G. White Collection)"
             >
               <Library className="w-4 h-4 text-amber-400" />
@@ -618,7 +618,7 @@ export function App() {
                 // On desktop, keep drawer open whenever Study Mode is active
                 setIsStudyDrawerOpen(nextMode);
               }}
-              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition cursor-pointer border ${
+              className={`h-10 flex items-center space-x-1.5 px-3.5 rounded-xl text-xs font-semibold uppercase tracking-wider transition cursor-pointer border whitespace-nowrap shrink-0 ${
                 isStudyMode
                   ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-md shadow-amber-500/20 font-bold'
                   : 'bg-slate-800 hover:bg-slate-700 text-slate-300 border-slate-700'
@@ -665,13 +665,13 @@ export function App() {
                 placeholder='Search "John 3:4-10", "H7225", or words...'
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-9 pr-24 py-2 bg-slate-800/90 border border-slate-700/80 rounded-xl text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/50 focus:border-amber-500 transition"
+                className="h-10 w-full pl-9 pr-20 bg-slate-800/90 border border-slate-700/80 rounded-xl text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/50 focus:border-amber-500 transition"
               />
-              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-2.5" />
+              <Search className="w-4 h-4 text-slate-400 absolute left-3 top-3" />
 
               <button
                 type="submit"
-                className="absolute right-1.5 top-1 px-3 py-1 bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-semibold rounded-lg transition shadow-xs cursor-pointer"
+                className="absolute right-1.5 top-1.5 h-7 px-3 bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-semibold rounded-lg transition shadow-xs cursor-pointer"
               >
                 Go
               </button>
@@ -691,7 +691,7 @@ export function App() {
             )}
             <button
               onClick={() => setIsImporterOpen(true)}
-              className="flex items-center space-x-1.5 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700/80 rounded-xl text-xs font-medium transition cursor-pointer shadow-xs"
+              className="h-10 flex items-center space-x-1.5 px-3.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700/80 rounded-xl text-xs font-medium transition cursor-pointer shadow-xs whitespace-nowrap shrink-0"
               title="Absorb custom JSON translation"
             >
               <Upload className="w-3.5 h-3.5 text-amber-400" />
