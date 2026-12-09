@@ -30,6 +30,7 @@ interface StudyDrawerProps {
   directEgwChapterTarget?: { bookAbbrev: string; chapterNumber: number; activePageRef?: string } | null;
   onClearDirectEgwChapterTarget?: () => void;
   onOpenFullBookReader?: (bookAbbrev: string, chapterNumber: number, pageRef?: string) => void;
+  otherWordEntries?: StrongsEntry[];
 }
 
 export const StudyDrawer: React.FC<StudyDrawerProps> = ({
@@ -51,6 +52,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   directEgwChapterTarget = null,
   onClearDirectEgwChapterTarget,
   onOpenFullBookReader,
+  otherWordEntries = [],
 }) => {
   // Reading chapter state for EGW books
   const [readingChapterTarget, setReadingChapterTarget] = useState<{
@@ -312,6 +314,47 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                         </button>
                       );
                     })}
+                  </div>
+                </div>
+              )}
+
+              {/* Other Strong's Entries for the same English word */}
+              {otherWordEntries.length > 0 && (
+                <div className="space-y-2.5 pt-3 border-t border-slate-800/80">
+                  <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                    Other Strong's entries for "{selectedWord}" ({otherWordEntries.length})
+                  </div>
+                  <div className="space-y-2">
+                    {otherWordEntries.map((other) => (
+                      <button
+                        key={other.number}
+                        type="button"
+                        onClick={() => onSelectRelatedStrongs(other.number)}
+                        className="w-full text-left p-3 bg-slate-900/70 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-500/40 rounded-xl transition cursor-pointer space-y-1"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="flex items-center gap-2 min-w-0">
+                            <span className="px-1.5 py-0.5 text-[11px] font-mono font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30 rounded">
+                              {other.number}
+                            </span>
+                            <span className="text-base font-serif text-slate-100 truncate">
+                              {other.lemma}
+                            </span>
+                            {other.pronounce && (
+                              <span className="text-xs text-slate-400 italic truncate">
+                                ({other.pronounce})
+                              </span>
+                            )}
+                          </div>
+                          <span className="text-xs text-slate-500 shrink-0">→</span>
+                        </div>
+                        {other.description && (
+                          <p className="text-xs text-slate-300 leading-relaxed line-clamp-3">
+                            {other.description}
+                          </p>
+                        )}
+                      </button>
+                    ))}
                   </div>
                 </div>
               )}

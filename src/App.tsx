@@ -600,6 +600,23 @@ export function App() {
     setIsStudyDrawerOpen(true);
   };
 
+  const otherWordEntries = React.useMemo(() => {
+    if (!selectedWord || !selectedStrongsEntry) return [];
+    const clean = selectedWord.toLowerCase().replace(/[^a-z']/g, '');
+    if (clean.length < 2) return [];
+    const wordRegex = new RegExp(`\\b${clean}\\b`, 'i');
+    const results: StrongsEntry[] = [];
+    for (const item of Object.values(strongsLexicon)) {
+      if (item.number === selectedStrongsEntry.number) continue;
+      const def = item.description || '';
+      if (wordRegex.test(def)) {
+        results.push(item);
+        if (results.length >= 20) break;
+      }
+    }
+    return results;
+  }, [selectedWord, selectedStrongsEntry, strongsLexicon]);
+
   const handleSelectRelatedStrongs = (relatedId: string) => {
     const entry = strongsLexicon[relatedId.toUpperCase()];
     if (entry) {
@@ -1289,6 +1306,7 @@ export function App() {
                 currentVerseReference={selectedVerseRef}
                 currentVerseText={selectedVerseText}
                 egwComments={currentEgwComments}
+                otherWordEntries={otherWordEntries}
                 onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
                   setActiveEgwBook({
                     bookAbbrev,
@@ -1340,6 +1358,7 @@ export function App() {
             currentVerseReference={selectedVerseRef}
             currentVerseText={selectedVerseText}
             egwComments={currentEgwComments}
+            otherWordEntries={otherWordEntries}
             directEgwChapterTarget={directEgwTarget}
             onClearDirectEgwChapterTarget={() => setDirectEgwTarget(null)}
             onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
