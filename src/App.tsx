@@ -177,7 +177,44 @@ export function App() {
           }
         }
 
-        const freshList = await getAllTranslations();
+        // Preload additional public-domain translations
+        const extraTranslations = [
+          { id: 'wbt', file: 'wbt.json', label: "Webster's Bible" },
+          { id: 'rv', file: 'rv.json', label: 'Revised Version' },
+          { id: 'asv', file: 'asv.json', label: 'ASV' },
+          { id: 'bbe', file: 'bbe.json', label: 'BBE' },
+          { id: 'lsv', file: 'lsv.json', label: 'LSV' },
+          { id: 'oeb', file: 'oeb.json', label: 'OEB' },
+        ];
+        for (const extra of extraTranslations) {
+          if (!stored.find((t) => t.id === extra.id)) {
+            try {
+              const resp = await fetch(`${base}${extra.file}`);
+              if (resp.ok) {
+                const data = await resp.json();
+                if (data) await saveTranslation(data);
+              }
+            } catch (err) {
+              console.warn(`Could not preload ${extra.label}:`, err);
+            }
+          }
+        }
+
+        const TRANSLATION_ORDER: Record<string, number> = {
+          kjv: 0, // Always default and on top
+          wycliffe1395: 1395,
+          wbt: 1833,
+          rv: 1885,
+          asv: 1901,
+          bbe: 1949,
+          web: 2000,
+          wycliffe: 2010,
+          lsv: 2020,
+          oeb: 2023,
+        };
+        const freshList = (await getAllTranslations()).sort(
+          (a, b) => (TRANSLATION_ORDER[a.id] ?? 9999) - (TRANSLATION_ORDER[b.id] ?? 9999)
+        );
         setTranslations(freshList);
 
         if (freshList.length > 0) {
