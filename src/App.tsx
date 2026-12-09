@@ -4,6 +4,8 @@ import {
   BookOpen,
   Upload,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   Sparkles,
   Library,
   Trash2,
@@ -44,6 +46,52 @@ export function App() {
   const [currentBookIndex, setCurrentBookIndex] = useState<number>(0); // Genesis
   const [currentChapter, setCurrentChapter] = useState<number>(1); // Chapter 1
   const [highlightRange, setHighlightRange] = useState<{ start?: number; end?: number } | undefined>(undefined);
+  const [navHistory, setNavHistory] = useState<Array<{ bookIndex: number; chapter: number; highlightRange?: { start?: number; end?: number } }>>([
+    { bookIndex: 0, chapter: 1 },
+  ]);
+  const [navHistoryIndex, setNavHistoryIndex] = useState<number>(0);
+  const isNavigatingHistoryRef = React.useRef<boolean>(false);
+
+  useEffect(() => {
+    if (isNavigatingHistoryRef.current) {
+      isNavigatingHistoryRef.current = false;
+      return;
+    }
+    setNavHistory((prev) => {
+      const current = prev[navHistoryIndex];
+      if (current && current.bookIndex === currentBookIndex && current.chapter === currentChapter) {
+        return prev;
+      }
+      const next = prev.slice(0, navHistoryIndex + 1);
+      next.push({ bookIndex: currentBookIndex, chapter: currentChapter, highlightRange });
+      setNavHistoryIndex(next.length - 1);
+      return next;
+    });
+  }, [currentBookIndex, currentChapter]);
+
+  const handleNavBack = () => {
+    if (navHistoryIndex <= 0) return;
+    const targetIdx = navHistoryIndex - 1;
+    const entry = navHistory[targetIdx];
+    if (!entry) return;
+    isNavigatingHistoryRef.current = true;
+    setNavHistoryIndex(targetIdx);
+    setCurrentBookIndex(entry.bookIndex);
+    setCurrentChapter(entry.chapter);
+    setHighlightRange(entry.highlightRange);
+  };
+
+  const handleNavForward = () => {
+    if (navHistoryIndex >= navHistory.length - 1) return;
+    const targetIdx = navHistoryIndex + 1;
+    const entry = navHistory[targetIdx];
+    if (!entry) return;
+    isNavigatingHistoryRef.current = true;
+    setNavHistoryIndex(targetIdx);
+    setCurrentBookIndex(entry.bookIndex);
+    setCurrentChapter(entry.chapter);
+    setHighlightRange(entry.highlightRange);
+  };
 
   // Search & Reader Mode State
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -452,6 +500,26 @@ export function App() {
               <span className="font-serif font-bold text-lg tracking-tight text-white hidden md:inline">
                 ScriptureFlow
               </span>
+            </div>
+
+            {/* Back / Forward History Buttons */}
+            <div className="flex items-center bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5">
+              <button
+                onClick={handleNavBack}
+                disabled={navHistoryIndex <= 0}
+                className="p-1.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default"
+                title="Back to previous passage"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                onClick={handleNavForward}
+                disabled={navHistoryIndex >= navHistory.length - 1}
+                className="p-1.5 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default"
+                title="Forward to next passage"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
             </div>
 
             {/* Book & Chapter Picker Pill */}
