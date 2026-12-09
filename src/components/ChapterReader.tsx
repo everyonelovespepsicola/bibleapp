@@ -43,6 +43,15 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
   const [isCompareMenuOpen, setIsCompareMenuOpen] = React.useState<boolean>(false);
+
+  React.useEffect(() => {
+    if (highlightRange?.start === undefined) return;
+    const timer = setTimeout(() => {
+      const el = document.getElementById(`verse-${highlightRange.start}`);
+      el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 60);
+    return () => clearTimeout(timer);
+  }, [highlightRange?.start, bookName, chapterNumber]);
   const compareMenuRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
