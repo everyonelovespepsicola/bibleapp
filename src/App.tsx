@@ -119,6 +119,30 @@ export function App() {
     pageRef?: string;
   } | null>(null);
 
+  // Save last open Bible & EGW positions to localStorage
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        'scriptureflow_last_bible',
+        JSON.stringify({ bookIndex: currentBookIndex, chapter: currentChapter, translationId: activeTranslationId })
+      );
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [currentBookIndex, currentChapter, activeTranslationId]);
+
+  useEffect(() => {
+    try {
+      if (activeEgwBook) {
+        localStorage.setItem('scriptureflow_last_egw', JSON.stringify(activeEgwBook));
+      } else {
+        localStorage.removeItem('scriptureflow_last_egw');
+      }
+    } catch {
+      // Ignore storage quota errors
+    }
+  }, [activeEgwBook]);
+
   // Study Mode & Lexicon State
   const [isStudyMode, setIsStudyMode] = useState<boolean>(false);
   const [studyLayoutOrientation, setStudyLayoutOrientation] = useState<'scripture-first' | 'concordance-first'>('scripture-first');
@@ -298,11 +322,35 @@ export function App() {
           console.warn('Failed to load Strongs Lexicon:', eLex);
         }
 
-        // Preload EGW Master Verse Index & open a random EGW-linked passage
+        // Restore saved bookmark if available; otherwise open a random EGW-linked passage
+        let restoredBookmark = false;
+        try {
+          const savedBible = localStorage.getItem('scriptureflow_last_bible');
+          if (savedBible) {
+            const parsed = JSON.parse(savedBible);
+            if (typeof parsed.bookIndex === 'number' && typeof parsed.chapter === 'number') {
+              setCurrentBookIndex(parsed.bookIndex);
+              setCurrentChapter(parsed.chapter);
+              if (parsed.translationId) setActiveTranslationId(parsed.translationId);
+              restoredBookmark = true;
+            }
+          }
+          const savedEgw = localStorage.getItem('scriptureflow_last_egw');
+          if (savedEgw) {
+            const parsedEgw = JSON.parse(savedEgw);
+            if (parsedEgw?.bookAbbrev) {
+              setActiveEgwBook(parsedEgw);
+            }
+          }
+        } catch {
+          // Ignore malformed localStorage
+        }
+
+        // Preload EGW Master Verse Index & open a random EGW-linked passage (if no bookmark)
         try {
           const egwIndex = await loadMasterVerseIndex();
           const kjvTranslation = freshList.find((t) => t.id === 'kjv') || freshList[0];
-          if (egwIndex && kjvTranslation) {
+          if (!restoredBookmark && egwIndex && kjvTranslation) {
             const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
             if (keys.length > 0) {
               const randomRef = keys[Math.floor(Math.random() * keys.length)];
