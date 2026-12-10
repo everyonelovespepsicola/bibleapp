@@ -611,13 +611,34 @@ export function App() {
   };
 
   const handleRandomDevotional = async () => {
-    const egwIndex = await loadMasterVerseIndex();
     const targetTrans = activeTranslation || translations[0];
-    if (!egwIndex || !targetTrans) return;
-    const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
-    if (keys.length === 0) return;
-    const randomRef = keys[Math.floor(Math.random() * keys.length)];
-    const m = randomRef.match(/^(.+?)\s+(\d+):(\d+)$/);
+    if (!targetTrans) return;
+
+    let pickedRef: string | null = null;
+    try {
+      const base = import.meta.env.BASE_URL || './';
+      const respDaily = await fetch(`${base}daily_verse.json`);
+      if (respDaily.ok) {
+        const dailyData = await respDaily.json();
+        const refs: string[] = Array.isArray(dailyData?.references) ? dailyData.references : [];
+        if (refs.length > 0) {
+          const candidates = refs.length > 1 ? refs.filter((r) => r !== selectedVerseRef) : refs;
+          pickedRef = candidates[Math.floor(Math.random() * candidates.length)];
+        }
+      }
+    } catch {
+      // Fall back to EGW index
+    }
+
+    if (!pickedRef) {
+      const egwIndex = await loadMasterVerseIndex();
+      if (!egwIndex) return;
+      const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
+      if (keys.length === 0) return;
+      pickedRef = keys[Math.floor(Math.random() * keys.length)];
+    }
+
+    const m = pickedRef.match(/^(.+?)\s+(\d+):(\d+)(?:-\d+)?$/);
     if (!m) return;
     const [, bName, chStr, vStr] = m;
     const chNum = parseInt(chStr, 10);
@@ -631,7 +652,7 @@ export function App() {
     setCurrentBookIndex(bIdx);
     setCurrentChapter(chNum);
     setHighlightRange({ start: vNum, end: vNum });
-    setSelectedVerseRef(randomRef);
+    setSelectedVerseRef(pickedRef);
     setSelectedVerseText(vText);
     setStudyDrawerTab('egw');
     setIsStudyDrawerOpen(true);
