@@ -347,7 +347,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                   >
                     {v.verse}
-                  </span>
+                  </span>{' '}
                   <div className="flex-1 selection:bg-amber-400 selection:text-slate-950">
                     {renderVerseContent(v)}
                   </div>
@@ -406,7 +406,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                     >
                       {v.verse}
-                    </sup>
+                    </sup>{' '}
                     <span>{renderVerseContent(v)} </span>
                   </span>
                 );
@@ -449,7 +449,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                 >
                   {v.verse}
-                </span>
+                </span>{' '}
                 <div className="flex-1 text-slate-100 text-[1.25rem] sm:text-[1.35rem] leading-9 font-serif selection:bg-amber-400 selection:text-slate-950">
                   {renderVerseContent(v)}
                 </div>
