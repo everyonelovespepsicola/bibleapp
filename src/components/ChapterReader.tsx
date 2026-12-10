@@ -183,9 +183,9 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   };
 
   return (
-    <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto py-6`}>
-      {/* Chapter Header & Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-6 border-b border-slate-800 mb-8 gap-4">
+    <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}>
+      {/* Sticky Chapter Header & Controls */}
+      <div className="sticky top-0 z-20 bg-slate-950/90 backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between pt-4 pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6 border-b border-slate-800 mb-6 gap-3">
         <div>
           <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
             {isStudyMode ? 'Interlinear Study Mode' : 'Holy Scripture'}
