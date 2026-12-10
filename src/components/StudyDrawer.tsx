@@ -245,14 +245,14 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       </div>
 
       {/* Segmented Option 1 Tab Switcher (Strong's Lexicon vs. EGW Notes) */}
-      <div className="px-4 sm:px-6 pt-3 pb-2 border-b border-slate-800/80 bg-slate-900/90">
+      <div className="px-3 sm:px-4 pt-1.5 pb-1.5 border-b border-slate-800/80 bg-slate-900/90">
         <div className="grid grid-cols-2 p-1 bg-slate-950/80 rounded-xl border border-slate-800">
           <button
             onClick={() => {
               setReadingChapterTarget(null);
               onTabChange?.('strongs');
             }}
-            className={`flex items-center justify-center space-x-2 py-2 px-3 rounded-lg text-xs font-bold transition ${
+            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2.5 rounded-lg text-xs font-bold transition ${
               activeTab === 'strongs'
                 ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
                 : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
@@ -264,7 +264,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
 
           <button
             onClick={() => onTabChange?.('egw')}
-            className={`flex items-center justify-center space-x-2 py-2 px-3 rounded-lg text-xs font-bold transition ${
+            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2.5 rounded-lg text-xs font-bold transition ${
               activeTab === 'egw'
                 ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
                 : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
