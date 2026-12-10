@@ -320,7 +320,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               disabled={!chapterData.prevChapter}
               onClick={() => {
                 if (chapterData.prevChapter) {
-                  setScrollTarget('bottom');
+                  setScrollTarget('top');
                   setCurrentChapterNum(chapterData.prevChapter.number);
                   setActivePageRef(undefined);
                 }
