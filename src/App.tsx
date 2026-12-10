@@ -787,7 +787,7 @@ export function App() {
         <div className="max-w-[1800px] mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
           {/* Logo & Current Book Button */}
           <div className="flex flex-nowrap items-center gap-1.5 sm:gap-3 w-full sm:w-auto justify-between sm:justify-start overflow-x-auto">
-            <div className="flex items-center space-x-2">
+            <div className="hidden sm:flex items-center space-x-2">
               <div className="p-2 bg-gradient-to-tr from-amber-600 to-amber-400 rounded-xl shadow-md shadow-amber-500/20 text-slate-950 font-bold">
                 <Library className="w-5 h-5" />
               </div>
@@ -796,8 +796,8 @@ export function App() {
               </span>
             </div>
 
-            {/* Back / Forward History Buttons */}
-            <div className="flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
+            {/* Back / Forward History Buttons (Desktop) */}
+            <div className="hidden sm:flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
               <button
                 onClick={handleNavBack}
                 disabled={navHistoryIndex <= 0}
@@ -819,14 +819,14 @@ export function App() {
             {/* Random Bible + EGW Devotional Button */}
             <button
               onClick={handleRandomDevotional}
-              className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center shrink-0"
+              className="hidden sm:flex h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer items-center justify-center shrink-0"
               title="Open a random Bible verse & Ellen G. White quote"
             >
               <Shuffle className="w-4 h-4" />
             </button>
 
             {/* Bookmark Menu */}
-            <div className="relative shrink-0" ref={bookmarkMenuRef}>
+            <div className="relative shrink-0 order-5 sm:order-none" ref={bookmarkMenuRef}>
               <button
                 onClick={() => setIsBookmarkMenuOpen((prev) => !prev)}
                 className="h-10 px-2.5 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl text-amber-400 transition cursor-pointer flex items-center justify-center"
@@ -993,11 +993,30 @@ export function App() {
 
           </div>
 
-          {/* Search Bar Form */}
-          <form
-            onSubmit={handleSearchSubmit}
-            className="w-full sm:flex-1 sm:min-w-[260px] sm:max-w-xl flex items-center relative"
-          >
+          {/* Search Bar Row (with Back/Forward on Mobile) */}
+          <div className="w-full sm:flex-1 sm:min-w-[260px] sm:max-w-xl flex items-center gap-2">
+            <div className="flex sm:hidden items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
+              <button
+                onClick={handleNavBack}
+                disabled={navHistoryIndex <= 0}
+                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
+                title="Back to previous passage"
+              >
+                <ChevronLeft className="w-5 h-5" strokeWidth={2.75} />
+              </button>
+              <button
+                onClick={handleNavForward}
+                disabled={navHistoryIndex >= navHistory.length - 1}
+                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
+                title="Forward to next passage"
+              >
+                <ChevronRight className="w-5 h-5" strokeWidth={2.75} />
+              </button>
+            </div>
+            <form
+              onSubmit={handleSearchSubmit}
+              className="flex-1 flex items-center relative"
+            >
             <div className="relative w-full">
               <input
                 type="text"
@@ -1016,6 +1035,7 @@ export function App() {
               </button>
             </div>
           </form>
+          </div>
 
           {/* Actions: Import & Drawer Toggle */}
           <div className="hidden sm:flex items-center space-x-2">
