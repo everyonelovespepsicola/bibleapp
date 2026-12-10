@@ -138,6 +138,7 @@ export function App() {
   } | null>(null);
 
   const isRandomJumpRef = React.useRef<boolean>(false);
+  const mobileCarouselRef = React.useRef<HTMLDivElement>(null);
 
   interface RecentLookupItem {
     id: string;
@@ -1274,12 +1275,45 @@ export function App() {
             <>
               {/* Mobile Horizontal Swipe Carousel when EGW Book is open */}
               {activeEgwBook && (
-                <div className="flex xl:hidden w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth">
-                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16">
+                <div
+                  ref={mobileCarouselRef}
+                  className="flex xl:hidden w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth"
+                >
+                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative">
                     {renderBibleContent()}
+                    <button
+                      onClick={() =>
+                        mobileCarouselRef.current?.scrollTo({
+                          left: mobileCarouselRef.current.clientWidth,
+                          behavior: 'smooth',
+                        })
+                      }
+                      className="fixed right-0 top-1/2 -translate-y-1/2 z-30 py-6 pl-1 pr-0.5 text-amber-400/80 hover:text-amber-300 transition cursor-pointer"
+                      title="Swipe to EGW Book"
+                      aria-label="Swipe to EGW Book"
+                    >
+                      <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
+                        <path d="M1 2L8 40L1 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </button>
                   </div>
-                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16">
+                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative">
                     {renderEgwContent()}
+                    <button
+                      onClick={() =>
+                        mobileCarouselRef.current?.scrollTo({
+                          left: 0,
+                          behavior: 'smooth',
+                        })
+                      }
+                      className="fixed left-0 top-1/2 -translate-y-1/2 z-30 py-6 pr-1 pl-0.5 text-amber-400/80 hover:text-amber-300 transition cursor-pointer"
+                      title="Swipe back to Bible"
+                      aria-label="Swipe back to Bible"
+                    >
+                      <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
+                        <path d="M9 2L2 40L9 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </button>
                   </div>
                 </div>
               )}
