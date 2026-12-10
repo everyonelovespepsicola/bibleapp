@@ -1286,13 +1286,19 @@ export function App() {
                 verses={currentStrongsVerses}
                 onSelectVerse={handleSelectVerseFromSearch}
                 onFlipBackToScriptureFirst={() => setStudyLayoutOrientation('scripture-first')}
-                onClose={() => setIsStudyDrawerOpen(false)}
+                onClose={() => {
+                  setIsStudyDrawerOpen(false);
+                  setIsStudyMode(false);
+                }}
               />
             ) : (
               <StudyDrawer
                 entry={selectedStrongsEntry}
                 selectedWord={selectedWord}
-                onClose={() => setIsStudyDrawerOpen(false)}
+                onClose={() => {
+                  setIsStudyDrawerOpen(false);
+                  setIsStudyMode(false);
+                }}
                 onSearchStrongs={handleSearchStrongs}
                 onSelectRelatedStrongs={handleSelectRelatedStrongs}
                 onFlipToConcordanceFirst={() => setStudyLayoutOrientation('concordance-first')}
