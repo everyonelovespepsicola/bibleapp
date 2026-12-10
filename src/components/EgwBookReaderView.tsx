@@ -117,7 +117,9 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
       return () => clearTimeout(timer);
     }
 
-    const scrollParent = document.querySelector('main');
+    const scrollParent =
+      (egwHeaderRef.current?.closest('.overflow-y-auto') as HTMLElement | null) ||
+      document.querySelector('main');
     if (scrollTarget === 'bottom') {
       const timer = setTimeout(() => {
         if (scrollParent) {
