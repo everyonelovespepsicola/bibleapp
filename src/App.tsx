@@ -39,6 +39,22 @@ import {
   deleteTranslation,
 } from './services/db';
 
+const LAZY_TRANSLATIONS: Array<{ id: string; file: string; name: string; abbreviation: string }> = [
+  { id: 'wycliffe1395', file: 'wycliffe1395.json', name: 'Wycliffe Bible (1395)', abbreviation: 'WYC' },
+  { id: 'wbt', file: 'wbt.json', name: "Webster's Bible (1833)", abbreviation: 'WBT' },
+  { id: 'rv', file: 'rv.json', name: 'Revised Version (1885)', abbreviation: 'RV' },
+  { id: 'asv', file: 'asv.json', name: 'American Standard Version (1901)', abbreviation: 'ASV' },
+  { id: 'bbe', file: 'bbe.json', name: 'Bible in Basic English (1949)', abbreviation: 'BBE' },
+  { id: 'web', file: 'web.json', name: 'World English Bible', abbreviation: 'WEB' },
+  { id: 'wycliffe', file: 'wycliffe.json', name: 'Wycliffe (Modernized)', abbreviation: 'WYC-M' },
+  { id: 'lsv', file: 'lsv.json', name: 'Literal Standard Version (2020)', abbreviation: 'LSV' },
+  { id: 'oeb', file: 'oeb.json', name: 'Open English Bible (2023)', abbreviation: 'OEB' },
+  { id: 'vulgate', file: 'vulgate.json', name: 'Latin Vulgate (405)', abbreviation: 'VULG' },
+  { id: 'byz', file: 'byz.json', name: 'Byzantine Majority Text', abbreviation: 'BYZ' },
+  { id: 'wlc', file: 'wlc.json', name: 'Westminster Leningrad Codex (1008)', abbreviation: 'WLC' },
+  { id: 'tr', file: 'tr.json', name: 'Textus Receptus (1550)', abbreviation: 'TR' },
+];
+
 export function App() {
   const [translations, setTranslations] = useState<BibleTranslation[]>([]);
   const [activeTranslationId, setActiveTranslationId] = useState<string>('kjv');
@@ -311,6 +327,27 @@ export function App() {
     };
   }, [isTranslationMenuOpen]);
 
+  const ensureTranslationLoaded = async (id: string): Promise<BibleTranslation | undefined> => {
+    const existing = translations.find((t) => t.id === id);
+    if (existing && existing.books.length > 0) return existing;
+    const meta = LAZY_TRANSLATIONS.find((m) => m.id === id);
+    if (!meta) return existing;
+    try {
+      const base = import.meta.env.BASE_URL || './';
+      const resp = await fetch(`${base}${meta.file}`);
+      if (!resp.ok) return existing;
+      const data: BibleTranslation = await resp.json();
+      if (data) {
+        await saveTranslation(data);
+        setTranslations((prev) => prev.map((t) => (t.id === id ? data : t)));
+        return data;
+      }
+    } catch (err) {
+      console.warn(`Could not lazy-load ${meta.name}:`, err);
+    }
+    return existing;
+  };
+
   // 1. Initialize Bibles and Strong's Lexicon
   useEffect(() => {
     async function loadData() {
@@ -338,78 +375,17 @@ export function App() {
           }
         }
 
-        // Ensure WEB is loaded
-        const existingWeb = stored.find((t) => t.id === 'web');
-        if (!existingWeb) {
-          try {
-            const respWeb = await fetch(`${base}web.json`);
-            if (respWeb.ok) {
-              const webData = await respWeb.json();
-              if (webData) {
-                await saveTranslation(webData);
-              }
-            }
-          } catch (errWeb) {
-            console.warn('Could not preload WEB:', errWeb);
-          }
-        }
-
-        // Ensure Wycliffe (Modernized) is loaded
-        const existingWyc = stored.find((t) => t.id === 'wycliffe');
-        if (!existingWyc || existingWyc.abbreviation === 'WYC') {
-          try {
-            const respWyc = await fetch(`${base}wycliffe.json`);
-            if (respWyc.ok) {
-              const wycData = await respWyc.json();
-              if (wycData) {
-                await saveTranslation(wycData);
-              }
-            }
-          } catch (errWyc) {
-            console.warn('Could not preload Wycliffe Modernized:', errWyc);
-          }
-        }
-
-        // Ensure Wycliffe (1395) is loaded
-        const existingWyc1395 = stored.find((t) => t.id === 'wycliffe1395');
-        if (!existingWyc1395) {
-          try {
-            const respWyc1395 = await fetch(`${base}wycliffe1395.json`);
-            if (respWyc1395.ok) {
-              const wyc1395Data = await respWyc1395.json();
-              if (wyc1395Data) {
-                await saveTranslation(wyc1395Data);
-              }
-            }
-          } catch (errWyc1395) {
-            console.warn('Could not preload Wycliffe 1395:', errWyc1395);
-          }
-        }
-
-        // Preload additional public-domain translations
-        const extraTranslations = [
-          { id: 'vulgate', file: 'vulgate.json', label: 'Latin Vulgate' },
-          { id: 'byz', file: 'byz.json', label: 'Byzantine Majority Text' },
-          { id: 'wlc', file: 'wlc.json', label: 'Westminster Leningrad Codex' },
-          { id: 'tr', file: 'tr.json', label: 'Textus Receptus' },
-          { id: 'wbt', file: 'wbt.json', label: "Webster's Bible" },
-          { id: 'rv', file: 'rv.json', label: 'Revised Version' },
-          { id: 'asv', file: 'asv.json', label: 'ASV' },
-          { id: 'bbe', file: 'bbe.json', label: 'BBE' },
-          { id: 'lsv', file: 'lsv.json', label: 'LSV' },
-          { id: 'oeb', file: 'oeb.json', label: 'OEB' },
-        ];
-        for (const extra of extraTranslations) {
-          if (!stored.find((t) => t.id === extra.id)) {
-            try {
-              const resp = await fetch(`${base}${extra.file}`);
-              if (resp.ok) {
-                const data = await resp.json();
-                if (data) await saveTranslation(data);
-              }
-            } catch (err) {
-              console.warn(`Could not preload ${extra.label}:`, err);
-            }
+        // Only preload KJV on startup; all other translations lazy-load on demand
+        const dbList = await getAllTranslations();
+        const mergedList: BibleTranslation[] = [...dbList];
+        for (const meta of LAZY_TRANSLATIONS) {
+          if (!mergedList.some((t) => t.id === meta.id)) {
+            mergedList.push({
+              id: meta.id,
+              name: meta.name,
+              abbreviation: meta.abbreviation,
+              books: [],
+            });
           }
         }
 
@@ -430,7 +406,7 @@ export function App() {
           wlc: 11008,
           tr: 11550,
         };
-        const freshList = (await getAllTranslations()).sort(
+        const freshList = mergedList.sort(
           (a, b) => (TRANSLATION_ORDER[a.id] ?? 9999) - (TRANSLATION_ORDER[b.id] ?? 9999)
         );
         setTranslations(freshList);
@@ -933,9 +909,12 @@ export function App() {
                     return (
                     <div
                       key={t.id}
-                      onClick={() => {
-                        if (currentBook?.name) {
-                          const targetIdx = t.books.findIndex(
+                      onClick={async () => {
+                        setIsTranslationMenuOpen(false);
+                        const loaded = await ensureTranslationLoaded(t.id);
+                        const targetTrans = loaded || t;
+                        if (currentBook?.name && targetTrans.books.length > 0) {
+                          const targetIdx = targetTrans.books.findIndex(
                             (b) => b.name.toLowerCase() === currentBook.name.toLowerCase()
                           );
                           if (targetIdx !== -1 && targetIdx !== currentBookIndex) {
@@ -943,7 +922,6 @@ export function App() {
                           }
                         }
                         setActiveTranslationId(t.id);
-                        setIsTranslationMenuOpen(false);
                       }}
                       className={`px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 ${
                         activeTranslationId === t.id ? 'bg-amber-500/10 text-amber-300 font-semibold' : 'text-slate-300'
@@ -1213,7 +1191,10 @@ export function App() {
                 translations={translations}
                 activeTranslationId={activeTranslationId}
                 compareTranslationId={compareTranslationId}
-                onSelectCompareTranslation={setCompareTranslationId}
+                onSelectCompareTranslation={async (id) => {
+                  if (id) await ensureTranslationLoaded(id);
+                  setCompareTranslationId(id);
+                }}
                 compareVerses={
                   compareTranslationId
                     ? (() => {
