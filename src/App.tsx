@@ -896,6 +896,14 @@ export function App() {
                     <div
                       key={t.id}
                       onClick={() => {
+                        if (currentBook?.name) {
+                          const targetIdx = t.books.findIndex(
+                            (b) => b.name.toLowerCase() === currentBook.name.toLowerCase()
+                          );
+                          if (targetIdx !== -1 && targetIdx !== currentBookIndex) {
+                            setCurrentBookIndex(targetIdx);
+                          }
+                        }
                         setActiveTranslationId(t.id);
                         setIsTranslationMenuOpen(false);
                       }}
@@ -1170,9 +1178,14 @@ export function App() {
                 onSelectCompareTranslation={setCompareTranslationId}
                 compareVerses={
                   compareTranslationId
-                    ? translations
-                        .find((t) => t.id === compareTranslationId)
-                        ?.books[currentBookIndex]?.chapters.find((c) => c.chapter === currentChapter)?.verses || []
+                    ? (() => {
+                        const compTrans = translations.find((t) => t.id === compareTranslationId);
+                        const compBook =
+                          compTrans?.books.find(
+                            (b) => b.name.toLowerCase() === (currentBook?.name || '').toLowerCase()
+                          ) || compTrans?.books[currentBookIndex];
+                        return compBook?.chapters.find((c) => c.chapter === currentChapter)?.verses || [];
+                      })()
                     : undefined
                 }
               />
