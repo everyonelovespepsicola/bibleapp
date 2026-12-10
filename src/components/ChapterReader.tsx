@@ -58,6 +58,16 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   }, [bookName, chapterNumber]);
 
   React.useEffect(() => {
+    if (highlightRange?.start !== undefined) return;
+    const scrollParent =
+      (chapterHeaderRef.current?.closest('.overflow-y-auto') as HTMLElement | null) ||
+      document.querySelector('main');
+    if (scrollParent) {
+      scrollParent.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, [bookName, chapterNumber, highlightRange?.start]);
+
+  React.useEffect(() => {
     if (highlightRange?.start === undefined) return;
     const timer = setTimeout(() => {
       const el = document.getElementById(`verse-${highlightRange.start}`);
