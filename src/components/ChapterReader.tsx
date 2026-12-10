@@ -89,7 +89,6 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
         ? paragraphs.map((p) => p.map((v) => ({ verse: v.verse, text: v.text })))
         : undefined
     );
-    alert('Copied entire chapter with rich formatting (ready to paste into PowerPoint, Word, or Notes)!');
   };
 
   // Group verses into paragraphs based on isParagraphStart

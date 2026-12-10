@@ -41,7 +41,6 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
     await copyRichScripture(verse.reference, [
       { verse: verse.verse, text: verse.text },
     ]);
-    alert(`Copied ${verse.reference} with formatting!`);
   };
 
   const copyAll = async () => {
@@ -49,7 +48,6 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
       `All Verses with Strong's ${strongsId} (${selectedWord})`,
       verses.map((v) => ({ verse: v.verse, text: v.text }))
     );
-    alert(`Copied all ${totalVerses} verses with formatting!`);
   };
 
   return (

@@ -59,7 +59,6 @@ export const ConcordanceCardView: React.FC<ConcordanceCardViewProps> = ({
   const copyConcordanceSummary = async () => {
     const text = `${entry.number} - ${entry.lemma} (${entry.xlit} /${entry.pronounce}/)\n${entry.description}\n\nOccurrences in Bible: ${concordanceVerses.length} verses`;
     await navigator.clipboard.writeText(text);
-    alert(`Copied Strong's ${entry.number} lexicon summary to clipboard!`);
   };
 
   return (
