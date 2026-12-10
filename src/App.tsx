@@ -452,35 +452,52 @@ export function App() {
           console.warn('Failed to load Strongs Lexicon:', eLex);
         }
 
-        // Preload EGW Master Verse Index & open a random EGW-linked passage on startup
+        // Preload EGW Master Verse Index & open Daily Devotional verse (or random EGW-linked passage) on startup
         try {
           const egwIndex = await loadMasterVerseIndex();
           const kjvTranslation = freshList.find((t) => t.id === 'kjv') || freshList[0];
-          if (egwIndex && kjvTranslation) {
+          let startupRef: string | null = null;
+
+          try {
+            const respDaily = await fetch(`${base}daily_verse.json`);
+            if (respDaily.ok) {
+              const dailyData = await respDaily.json();
+              if (Array.isArray(dailyData?.references) && dailyData.references.length > 0) {
+                startupRef = dailyData.references[0];
+              }
+            }
+          } catch {
+            // Fall back to random EGW-linked passage
+          }
+
+          if (!startupRef && egwIndex) {
             const keys = Object.keys(egwIndex).filter((k) => egwIndex[k] && egwIndex[k].length > 0);
             if (keys.length > 0) {
-              const randomRef = keys[Math.floor(Math.random() * keys.length)];
-              const m = randomRef.match(/^(.+?)\s+(\d+):(\d+)$/);
-              if (m) {
-                const [, bName, chStr, vStr] = m;
-                const chNum = parseInt(chStr, 10);
-                const vNum = parseInt(vStr, 10);
-                const bIdx = kjvTranslation.books.findIndex((b) => b.name.toLowerCase() === bName.toLowerCase());
-                if (bIdx !== -1) {
-                  const vText =
+              startupRef = keys[Math.floor(Math.random() * keys.length)];
+            }
+          }
+
+          if (startupRef && kjvTranslation) {
+            const m = startupRef.match(/^(.+?)\s+(\d+):(\d+)(?:-\d+)?$/);
+            if (m) {
+              const [, bName, chStr, vStr] = m;
+              const chNum = parseInt(chStr, 10);
+              const vNum = parseInt(vStr, 10);
+              const bIdx = kjvTranslation.books.findIndex((b) => b.name.toLowerCase() === bName.toLowerCase());
+              if (bIdx !== -1) {
+                const vText =
                     kjvTranslation.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
                   isRandomJumpRef.current = true;
                   setCurrentBookIndex(bIdx);
                   setCurrentChapter(chNum);
                   setHighlightRange({ start: vNum, end: vNum });
-                  setSelectedVerseRef(randomRef);
+                  setSelectedVerseRef(startupRef);
                   setSelectedVerseText(vText);
                   setStudyDrawerTab('egw');
                   setIsStudyDrawerOpen(true);
                 }
               }
             }
-          }
         } catch (eEgw) {
           console.warn('Failed to load EGW verse index:', eEgw);
         }

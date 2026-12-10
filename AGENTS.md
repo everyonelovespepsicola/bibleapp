@@ -75,4 +75,4 @@ When modifying concordance data, tags, or search features, agents must adhere to
 
 - Deployments are automated through GitHub Actions upon pushing to the `main` branch.
 - Windows deployment script: `publish.ps1` (verifies tools via `winget`, builds Vite project).
-- When committing changes, push directly to `origin main` and verify with `gh run list --repo everyonelovespepsicola/bibleapp --limit 1`. If the `Deploy to GitHub Pages` workflow fails (e.g., transient `actions/deploy-pages@v4` artifact metadata error), re-run it with `gh run rerun <run-id> --repo everyonelovespepsicola/bibleapp`.
+- When committing changes, always run `git pull --rebase origin main` before pushing to `origin main` (the daily devotional Action commits `public/daily_verse.json` to `main`), then verify with `gh run list --repo everyonelovespepsicola/bibleapp --limit 1`. If the `Deploy to GitHub Pages` workflow fails (e.g., transient `actions/deploy-pages@v4` artifact metadata error), re-run it with `gh run rerun <run-id> --repo everyonelovespepsicola/bibleapp`.
