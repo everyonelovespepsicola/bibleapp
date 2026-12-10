@@ -1352,7 +1352,10 @@ export function App() {
       {/* Mobile Swipeable Bottom Sheet: Scripture text stays full-width underneath; inspector slides over lower half */}
       <SwipeableBottomSheet
         isOpen={Boolean(isStudyMode && isStudyDrawerOpen && (selectedStrongsEntry || studyDrawerTab === 'egw'))}
-        onClose={() => setIsStudyDrawerOpen(false)}
+        onClose={() => {
+          setIsStudyDrawerOpen(false);
+          setIsStudyMode(false);
+        }}
       >
         {studyLayoutOrientation === 'concordance-first' ? (
           <VersesStreamDrawer
@@ -1364,13 +1367,19 @@ export function App() {
               setIsStudyDrawerOpen(false);
             }}
             onFlipBackToScriptureFirst={() => setStudyLayoutOrientation('scripture-first')}
-            onClose={() => setIsStudyDrawerOpen(false)}
+            onClose={() => {
+          setIsStudyDrawerOpen(false);
+          setIsStudyMode(false);
+        }}
           />
         ) : (
           <StudyDrawer
             entry={selectedStrongsEntry}
             selectedWord={selectedWord}
-            onClose={() => setIsStudyDrawerOpen(false)}
+            onClose={() => {
+          setIsStudyDrawerOpen(false);
+          setIsStudyMode(false);
+        }}
             onSearchStrongs={(id) => {
               handleSearchStrongs(id);
               setIsStudyDrawerOpen(false);
