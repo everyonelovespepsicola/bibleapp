@@ -94,7 +94,8 @@ export function toCleanPlainText(text: string): string {
  */
 export async function copyRichScripture(
   referenceTitle: string,
-  verses: { verse: number; text: string }[]
+  verses: { verse: number; text: string }[],
+  paragraphs?: { verse: number; text: string }[][]
 ): Promise<void> {
   // 1. Generate Rich HTML for PowerPoint / Word
   let html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;">`;
@@ -103,13 +104,30 @@ export async function copyRichScripture(
   // Clean plain text version
   let plain = `${referenceTitle}\n\n`;
 
-  verses.forEach((v) => {
-    const verseHtmlText = toHtmlFormatted(v.text);
-    const versePlainText = toCleanPlainText(v.text);
+  if (paragraphs && paragraphs.length > 0) {
+    paragraphs.forEach((para) => {
+      const paraHtml = para
+        .map(
+          (v) =>
+            `<sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${toHtmlFormatted(v.text)}`
+        )
+        .join(' ');
+      const paraPlain = para
+        .map((v) => `${v.verse} ${toCleanPlainText(v.text)}`)
+        .join(' ');
 
-    html += `<p style="margin-bottom: 8pt;"><sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
-    plain += ` ${v.verse} ${versePlainText}\n`;
-  });
+      html += `<p style="margin-bottom: 12pt;">${paraHtml}</p>`;
+      plain += `${paraPlain}\n\n`;
+    });
+  } else {
+    verses.forEach((v) => {
+      const verseHtmlText = toHtmlFormatted(v.text);
+      const versePlainText = toCleanPlainText(v.text);
+
+      html += `<p style="margin-bottom: 8pt;"><sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
+      plain += ` ${v.verse} ${versePlainText}\n`;
+    });
+  }
   html += `</div>`;
 
   try {

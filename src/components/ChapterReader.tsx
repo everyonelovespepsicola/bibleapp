@@ -84,7 +84,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const copyWholePassage = async () => {
     await copyRichScripture(
       `${bookName} Chapter ${chapterNumber}`,
-      verses.map((v) => ({ verse: v.verse, text: v.text }))
+      verses.map((v) => ({ verse: v.verse, text: v.text })),
+      layoutMode === 'paragraph'
+        ? paragraphs.map((p) => p.map((v) => ({ verse: v.verse, text: v.text })))
+        : undefined
     );
     alert('Copied entire chapter with rich formatting (ready to paste into PowerPoint, Word, or Notes)!');
   };
