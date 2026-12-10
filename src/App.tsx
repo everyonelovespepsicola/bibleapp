@@ -1370,7 +1370,7 @@ export function App() {
 
       {/* Mobile Swipeable Bottom Sheet: Scripture text stays full-width underneath; inspector slides over lower half */}
       <SwipeableBottomSheet
-        isOpen={Boolean(isStudyMode && isStudyDrawerOpen && (selectedStrongsEntry || studyDrawerTab === 'egw'))}
+        isOpen={Boolean(isStudyMode && isStudyDrawerOpen)}
         onClose={() => {
           setIsStudyDrawerOpen(false);
           setIsStudyMode(false);
