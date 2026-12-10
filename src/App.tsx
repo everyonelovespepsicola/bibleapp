@@ -786,7 +786,7 @@ export function App() {
       <header className="flex-shrink-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
         <div className="max-w-[1800px] mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
           {/* Logo & Current Book Button */}
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-3 w-full sm:w-auto justify-between sm:justify-start">
+          <div className="flex flex-nowrap items-center gap-1.5 sm:gap-3 w-full sm:w-auto justify-between sm:justify-start overflow-x-auto">
             <div className="flex items-center space-x-2">
               <div className="p-2 bg-gradient-to-tr from-amber-600 to-amber-400 rounded-xl shadow-md shadow-amber-500/20 text-slate-950 font-bold">
                 <Library className="w-5 h-5" />
@@ -969,7 +969,7 @@ export function App() {
               title="Open ScriptureFlow Library & Reader Mode (Strong's Concordance and Ellen G. White Collection)"
             >
               <Library className="w-4 h-4 text-amber-400" />
-              <span>Library</span>
+              <span className="hidden sm:inline">Library</span>
             </button>
 
             {/* Study Mode Toggle Button */}
@@ -988,7 +988,7 @@ export function App() {
               title="Toggle Strong's Concordance and Interlinear Study Mode"
             >
               <GraduationCap className="w-4 h-4" />
-              <span>Study Mode</span>
+              <span className="hidden sm:inline">Study Mode</span>
             </button>
 
           </div>
