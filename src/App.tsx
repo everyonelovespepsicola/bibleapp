@@ -1048,8 +1048,8 @@ export function App() {
           </div>
         </div>
 
-        {/* Recent Lookups Strip */}
-        <div className="bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 flex items-center gap-2">
+        {/* Recent Lookups Strip (Desktop only) */}
+        <div className="hidden sm:flex bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 items-center gap-2">
           <div className="flex items-center space-x-1.5 flex-shrink-0">
             <Sparkles className="w-3 h-3 text-amber-400" />
             <span className="font-medium text-slate-300">Recent:</span>
