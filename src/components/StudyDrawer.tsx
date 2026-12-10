@@ -236,7 +236,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
 
           <button
             onClick={onClose}
-            className="text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition"
+            className="hidden md:inline-flex text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition"
             title="Close panel"
           >
             <X className="w-5 h-5" />
