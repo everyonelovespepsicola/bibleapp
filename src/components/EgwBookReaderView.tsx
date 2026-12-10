@@ -143,7 +143,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   }, [currentChapterNum, isLoading, scrollTarget, activePageRef]);
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-8 py-6 space-y-6">
+    <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
       {/* Top Header Navigation Strip */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
         <div className="flex items-center space-x-2">
