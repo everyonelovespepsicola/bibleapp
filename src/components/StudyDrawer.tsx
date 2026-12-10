@@ -277,7 +277,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       </div>
 
       {/* Body Content */}
-      <div className="p-6 space-y-6 flex-1">
+      <div className="p-3 space-y-4 flex-1">
         {activeTab === 'strongs' ? (
           !entry ? (
             <div className="h-full flex flex-col items-center justify-center p-8 text-center bg-slate-900/40 border-l border-slate-800">

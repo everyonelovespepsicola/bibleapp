@@ -1270,82 +1270,101 @@ export function App() {
               />
             );
 
-          return activeCards.map((cardId, idx) => {
-            const isCenterSlot = activeCards.length === 3 ? idx === 1 : idx === 0;
-            const nextCardId = activeCards[idx + 1];
-
-            const cardElement = isCenterSlot ? (
-              <main
-                key={cardId}
-                className={`flex-1 h-full min-h-0 overflow-y-auto pb-16 transition-all duration-300 ${
-                  isStudyMode && isStudyDrawerOpen ? 'lg:pr-4' : ''
-                }`}
-              >
-                {cardId === 'bible'
-                  ? renderBibleContent()
-                  : cardId === 'egw'
-                  ? renderEgwContent()
-                  : renderLexiconContent()}
-              </main>
-            ) : (
-              <aside
-                key={cardId}
-                className={`hidden ${
-                  cardId === 'lexicon' ? 'md:flex md:w-[380px] lg:flex-1' : 'xl:flex xl:flex-col flex-1'
-                } min-w-[380px] max-w-2xl flex-shrink-0 h-full min-h-0 ${
-                  idx === 0 ? 'border-r border-slate-800' : 'border-l border-slate-800'
-                } bg-slate-900/40 overflow-hidden flex-col`}
-              >
-                {cardId === 'egw' && activeEgwBook && (
-                  <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
-                    <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
-                      <Library className="w-4 h-4" />
-                      <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
-                    </div>
-                    <button
-                      onClick={() => setActiveEgwBook(null)}
-                      className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
-                      title="Close EGW panel"
-                    >
-                      ✕
-                    </button>
+          return (
+            <>
+              {/* Mobile Horizontal Swipe Carousel when EGW Book is open */}
+              {activeEgwBook && (
+                <div className="flex xl:hidden w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth">
+                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16">
+                    {renderBibleContent()}
                   </div>
-                )}
-                {cardId === 'bible' && (
-                  <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
-                    <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
-                      <BookOpen className="w-4 h-4" />
-                      <span>{currentBook?.name} {currentChapter}</span>
-                    </div>
+                  <div className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16">
+                    {renderEgwContent()}
                   </div>
-                )}
-                <div className="flex-1 min-h-0 overflow-y-auto">
-                  {cardId === 'bible'
-                    ? renderBibleContent()
-                    : cardId === 'egw'
-                    ? renderEgwContent()
-                    : renderLexiconContent()}
                 </div>
-              </aside>
-            );
+              )}
 
-            return (
-              <React.Fragment key={`slot-${cardId}`}>
-                {cardElement}
-                {nextCardId && (
-                  <div className="hidden md:flex items-center justify-center relative w-0 z-20">
-                    <button
-                      onClick={() => swapCards(cardId, nextCardId)}
-                      className="w-10 h-10 rounded-full bg-slate-800 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-slate-700 hover:border-amber-400 shadow-lg flex items-center justify-center transition-all cursor-pointer"
-                      title={`Swap ${cardId.toUpperCase()} and ${nextCardId.toUpperCase()}`}
+              {/* Desktop 1 / 2 / 3-Way Split Screen (and Mobile when no EGW Book is open) */}
+              <div className={`${activeEgwBook ? 'hidden xl:flex' : 'flex'} w-full h-full min-h-0 overflow-hidden`}>
+                {activeCards.map((cardId, idx) => {
+                  const isCenterSlot = activeCards.length === 3 ? idx === 1 : idx === 0;
+                  const nextCardId = activeCards[idx + 1];
+
+                  const cardElement = isCenterSlot ? (
+                    <main
+                      key={cardId}
+                      className={`flex-1 h-full min-h-0 overflow-y-auto pb-16 transition-all duration-300 ${
+                        isStudyMode && isStudyDrawerOpen ? 'lg:pr-4' : ''
+                      }`}
                     >
-                      <ArrowRightLeft className="w-5 h-5" />
-                    </button>
-                  </div>
-                )}
-              </React.Fragment>
-            );
-          });
+                      {cardId === 'bible'
+                        ? renderBibleContent()
+                        : cardId === 'egw'
+                        ? renderEgwContent()
+                        : renderLexiconContent()}
+                    </main>
+                  ) : (
+                    <aside
+                      key={cardId}
+                      className={`hidden ${
+                        cardId === 'lexicon' ? 'md:flex md:w-[380px] lg:flex-1' : 'xl:flex xl:flex-col flex-1'
+                      } min-w-[380px] max-w-2xl flex-shrink-0 h-full min-h-0 ${
+                        idx === 0 ? 'border-r border-slate-800' : 'border-l border-slate-800'
+                      } bg-slate-900/40 overflow-hidden flex-col`}
+                    >
+                      {cardId === 'egw' && activeEgwBook && (
+                        <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
+                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
+                            <Library className="w-4 h-4" />
+                            <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
+                          </div>
+                          <button
+                            onClick={() => setActiveEgwBook(null)}
+                            className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
+                            title="Close EGW panel"
+                          >
+                            ✕
+                          </button>
+                        </div>
+                      )}
+                      {cardId === 'bible' && (
+                        <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
+                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
+                            <BookOpen className="w-4 h-4" />
+                            <span>{currentBook?.name} {currentChapter}</span>
+                          </div>
+                        </div>
+                      )}
+                      <div className="flex-1 min-h-0 overflow-y-auto">
+                        {cardId === 'bible'
+                          ? renderBibleContent()
+                          : cardId === 'egw'
+                          ? renderEgwContent()
+                          : renderLexiconContent()}
+                      </div>
+                    </aside>
+                  );
+
+                  return (
+                    <React.Fragment key={`slot-${cardId}`}>
+                      {cardElement}
+                      {nextCardId && (
+                        <div className="hidden md:flex items-center justify-center relative w-0 z-20">
+                          <button
+                            onClick={() => swapCards(cardId, nextCardId)}
+                            className="w-10 h-10 rounded-full bg-slate-800 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-slate-700 hover:border-amber-400 shadow-lg flex items-center justify-center transition-all cursor-pointer"
+                            title={`Swap ${cardId.toUpperCase()} and ${nextCardId.toUpperCase()}`}
+                          >
+                            <ArrowRightLeft className="w-5 h-5" />
+                          </button>
+                        </div>
+                      )}
+                    </React.Fragment>
+                  );
+                })}
+              </div>
+            </>
+          );
         })()}
       </div>
 
