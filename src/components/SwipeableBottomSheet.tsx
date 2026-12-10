@@ -64,7 +64,7 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
           transform: `translateY(${translateY}px)`,
           transition: isDragging ? 'none' : 'transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1)',
         }}
-        className="pointer-events-auto w-full h-[52vh] max-h-[55vh] bg-slate-900 border-t-2 border-amber-500/40 rounded-t-3xl shadow-[0_-12px_40px_rgba(0,0,0,0.85)] flex flex-col overflow-hidden animate-in slide-in-from-bottom duration-250"
+        className="pointer-events-auto w-full h-[42vh] max-h-[45vh] bg-slate-900 border-t-2 border-amber-500/40 rounded-t-3xl shadow-[0_-12px_40px_rgba(0,0,0,0.85)] flex flex-col overflow-hidden animate-in slide-in-from-bottom duration-250"
       >
         {/* Swipe Handle Header */}
         <div
