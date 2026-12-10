@@ -141,10 +141,36 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     }
   }, [currentChapterNum, isLoading, scrollTarget, activePageRef]);
 
+  const [isHeaderOutOfView, setIsHeaderOutOfView] = useState<boolean>(false);
+  const egwHeaderRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = egwHeaderRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsHeaderOutOfView(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [bookAbbrev, currentChapterNum]);
+
   return (
     <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+      {/* Compact Sticky Strip (appears on both mobile & desktop when main header scrolls out) */}
+      {isHeaderOutOfView && (
+        <div className="sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 border-b border-slate-800/80 flex items-center justify-between gap-2">
+          <span className="text-sm font-serif font-bold text-slate-100 truncate">
+            {bookAbbrev.toUpperCase()}
+          </span>
+          <span className="text-xs font-semibold text-amber-400 shrink-0">
+            Ch. {currentChapterNum}
+          </span>
+        </div>
+      )}
+
       {/* Top Header Navigation Strip */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
+      <div ref={egwHeaderRef} className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
         <div className="flex items-center space-x-2">
           <button
             onClick={onOpenLibrary}
