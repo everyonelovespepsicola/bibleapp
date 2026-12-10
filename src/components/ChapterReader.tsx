@@ -43,6 +43,19 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
   const [isCompareMenuOpen, setIsCompareMenuOpen] = React.useState<boolean>(false);
+  const [isHeaderOutOfView, setIsHeaderOutOfView] = React.useState<boolean>(false);
+  const chapterHeaderRef = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    const el = chapterHeaderRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsHeaderOutOfView(!entry.isIntersecting),
+      { threshold: 0 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [bookName, chapterNumber]);
 
   React.useEffect(() => {
     if (highlightRange?.start === undefined) return;
@@ -184,18 +197,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
   return (
     <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}>
-      {/* Compact Sticky Book/Chapter Bar on Mobile */}
-      <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 py-2 border-b border-slate-800/80 flex items-center justify-between">
-        <span className="text-sm font-serif font-bold text-slate-100">
-          {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
-        </span>
-        <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-500/90">
-          {isStudyMode ? 'Study Mode' : 'Scripture'}
-        </span>
-      </div>
+      {/* Compact Sticky Book/Chapter Bar on Mobile (appears only when main header scrolls out of view) */}
+      {isHeaderOutOfView && (
+        <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 py-2 border-b border-slate-800/80 flex items-center justify-between">
+          <span className="text-sm font-serif font-bold text-slate-100">
+            {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
+          </span>
+          <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-500/90">
+            {isStudyMode ? 'Study Mode' : 'Scripture'}
+          </span>
+        </div>
+      )}
 
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
-      <div className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between pt-4 pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6 border-b border-slate-800 mb-6 gap-3">
+      <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between pt-4 pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6 border-b border-slate-800 mb-6 gap-3">
         <div>
           <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
             {isStudyMode ? 'Interlinear Study Mode' : 'Holy Scripture'}
