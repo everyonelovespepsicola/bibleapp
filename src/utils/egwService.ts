@@ -241,6 +241,23 @@ export function searchEgwComments(query: string, limit = 0): EgwComment[] {
   return results;
 }
 
+function matchesVerseOrRange(indexKeyNorm: string, targetNorm: string): boolean {
+  if (indexKeyNorm === targetNorm) return true;
+  const targetMatch = targetNorm.match(/^(.+?)\s+(\d+):(\d+)$/);
+  if (!targetMatch) return false;
+  const [, targetBook, targetChapter, targetVerseStr] = targetMatch;
+  const targetVerse = parseInt(targetVerseStr, 10);
+
+  const rangeMatch = indexKeyNorm.match(/^(.+?)\s+(\d+):(\d+)-(\d+)$/);
+  if (!rangeMatch) return false;
+  const [, keyBook, keyChapter, startStr, endStr] = rangeMatch;
+  if (keyBook !== targetBook || keyChapter !== targetChapter) return false;
+
+  const startVerse = parseInt(startStr, 10);
+  const endVerse = parseInt(endStr, 10);
+  return targetVerse >= startVerse && targetVerse <= endVerse;
+}
+
 /**
  * Returns EGW commentary paragraphs for a scripture reference.
  * Synchronous version checks in-memory cache then falls back to SAMPLE_EGW_COMMENTS.
@@ -249,38 +266,49 @@ export function getEgwCommentsForVerse(reference: string): EgwComment[] {
   const norm = normalizeRef(reference);
 
   if (memoryVerseIndex) {
-    // Find matching key case-insensitively
+    const matchedComments: EgwComment[] = [];
+    const seenIds = new Set<string>();
+
     for (const [key, entries] of Object.entries(memoryVerseIndex)) {
-      if (normalizeRef(key) === norm) {
-        return (entries || []).map((item: any, idx: number) => {
-          // If already in full EgwComment format
-          if (item.paragraphText) return item as EgwComment;
+      if (matchesVerseOrRange(normalizeRef(key), norm)) {
+        for (let idx = 0; idx < (entries || []).length; idx++) {
+          const item: any = entries[idx];
+          const comment: EgwComment = item.paragraphText
+            ? (item as EgwComment)
+            : (() => {
+                const meta = EGW_BOOK_META[item.book?.toLowerCase()] || {
+                  title: item.book?.toUpperCase() || 'Ellen G. White',
+                  abbrev: item.book?.toUpperCase() || 'EGW',
+                  year: 1890,
+                };
+                return {
+                  id: `${item.book}-${item.refcode || idx}`,
+                  sourceBook: meta.title,
+                  sourceAbbrev: meta.abbrev,
+                  year: meta.year,
+                  pageRef: item.refcode || '',
+                  paragraphText: item.text || item.excerpt || '',
+                  targetVerses: [reference],
+                  chapterNumber: 1, // Fallback, resolved accurately by pageRef
+                };
+              })();
 
-          // Hydrate from index format: { book, refcode, excerpt }
-          const meta = EGW_BOOK_META[item.book?.toLowerCase()] || {
-            title: item.book?.toUpperCase() || 'Ellen G. White',
-            abbrev: item.book?.toUpperCase() || 'EGW',
-            year: 1890,
-          };
-
-          return {
-            id: `${item.book}-${item.refcode || idx}`,
-            sourceBook: meta.title,
-            sourceAbbrev: meta.abbrev,
-            year: meta.year,
-            pageRef: item.refcode || '',
-            paragraphText: item.text || item.excerpt || '',
-            targetVerses: [reference],
-            chapterNumber: 1, // Fallback, resolved accurately by pageRef
-          };
-        });
+          if (!seenIds.has(comment.id)) {
+            seenIds.add(comment.id);
+            matchedComments.push(comment);
+          }
+        }
       }
+    }
+
+    if (matchedComments.length > 0) {
+      return matchedComments;
     }
   }
 
   // Fallback to built-in sample list
   return SAMPLE_EGW_COMMENTS.filter((c) =>
-    c.targetVerses.some((v) => normalizeRef(v) === norm)
+    c.targetVerses.some((v) => matchesVerseOrRange(normalizeRef(v), norm))
   );
 }
 

@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef } from 'react';
 import type { EgwChapterData } from '../types/egw';
 import { getEgwChapter, getEgwChapterAsync, loadEgwBook } from '../utils/egwService';
 import {
-  ArrowLeft,
   ChevronLeft,
   ChevronRight,
   ChevronDown,
@@ -30,7 +29,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   initialChapterNumber = 1,
   initialPageRef,
   highlightQuery,
-  onBackToBible,
+  onBackToBible: _onBackToBible,
   onOpenLibrary,
 }) => {
   const [currentChapterNum, setCurrentChapterNum] = useState<number>(initialChapterNumber);
@@ -147,15 +146,6 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
       {/* Top Header Navigation Strip */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
         <div className="flex items-center space-x-2">
-          <button
-            onClick={onBackToBible}
-            className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 text-xs font-semibold uppercase tracking-wider transition cursor-pointer"
-            title="Return to Scripture Reader"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>Bible</span>
-          </button>
-
           <button
             onClick={onOpenLibrary}
             className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-slate-700/80 text-xs font-medium transition cursor-pointer"

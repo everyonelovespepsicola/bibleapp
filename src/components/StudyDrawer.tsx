@@ -230,7 +230,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
               title="Flip layout: Concordance on Left, Verses on Right"
             >
               <ArrowRightLeft className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Flip View</span>
+              <span className="hidden sm:inline">Flip to Concordance</span>
             </button>
           )}
 
