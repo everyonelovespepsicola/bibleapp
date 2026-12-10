@@ -71,13 +71,10 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
-          className="w-full flex flex-col items-center justify-center pt-2.5 pb-2 cursor-grab active:cursor-grabbing bg-slate-900 select-none border-b border-slate-800/60"
+          className="w-full flex items-center justify-center py-1.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none border-b border-slate-800/60"
         >
           {/* Pill grab bar */}
-          <div className="w-12 h-1.5 bg-slate-600 hover:bg-amber-400 rounded-full transition" />
-          <span className="text-[10px] text-slate-500 font-medium tracking-wider uppercase mt-1">
-            Swipe down to dismiss
-          </span>
+          <div className="w-10 h-1 bg-slate-600 hover:bg-amber-400 rounded-full transition" />
         </div>
 
         {/* Sheet Content Body */}
