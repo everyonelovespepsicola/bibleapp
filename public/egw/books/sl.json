@@ -6,47 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Sanctified Life",
-      "paragraphs": [
-        {
-          "pageRef": "5.1",
-          "text": "Under the general title of “Sanctification” a series of articles from Ellen G. White appeared in the early issues of the Review and Herald for 1881. Writing from a deep experience in the things of God and from a mind and heart illuminated by the Holy Spirit, Mrs. White carefully examined the elements of true sanctification and contrasted these with various unsound, but popular, theories on the subject.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.2",
-          "text": "These articles were published together as a pamphlet in January, 1889. Bearing the title Bible Sanctification, it appeared as number one of the Bible Students’ Library.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.3",
-          "text": "In 1937, with the addition of one paragraph from Prophets and Kings, this material was reissued under the title The Sanctified Life to make the present volume. In this form and in many printings the little book has enriched thousands of lives.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.4",
-          "text": "In new format, but with no change in textual matter, this deeply spiritual and long-lived book is reissued for still wider distribution. For the convenience of the reader scripture and subject indexes have been added.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.5",
-          "text": "This present printing is recognized in the Comprehensive Index to the Writings of Ellen G. White and in the references to this work found in The Seventh-day Adventist Bible Commentary.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.6",
-          "text": "The Sanctified Life Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "A Word to the Reader",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—True and False Theories Contrasted"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "True and False Theories Contrasted",
+      "chapterTitle": "Chapter 1—True and False Theories Contrasted",
+      "prevChapter": {
+        "number": 1,
+        "title": "A Word to the Reader"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Daniel’s Temperance Principles"
+      },
       "paragraphs": [
         {
           "pageRef": "7.1",
@@ -73,7 +50,8 @@
         {
           "pageRef": "8.3",
           "text": "Our Saviour ever condemned self-righteousness. He taught His disciples that the highest type of religion is that which manifests itself in a quiet, unobtrusive manner. He cautioned them to perform their deeds of charity quietly; not for display, not to be praised or honored of men, but for the glory of God, expecting their reward hereafter. If they should perform good deeds to be lauded by men, no reward would be given them by their Father in heaven.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Self-righteousness Condemned"
         },
         {
           "pageRef": "8.4",
@@ -90,7 +68,8 @@
         {
           "pageRef": "9.2",
           "text": "Many who profess sanctification are entirely ignorant of the work of grace upon the heart. When proved and tested, they are found to be like the self-righteous Pharisee. They will bear no contradiction. They lay aside reason and judgment, and depend wholly upon their feelings, basing their claims to sanctification upon emotions which they have at some time experienced. They are stubborn and perverse in urging their tenacious claims of holiness, giving many words, but bearing no precious fruit as proof. These professedly sanctified persons are not only deluding their own souls by their pretensions, but are exerting an influence to lead astray many who earnestly desire to conform to the will of God. They may be heard to reiterate again and again, “God leads me! God teaches me! I am living without sin!” Many who come in contact with this spirit encounter a dark, mysterious something which they cannot comprehend. But it is that which is altogether unlike Christ, the only true pattern.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Substituting Feeling for Reason"
         },
         {
           "pageRef": "10.1",
@@ -107,7 +86,8 @@
         {
           "pageRef": "11.1",
           "text": "In summer, as we look upon the trees of the distant forest, all clothed with a beautiful mantle of green, we may not be able to distinguish between the evergreens and the other trees. But as winter approaches, and the frost king encloses them in his icy embrace, stripping the other trees of their beautiful foliage, the evergreens are readily discerned. Thus it will be with all who are walking in humility, distrustful of self, but clinging tremblingly to the hand of Christ. While those who are self-confident, and trust in their own perfection of character, lose their false robe of righteousness when subjected to the storms of trial, the truly righteous, who sincerely love and fear God, wear the robe of Christ’s righteousness in prosperity and adversity alike.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Testing Time"
         },
         {
           "pageRef": "11.2",
@@ -124,7 +104,8 @@
         {
           "pageRef": "12.2",
           "text": "Those who take pains to call attention to their good works, constantly talking of their sinless state and endeavoring to make their religious attainments prominent, are only deceiving their own souls by so doing. A healthy man, who is able to attend to the vocations of life and who goes forth day after day to his labor with buoyant spirits and with a healthy current of blood flowing through his veins, does not call the attention of every one he meets to his soundness of body. Health and vigor are the natural conditions of his life, and therefore he is scarcely conscious that he is in the enjoyment of so rich a boon.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Normal Fruit Bearing"
         },
         {
           "pageRef": "13.1",
@@ -139,14 +120,16 @@
         {
           "pageRef": "14.1",
           "text": "Our Saviour was the light of the world, but the world knew Him not. He was constantly employed in works of mercy, shedding light upon the pathway of all; yet He did not call upon those with whom He mingled to behold His unexampled virtue, His self-denial, self-sacrifice, and benevolence. The Jews did not admire such a life. They considered His religion worthless, because it did not accord with their standard of piety. They decided that Christ was not religious in spirit or character; for their religion consisted in display, in praying publicly, and in doing works of charity for effect. They trumpeted their good deeds, as do those who claim sanctification. They would have all understand that they are without sin. But the whole life of Christ was in direct contrast to this. He sought neither gain nor honor. His wonderful acts of healing were performed in as quiet a manner as possible, although He could not restrain the enthusiasm of those who were the recipients of His great blessings. Humility and meekness characterized His life. And it was because of His lowly walk and unassuming manners, which were in such marked contrast to their own, that the Pharisees would not accept Him.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Why Christ Was Rejected"
         },
         {
           "pageRef": "14.2",
           "text": "The most precious fruit of sanctification is the grace of meekness. When this grace presides in the soul, the disposition is molded by its influence. There is a continual waiting upon God and a submission of the will to His. The understanding grasps every divine truth, and the will bows to every divine precept, without doubting or murmuring. True meekness softens and subdues the heart and gives the mind a fitness for the engrafted word. It brings the thoughts into obedience to Jesus Christ. It opens the heart to the word of God, as Lydia’s was opened. It places us with Mary, as learners at the feet of Jesus. “The meek will he guide in judgment: and the meek will he teach his way” (Psalm 25:9).",
           "targetVerses": [
             "Psalm 25:9"
-          ]
+          ],
+          "subHeading": "Meekness a Fruit of the Spirit"
         },
         {
           "pageRef": "15.1",
@@ -183,19 +166,19 @@
             "1 John 3:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Sanctified Life"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Daniel’s Temperance Principles"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Daniel’s Temperance Principles",
+      "chapterTitle": "Chapter 2—Daniel’s Temperance Principles",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—True and False Theories Contrasted"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Controlling the Appetites and Passions"
+      },
       "paragraphs": [
         {
           "pageRef": "18.1",
@@ -217,7 +200,8 @@
         {
           "pageRef": "19.2",
           "text": "Among the viands placed before the king were swine’s flesh and other meats which were declared unclean by the law of Moses, and which the Hebrews had been expressly forbidden to eat. Here Daniel was brought to a severe test. Should he adhere to the teachings of his fathers concerning meats and drinks, and offend the king, and probably lose not only his position but his life? or should he disregard the commandment of the Lord, and retain the favor of the king, thus securing great intellectual advantages and the most flattering worldly prospects?",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Meeting the Test"
         },
         {
           "pageRef": "19.3",
@@ -229,12 +213,14 @@
         {
           "pageRef": "19.4",
           "text": "There are many among professed Christians today who would decide that Daniel was too particular, and would pronounce him narrow and bigoted. They consider the matter of eating and drinking as of too little consequence to require such a decided stand—one involving the probable sacrifice of every earthly advantage. But those who reason thus will find in the day of judgment that they turned from God’s express requirements and set up their own opinion as a standard of right and wrong. They will find that what seemed to them unimportant was not so regarded of God. His requirements should be sacredly obeyed. Those who accept and obey one of His precepts because it is convenient to do so, while they reject another because its observance would require a sacrifice, lower the standard of right and by their example lead others to lightly regard the holy law of God. “Thus saith the Lord” is to be our rule in all things.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Not Narrow or Bigoted"
         },
         {
           "pageRef": "20.1",
           "text": "Daniel was subjected to the severest temptations that can assail the youth of today; yet he was true to the religious instruction received in early life. He was surrounded with influences calculated to subvert those who would vacillate between principle and inclination; yet the Word of God presents him as a faultless character. Daniel dared not trust to his own moral power. Prayer was to him a necessity. He made God his strength, and the fear of God was continually before him in all the transactions of his life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Faultless Character"
         },
         {
           "pageRef": "20.2",
@@ -249,7 +235,8 @@
         {
           "pageRef": "21.2",
           "text": "Daniel might have found a plausible excuse to depart from his strictly temperate habits; but the approval of God was dearer to him than the favor of the most powerful earthly potentate—dearer even than life itself. Having by his courteous conduct obtained favor with Melzar, the officer in charge of the Hebrew youth, Daniel made a request that they might not eat of the king’s meat or drink of his wine. Melzar feared that should he comply with this request, he might incur the displeasure of the king, and thus endanger his own life. Like many at the present day, he thought that an abstemious diet would render these youth pale and sickly in appearance and deficient in muscular strength, while the luxurious food from the king’s table would make them ruddy and beautiful and would promote physical and mental activity.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "God’s Approval Dearer Than Life"
         },
         {
           "pageRef": "22.1",
@@ -259,7 +246,8 @@
         {
           "pageRef": "22.2",
           "text": "At the end of the ten days the result was found to be quite the opposite of Melzar’s expectations. Not only in personal appearance, but in physical activity and mental vigor, those who had been temperate in their habits exhibited a marked superiority over their companions who had indulged appetite. As a result of this trial, Daniel and his associates were permitted to continue their simple diet during the whole course of their training for the duties of the kingdom.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "God Vindicates His Servant"
         },
         {
           "pageRef": "22.3",
@@ -271,7 +259,8 @@
         {
           "pageRef": "23.1",
           "text": "The life of Daniel is an inspired illustration of what constitutes a sanctified character. It presents a lesson for all, and especially for the young. A strict compliance with the requirements of God is beneficial to the health of body and mind. In order to reach the highest standard of moral and intellectual attainments, it is necessary to seek wisdom and strength from God and to observe strict temperance in all the habits of life. In the experience of Daniel and his companions we have an instance of the triumph of principle over temptation to indulge the appetite. It shows us that through religious principle young men may triumph over the lusts of the flesh and remain true to God’s requirements, even though it cost them a great sacrifice.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Self-control a Condition of Sanctification"
         },
         {
           "pageRef": "23.2",
@@ -285,19 +274,19 @@
             "1 Samuel 2:30"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—True and False Theories Contrasted"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Controlling the Appetites and Passions"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Controlling the Appetites and Passions",
+      "chapterTitle": "Chapter 3—Controlling the Appetites and Passions",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Daniel’s Temperance Principles"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Fiery Furnace"
+      },
       "paragraphs": [
         {
           "pageRef": "25.1",
@@ -318,14 +307,16 @@
             "1 Thessalonians 5:23",
             "1 Corinthians 9:25",
             "1 Corinthians 6:19"
-          ]
+          ],
+          "subHeading": "Not an Impossible Standard"
         },
         {
           "pageRef": "27.1",
           "text": "Again, the apostle writes to the believers, “I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service” (Romans 12:1). Specific directions were given to ancient Israel that no defective or diseased animal should be presented as an offering to God. Only the most perfect were to be selected for this purpose. The Lord, through the prophet Malachi, most severely reproved His people for departing from these instructions.",
           "targetVerses": [
             "Romans 12:1"
-          ]
+          ],
+          "subHeading": "An Unblemished Offering"
         },
         {
           "pageRef": "27.2",
@@ -342,7 +333,8 @@
         {
           "pageRef": "28.1",
           "text": "Peter’s admonition to abstain from fleshly lusts is a most direct and forcible warning against the use of all such stimulants and narcotics as tea, coffee, tobacco, alcohol, and morphine. These indulgences may well be classed among the lusts that exert a pernicious influence upon moral character. The earlier these hurtful habits are formed, the more firmly will they hold their victim in slavery to lust, and the more certainly will they lower the standard of spirituality.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Stimulants and Narcotics"
         },
         {
           "pageRef": "28.2",
@@ -352,7 +344,8 @@
         {
           "pageRef": "29.1",
           "text": "Wherever they may be, those who are truly sanctified will elevate the moral standard by preserving correct physical habits, and, like Daniel, presenting to others an example of temperance and self-denial. Every depraved appetite becomes a warring lust. Everything that conflicts with natural law creates a diseased condition of the soul. The indulgence of appetite produces a dyspeptic stomach, a torpid liver, a clouded brain, and thus perverts the temper and spirit of the man. And these enfeebled powers are offered to God, who refused to accept the victims for sacrifice unless they were without a blemish! It is our duty to bring our appetites and our habits of life into conformity to natural law. If the bodies offered upon Christ’s altar were examined with the close scrutiny to which the Jewish sacrifices were subjected, who would be accepted?",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Lusts That War Against the Soul"
         },
         {
           "pageRef": "29.2",
@@ -379,7 +372,8 @@
           "targetVerses": [
             "James 3:17",
             "Revelation 21:27"
-          ]
+          ],
+          "subHeading": "Tobacco"
         },
         {
           "pageRef": "31.1",
@@ -399,7 +393,8 @@
         {
           "pageRef": "32.2",
           "text": "Tea and coffee, as well as tobacco, have an injurious effect upon the system. Tea is intoxicating. Though less in degree, its effect is the same in character as that of spirituous liquors. Coffee has a greater tendency to becloud the intellect and benumb the energies. It is not so powerful as tobacco, but is similar in its effect. The arguments brought against tobacco may also be urged against the use of tea and coffee.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Tea and Coffee"
         },
         {
           "pageRef": "32.3",
@@ -411,19 +406,19 @@
           "text": "To a user of stimulants, everything seems insipid without the darling indulgence. This deadens the natural sensibilities of both body and mind and renders him less susceptible to the influence of the Holy Spirit. In the absence of the usual stimulant he has a hungering of body and soul, not for righteousness, not for holiness, not for God’s presence, but for his cherished idol. In the indulgence of hurtful lusts, professed Christians are daily enfeebling their powers, making it impossible to glorify God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Daniel’s Temperance Principles"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Fiery Furnace"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Fiery Furnace",
+      "chapterTitle": "Chapter 4—The Fiery Furnace",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Controlling the Appetites and Passions"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Daniel in the Lions’ Den"
+      },
       "paragraphs": [
         {
           "pageRef": "34.1",
@@ -450,7 +445,8 @@
         {
           "pageRef": "35.2",
           "text": "The servants of God did not plead with Him in vain. They had honored Him, and in the hour of trial He honored them. The secret was revealed to Daniel, and he hastened to request an interview with the king.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Secret Revealed"
         },
         {
           "pageRef": "35.3",
@@ -472,7 +468,8 @@
         {
           "pageRef": "36.3",
           "text": "Light direct from Heaven had been permitted to shine upon King Nebuchadnezzar, and for a little time he was influenced by the fear of God. But a few years of prosperity filled his heart with pride, and he forgot his acknowledgment of the living God. He resumed his idol worship with increased zeal and bigotry.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Golden Image"
         },
         {
           "pageRef": "36.4",
@@ -504,7 +501,8 @@
         {
           "pageRef": "38.2",
           "text": "Suddenly the countenance of the king paled with terror. His eyes were fixed upon the glowing flames, and turning to his lords, he said, “Did not we cast three men bound into the midst of the fire?” (verse 24). The answer was, “True, O king.” And now the monarch exclaimed, “Lo, I see four men loose, walking in the midst of the fire, and they have no hurt; and the form of the fourth is like the Son of God” (verse 25).",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "In the Presence of the Infinite"
         },
         {
           "pageRef": "38.3",
@@ -519,7 +517,8 @@
         {
           "pageRef": "39.2",
           "text": "These three Hebrews possessed genuine sanctification. True Christian principle will not stop to weigh consequences. It does not ask, What will people think of me if I do this? or, How will it affect my worldly prospects if I do that? With the most intense longing the children of God desire to know what He would have them do, that their works may glorify Him. The Lord has made ample provision that the hearts and lives of all His followers may be controlled by divine grace, that they may be as burning and shining lights in the world.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Steadfast Integrity and the Sanctified Life"
         },
         {
           "pageRef": "39.3",
@@ -529,7 +528,8 @@
         {
           "pageRef": "40.1",
           "text": "What a lesson is here given to the fainthearted, the vacillating, the cowardly in the cause of God! What encouragement to those who will not be turned aside from duty by threats or peril! These faithful, steadfast characters exemplify sanctification, while they have no thought of claiming the high honor. The amount of good which may be accomplished by comparatively obscure but devoted Christians cannot be estimated until the life records shall be made known, when the judgment shall sit and the books be opened.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Lesson to the Fainthearted"
         },
         {
           "pageRef": "40.2",
@@ -546,19 +546,19 @@
           "text": "As in the days of Shadrach, Meshach, and Abednego, so in the closing period of earth’s history the Lord will work mightily in behalf of those who stand steadfastly for the right. He who walked with the Hebrew worthies in the fiery furnace will be with His followers wherever they are. His abiding presence will comfort and sustain. In the midst of the time of trouble—trouble such as has not been since there was a nation—His chosen ones will stand unmoved. Satan with all the hosts of evil cannot destroy the weakest of God’s saints. Angels that excel in strength will protect them, and in their behalf Jehovah will reveal Himself as a “God of gods,” able to save to the uttermost those who have put their trust in Him.—Prophets and Kings, 513.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Controlling the Appetites and Passions"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Daniel in the Lions’ Den"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Daniel in the Lions’ Den",
+      "chapterTitle": "Chapter 5—Daniel in the Lions’ Den",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Fiery Furnace"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Daniel’s Prayers"
+      },
       "paragraphs": [
         {
           "pageRef": "42.1",
@@ -585,7 +585,8 @@
         {
           "pageRef": "43.3",
           "text": "The decree goes forth from the king. Daniel is acquainted with the purpose of his enemies to ruin him. But he does not change his course in a single particular. With calmness he performs his accustomed duties, and at the hour of prayer he goes to his chamber, and with his windows open toward Jerusalem, he offers his petitions to the God of heaven. By his course of action he fearlessly declares that no earthly power has the right to come between him and his God and tell him to whom he should or should not pray. Noble man of principle! he stands before the world today a praiseworthy example of Christian boldness and fidelity. He turns to God with all his heart, although he knows that death is the penalty for his devotion.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "An Example of Boldness and Fidelity"
         },
         {
           "pageRef": "44.1",
@@ -600,26 +601,27 @@
         {
           "pageRef": "45.1",
           "text": "Early in the morning the monarch hastened to the den of lions, and cried, “Daniel, Oh Daniel, servant of the living God, is thy God, whom thou servest continually, able to deliver thee from the lions? (verse 20). The voice of the prophet was heard in reply, “Oh king, live for ever. My God hath sent his angel, and hath shut the lions’ mouths, that they have not hurt me: forasmuch as before him innocency was found in me; and also before thee, Oh king, have I done no hurt.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“My God Hath Sent His Angel”"
         },
         {
           "pageRef": "45.2",
           "text": "“Then was the king exceeding glad for him, and commanded that they should take Daniel up out of the den. So Daniel was taken up out of the den, and no manner of hurt was found upon him, because he believed in his God” (verses 22, 23). Thus was the servant of God delivered. And the snare which his enemies had laid for his destruction proved to be their own ruin. At the command of the king they were cast into the den, and instantly devoured by the wild beasts.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Fiery Furnace"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Daniel’s Prayers"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Daniel’s Prayers",
+      "chapterTitle": "Chapter 6—Daniel’s Prayers",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Daniel in the Lions’ Den"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Character of John"
+      },
       "paragraphs": [
         {
           "pageRef": "46.1",
@@ -636,7 +638,8 @@
         {
           "pageRef": "47.1",
           "text": "What earnestness and fervor characterize his supplications! The hand of faith is reached upward to grasp the never-failing promises of the Most High. His soul is wrestling in agony. And he has the evidence that his prayer is heard. He knows that victory is his. If we as a people would pray as Daniel prayed, and wrestle as he wrestled, humbling our souls before God, we should realize as marked answers to our petitions as were granted to Daniel. Hear how he presses his case at the court of heaven:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Earnestness and Fervor"
         },
         {
           "pageRef": "47.2",
@@ -651,7 +654,8 @@
         {
           "pageRef": "48.1",
           "text": "As Daniel’s prayer is going forth, the angel Gabriel comes sweeping down from the heavenly courts to tell him that his petitions are heard and answered. This mighty angel has been commissioned to give him skill and understanding—to open before him the mysteries of future ages. Thus, while earnestly seeking to know and understand the truth, Daniel was brought into communion with Heaven’s delegated messenger.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Heavenly Messenger"
         },
         {
           "pageRef": "48.2",
@@ -668,7 +672,8 @@
           "text": "Upon the occasion just described, the angel Gabriel imparted to Daniel all the instruction which he was then able to receive. A few years afterward, however, the prophet desired to learn more of subjects not yet fully explained, and again set himself to seek light and wisdom from God. “In those days I Daniel was mourning three full weeks. I ate no pleasant bread, neither came flesh nor wine in my mouth, neither did I anoint myself at all.... Then I lifted up mine eyes, and looked, and behold a certain man clothed in linen, whose loins were girded with fine gold of Uphaz. His body also was like the beryl, and his face as the appearance of lightning, and his eyes as lamps of fire, and his arms and his feet like in colour to polished brass, and the voice of his words like the voice of a multitude” (Daniel 10:2-6).",
           "targetVerses": [
             "Daniel 10:2"
-          ]
+          ],
+          "subHeading": "Seeking Wisdom From God"
         },
         {
           "pageRef": "49.3",
@@ -693,7 +698,8 @@
         {
           "pageRef": "51.2",
           "text": "What great honor is shown to Daniel by the Majesty of heaven! He comforts His trembling servant and assures him that his prayer has been heard in heaven. In answer to that fervent petition the angel Gabriel was sent to affect the heart of the Persian king. The monarch had resisted the impressions of the Spirit of God during the three weeks while Daniel was fasting and praying, but heaven’s Prince, the Archangel, Michael, was sent to turn the heart of the stubborn king to take some decided action to answer the prayer of Daniel.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Royal Honor to Daniel"
         },
         {
           "pageRef": "51.3",
@@ -705,19 +711,19 @@
           "text": "Daniel was a devoted servant of the Most High. His long life was filled up with noble deeds of service for his Master. His purity of character and unwavering fidelity are equaled only by his humility of heart and his contrition before God. We repeat, The life of Daniel is an inspired illustration of true sanctification.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Daniel in the Lions’ Den"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Character of John"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Character of John",
+      "chapterTitle": "Chapter 7—The Character of John",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Daniel’s Prayers"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Ministry of John"
+      },
       "paragraphs": [
         {
           "pageRef": "53.1",
@@ -739,7 +745,8 @@
         {
           "pageRef": "54.1",
           "text": "The confiding love and unselfish devotion manifested in the life and character of John present lessons of untold value to the Christian church. Some may represent him as possessing this love independent of divine grace; but John had, by nature, serious defects of character; he was proud and ambitious, and quick to resent slight and injury.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A New Creature Through Grace"
         },
         {
           "pageRef": "54.2",
@@ -756,7 +763,8 @@
           "text": "At one time John engaged in a dispute with several of his brethren as to which of their number should be accounted greatest. They did not intend their words to reach the ear of the Master; but Jesus read their hearts, and embraced the opportunity to give His disciples a lesson of humility. It was not only for the little group who listened to His words, but was to be recorded for the benefit of all His followers to the close of time. “And he sat down, and called the twelve, and saith unto them, If any man desire to be first, the same shall be last of all, and servant of all” (Mark 9:35).",
           "targetVerses": [
             "Mark 9:35"
-          ]
+          ],
+          "subHeading": "Lessons in Character Building"
         },
         {
           "pageRef": "55.3",
@@ -796,7 +804,8 @@
         {
           "pageRef": "57.3",
           "text": "Jesus understood the motives which prompted the request, and thus reproved the pride and ambition of the two disciples: “Ye know that they which are accounted to rule over the Gentiles exercise lordship over them; and their great ones exercise authority upon them. But so shall it not be among you: but whosoever will be great among you, shall be your minister: and whosoever of you will be the chiefest, shall be servant of all. For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many” (verses 42-45).",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Pride and Ambition Reproved"
         },
         {
           "pageRef": "57.4",
@@ -823,7 +832,8 @@
         {
           "pageRef": "59.2",
           "text": "An instructive lesson may be drawn from the striking contrast between the character of John and that of Judas. John was a living illustration of sanctification. On the other hand, Judas possessed a form of godliness, while his character was more satanic than divine. He professed to be a disciple of Christ, but in words and in works denied Him.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "John and Judas"
         },
         {
           "pageRef": "59.3",
@@ -835,19 +845,19 @@
           "text": "These two disciples represent the Christian world. All profess to be Christ’s followers; but while one class walk in humility and meekness, learning of Jesus, the other show that they are not doers of the word, but hearers only. One class are sanctified through the truth; the other know nothing of the transforming power of divine grace. The former are daily dying to self, and are overcoming sin. The latter are indulging their own lusts, and becoming the servants of Satan.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Daniel’s Prayers"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Ministry of John"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Ministry of John",
+      "chapterTitle": "Chapter 8—The Ministry of John",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Character of John"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—John in Exile"
+      },
       "paragraphs": [
         {
           "pageRef": "61.1",
@@ -876,7 +886,8 @@
         {
           "pageRef": "62.3",
           "text": "John’s favorite theme was the infinite love of Christ. He believed in God as a child believes in a kind and tender father. He understood the character and work of Jesus; and when he saw his Jewish brethren groping their way without a ray of the Sun of Righteousness to illuminate their path, he longed to present to them Christ, the Light of the world.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "John’s Favorite Theme"
         },
         {
           "pageRef": "63.1",
@@ -886,7 +897,8 @@
         {
           "pageRef": "63.2",
           "text": "John lived to see the gospel of Christ preached far and near, and thousands eagerly accepting its teachings. But he was filled with sadness as he perceived poisonous errors creeping into the church. Some who accepted Christ claimed that His love released them from obedience to the law of God. On the other hand, many taught that the letter of the law should be kept, also all the Jewish customs and ceremonies, and that this was sufficient for salvation, without the blood of Christ. They held that Christ was a good man, like the apostles, but denied His divinity. John saw the dangers to which the church would be exposed, should they receive these ideas, and he met them with promptness and decision. He wrote to a most honorable helper in the gospel, a lady of good repute and extensive influence:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Saddened by Poisonous Errors"
         },
         {
           "pageRef": "64.1",
@@ -908,12 +920,14 @@
           "text": "John enjoyed the blessing of true sanctification. But mark, the apostle does not claim to be sinless; he is seeking perfection by walking in the light of God’s countenance. He testifies that the man who professes to know God, and yet breaks the divine law, gives the lie to his profession. “He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him” (1 John 2:4). In this age of boasted liberality these words would be branded as bigotry. But the apostle teaches that while we should manifest Christian courtesy, we are authorized to call sin and sinners by their right names—that this is consistent with true charity. While we are to love the souls for whom Christ died, and labor for their salvation, we should not make a compromise with sin. We are not to unite with the rebellious, and call this charity. God requires His people in this age of the world to stand, as did John in his time, unflinchingly for the right, in opposition to soul-destroying errors.",
           "targetVerses": [
             "1 John 2:4"
-          ]
+          ],
+          "subHeading": "No Compromise With Sin"
         },
         {
           "pageRef": "66.1",
           "text": "I have met many who claimed to live without sin. But when tested by God’s word these persons were found to be open transgressors of His holy law. The clearest evidences of the perpetuity and binding force of the fourth commandment failed to arouse the conscience. They could not deny the claims of God, but ventured to excuse themselves in breaking the Sabbath. They claimed to be sanctified, and to serve God on all days of the week. Many good people, they said, did not keep the Sabbath. If men were sanctified, no condemnation would rest upon them if they did not observe it. God was too merciful to punish them for not keeping the seventh day. They would be counted singular in the community should they observe the Sabbath, and would have no influence in the world. And they must be subject to the powers that be.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "No Sanctification Without Obedience"
         },
         {
           "pageRef": "66.2",
@@ -938,7 +952,8 @@
         {
           "pageRef": "68.1",
           "text": "God’s character has not changed. He is the same jealous God today as when He gave His law upon Sinai and wrote it with His own finger on the tables of stone. Those who trample upon God’s holy law may say, “I am sanctified”; but to be indeed sanctified, and to claim sanctification, are two different things.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "God Has Not Changed"
         },
         {
           "pageRef": "68.2",
@@ -954,19 +969,19 @@
             "1 John 1:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Character of John"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—John in Exile"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "John in Exile",
+      "chapterTitle": "Chapter 9—John in Exile",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Ministry of John"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Christian Character"
+      },
       "paragraphs": [
         {
           "pageRef": "70.1",
@@ -995,7 +1010,8 @@
           "text": "Here we see how hard the heart may become when obstinately set against the purposes of God. The foes of the church were determined to maintain their pride and power before the people. By the emperor’s decree, John was banished to the Isle of Patmos, condemned, as he tells us, “for the word of God, and for the testimony of Jesus Christ” (Revelation 1:9). But the enemies of Christ utterly failed in their purpose to silence His faithful witness. From his place of exile comes the apostle’s voice, reaching even to the end of time, proclaiming the most thrilling truths ever presented to mortals.",
           "targetVerses": [
             "Revelation 1:9"
-          ]
+          ],
+          "subHeading": "God’s Witness Not Silenced"
         },
         {
           "pageRef": "72.1",
@@ -1005,7 +1021,8 @@
         {
           "pageRef": "72.2",
           "text": "The apostle beheld around him the witnesses of the Flood, which deluged the earth because the inhabitants ventured to transgress the law of God. The rocks, thrown up from the great deep and from the earth by the breaking forth of the waters, brought vividly to his mind the terrors of that awful outpouring of God’s wrath.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Voice of Nature"
         },
         {
           "pageRef": "73.1",
@@ -1027,7 +1044,8 @@
           "text": "The Lord’s day mentioned by John was the Sabbath, the day on which Jehovah rested after the great work of creation, and which He blessed and sanctified because He had rested upon it. The Sabbath was as sacredly observed by John upon the Isle of Patmos as when he was among the people, preaching upon that day. By the barren rocks surrounding him, John was reminded of rocky Horeb, and how, when God spoke His law to the people there, He said, “Remember the sabbath day, to keep it holy” (Exodus 20:8).",
           "targetVerses": [
             "Exodus 20:8"
-          ]
+          ],
+          "subHeading": "A Sabbathkeeper"
         },
         {
           "pageRef": "74.3",
@@ -1039,7 +1057,8 @@
           "text": "While John was contemplating the scenes of Horeb, the Spirit of Him who sanctified the seventh day came upon him. He contemplated the sin of Adam in transgressing the divine law, and the fearful result of that transgression. The infinite love of God, in giving His Son to redeem a lost race, seemed too great for language to express. As he presents it in his epistle he calls upon the church and the world to behold it. “Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not” (1 John 3:1). It was a mystery to John that God could give His Son to die for rebellious man. And he was lost in amazement that the plan of salvation, devised at such a cost to Heaven, should be refused by those for whom the infinite sacrifice had been made.",
           "targetVerses": [
             "1 John 3:1"
-          ]
+          ],
+          "subHeading": "Shut in With God"
         },
         {
           "pageRef": "75.2",
@@ -1058,14 +1077,16 @@
           "text": "As John meditated upon the glory of God displayed in His works, he was overwhelmed with the greatness and majesty of the Creator. Should all the inhabitants of this little world refuse obedience to God, He would not be left without glory. He could sweep every mortal from the face of the earth in a moment, and create a new race to people it and glorify His name. God is not dependent on man for honor. He could marshal the starry hosts of heaven, the millions of worlds above, to raise a song of honor and praise and glory to their Creator. “The heavens shall praise thy wonders, O Lord: thy faithfulness also in the congregation of the saints. For who in the heaven can be compared unto the Lord? who among the sons of the mighty can be likened unto the Lord? God is greatly to be feared in the assembly of the saints, and to be had in reverence of all them that are about him” (Psalm 89:5-7).",
           "targetVerses": [
             "Psalm 89:5"
-          ]
+          ],
+          "subHeading": "The Majesty of God"
         },
         {
           "pageRef": "77.1",
           "text": "John calls to remembrance the wonderful incidents that he has witnessed in the life of Christ. In imagination he again enjoys the precious opportunities with which he was once favored, and is greatly comforted. Suddenly his meditation is broken in upon; he is addressed in tones distinct and clear. He turns to see from whence the voice proceeds, and, lo! he beholds his Lord, whom he has loved, with whom he has walked and talked, and whose sufferings upon the cross he has witnessed. But how changed is the Saviour’s appearance! He is no longer “a man of sorrows, and acquainted with grief” (Isaiah 53:3). He bears no marks of His humiliation. His eyes are like a flame of fire; His feet like fine brass, as it glows in a furnace. The tones of His voice are like the musical sound of many waters. His countenance shines like the sun in its meridian glory. In His hand are seven stars, representing the ministers of the churches. Out of His mouth issues a sharp, two-edged sword, an emblem of the power of His word.",
           "targetVerses": [
             "Isaiah 53:3"
-          ]
+          ],
+          "subHeading": "A Vision of Christ"
         },
         {
           "pageRef": "78.1",
@@ -1077,7 +1098,8 @@
         {
           "pageRef": "78.2",
           "text": "To the beloved disciple were granted such exalted privileges as have rarely been vouchsafed to mortals. Yet so closely had he become assimilated to the character of Christ that pride found no place in his heart. His humility did not consist in a mere profession; it was a grace that clothed him as naturally as a garment. He ever sought to conceal his own righteous acts and to avoid everything that would seem to attract attention to himself. In his Gospel, John mentions the disciple whom Jesus loved, but conceals the fact that the one thus honored was himself. His course was devoid of selfishness. In his daily life he taught and practiced charity in the fullest sense. He had a high sense of the love that should exist among natural brothers and Christian brethren. He presents and urges this love as an essential characteristic of the followers of Jesus. Destitute of this, all pretensions to the Christian name are vain.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "John’s Humility"
         },
         {
           "pageRef": "79.1",
@@ -1089,19 +1111,19 @@
           "text": "The life of John was one of earnest effort to conform to the will of God. The apostle followed his Saviour so closely, and had such a sense of the purity and exalted holiness of Christ, that his own character appeared, in contrast, exceedingly defective. And when Jesus in His glorified body appeared to John, one glimpse was enough to cause him to fall down as one dead. Such will ever be the feelings of those who know best their Lord and Master. The more closely they contemplate the life and character of Jesus, the more deeply will they feel their own sinfulness, and the less will they be disposed to claim holiness of heart or to boast of their sanctification.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Ministry of John"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Christian Character"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Christian Character",
+      "chapterTitle": "Chapter 10—Christian Character",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—John in Exile"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Christian’s Privilege"
+      },
       "paragraphs": [
         {
           "pageRef": "80.1",
@@ -1133,7 +1155,8 @@
           "text": "Those who have genuine love for God will manifest an earnest desire to know His will and to do it. Says the apostle John, whose epistles treat so fully upon love, “This is the love of God, that we keep his commandments” (1 John 5:3). The child who loves his parents will show that love by willing obedience; but the selfish, ungrateful child seeks to do as little as possible for his parents, while he at the same time desires to enjoy all the privileges granted to the obedient and faithful. The same difference is seen among those who profess to be children of God. Many who know that they are the objects of His love and care, and who desire to receive His blessing, take no delight in doing His will. They regard God’s claims upon them as an unpleasant restraint, His commandments as a grievous yoke. But he who is truly seeking for holiness of heart and life delights in the law of God, and mourns only that he falls so far short of meeting its requirements.",
           "targetVerses": [
             "1 John 5:3"
-          ]
+          ],
+          "subHeading": "Love for God and Man"
         },
         {
           "pageRef": "82.1",
@@ -1147,7 +1170,8 @@
           "text": "Many shrink from such a life as our Saviour lived. They feel that it requires too great a sacrifice to imitate the Pattern, to bring forth fruit in good works, and then patiently endure the pruning of God that they may bring forth more fruit. But when the Christian regards himself as only a humble instrument in the hands of Christ, and endeavors to faithfully perform every duty, relying upon the help which God has promised, then he will wear the yoke of Christ and find it easy; then he will bear burdens for Christ, and pronounce them light. He can look up with courage and with confidence, and say, “I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him” (2 Timothy 1:12).",
           "targetVerses": [
             "2 Timothy 1:12"
-          ]
+          ],
+          "subHeading": "Imitating the Pattern"
         },
         {
           "pageRef": "83.1",
@@ -1166,7 +1190,8 @@
           "text": "It is not only the privilege but the duty of every Christian to maintain a close union with Christ and to have a rich experience in the things of God. Then his life will be fruitful in good works. Said Christ, “Herein is my Father glorified, that ye bear much fruit” (John 15:8). When we read the lives of men who have been eminent for their piety we often regard their experiences and attainments as far beyond our reach. But this is not the case. Christ died for all; and we are assured in His word that He is more willing to give His Holy Spirit to them that ask Him than are earthly parents to give good gifts to their children. The prophets and apostles did not perfect Christian character by a miracle. They used the means which God had placed within their reach; and all who will put forth the same effort will secure the same results.",
           "targetVerses": [
             "John 15:8"
-          ]
+          ],
+          "subHeading": "Union With Christ Our Privilege"
         },
         {
           "pageRef": "84.1",
@@ -1174,7 +1199,8 @@
           "targetVerses": [
             "Ephesians 6:19",
             "Ephesians 3:8"
-          ]
+          ],
+          "subHeading": "Paul’s Prayer for the Church"
         },
         {
           "pageRef": "84.2",
@@ -1207,7 +1233,8 @@
           "text": "The apostle himself was endeavoring to reach the same standard of holiness which he set before his brethren. He writes to the Philippians: “What things were gain to me, those I counted loss for Christ. Yea doubtless, and I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: ...that I may know him, and the power of his resurrection, and the fellowship of his sufferings, being made conformable unto his death; if by any means I might attain unto the resurrection of the dead. Not as though I had already attained, either were already perfect: but I follow after, if that I may apprehend that for which also I am apprehended of Christ Jesus. Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus” (Philippians 3:7-14). There is a striking contrast between the boastful, self-righteous claims of those who profess to be without sin, and the modest language of the apostle. Yet it was the purity and faithfulness of his own life that gave such power to his exhortations to his brethren.",
           "targetVerses": [
             "Philippians 3:7"
-          ]
+          ],
+          "subHeading": "The Standard of Holiness"
         },
         {
           "pageRef": "86.2",
@@ -1215,7 +1242,8 @@
           "targetVerses": [
             "1 Thessalonians 4:2",
             "Philippians 2:12"
-          ]
+          ],
+          "subHeading": "The Will of God"
         },
         {
           "pageRef": "87.1",
@@ -1231,19 +1259,15 @@
             "Colossians 3:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—John in Exile"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Christian’s Privilege"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Christian’s Privilege",
+      "chapterTitle": "Chapter 11—The Christian’s Privilege",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Christian Character"
+      },
       "paragraphs": [
         {
           "pageRef": "89.1",
@@ -1258,7 +1282,8 @@
         {
           "pageRef": "90.1",
           "text": "At times a deep sense of our unworthiness will send a thrill of terror through the soul, but this is no evidence that God has changed toward us, or we toward God. No effort should be made to rein the mind up to a certain intensity of emotion. We may not feel today the peace and joy which we felt yesterday; but we should by faith grasp the hand of Christ, and trust Him as fully in the darkness as in the light.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Life of Faith"
         },
         {
           "pageRef": "90.2",
@@ -1268,14 +1293,16 @@
         {
           "pageRef": "90.3",
           "text": "Be not discouraged because your heart seems hard. Every obstacle, every internal foe, only increases your need of Christ. He came to take away the heart of stone, and give you a heart of flesh. Look to Him for special grace to overcome your peculiar faults. When assailed by temptation, steadfastly resist the evil promptings; say to your soul, “How can I dishonor my Redeemer? I have given myself to Christ; I cannot do the works of Satan.” Cry to the dear Saviour for help to sacrifice every idol and to put away every darling sin. Let the eye of faith see Jesus standing before the Father’s throne, presenting His wounded hands as He pleads for you. Believe that strength comes to you through your precious Saviour.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Resisting Temptation"
         },
         {
           "pageRef": "91.1",
           "text": "By faith look upon the crowns laid up for those who shall overcome; listen to the exultant song of the redeemed, Worthy, worthy is the Lamb that was slain and hast redeemed us to God! Endeavor to regard these scenes as real. Stephen, the first Christian martyr, in his terrible conflict with principalities and powers and spiritual wickedness in high places exclaimed, “Behold, I see the heavens opened, and the Son of man standing on the right hand of God” (Acts 7:56). The Saviour of the world was revealed to him as looking down from heaven upon him with the deepest interest, and the glorious light of Christ’s countenance shone upon Stephen with such brightness that even his enemies saw his face shine like the face of an angel.",
           "targetVerses": [
             "Acts 7:56"
-          ]
+          ],
+          "subHeading": "Viewing With the Eye of Faith"
         },
         {
           "pageRef": "91.2",
@@ -1290,7 +1317,8 @@
         {
           "pageRef": "92.1",
           "text": "Sanctification is a daily work. Let none deceive themselves with the belief that God will pardon and bless them while they are trampling upon one of His requirements. The willful commission of a known sin silences the witnessing voice of the Spirit and separates the soul from God. Whatever may be the ecstasies of religious feeling, Jesus cannot abide in the heart that disregards the divine law. God will honor those only who honor Him.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Silencing the Spirit"
         },
         {
           "pageRef": "92.2",
@@ -1304,7 +1332,8 @@
         {
           "pageRef": "93.1",
           "text": "If we would develop a character which God can accept, we must form correct habits in our religious life. Daily prayer is as essential to growth in grace, and even to spiritual life itself, as is temporal food to physical well-being. We should accustom ourselves to lift the thoughts often to God in prayer. If the mind wanders, we must bring it back; by persevering effort, habit will finally make it easy. We cannot for one moment separate ourselves from Christ with safety. We may have His presence to attend us at every step, but only by observing the conditions which He Himself has laid down.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Correct Religious Habits"
         },
         {
           "pageRef": "93.2",
@@ -1316,14 +1345,16 @@
           "text": "We must come nearer to the cross of Christ. Penitence at the foot of the cross is the first lesson of peace we have to learn. The love of Jesus—who can comprehend it? Infinitely more tender and self-denying than a mother’s love! If we would know the value of a human soul, we must look in living faith upon the cross, and thus begin the study which shall be the science and the song of the redeemed through all eternity. The value of our time and our talents can be estimated only by the greatness of the ransom paid for our redemption. What ingratitude do we manifest toward God when we rob Him of His own by withholding from Him our affections and our service! Is it too much to give ourselves to Him who has sacrificed all for us? Can we choose the friendship of the world before the immortal honors which Christ proffers—“to sit with me in my throne, even as I also overcame, and am set down with my Father in his throne” (Revelation 3:21)?",
           "targetVerses": [
             "Revelation 3:21"
-          ]
+          ],
+          "subHeading": "The Value of the Soul"
         },
         {
           "pageRef": "94.1",
           "text": "Sanctification is a progressive work. The successive steps are set before us in the words of Peter: “Giving all diligence, add to your faith virtue; and to virtue knowledge; and to knowledge temperance; and to temperance patience; and to patience godliness; and to godliness brotherly kindness; and to brotherly kindness charity. For if these things be in you, and abound, they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ” (2 Peter 1:5-8). “Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall: for so an entrance shall be ministered unto you abundantly into the everlasting kingdom of our Lord and Saviour Jesus Christ” (verses 10, 11).",
           "targetVerses": [
             "2 Peter 1:5"
-          ]
+          ],
+          "subHeading": "A Progressive Work"
         },
         {
           "pageRef": "94.2",
@@ -1342,7 +1373,8 @@
           "text": "The apostle Paul was highly honored of God, being taken in holy vision to the third heaven, where he looked upon scenes whose glories he was not permitted to reveal. Yet this did not lead him to boastfulness or self-confidence. He realized the importance of constant watchfulness and self-denial, and plainly declares, “I keep under my body, and bring it into subjection: lest that by any means, when I have preached to others, I myself should be a castaway” (1 Corinthians 9:27).",
           "targetVerses": [
             "1 Corinthians 9:27"
-          ]
+          ],
+          "subHeading": "Paul’s Shout of Victory"
         },
         {
           "pageRef": "95.3",
@@ -1359,11 +1391,7 @@
             "2 Timothy 4:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Christian Character"
-      }
+      ]
     }
   ]
 }

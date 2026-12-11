@@ -75,6 +75,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **The Story of Jesus (`sj`, 1896)** — 32 chapters (+ Preface), 965 paragraphs, 33,151 words
 - [x] **The Southern Work (`sw`, 1898)** — 4 sections (+ Introduction), 240 paragraphs, 19 inline sub-headings, 35,658 words
 - [x] **Testimonies on Sabbath-School Work (`tssw`, 1900)** — 30 chapters (+ Introduction), 238 paragraphs, 28 inline sub-headings, 31,633 words
+- [x] **The Sanctified Life (`sl`, 1889)** — 11 chapters (+ intro), 203 paragraphs, 59 inline sub-headings, 21,929 words
 
 ---
 
@@ -92,7 +93,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **The Colporteur Evangelist (`cev`, 1920)**
 - [ ] **A Solemn Appeal (`sa`, 1870)**
 - [ ] **Christian Experience and Views (1851) (`exv`, 1851)**
-- [ ] **The Sanctified Life (`sl`, 1889)**
 - [ ] **Manual for Canvassers (`mc`, 1902)**
 - [ ] **A Call to Medical Evangelism (`cme`, 1910)**
 - [ ] **An Appeal to the Youth (`ay`, 1864)**
