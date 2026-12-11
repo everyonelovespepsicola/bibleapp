@@ -85,6 +85,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)** — 7 chapters, 552 paragraphs, 72,060 words
 - [x] **A Word to the Little Flock (`wlf`, 1847)** — 4 chapters, 32 paragraphs, 5,490 words
 - [x] **Christian Experience and Views (1851) (`exv`, 1851)** — 22 chapters, 264 paragraphs, 22,800 words
+- [x] **A Call to Medical Evangelism (`cme`, 1910)** — 10 chapters, 182 paragraphs, 88 inline sub-headings, 13,735 words
 
 ---
 
@@ -97,5 +98,4 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **The Impending Conflict (`ic`, 1888)**
 - [ ] **The Colporteur Evangelist (`cev`, 1920)**
 - [ ] **Manual for Canvassers (`mc`, 1902)**
-- [ ] **A Call to Medical Evangelism (`cme`, 1910)**
 
