@@ -6,82 +6,40 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Southern Work",
-      "paragraphs": [
-        {
-          "pageRef": "5.1",
-          "text": "The 1890’s was the decade of repeated appeals from the pen of Ellen G. White to the church, urging its evangelistic forces to enter the great harvest field of the South. First appeared the far-reaching Testimony to Church Leaders in 1891, headed “Our Duty to the Colored People.” This document was circulated in manuscript form and then printed in a leaflet. It was this that stirred the missionary zeal of Ellen White’s son James Edson White, and led him to launch evangelistic and educational work among the neglected people of the South. In doing this he built a missionary boat christened The Morning Star, which provided residence, chapel, schoolroom, and printing office. Evangelistic work was begun at Vicksburg, Mississippi, in January, 1895.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.2",
-          "text": "Ten articles written by Ellen G. White for publication in the Review and Herald soon supplemented the basic appeal of 1891. These were published in 1895 and 1896 while Mrs. White was living in Australia.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.3",
-          "text": "An important counsel meeting in Australia in November 1895 in which Ellen White participated yielded further counsels and cautions from the messenger of the Lord, and this was followed from time to time by messages of encouragement and instruction.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.4",
-          "text": "Elder J. E. White’s responsibilities were double. He had a thriving work on his hands as he plied his missionary boat along the rivers of the South, and he labored constantly to replenish and augment his forces by encouraging more families to come in from the North. These recruits also had to be instructed as to how to work in this special field of labor.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.5",
-          "text": "As one means to accomplish this, Edson White decided to publish in an inexpensive booklet the basic materials that his mother had written on the work in the South. It consisted of: The appeal of 1891, the Review articles, and some letters of counsel. The type was set and the printing was done in his little Morning Star printshop in the summer of 1898. He titled the booklet The Southern Work. It was pocket sized, stapled together, and bound with a blue or green linen cloth. Its 115 pages made a booklet nearly a quarter of an inch thick.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "6.1",
-          "text": "As time went on and the work in the South developed, Ellen White continued to write counsels meeting special problems as they arose. J. E. White drew some of these together about the year 1901 in a sort of supplement, but paged to follow the body of materials in The Southern Work. This was at first distributed as a separate document of 32 pages without cover. In time the supplement was bound with the parent document, making a booklet of 147 pages. This booklet has been very precious to all interested in the work in the South.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "6.2",
-          "text": "In 1902 Ellen White published Testimonies for the Church, Volume Seven. In the heart of this she embodied a 26-page section concerning the needs of the Southern field and giving counsel as to the conduct of the work in that great field. See pages 220-245. This volume was followed in two years by Testimonies, Volume Eight, with references to the work in the South on pages 34, 59-61, 91, 137, 150, and 205. Repeatedly the messenger of the Lord presented this important work to the church.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "6.3",
-          "text": "It is encouraging to note that these repeated admonitions and appeals did not fall on deaf ears. The work began to move ahead with increasing momentum. This in turn brought questions as to the procedures on the conduct of the work in the South. Ellen White ever kept before the brethren in the clearest of terms that all mankind were bound together in a close brotherhood. She likewise observed that the circumstances were such that if the Church was to fulfill its mission in reaching all peoples and classes, customs and prejudices existing in certain areas could not be ignored and that great prudence was called for. This and the urgency of the work were the keynotes of the counsels presented in 1909 by Ellen White in a full section of Testimonies, Volume Nine. See ���Among the Colored People,” pages 199-226. The careful reader will observe that the course outlined here was one that was to be followed to the best advantage “until the Lord shows us a better way” (Testimonies for the Church 9:207).",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "6.4",
-          "text": "As to the long-out-of-print Southern Work, there has been an earnest request for its republication. Here reprinted, it now makes available a body of Spirit of Prophecy counsels of particular historical interest. This was the material that stirred the church to an understanding of its duty, clearly enunciated great basic principles, and led to the beginning of a work that was to grow and prosper. These counsels should be reread with an awareness of the conditions existing in the 1890’s—the time of writing. The nation was separated from slavery by only 25 or 30 years. The plight of the negro was deplorable. The church needed at that time to be chastened for its neglect of this important part of the Lord’s great vineyard. And it was these matters that were clearly depicted in the articles that comprise this historic document, The Southern Work.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.1",
-          "text": "The informed reader is well acquainted with the great strides that have been made by the race so misused and sadly neglected, and he knows, too, that the church, stirred to action, increasingly accepted the challenge to missionary witness so urgently placed before it. The result is that in the United States we have proportionately more members among the colored people than among the caucasians. Competent negro personnel fill positions of responsibility and trust in the institutions and organizations of the church from the local pastor and church-school teacher to its General Conference staff.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.2",
-          "text": "It is in the interests of making available the more complete record and thus fill in the historical backgrounds that The Southern Work is made available in this convenient and inexpensive reprint form. All that appears in the first printing of The Southern Work in 1898 and the combined work of 1901 is presented here.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.3",
-          "text": "In the interests of accuracy the materials have been carefully checked with the original sources. One Review and Herald article, apparently overlooked by J. E. White, has been added, and one chapter has been moved to its proper chronological position within the booklet. At a few points explanatory notes giving the historical settings have been inserted. The table of contents yields helpful information as to the sources of the various items included and their relation to the original work. To the right of each chapter title will be found in parentheses the page number as it appears in the earlier printing. Pains have been taken to make this reprint an accurate, informative, and helpful document.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Introduction",
       "nextChapter": {
         "number": 2,
-        "title": "Our Duty to the Colored People"
-      }
+        "title": "Section 1—Ellen White’s Appeal To The Church"
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Our Duty to the Colored People",
+      "chapterTitle": "Section 1—Ellen White’s Appeal To The Church",
+      "prevChapter": {
+        "number": 1,
+        "title": "Introduction"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Section 2—The “Review and Herald” Articles"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Note: This basic appeal was read by Ellen G. White to thirty leaders of the church on March 21, 1891, in connection with the General Conference session at Battle Creek, Michigan. Copies were soon furnished to key men and especially the leading ministers in the South. Later this important message was published in a 16-page leaflet. This is the opening article in The Southern Work.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "White Trustees",
+          "targetVerses": []
+        },
         {
           "pageRef": "9.1",
           "text": "There has been much perplexity as to how our laborers in the south shall deal with the “color line.” It has been a question to some how far to concede to the prevailing prejudice against the colored people. The Lord has given us light concerning all such matters. There are principles laid down in His Word that should guide us in dealing with these perplexing questions. The Lord Jesus came to our world to save men and women of all nationalities. He died just as much for the colored people as for the white race. Jesus came to shed light over the whole world. At the beginning of His ministry He declared His mission: “The spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, to preach the acceptable year of the Lord.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Our Duty to the Colored People"
         },
         {
           "pageRef": "9.2",
@@ -217,25 +175,51 @@
           "pageRef": "17.3",
           "text": "The converting power of God must work a transformation of character in many who claim to believe the present truth, or they cannot fulfill the purpose of God. They are hearers but not doers of the word. Pure, unworldly benevolence will be developed in all who make Christ their personal Saviour. There needs to be far less of self and more of Jesus. The church of Christ is ordained of God that its members shall be representatives of Christ’s character. He says, “You have given yourselves to Me, and I give you to the world. I am the light of the world; I present you to the world as My representatives.” As Christ in the fullest sense represents the Father, so we are to represent Christ. Let none of those who name the name of Christ be cowards in His cause. For Christ’s sake stand as if looking within the open portals of the city of God.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Battle Creek, Mich.,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "March 20, 1891.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Southern Work"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Work Among the Colored People"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Work Among the Colored People",
+      "chapterTitle": "Section 2—The “Review and Herald” Articles",
+      "prevChapter": {
+        "number": 2,
+        "title": "Section 1—Ellen White’s Appeal To The Church"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Section 3—Counsels Regarding the Work In the South"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Note: In the mid-1890’s Ellen G. White prepared ten articles for the Review and Herald devoted especially to the work in the Southern field. The first was published on April 2, 1895. The other nine appeared in the issues of November 26 to December 24, 1895, and January 14 to February 4, 1896. All except the first one (April 2, 1895), which apparently was overlooked by Edson White, were chosen for publication in the Southern Work. The ten articles are reproduced here in their entirety.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "White Trustees",
+          "targetVerses": []
+        },
         {
           "pageRef": "19.1",
           "text": "I have a most earnest interest in the work to be done among the colored people. This is a branch of work that has been strangely neglected. The reason that this large class of human beings, who have souls to save or to lose, have been so long neglected, is the prejudice that the white people have felt and manifested against mingling with them in religious worship. They have been despised, shunned, and treated with abhorrence, as though crime were upon them, when they were helpless and in need, when men should have labored most earnestly for their salvation. They have been treated without pity. The priests and the Levites have looked upon their wretchedness, and have passed by on the other side.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Work Among the Colored People"
         },
         {
           "pageRef": "19.2",
@@ -286,21 +270,13 @@
           "pageRef": "24.1",
           "text": "Every one whom the Lord calls should be distrustful of self, and have full trust in God. Moses went forth in the name of “I AM THAT I AM,” Without outward display or grandeur; yet the rod in his hand was a symbol of the divine power of Jehovah, and Moses was the instrumentality through whom God would deliver Israel from the bondage of tyranny. There is a work that must be done now by the children of God. For long years the colored race has been neglected, has been left in the slavery of sin, and they are as sheep that have no shepherd. Long ago much might have been done that has not been done. As a people we should do more for the colored race in America than we have yet done. In the work we shall need to move with carefulness, being endowed with wisdom from above.—The Review and Herald, April 2, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Our Duty to the Colored People"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "An Appeal for the Southern Field"
-      }
-    },
-    {
-      "chapterNumber": 4,
-      "chapterTitle": "An Appeal for the Southern Field",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Dear brethren and sisters in America,",
+          "targetVerses": [],
+          "subHeading": "An Appeal for the Southern Field"
+        },
         {
           "pageRef": "25.1",
           "text": "I would appeal to you in behalf of the Southern field. If we consulted our own ease and pleasure, we would not desire to enter this field; but we are not to consult our own ease. “Even Christ pleased not himself”; But we are to consider the fact that that field is no more discouraging to those who would be laborers together with God than was the field of the world as it presented itself before the only-begotten Son of God. When He came to earth to seek and to save that which was lost, He did not consult His own ease or pleasure. He left His high command, He laid aside His heavenly honor and glory, He laid off His glorious diadem and royal robe, and left the royal courts, in order that He might come to earth to save fallen man. Though He possessed eternal riches, yet for our sakes He became poor, that He might enrich the human race. By accepting the Son of God as their Redeemer, by exercising faith in Him, the sons and the daughters of Adam may become heirs of God and joint heirs with Jesus Christ. The apostle says: “Ye know the grace of our Lord Jesus Christ, that, though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich.” Christ was willing to come to a world that was all marred and seared with the curse—the result of Adam’s transgression of the law of God. He was willing to undertake the case of fallen beings who had lost their original holiness, and who were in ignorance of the perfection of God’s character. He was willing to come to bring back to loyalty those who were not subject to God’s moral government. In the grand counsels of Heaven it was found that it was positively necessary that there should be a revelation of God to man in the person of His only-begotten Son. He came to earth to be “The true Light, which lighteth every man that cometh into the world.”",
@@ -350,25 +326,12 @@
           "pageRef": "29.2",
           "text": "But there are many among the colored people whose intellect has been too long darkened to be speedily fitted for fruitfulness in good works. Many are held in bondage to depraved appetite. Many are slaves to debasing passions, and their character is of such an order as will not enable them to be a blessing. Sin and depravity have locked up their senses. They need help as much as the veriest heathen, and unless they have the right kind of help, they will be lost. But they may be taught to know God and Jesus Christ whom He has sent. The bright beams of the Sun of Righteousness may shine into the darkened chambers of their mind. They need to catch a glimpse of God. It is their privilege to have eternal life, to be in union with God, and it is the privilege of those who know the truth to repeat the story again and again of God’s wonderful love to man as manifested on Calvary’s cross. The chain that is let down from the throne of God is long enough to reach into the lowest depths of sin. Hold up a sin-pardoning Saviour before the lost and lowly, for Jesus has made a divine interposition in their behalf. He is able to reach to the lowest depths and lift them up from the pit of sin, that they may be acknowledged as children of God, heirs with Christ to an immortal inheritance. They may have the life that measures with the life of God.—The Review and Herald, November 26, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Work Among the Colored People"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "An Appeal for the South—2"
-      }
-    },
-    {
-      "chapterNumber": 5,
-      "chapterTitle": "An Appeal for the South—2",
-      "paragraphs": [
+        },
         {
           "pageRef": "31.1",
           "text": "God estimates man not by the circumstances of his birth, not by his position or wealth, not by his advantages in educational lines, but by the price paid for his redemption. Man is of value with God in proportion as he permits the divine image to be retraced upon his soul. However misshapen has been his character, although he may have been counted as an outcast among men, the man who permits the grace of Christ to enter his soul will be reformed in character and will be raised up from his condition of guilt, degradation, and wretchedness. God has made every provision in order that the lost one may become His child. The frailest human being may be elevated, ennobled, refined, and sanctified by the grace of God. This is the reason God values men; and those who are workers together with God, who are filled with divine compassion, will see and estimate men in the same way that God sees and estimates them. Whatever may be the nationality or color, whatever may be the social condition, the missionary for God will look upon all men as the purchase of the blood of Christ, and will understand that there is no caste with God. No one is to be looked upon with indifference or to be regarded as unimportant, for every soul has been purchased with an infinite price. Therefore, in the name of Jesus Christ of Nazareth, let not the colored race be longer neglected by those who claim to believe in Christ as the Saviour of men. Let not one who claims to have heard the gracious words, “Thy sins be forgiven thee,” hold himself aloof from those whose lives have been dark and shadowed.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "An Appeal for the South—2"
         },
         {
           "pageRef": "31.2",
@@ -409,25 +372,12 @@
           "pageRef": "35.2",
           "text": "Should we not work the Southern field? We have had every advantage in temporal and spiritual things, and shall we do nothing for our colored brethren? We cannot abandon the colored race and be accounted as guiltless. Christ speaks of His own mission in these words: “The spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised, to preach the acceptable year of the Lord.” Are we not to follow the example of Christ? Are we not, as His human agents, to carry forward the work He came to do? Christ said, “They that be whole need not a physician, but they that are sick.” We cannot leave souls for whom Christ died to be the prey of Satan’s temptations. We cannot abandon this great flock to their ignorance, want, suffering, and corruption. This would not be doing the will of God. We cannot heap advantages upon ourselves and upon those who are not in need and pass by those who are in utter want, and be approved of God. This neglect is charged against those who have had great light, who have had marvelous opportunities, and who yet leave so large a portion of God’s moral vineyard unworked. For years Satan has been sowing his tares among the colored people, and the field cannot be worked as easily now as it could have been worked years ago. But there should be no delay now. Reproach is brought upon Jesus Christ when those who profess to be carrying the last message of mercy to the world pass this field by. Christ did not pass by the needy and suffering. He united works of mercy with the message of salvation He came to bear to men. He engaged in a constant, untiring ministry, and worked for the perishing and sorrowful. He prefaced His message of love by deeds of ministry and beneficence, leaving us an example that we should follow in His steps.—The Review and Herald, December 3, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "An Appeal for the Southern Field"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "An Appeal for the South—3"
-      }
-    },
-    {
-      "chapterNumber": 6,
-      "chapterTitle": "An Appeal for the South—3",
-      "paragraphs": [
+        },
         {
           "pageRef": "37.1",
           "text": "The World’s Redeemer clearly defines what our duty is. To the lawyer who asked Him how he should obtain eternal life, He said: “What is written in the law? How readest thou? And he answering said, thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy strength, and with all thy mind; and thy neighbour as thyself. And he said unto him, thou hast answered right: this do, and thou shalt live. But he, willing to justify himself, said unto Jesus, and who is my neighbour?” Then Jesus related the parable of the good Samaritan, and clearly showed that he is our neighbor who most needs our charity and help. We are to practice the commandments of God, and stand true to the relation which God has designed shall exist between man and his fellow man. It was never God’s purpose that society should be separated into classes, that there should be an alienation between the rich and the poor, the high and the low, the learned and the unlearned. But the practice of separating society into distinct circles is becoming more and more decided. God designed that those to whom He entrusted talents of means, ability, and gifts of grace, should be good stewards of His beneficence, and not seek to reap all the advantages for themselves. God does not estimate man by the amount of wealth, talent, or education that he may have. He values man in proportion as he becomes a good steward of His mercy and love.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "An Appeal for the South—3"
         },
         {
           "pageRef": "37.2",
@@ -458,25 +408,12 @@
           "pageRef": "40.1",
           "text": "If God has entrusted to us the precious light of truth, and has given us a knowledge of Jesus Christ whom He has sent, and we have failed to diffuse that light, we shall be confronted with the souls whom we have held in darkness in the great day of God. We shall be dealt with as we have dealt with others. The King will say to those on His right hand: “Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world: for I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in: naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me. Then shall the righteous answer him, saying, Lord, when saw we thee an hungred, and fed thee? Or thirsty, and gave thee drink? When saw we thee a stranger, and took thee in? Or naked, and clothed thee? Or when saw we thee sick, or in prison, and came unto thee? And the King shall answer and say unto them, verily I say unto you, inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.”—The Review and Herald, December 10, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "An Appeal for the South—2"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "An Example in History"
-      }
-    },
-    {
-      "chapterNumber": 7,
-      "chapterTitle": "An Example in History",
-      "paragraphs": [
+        },
         {
           "pageRef": "41.1",
           "text": "The Hebrew nation were in servitude for a great number of years. They were slaves in Egypt, and the Egyptians treated them as though they had a right to control them in soul, body, and spirit. But the Lord was not indifferent to their condition, He had not forgotten His oppressed people. The record says: “God heard their groaning, and God remembered his covenant with Abraham, Isaac, and with Jacob. And God looked upon the children of Israel, and God had respect unto them.” “The Lord said, I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows; and I am come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land unto a good land, and a large, unto a land flowing with milk and honey.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "An Example in History"
         },
         {
           "pageRef": "41.2",
@@ -512,25 +449,12 @@
           "pageRef": "45.1",
           "text": "Let us prayerfully consider the colored race, and realize that these people are a portion of the purchased possession of Jesus Christ. One of infinite dignity, who was equal with God, humbled Himself so that He might meet man in his fallen, helpless condition, and become an advocate before the Father in behalf of humanity. Jesus did not simply declare His good will toward perishing man, but humbled Himself, taking upon Himself the nature of man. For our sakes He became poor, that we might come into possession of an immortal inheritance, be heirs of God and joint heirs with Jesus Christ.—The Review and Herald, December 17, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "An Appeal for the South—3"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "The Bible the Colored People’s Hope"
-      }
-    },
-    {
-      "chapterNumber": 8,
-      "chapterTitle": "The Bible the Colored People’s Hope",
-      "paragraphs": [
+        },
         {
           "pageRef": "46.1",
           "text": "The Bible is the most precious book in the world. It is the only guide to direct the soul to the paradise of God. The apostle says: “All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: that the man of God may be perfect, throughly furnished unto all good works.” The Bible is a precious treasure. It should be in every home, not to be laid away or put upon a shelf, but to be diligently studied. The Bible is the hope of both the white and the colored race. The idea is disseminated that common people should not study the Bible for themselves, but that the minister or teacher should decide all matters of doctrine for them. This is the doctrine that is taught to the colored people; but the Bible is the poor man’s book, and all classes of people are to search the Scriptures for themselves. God has given reasoning powers to men, and by bringing our mental faculties into connection with the Word of God, the spiritual powers are awakened, and common people, as well as teachers and clergymen, may understand the will of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Bible the Colored People’s Hope"
         },
         {
           "pageRef": "46.2",
@@ -571,25 +495,12 @@
           "pageRef": "49.2",
           "text": "There is much talent among the colored people. Their minds must be aroused, their intellects quickened into activity, that they may grasp the precious truths of the plan of salvation. Their minds have become dwarfed and enfeebled, because they have been called out and exercised upon commonplace matters, and have been occupied with low, cheap ideas. But as elevating truths are repeated, their minds will expand, and their ability increase to take in and comprehend the subjects with which they become more familiar. A field left uncultivated will soon be filled with unsightly weeds and thistles. The mind left uncultivated will be filled with that which is unsightly, and where seeds of truth are not sown, there will be no fruit of a heavenly order. The colored people have been left in ignorance, and the minds of many have lost the ability to expand. But many are not satisfied. They hunger for something they have not. Were they educated so that they could read the Bible, they would draw comfort from the plan of salvation as it is revealed in Jesus Christ. The influence of truth would work for the enlargement of their minds and the strengthening of their faculties. Thus they would be enabled to grasp other branches of knowledge, and prepared to receive information of a general character.—The Review and Herald, December 24, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "An Example in History"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Spirit and Life for the Colored People"
-      }
-    },
-    {
-      "chapterNumber": 9,
-      "chapterTitle": "Spirit and Life for the Colored People",
-      "paragraphs": [
+        },
         {
           "pageRef": "51.1",
           "text": "The psalmist says, “The entrance of thy words giveth light; it giveth understanding unto the simple.” Heavenly intelligences are close by the side of every one who is seeking to open the Word of God to the understanding of the simple, or to those who are really desirous of becoming acquainted with the will of God. Those who open the scripture to others should teach them the Word of life, realizing the solemn, sacred work that they are doing; for they are bringing souls in contact with God and with Jesus Christ, whom He has sent. Any trifling, jesting, or joking over the Word of God is dishonoring to Him, and leaves an influence that is anything but good upon the mind. But if we desire to enlarge a man’s mind, let us turn his attention to the Scriptures. In the Bible we behold Him who is the way, the truth, and the life. Through understanding the Word of God, efficiency is obtained for both the practical and the religious life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Spirit and Life for the Colored People"
         },
         {
           "pageRef": "51.2",
@@ -610,25 +521,12 @@
           "pageRef": "53.1",
           "text": "Those who love Christ will do the works of Christ. They will go forth to seek and to save that which was lost. They will not shun those who are despised, and turn aside from the colored race. They will teach them how to read and how to perform manual labor, educating them to till the soil and to follow trades of various kinds. They will put forth painstaking efforts to develop the capabilities of the people. The cotton field will not be the only resource for a livelihood to the colored people. There will be awakened in them the thought that they are of value with God, and that they are esteemed as His property. The work pointed out is a most needful missionary enterprise. It is the best restitution that can be made to those who have been robbed of their time and deprived of their education. The fact that this is the case leaves a heavy debt upon the American nation. As a nation, we have been made the depositary of sacred truth, and we are to impart the precious knowledge of the Word of God to others. Every earthly blessing has come to us because of the infinite price that has been paid in our behalf. If it has cost so great a price to redeem man, so that he should not perish, but have everlasting life, how we should rejoice that we are privileged to become co-workers with Christ in saving those for whom He has given His precious life! The Lord Jesus loves those for whom He has made the greatest sacrifice. He gave His own most precious life to bring life and immortality to light to all those who should believe. “This is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.” Those who receive Christ are in copartnership with Him, and will not mistake their lifework. They will heed the words spoken by Christ. They will be guided by the Holy Spirit, and become more and more intelligent in regard to the requirements of God, and will reveal the love and grace that were revealed in the life of Christ toward those with whom He came in contact.—The Review and Herald, January 14, 1896.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "The Bible the Colored People’s Hope"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "“Am I My Brother’s Keeper?”"
-      }
-    },
-    {
-      "chapterNumber": 10,
-      "chapterTitle": "“Am I My Brother’s Keeper?”",
-      "paragraphs": [
+        },
         {
           "pageRef": "54.1",
           "text": "The law of God contained in the Ten Commandments reveals to man his duty to love God supremely and his neighbor as himself. The American nation owes a debt of love to the colored race, and God has ordained that they should make restitution for the wrong they have done them in the past. Those who have taken no active part in enforcing slavery upon the colored people are not relieved from the responsibility of making special efforts to remove, as far as possible, the sure result of their enslavement.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Am I My Brother’s Keeper?”"
         },
         {
           "pageRef": "54.2",
@@ -659,25 +557,12 @@
           "pageRef": "57.1",
           "text": "Truth as it is in Jesus exercises a transforming influence upon the minds of its receivers. Let no one forget that God is always a majority, and that with Him success is bound to crown all missionary effort. Those who have a living connection with God know that divinity works through humanity. Every soul that cooperates with God will do justly, love mercy, and walk humbly with God. The Lord is a God of mercy, and cares even for the dumb beasts He has created. When He healed on the Sabbath day, and was accused of breaking the law of God, He said to his accusers: “Doth not each one of you on the sabbath loose his ox or his ass from the stall, and lead him away to watering? And ought not this woman, being a daughter of Abraham, whom Satan hath bound, lo, these eighteen years, be loosed from this bond on the sabbath day? And when he had said these things, all his adversaries were ashamed: and all the people rejoiced for all the glorious things that were done by him.” The Lord looks upon the creatures He has made with compassion, no matter to what race they may belong. God “Hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; that they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: for in him we live, and move, and have our being; as certain also of your own poets have said, for we are also his offspring.” Speaking to His disciples the Saviour said, “All ye are brethren.” God is our common Father, and each one of us is our brother’s keeper.—The Review and Herald, January 21, 1896.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Spirit and Life for the Colored People"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Lift Up Your Eyes and Look on the Field"
-      }
-    },
-    {
-      "chapterNumber": 11,
-      "chapterTitle": "Lift Up Your Eyes and Look on the Field",
-      "paragraphs": [
+        },
         {
           "pageRef": "58.1",
           "text": "Those who work in the Southern field will need to have a sanctified judgment, in order to discriminate in applying help where it will do the greatest amount of good. They should help those who will be a help to others, as well as those who may not be able to carry on very decided missionary operations. I know that it will be impossible for workers to remain in this field in a bare-handed condition and do the work that is required to be done in the Southern States. It will be necessary that a fund shall be created so that the workers may have means with which to help those who are in poverty and distress, and this practical ministry will open their hearts to respond to the truth.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Lift Up Your Eyes and Look on the Field"
         },
         {
           "pageRef": "58.2",
@@ -723,25 +608,12 @@
           "pageRef": "62.2",
           "text": "“They that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever.” How great is the reward that will come to those who devote their God-given abilities to doing the works of Christ. Those who are partakers of His sufferings in this world will be partakers of His glory in the world hereafter, and will sit down with Christ upon His throne.—The Review and Herald, January 28, 1896.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "“Am I My Brother’s Keeper?”"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Volunteers Wanted for the Southern Field"
-      }
-    },
-    {
-      "chapterNumber": 12,
-      "chapterTitle": "Volunteers Wanted for the Southern Field",
-      "paragraphs": [
+        },
         {
           "pageRef": "63.1",
           "text": "Instruction is to be given to our colored neighbors concerning the physical, mental, and moral nature. We must give them line upon line, precept upon precept, here a little, and there a little. The youth will catch the lessons that are given, and retain them much more readily than those who are aged. How important it is that this large class of human beings, who are now in ignorance, should be taught to read for themselves, that they may know what saith the Lord unto them! How anxious every Christian family should be to have a part in helping on the education of the colored race! Many of them are poor, neglected, homeless creatures. We should teach them how to build cheap houses, how to erect school buildings in cities and villages, and how to carry on their education.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Volunteers Wanted for the Southern Field"
         },
         {
           "pageRef": "63.2",
@@ -763,24 +635,35 @@
           "text": "There are thousands who are capable of instruction, cultivation, and elevation. With proper, persevering labor, many who have been considered hopeless cases will become educators of their race. The colored people deserve much more from the hands of the white people than they have received. The colored people may be compared to a mine that is to be worked, in which is valuable ore of most precious material. Christ has given these people souls capable of winning and enjoying immortal life in the kingdom of God. One tenth of the advantages that their more favored brethren have received and failed to improve, would cause them to become mediums of light through which the brightness of the righteousness of Christ might shine forth. Who will enlist in this work, and willingly teach the ignorant what saith the Word of God? Who will engage in the work of quickening the mental faculties into sensibility, of uplifting those who are downtrodden? Can we not show that we are willing to try to repair as far as possible the injury that has been done to them in the past? Shall not missionaries be multiplied? Shall we hear of volunteers, who are willing to go into the field to bring souls out of darkness and ignorance into the marvelous light in which we rejoiced, that they also may see the glory of God in the face of Jesus Christ? “And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.”—The Review and Herald, February 4, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Lift Up Your Eyes and Look on the Field"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Words of Precaution Regarding Sunday Labor"
-      }
+      ]
     },
     {
-      "chapterNumber": 13,
-      "chapterTitle": "Words of Precaution Regarding Sunday Labor",
+      "chapterNumber": 4,
+      "chapterTitle": "Section 3—Counsels Regarding the Work In the South",
+      "prevChapter": {
+        "number": 3,
+        "title": "Section 2—The “Review and Herald” Articles"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Section 4—Special Counsels and Cautions In 1899"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Note: With the work in the South under way, certain problems arose in 1895 that were peculiar to the field. Some of these Ellen G. White dealt with in a council meeting held in Australia. A report of this meeting and a letter of counsel written to an official at the General Conference headquarters were included in The Southern Work, one in the body of the booklet as first issued and the other in the supplement (pages 128-136). Both appear here in their natural chronological sequence, followed by a message written in 1897 to the workers in the South, also a part of The Southern Work.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "White Trustees",
+          "targetVerses": []
+        },
         {
           "pageRef": "66.1",
           "text": "On the morning of November 20, 1895, a council meeting was called at the large tent on the Armadale campground to consider some questions arising from the discussions of our brethren regarding the religious liberty work. The positions recently taken by some of our brethren indicated that there was necessity for a more thorough understanding of the principles which must govern our work.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Colored People, and the Way to Oppose Error. (Report of the Interview)"
         },
         {
           "pageRef": "66.2",
@@ -883,21 +766,38 @@
           "pageRef": "71.1",
           "text": "“We have no right to do anything that will obstruct the light which is shining from heaven; yet by a wrong course of action we may imperil the work, and close the door which God has opened for the entrance of the truth. The final issue on the Sabbath question has not yet come, and by imprudent actions we may bring on a crisis before the time. You may have all the truth, but you need not let it all flash at once upon minds, lest it become darkness to them. Even Christ said to his disciples, ‘I have many things to say unto you, but ye can not bear them now.’ We must not go into a place, open our satchels, show all we have, and tell everything that we know at once. We must work cautiously, presenting the truth by degrees, as the hearers can bear it, but keep close to the word.”—Manuscript 22a, 1895. Published in The Southern Work, 128-136.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Volunteers Wanted for the Southern Field"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Proper Methods of Work in the Southern Field"
-      }
-    },
-    {
-      "chapterNumber": 14,
-      "chapterTitle": "Proper Methods of Work in the Southern Field",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "[Note: Ellen G. White letter addressed to Elder A. O. Tait of Battle Creek, Michigan, recording secretary of the International Religious Liberty Association. The entire letter, except the sentence in parentheses just before the signature, was published by Elder O. A. Olsen, president of the General Conference, on November 22, 1896, as one of several items in Special Testimonies, Series A 6:47-56. It was subsequently reprinted by James Edson White in The Southern Work, 97-108.]",
+          "targetVerses": [],
+          "subHeading": "Proper Methods of Work in the Southern Field"
+        },
+        {
+          "pageRef": "",
+          "text": "White Trustees",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Armadale, Melbourne, Victoria, Australia,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "November 20, 1895.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brother -----,",
+          "targetVerses": []
+        },
         {
           "pageRef": "72.1",
           "text": "This morning I attended a meeting where a select few were called together to consider some questions that were presented to them by a letter soliciting consideration and advice on these subjects. Of some of these subjects I could speak, because at sundry times and in divers places many things have been presented to me in reference to some matters of labor that required great caution in speech as well as in the expression of thoughts with the pen. The advice given to our brethren in the Southern field has been diverse; it would bring in confusion.",
@@ -999,21 +899,23 @@
           "pageRef": "78.1",
           "text": "(I would not advise that this be published in our papers, but let the workers have it in leaflets, and let them keep their own counsels.)—Letter 73, 1895.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Words of Precaution Regarding Sunday Labor"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "The Southern Field"
-      }
-    },
-    {
-      "chapterNumber": 15,
-      "chapterTitle": "The Southern Field",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Sunnyside,” Cooranbong, N.S.W.,",
+          "targetVerses": [],
+          "subHeading": "The Southern Field"
+        },
+        {
+          "pageRef": "",
+          "text": "March 2, 1897.",
+          "targetVerses": []
+        },
         {
           "pageRef": "79.1",
           "text": "The Southern field is a hard field, a very unsightly field, because it has been so long uncultivated. All who take hold of the work in the cause of God and suffering humanity will have to be one in their designs and plans. They will have plenty of trials and discouragements to meet, but they must not allow these to hinder or dishearten or handicap them in their work. In love for Christ, who died to save this poor, downtrodden people, in love for the souls of the perishing thousands, they are to labor for this worse than heathen country.",
@@ -1078,21 +980,53 @@
           "pageRef": "82.1",
           "text": "The South is calling to God for temporal and spiritual food, but it has been so long neglected that hearts have become hard as stone. God’s people need now to arouse and redeem their sinful neglect and indifference of the past. These obligations now rest heavily upon the churches, and God will graciously pour out His Spirit upon those who will take up their God-given work.—Manuscript 164, 1897.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Proper Methods of Work in the Southern Field"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Colonization Not Advisable"
-      }
+      ]
     },
     {
-      "chapterNumber": 16,
-      "chapterTitle": "Colonization Not Advisable",
+      "chapterNumber": 5,
+      "chapterTitle": "Section 4—Special Counsels and Cautions In 1899",
+      "prevChapter": {
+        "number": 4,
+        "title": "Section 3—Counsels Regarding the Work In the South"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Note: The supplement to The Southern Work Printed by Edson White (pages 117-147), beginning with the article which follows, was made up largely of Ellen G. White communications dealing with two matters of special importance in 1899. One was the proposition made by a responsible minister that a colony of Seventh-day Adventist colored believers and white and colored workers be established in the South. The other was related to financial problems brought on by mismanagement in the North by certain brethren in book publication designed to benefit the South financially.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Intermingled with these counsels dealing with special issues, Ellen G. White sounded cautions of a more general character. As these messages were published as a supplement of The Southern Work, and constituted a part of the text of later copies, they are included here in their entirety.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "White Trustees",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Sunnyside,” Cooranbong,",
+          "targetVerses": [],
+          "subHeading": "Colonization Not Advisable"
+        },
+        {
+          "pageRef": "",
+          "text": "June 5, 1899.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brother__________,",
+          "targetVerses": []
+        },
         {
           "pageRef": "83.1",
           "text": "I remember you distinctly, and I have rejoiced to see you growing in grace and working in the Lord’s vineyard. I would say, my brother, you would best stand at your post of duty, laboring in the ministry of the Word.",
@@ -1147,21 +1081,33 @@
           "pageRef": "86.3",
           "text": "I would say to you, my brother, that in the future nothing can be relied on in the Southern States. You cannot make settlements with the purpose of carrying on a large business, cultivating lands, and teaching the colored people how to work. At the least provocation the poison of prejudice is ready to show its true character, and provocations will be found. It is very hard to make the work run smoothly. Outbreaks will come at any moment, and all unexpectedly, and there will be destruction of property and even of life itself. Hot-headed people, professing the faith, but without judgment, will think they can do as they please, but they will find themselves in a tight place. I speak that which I know. Everyone takes his life in his hands by following such a course. There are some localities less perilous than others, but never can there be large settlements built up in the South. Every act is to be oiled with the grace of God, every word spoken, carefully studied. Parties are already formed, and they are waiting, burning with a desire to serve their master, the devil, and do abominable work. Professed Christians are more determined in these things than out-and-out sinners.—Letter 90, 1899.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "The Southern Field"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "The Field Becoming Difficult"
-      }
-    },
-    {
-      "chapterNumber": 17,
-      "chapterTitle": "The Field Becoming Difficult",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "(A second letter)",
+          "targetVerses": [],
+          "subHeading": "The Field Becoming Difficult"
+        },
+        {
+          "pageRef": "",
+          "text": "“Sunnyside,” Cooranbong,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "July 2, 1899.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brother__________,",
+          "targetVerses": []
+        },
         {
           "pageRef": "88.1",
           "text": "In the South there are some places where work can be done. But the neglect of our people to respond to the light God has given has closed some openings which it will now be very difficult for them to enter. I inquire, What do our people mean by this neglect to work the Southern field? True, it is not a desirable field; and unless the Lord shall inspire with His love the hearts of His people, they will not succeed. They are not to begin by publishing the great and wonderful things they are going to do. Cannot they see that if they do this, the gate will be closed against them? That which might have been done years ago in the South cannot now be done.",
@@ -1206,25 +1152,17 @@
           "pageRef": "90.1",
           "text": "My brother, walk humbly with God. I wish that the work could have been done in the Southern field which God designed should be done; but men have proved untrustworthy stewards. May the Lord give His people hearts of flesh, and not hearts of steel, is my prayer.—Letter 100, 1899.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Colonization Not Advisable"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Further Counsel Regarding a Colony in the South"
-      }
-    },
-    {
-      "chapterNumber": 18,
-      "chapterTitle": "Further Counsel Regarding a Colony in the South",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
         {
           "pageRef": "91.1",
           "text": "The following is taken from a private letter to Mr. and Mrs. J. E. White, written June 21, 1899.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Further Counsel Regarding a Colony in the South"
         },
         {
           "pageRef": "91.2",
@@ -1267,21 +1205,18 @@
           "pageRef": "93.2",
           "text": "In places where money has been expended on buildings, and a start has been made, it is the duty of men in responsible positions to give attention to that locality, so that the workers shall be sustained in accomplishing the work designed when the plant was made. There is to be a work done in the South, and it needs men and women who will not need to be preachers so much as teachers—humble men who are not afraid to work as farmers to educate the Southerners how to till the soil, for whites and blacks need to be educated in this line. But when perplexities arise in the South, spread out your wants to the Master of the vineyard. And those who know nothing of the Southern field, let them be sparing and cautious what advice they give. But sympathy, kind words, and encouragement are always in place.—Letter 102a, 1899.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "The Field Becoming Difficult"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "A Neglected Work"
-      }
-    },
-    {
-      "chapterNumber": 19,
-      "chapterTitle": "A Neglected Work",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "April 27, 1899.",
+          "targetVerses": [],
+          "subHeading": "A Neglected Work"
+        },
         {
           "pageRef": "94.1",
           "text": "I cannot sleep past eleven o’clock. Several times I have had a pointed testimony in regard to the Southern field. After speaking on the subject of royalties in connection with book publication, she continues.",
@@ -1326,21 +1261,18 @@
           "pageRef": "96.2",
           "text": "Again I place this matter before you. Will you act upon the light given?—Manuscript 90, 1899.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Further Counsel Regarding a Colony in the South"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Principles Regarding Restitution"
-      }
-    },
-    {
-      "chapterNumber": 20,
-      "chapterTitle": "Principles Regarding Restitution",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "(From a letter to Elder J. N. Loughborough, dated February 19, 1899.)",
+          "targetVerses": [],
+          "subHeading": "Principles Regarding Restitution"
+        },
         {
           "pageRef": "96.3",
           "text": "As regards the principle that should guide our people in such matters, I have been instructed that wherever by self-sacrifice and urgent labor the work necessary for the establishment and advancement of the cause has been done and facilities provided, and the Lord has prospered, those in that place should give of their means to help God’s servants who have been sent to new fields to go over the same experience, beginning at the A B C of the work. Those living where the work has been established on a good foundation should feel themselves bound to help those in need, by transferring even at great self-sacrifice and self-denial a portion or all of the means which in former years was invested by those living at a distance in behalf of the work in their locality. Thus the Lord designs that the work shall increase. The talents given to his servants are to be doubled by being put out to use in gifts and offerings and the bestowal of influence.",
@@ -1350,12 +1282,13 @@
           "pageRef": "96.4",
           "text": "This is the law of restitution on right lines. One portion of the Lord’s vineyard is worked and brings in fruit. Then another portion is taken up, and it is the Lord’s plan that the new, unworked part shall receive help from the part that has been worked. Thus the work in every part becomes a success. The help thus rendered should be given with cheerfulness. When the principles of the law of God are thus practiced, the work moves forward with solidity and double strength. Then the messengers are enabled with great power to proclaim the third angel’s message and the soon appearing with power and great glory of our Lord and Saviour Jesus Christ.—Letter 35, 1899.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "A Neglected Work"
-      }
+      ]
     }
   ]
 }
