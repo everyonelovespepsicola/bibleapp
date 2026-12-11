@@ -6,42 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Testimonies on Sabbath-School Work",
-      "paragraphs": [
-        {
-          "pageRef": "5.1",
-          "text": "For some time an earnest desire has been expressed by many that we might have a compilation of the testimonies bearing on the Sabbath-school work, for the benefit of those who are specially interested in it. In response to these solicitations the officers of the international Sabbath-school association have with much care and labor gathered the matter presented in this little volume.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.2",
-          "text": "It has been thought best to arrange the selections as far as possible in chronological order, giving first place to those which were written first, and giving credit to the source from which each was taken. Brief quotations and paragraphs are arranged in the same order and placed by themselves under the title “fragments,” at the close of the work.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.3",
-          "text": "The reader will not find all that has been written on a given subject in the article upon that subject, for excellent thoughts will be found on almost every phase of the Sabbath-school work in many of the leading articles. The alphabetical index will greatly aid in finding particular statements, and room has been left after each letter so that other features may be added to it if desired. What is said in regard to the qualifications and duties of teachers, applies with equal force to superintendents.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "5.4",
-          "text": "In some cases an article or paragraph may have been published several times, and in different places. We do not undertake to give references to each and every place where an article or paragraph has appeared, but only to the place where first published.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "6.1",
-          "text": "It has been our aim to have the arrangement of the work, the preparation of the index, and the form of the book such as to make the excellent matter which it contains easy of access, and quickly available for study or reference. We, therefore, send it forth with the expectation and the earnest prayer that it will prove a source of pleasure and rich blessing to the present and future workers in our Sabbath-schools.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Introduction",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—The Sabbath-School and the Church Service"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "The Sabbath-School and the Church Service",
+      "chapterTitle": "Chapter 1—The Sabbath-School and the Church Service",
+      "prevChapter": {
+        "number": 1,
+        "title": "Introduction"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Use of Helps"
+      },
       "paragraphs": [
         {
           "pageRef": "7.1",
@@ -58,19 +40,19 @@
           "text": "There are many children who plead a lack of time as a reason why their Sabbath-school lessons are not learned; but there are few who could not find time to learn their lessons if they had an interest in them. Some devote time to amusement and sight-seeing; others, to the needless trimming of their dresses for display, thus cultivating pride and vanity. The precious hours thus prodigally spent are God’s time, for which they must render an account to Him. The hours spent in needless ornamentation, or in amusements and idle conversation, will, with every work, be brought into judgment.—Testimonies for the Church 3:188-189.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Testimonies on Sabbath-School Work"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Use of Helps"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Use of Helps",
+      "chapterTitle": "Chapter 2—The Use of Helps",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—The Sabbath-School and the Church Service"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Search the Scriptures"
+      },
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -87,19 +69,19 @@
           "text": "The love of Christ should be cherished. More faith is needed in the work which we believe is to be done before the coming of Christ. There should be more self-denying, self-sacrificing labor in the right direction. There should be thoughtful, prayerful study how to work to the best advantage. Careful plans should be matured. There are minds among us that can invent and carry out, if they are only put to use. Great results would follow well-directed and intelligent efforts.—Testimonies for the Church 4:69-70.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—The Sabbath-School and the Church Service"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Search the Scriptures"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Search the Scriptures",
+      "chapterTitle": "Chapter 3—Search the Scriptures",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Use of Helps"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Sabbath-School Duties in the Camp-Meeting and at Home"
+      },
       "paragraphs": [
         {
           "pageRef": "10.1",
@@ -126,19 +108,19 @@
           "text": "Observe system in the study of the Scriptures in your families. Neglect anything of a temporal nature; dispense with all unnecessary sewing and with needless provision for the table, but be sure that the soul is fed with the bread of life. It is impossible to estimate the good results of one hour or even half an hour each day devoted in a cheerful, social manner to the Word of God. Make the Bible its own expositor, bringing together all that is said concerning a given subject at different times and under varied circumstances. Do not break up your home class for callers or visitors. If they come in during the exercise, invite them to take part in it. Let it be seen that you consider it more important to obtain a knowledge of God’s Word than to secure the gains or pleasures of the world.—Sabbath-School Worker, April 1, 1885.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Use of Helps"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Sabbath-School Duties in the Camp-Meeting and at Home"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Sabbath-School Duties in the Camp-Meeting and at Home",
+      "chapterTitle": "Chapter 4—Sabbath-School Duties in the Camp-Meeting and at Home",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Search the Scriptures"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—To Superintendents and Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "12.1",
@@ -170,24 +152,25 @@
           "text": "Very much can be done for the education and moral and religious training of our youth by well-organized, properly-conducted Sabbath-schools. Time and attention should be given to this branch of the work; for its importance in its influence upon our youth can not be estimated. But our teachers need to be converted men and women, who know what it means to wrestle with God, who will not be at rest until the hearts of the children are tuned to love, praise, and glorify God. Who will be earnest workers for souls in our Sabbath-schools? Who will take the youth separately, and talk and pray with them, and make personal appeals to them, beseeching them to yield their heart to Jesus, that they may be as a sweet savor to Christ? As we view the magnitude of the work, and see how little it is appreciated, we feel like groaning in spirit, and exclaiming, Who will accept these grave responsibilities, and watch for souls as they that must give an account? We are Christ’s representatives upon the earth. How do we fulfil our mission? Christ’s representatives will be in daily communion with Him. Their words will be select, their speech seasoned with grace, their hearts filled with love, their efforts sincere, earnest, persevering, to save souls for whom Christ has died. Let all do their utmost to work for the salvation of the dear children and youth, and by and by they will listen with joy to the words of Jesus, “Well done, good and faithful servant, enter thou into the joy of thy Lord.” What is this joy?—It is beholding the redeemed saints saved through their instrumentality, through the blood of Jesus Christ.—Sabbath-School Worker, July 1, 1885, par. 6.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Search the Scriptures"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—To Superintendents and Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "To Superintendents and Teachers",
+      "chapterTitle": "Chapter 5—To Superintendents and Teachers",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Sabbath-School Duties in the Camp-Meeting and at Home"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Sabbath-School Influences"
+      },
       "paragraphs": [
         {
           "pageRef": "16.1",
           "text": "There is earnest work to be done in our Sabbath-schools, and those who have the management of these schools should seek to move with wisdom and tact. It is a nice and important work to deal with minds, to leave a right impression, to give the right mould to character. It is a wise educator who seeks to call out the ability and powers of the student, instead of constantly endeavoring to impart instruction.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "How to Succeed"
         },
         {
           "pageRef": "16.2",
@@ -212,7 +195,8 @@
         {
           "pageRef": "18.1",
           "text": "The Sabbath-school, if rightly conducted, is one of God’s great instrumentalities to bring souls to a knowledge of the truth. It is not the best plan for teachers to do all the talking, but they should draw out the class to tell what they know. Then let the teacher, with a few brief, pointed remarks or illustrations, impress the lesson upon their minds. Under no circumstances should teachers go through the lesson mechanically, and then sit down, leaving the children to stare about, or whisper and play, as we have seen them do. Such teaching is not beneficial; it is often injurious. If the teacher is properly prepared, every moment can be used to profit. The active minds of the children should be kept constantly employed. Their ideas should be drawn out and corrected, or approved, as the case may require. But never should the teacher sit down, saying, “I am through.” There is no such thing as getting through with the lesson.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Mistakes Pointed Out"
         },
         {
           "pageRef": "19.1",
@@ -224,19 +208,19 @@
           "text": "All in the school should feel themselves learners. We are to become daily learners if we would be true educators. It is a noble thing to teach; it is a blessed thing to learn. Knowledge is a precious possession, and the more we obtain of it, the better work will we do if we make a right use of it. As workers for God we want more of Jesus and less of self. We should have more of a burden for souls, and should pray daily that strength and wisdom may be given us for the Sabbath. Teachers, meet with your classes. Pray with them, and teach them how to pray. Let the heart be softened, and the petitions short and simple, but earnest. Let your words be few and well chosen; and let them learn from your lips and your example that the truth of God must be rooted in their hearts or they can not stand the test of temptation. We want to see whole classes of young people being converted to God, and growing up useful members of the church.—Sabbath-School Worker, October 1, 1885, Art. A, par. 8.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Sabbath-School Duties in the Camp-Meeting and at Home"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Sabbath-School Influences"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Sabbath-School Influences",
+      "chapterTitle": "Chapter 6—Sabbath-School Influences",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—To Superintendents and Teachers"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Possibilities in Sabbath-School Work"
+      },
       "paragraphs": [
         {
           "pageRef": "20.1",
@@ -266,7 +250,8 @@
         {
           "pageRef": "22.2",
           "text": "The instruction given youth and children should not be of a superficial character. The teachers should do all in their power, as those standing in defense of the truth, to raise the standard high. There can not be a worse thing done for your Sabbath-school than to place as workers young men and young women who have shown great defects in their religious experience.... Do not lower the standard in your Sabbath-schools. Your children must have as their teachers those whose example and influence will be a blessing rather than a curse. They must have constantly before them a high sense of the virtue, purity, and holiness which characterize the Christian life. Their ideas upon this point must not become confused; let none move unwisely or ignorantly in these matters. Give not, by voice or pen, encouragement to men or women who have not moral worth, whose past life shows a want of conscience and integrity. They may be sharp, witty, and intelligent; but if the heart is not imbued with the Spirit of God, and if they have not integrity of character, their influence points earthward, not heavenward, and will be detrimental, wherever they are, and in whatever they may engage.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Selection of Teachers"
         },
         {
           "pageRef": "23.1",
@@ -286,7 +271,8 @@
         {
           "pageRef": "25.1",
           "text": "The principles of truth impressed upon the heart, line upon line and precept upon precept, will produce right action. The Bible contains the searching maxims which God has given to guide men and women, youth and children, through the conflicts of this life to heaven. The prayer of Christ was, “Sanctify them through Thy truth, Thy Word is truth.” However enlightened the youth may be through Bible studies, their nature is such that unless the truth of which they have knowledge is practised in the daily life, every attempt to elevate and ennoble will be unavailing. The parents have a serious responsibility resting upon them to cooperate with the teachers in the Sabbath-school.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Effect of the Truth"
         },
         {
           "pageRef": "25.2",
@@ -306,26 +292,27 @@
         {
           "pageRef": "27.1",
           "text": "Let every true worker be grateful to God that he is honored in having an opportunity of working for the Master. Watch for opportunities to do good, and improve the talents God has given you, seeking grace daily that you may succeed in doing good. The lost opportunities for doing good in the past may well humble you to the dust, and lead you to watch carefully lest you should let slip opportunities of being a blessing to others. How many times the hour has come with its work, but the worker was not at his post of duty! Words might have been said to help and strengthen weak souls struggling under temptation, but they were never spoken. Well-directed personal efforts might have been put forth, and have saved a soul from death, and hid a multitude of sins, but there was no one to make the effort. The negligent ones will have to meet their neglect in the day of God. Most precious is the blood of Christ, which cleanses from all sin. A sense of the redeeming love of Christ should lead us to embrace every opportunity of doing good. These moments are exceedingly precious if improved to the glory of God. Those who are in pursuit of earthly riches are watching constantly and sharply their opportunities of gaining their desired object; and workers for Christ should be no less earnest in winning souls to Him. They may be colaborers with Christ if they, by imitating Christ’s example, do good to all brought within the sphere of their influence. For Christ’s sake let the teachers and the leading workers in your Sabbath-school be men and women who love and fear God; men and women who realize the responsibility of their position, as those who are watching for souls and must render an account to God for the influence they exert over those under their charge.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Duty to Labor for Others"
         },
         {
           "pageRef": "28.1",
           "text": "We must have an increase of faith, else we can not be renewed in the divine image, and love and obey the requirements of God. Let the prayer go forth from unfeigned lips, “Lord, increase my faith; give me divine enlightenment; for without help from thee I can do nothing.” Come in humility and bow before God; open before the Lord your Bibles, containing the divine promises; take your position upon them; make a covenant with God that you will answer His requirements; tell Him you will believe, without any other evidence except the naked promise. This is not presumption; but unless you work with zeal, unless you are earnest and determined, Satan will obtain the advantage, and you will be left in unbelief and darkness. The words and promises of God are the only foundation of our faith. Take the Word of God as truth, as a living, speaking voice to you, and obey faithfully every requirement. God is faithful, who hath promised. He will work with the efforts of superintendents and teachers. Our blessings are limited by the weakness of our faith. God is not unwilling to bestow; He is a reservoir of power. We must cherish meekness and lowliness of heart. We may have rich evidences of His love and mercy daily in our self-denying efforts to do others good. I entreat the workers in our Sabbath-schools to put on the whole armor of God, and, as faithful soldiers of Jesus Christ, show their fidelity. God will reward every word that is done to His glory.—Sabbath-School Worker, April 1, 1886.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—To Superintendents and Teachers"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Possibilities in Sabbath-School Work"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Possibilities in Sabbath-School Work",
+      "chapterTitle": "Chapter 7—Possibilities in Sabbath-School Work",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Sabbath-School Influences"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Responsibilities of Parents and Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "29.1",
@@ -345,7 +332,8 @@
         {
           "pageRef": "30.2",
           "text": "As soon as the seeker for truth opens the Bible to read the utterances of God with reverence, possessing an earnest desire to know “what saith the Lord,” light and grace will be given him, and he will see wondrous things out of God’s law. He will not regard the law of Jehovah as a yoke of bondage, but as the gracious commands of One who is all-wise and full of compassion. He will make haste to fulfill His requirements. Great truths which have been neglected and unappreciated for ages, will be revealed by the Spirit of God, and new meaning will flash out of familiar texts. Every page will be illuminated by the Spirit of truth. The Bible is not sealed but unsealed. The most precious truths are revealed; the living oracles are heard by wondering ears, and the consciences of men are aroused into action.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Great Light for the Earnest Seeker"
         },
         {
           "pageRef": "31.1",
@@ -365,7 +353,8 @@
         {
           "pageRef": "32.1",
           "text": "Do not make the Sabbath-school lessons dry and spiritless. Leave the impression upon the mind that the Bible, and the Bible alone, is our rule of faith, and that the sayings and doings of men are not to be a criterion for our doctrines or actions. One grand lesson must be taught to the children, and that is that they must be free from every particle of egotism and bigotry. Teach them that Christ died to save sinners, and that those who are not of our faith are to be labored for with great tenderness and forbearance, for their souls are precious in the sight of God. No one must be regarded with contempt. There must be no Pharisaism, no self-righteousness.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Lessons to Be Taught"
         },
         {
           "pageRef": "32.2",
@@ -382,19 +371,19 @@
           "text": "Let the Sabbath-school teacher be an example in faith, in charity, in doctrine, and deportment. Let him dress with simplicity. Let him show the beauty of the natural and true, in contrast with the false and artificial. Let him teach his scholars to love God, giving them line upon line, and precept upon precept, little by little adding new features to the truth, till it is delineated before the minds in its attractiveness and beauty. Let him pray and work until he sees his charges bound to the truth, and in possession of the love of God, which passeth knowledge.—Sabbath-School Worker, January 1, 1889, par. 11.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Sabbath-School Influences"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Responsibilities of Parents and Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Responsibilities of Parents and Teachers",
+      "chapterTitle": "Chapter 8—Responsibilities of Parents and Teachers",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Possibilities in Sabbath-School Work"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Need of Genuine Religion in Our Sabbath-Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "35.1",
@@ -419,7 +408,8 @@
         {
           "pageRef": "37.1",
           "text": "The direction given by the Son of God to Moses, for the instruction of the children of Israel, is just as essential now as it was then, and it should be heeded as diligently by parents today as by God’s ancient people. Religion must be woven into every part of the home life if we would see the results that God has designed as the fruit of following His way. Pride, self-esteem, and boldness are marked characteristics of the children of this day, and they are the curse of the age. When I see this unchristlike, unlovely manifestation on every side, and then see parents and teachers seeking to display the ability and proficiency of their children and scholars, I am pained to the heart; for I know that it is exactly the opposite course from the one that should be pursued.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Teach Modesty and Humility"
         },
         {
           "pageRef": "37.2",
@@ -439,26 +429,27 @@
         {
           "pageRef": "39.1",
           "text": "How important are the lessons that may be given to the children and youth in unfolding the Scriptures in the simplicity of Christ! Let the teacher leave all his hard, high-sounding words at home, and take only the simplest words, that will be readily comprehended by the minds of the young. But in order to be a successful teacher, not only should the methods of teaching be simple, but you must take sympathy and love with you into the Sabbath-school. The children will recognize this element and be influenced by it. Men and women are only grown-up children. Do we not respond to words and looks of real sympathy and love? Jesus, the divine Teacher, assured His disciples of His love toward them. He assumed human nature for no other purpose than to display to men the mercy, the love, and the goodness of God in providing for the salvation and happiness of His creatures. It was for this end that He died. While uttering His tenderest words of sympathy, He rejoiced in the consciousness that He intended to do “exceedingly abundantly,” above what they were able to ask or think. Daily He exhibited before them, in works of blessing to man, how great was His tenderness and love to the fallen race. His heart was a fountain of inexhaustible compassion, from which the longing heart could be supplied with the water of life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "How to Teach"
         },
         {
           "pageRef": "40.1",
           "text": "When Jesus spoke to the people, they were astonished at His doctrine; for He taught them as one having authority, and not as the scribes. The scribes had labored to establish their theories, and they had to labor to sustain them, and to keep their influence over the minds of the people, by endless repetition of fables and childish traditions. The loftiest models of public instruction consisted largely in going through heartless rounds of unmeaning ceremonies, and in the repetition of frivolous opinions. The teaching of Jesus inculcated the weightiest ideas and the most sublime truths in the most comprehensible and simple manner, and “the common people heard Him gladly.” This is the kind of instruction that should be given in our Sabbath-schools. Light, heaven’s light, must be reflected from Jesus, the wonderful Teacher, and the souls of the children and youth must be illumined with the divine glory of His character and love. Thus the children may be led in beautiful simplicity to “the Lamb of God, which taketh away the sin of the world.”—Sabbath-School Worker, April 1, 1889, par. 11.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Possibilities in Sabbath-School Work"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Need of Genuine Religion in Our Sabbath-Schools"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Need of Genuine Religion in Our Sabbath-Schools",
+      "chapterTitle": "Chapter 9—Need of Genuine Religion in Our Sabbath-Schools",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Responsibilities of Parents and Teachers"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Cooperation with Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "41.1",
@@ -473,7 +464,8 @@
         {
           "pageRef": "42.1",
           "text": "The teachers should set a right example before the youth, in spirit, in deportment, and in dress. They should be attired in plain, simple garments; and their spirit should be as humble as a child’s, yet pure and elevated, for they stand in the presence of God, to represent the character of Christ to their scholars. In the spirit of devotion, with tenderness of heart, they should look upon their charges, remembering that Jesus said, “Take heed that ye despise not one of these little ones; for I say unto you, that in heaven their angels do always behold the face of My Father which is in heaven.” The angels of God that behold the face of the Father in heaven are looking upon the children and youth, whom you, as living agents for God, are teaching the way of salvation: Think of this, superintendents and teachers; you are in the presence of heavenly angels, doing work the character of which will testify to your fidelity or unfaithfulness to Christ.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Teachers Should Be Exemplary"
         },
         {
           "pageRef": "43.1",
@@ -498,7 +490,8 @@
         {
           "pageRef": "44.2",
           "text": "The scholars in your class may be perverse and stubborn, inclined to evil, they may severely test your patience, and yet their hearts are soil into which you may sow heavenly seed that will bear a harvest for good. If the teacher is not imbued with the Spirit of God, he will become discouraged, lose his self-control, and, by an impatient word, by a severe reprimand, may cut off all his influence, and make a failure of his work.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Prayer and Patience Needed"
         },
         {
           "pageRef": "44.3",
@@ -525,19 +518,19 @@
           "text": "Try it for one year, you who are educators and teachers in our Sabbath and day schools, and see if you will not be able to say, “The Lord hath wrought wondrously for us, for many souls have been brought to the Master, as precious sheaves for the heavenly garner.”—Sabbath-School Worker, December 1, 1891, par. 13.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Responsibilities of Parents and Teachers"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Cooperation with Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Cooperation with Christ",
+      "chapterTitle": "Chapter 10—Cooperation with Christ",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Need of Genuine Religion in Our Sabbath-Schools"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Object of Sabbath-School Work"
+      },
       "paragraphs": [
         {
           "pageRef": "47.1",
@@ -567,26 +560,27 @@
         {
           "pageRef": "49.1",
           "text": "In our efforts to help the youth we are woefully behind our duty. We have had great light, but we lack in zeal and earnestness, and have not fervency of spirit proportionate to the privileges we enjoy. We must rise above the chilling atmosphere of unbelief with which we are surrounded, and draw nigh to God, that He may draw nigh to us. We must educate the youth, that they may learn how to work for the salvation of souls; and in educating the youth for this work, we shall also learn how to labor more successfully, becoming efficient agents in the hands of God for the conversion of our scholars. We must become imbued with the spirit of earnest labor, and lay hold upon Christ, claiming Him as our only efficiency. Our minds must be enlarged, that we may have a proper realization of the things pertaining to eternal life. Our hearts must be softened and subdued by the grace of Christ, that we may become true educators.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Behind Our Duty"
         },
         {
           "pageRef": "49.2",
           "text": "Let superintendents and teachers inquire, Do I believe the Word of God? Am I giving myself to Him who hath given Himself for me, suffering a cruel death upon the cross, that I might not perish but have everlasting life? Do we believe that Jesus is drawing the souls of those around us, even those who are living in impenitence and do not respond to His drawing power? Then, in contrition of soul, say: “Master, I will draw with all my powers of influence, I will draw unto Thee. I trust in Thee and in Thee alone to touch and subdue the heart by the power of the Holy Spirit.”—Sabbath-School Worker, January 1, 1892, par. 7.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Need of Genuine Religion in Our Sabbath-Schools"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Object of Sabbath-School Work"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Object of Sabbath-School Work",
+      "chapterTitle": "Chapter 11—The Object of Sabbath-School Work",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Cooperation with Christ"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—Heart Work in Sabbath-School Teacher and Scholar"
+      },
       "paragraphs": [
         {
           "pageRef": "50.1",
@@ -601,7 +595,8 @@
         {
           "pageRef": "51.2",
           "text": "Lessons should be taught in the Sabbath-school that will shed light into the chambers of heart and mind. And that this may be accomplished, the teachers must be under the influence of the Holy Spirit, that all selfishness may be subdued, that no hasty word may be spoken, no inconsiderate action may be performed, but that the grace of God may be manifested as working with human effort for the salvation of souls. This should be the great end of Sabbath-school work. The Sabbath-school should not be made a place for controversy; it is not the place to make differences of opinion manifested. Let all this kind of work be kept out of the school, and let harmony be maintained. If ideas are advanced that are questioned by members of the school, let not a combative spirit arise and discussion and controversy follow.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Avoid Controversy"
         },
         {
           "pageRef": "52.1",
@@ -616,7 +611,8 @@
         {
           "pageRef": "53.1",
           "text": "The Lord calls for young men and women to gird themselves for lifelong, earnest labor in the Sabbath-school work. Spasmodic efforts will not avail to accomplish much good, or to make you successful laborers in the work of God. By patient continuance in well-doing, you are to become laborers together with God. You are to reckon yourselves the servants of God by the day. Be diligent in your work for one day, and see that you make no crooked paths for your feet, lest the lame be turned out of the path of rectitude by your misdoings.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Lifelong Service"
         },
         {
           "pageRef": "53.2",
@@ -628,19 +624,19 @@
           "text": "Oh, may teachers and pupils be what the Lord designed that they should be when He gave His life that they might be the sons and daughters of God, and win the crown of immortal glory!—Sabbath-School Worker, March 1, 1892, par.5.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Cooperation with Christ"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Heart Work in Sabbath-School Teacher and Scholar"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Heart Work in Sabbath-School Teacher and Scholar",
+      "chapterTitle": "Chapter 12—Heart Work in Sabbath-School Teacher and Scholar",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Object of Sabbath-School Work"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Teacher Must Be a Learner"
+      },
       "paragraphs": [
         {
           "pageRef": "54.2",
@@ -675,7 +671,8 @@
         {
           "pageRef": "56.3",
           "text": "A new element must be brought into our Sabbath-school work in every church, not an element of contention, but one of piety and purity. Self-esteem and self-sufficiency are so prevalent that the words of the True Witness apply to many members of the Sabbath-school. The True Witness says: “I know thy works, that thou art neither cold nor hot; I would thou wert cold or hot. So then because thou art lukewarm, and neither cold nor hot, I will spue thee out of My mouth. Because thou sayest, I am rich, and increased with goods, and have need of nothing; and knowest not that thou art wretched, and miserable, and poor, and blind, and naked; I counsel thee to buy of Me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eye-salve, that thou mayest see. As many as I love, I rebuke and chasten; be zealous therefore, and repent.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A New Element"
         },
         {
           "pageRef": "57.1",
@@ -697,19 +694,19 @@
           "text": "Many who profess to be Christians do not more than half believe the Word of God. They do not study it earnestly, but waste precious time in reading novels and story-books. A mere intellectual understanding of the Word of God will not be sufficient to influence the habits of the life, for the life is regulated by the condition of the heart. When Sabbath-school teachers have taught the lessons of external revelation, their work is but just begun, and they should not cease their labor until they have evidence that the precepts of heaven are not only accepted by the understanding of the pupil, but written upon the heart.—Sabbath-School Worker, April 1, 1892.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Object of Sabbath-School Work"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Teacher Must Be a Learner"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "The Teacher Must Be a Learner",
+      "chapterTitle": "Chapter 13—The Teacher Must Be a Learner",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—Heart Work in Sabbath-School Teacher and Scholar"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—The Spirit of Investigation Essential"
+      },
       "paragraphs": [
         {
           "pageRef": "58.1",
@@ -729,7 +726,8 @@
         {
           "pageRef": "59.2",
           "text": "When asked to hear the reasons of a doctrine that you do not understand, do not condemn the message until you have given it a thorough investigation, and know from the Word of God that it is not tenable. If I had an opportunity, I would speak to the students of every Sabbath-school in the land, lifting up my voice in earnest appeal that they go to the Word of God, seeking for truth and light. God has precious light to come to His people at this very time, and you should strive earnestly in your investigations to aim at nothing less than a thorough knowledge of every point of truth, that you may not be found in the day of God among those who have not lived by every word that proceedeth out of the mouth of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Listen with Candor"
         },
         {
           "pageRef": "60.1",
@@ -741,19 +739,19 @@
           "text": "Those who have entered upon the work of teaching, or who have been called to any position of responsibility, should not be satisfied to take the product of the researches of other minds, but they should investigate truth for themselves. If they do not form the habit of investigating themes of truth for themselves, they will become superficial in their life and acquirements. The opinions of your associates may be of value to you, but you should not rely upon them and have no definite ideas of your own. You should examine the truths you have been led to believe, until you know that they are without a flaw. You lose much when you do not bring every point of faith you hold to the law and to the testimony, for you do not see or appreciate the truth as it is. Oh, that all our youth might appreciate the privilege that God has given! It is His will that you should go to the source of all light, and receive the enlightenment of His Spirit (for this will be given to every humble seeker for truth), and then you will know that the Spirit and the Word agree, and know that you know what is truth. What assurance this knowledge gives! You can then speak with power, proclaiming what you have learned as truth, knowing that you have not followed cunningly-devised fables.—Sabbath-School Worker, May 1, 1892.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Heart Work in Sabbath-School Teacher and Scholar"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—The Spirit of Investigation Essential"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "The Spirit of Investigation Essential",
+      "chapterTitle": "Chapter 14—The Spirit of Investigation Essential",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Teacher Must Be a Learner"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—What It Means to be a Laborer with God"
+      },
       "paragraphs": [
         {
           "pageRef": "62.1",
@@ -778,7 +776,8 @@
         {
           "pageRef": "64.1",
           "text": "While there is need of thorough investigation of the Word of God, that precious truth may be discovered and brought to light, we should be guarded, that the spirit of controversy does not control in our discussions of the Sabbath-school lesson. In bringing out points upon which there may be a difference of opinion, the grace of Christ should be manifested by those who are seeking for an understanding of the Word of God. There should be liberty given for a frank investigation of truth, that each may know for himself what is the truth. Among the pupils of the Sabbath-school there should be a spirit of investigation, that those who are old enough to discern evidence may be encouraged to search for fresh rays of light, and to appreciate all that God may send to His people. The light which God will send to His people will never appear unless there is a diligent searching of the Word of truth.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Controversy to be Avoided"
         },
         {
           "pageRef": "64.2",
@@ -793,21 +792,22 @@
         {
           "pageRef": "65.2",
           "text": "God calls upon those who hold responsible positions in Sabbath-school work to put away all egotism, all self-confidence, and pride of opinion; if a message comes that you do not understand, take pains that you may hear the reasons the messenger may give, comparing scripture with scripture, that you may know whether or not it is sustained by the Word of God. If you believe that the position taken have not the Word of God for their foundation, if the position you hold on the subject can not be controverted, then produce your strong reasons; for your position will not be shaken by coming in contact with error. There is no virtue or manliness in keeping up a continual warfare in the dark, closing your eyes lest you may see, closing your ears lest you may hear, hardening your heart in ignorance and unbelief lest you may have to humble yourselves and acknowledge that you have received light on some points of truth. To hold yourselves aloof from an investigation of truth is not the way to carry out the Saviour’s injunction to “search the Scriptures.” Is it digging for hidden treasures to call the result’s of some one’s labor a mass of rubbish, and make no critical examination to see whether or not there are precious jewels of truth in the collection of thought which you condemn? Will those who have almost everything to learn keep themselves away from every meeting where there is an opportunity to investigate the messages that come to the people, simply because they imagine the views held by the teachers of the truth may be out of harmony with what they have conceived as truth? Thus it was that the Jews did in the days of Christ, and we are warned not to do as they did, and be led to choose darkness rather than light, because there was in them an evil heart of unbelief in departing from the living God. No one of those who imagine that they know it all is too old or too intelligent to learn from the humblest of the messengers of the living God.—Sabbath-School Worker, June 1, 1892.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Cultivate a Teachable Spirit"
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Teacher Must Be a Learner"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—What It Means to be a Laborer with God"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "What It Means to be a Laborer with God",
+      "chapterTitle": "Chapter 15—What It Means to be a Laborer with God",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—The Spirit of Investigation Essential"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—The All-Important Lesson"
+      },
       "paragraphs": [
         {
           "pageRef": "67.1",
@@ -832,26 +832,27 @@
         {
           "pageRef": "68.2",
           "text": "Teachers and workers in every department of the Sabbath-school work, I address you in the fear of God, and tell you that unless you have a living connection with God, and are often before Him in earnest prayer, you will not be able to do your work with heavenly wisdom, and win souls for Christ. The worker for God must be clothed with humility as with a garment. The Lord will recognize and bless the humble worker who has a teachable spirit, a reverential love for truth and righteousness, wherever such a worker may be. If you are thus, you will show a care for your scholars by making special efforts for their salvation. You will come close to them in loving sympathy, visiting them at their homes, learning their true condition by conversing with them concerning their experience in the things of God, and you will bear them in the arms of your faith to the throne of the Father.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Experience Needed"
         },
         {
           "pageRef": "69.1",
           "text": "It will do no good to reprimand, and accuse, and fret at your scholars when they manifest a spirit of unrest and mischievousness. Remember you are to be a patient laborer together with God, and that all heaven is interested in the work you are doing, and any part in the work of God means toil and travail of soul. “Quit you like men, be strong.” Ask of your Master, who submitted to humiliation, and who endured the death of the cross, what He would have you to do. Take all your intrusted talents with you into the work, and put them out to the exchangers. Through the grace of Christ you will be able to do a precious work for the Master. The wealth of divine resource is at your command, and through prayer and faith you may lay hold on the promises of God, and appropriate them to your need. Consecrate yourself and your all to the service of Him who hath loved you, and hath given Himself for you. Jesus says, “Herein is My Father glorified, that ye bear much fruit; so shall ye be My disciples.” This means in the Sabbath-school work as much as in the work of the minister. Now is the golden opportunity to sow precious seed that will spring up and bear fruit unto eternal life. Now you may be a savor of life unto life; for when you can impart to others truth that you have gained through a deep experience, it has a life-giving power that will impress hearts and draw them to Jesus. When Jesus is drawing, and His colaborers are working in harmony with Him, hard indeed must be the heart that will not be impressed and subdued by the power of divine love.—Sabbath-School Worker, July 1, 1892.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—The Spirit of Investigation Essential"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—The All-Important Lesson"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The All-Important Lesson",
+      "chapterTitle": "Chapter 16—The All-Important Lesson",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—What It Means to be a Laborer with God"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Need of Consecrated Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "70.1",
@@ -873,19 +874,19 @@
           "text": "How sad it is to think of the great amount of mechanical work that is done in the Sabbath-school, while there is little evidence that there is moral transformation in the souls of those who teach and who are taught! When the work of the Spirit of God is felt upon the heart, we shall see many earnestly seeking first the kingdom of God and His righteousness. Then earthly things will find their proper, subordinate position, and heavenly things will be supreme in the affections of the children of God.—Sabbath-School Worker, August 1, 1892, par. 9.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—What It Means to be a Laborer with God"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Need of Consecrated Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Need of Consecrated Teachers",
+      "chapterTitle": "Chapter 17—Need of Consecrated Teachers",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—The All-Important Lesson"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Christ Our Example"
+      },
       "paragraphs": [
         {
           "pageRef": "73.1",
@@ -912,19 +913,19 @@
           "text": "In giving His Son to come into the world and die for fallen man, the Lord has done His part; for all heaven was poured out to man in that one rich gift; and now God waits for the cooperation of those who have a knowledge of the love of Christ. Let no one think that because he is poor, and has but a humble position in life, he can not become a missionary for the Lord. The work of Christ, the Majesty of heaven, was begun in poverty and humiliation. The parents of Christ were in very humble circumstances, and the Prince of Life labored with His own hands at the carpenter’s bench, that He might help to meet the wants of the family. He took His place in the world as a common day laborer, and He has the tenderest sympathy for those who are struggling to obtain knowledge under difficulties. If those who can not have advantages such as they would desire will but look at the experience of hardship, poverty, and humiliation that Christ endured for their sake, they will see that they have no need to be sad or discouraged. Let those who would work for God trust implicitly in Him; for through the influence of the divine Spirit, through simple, living faith in God, men and women, however humble, may become powerful agents in His hands, to win souls to Christ; for genuine experience in the things of God is not gained through natural means.—Sabbath-School Worker, September 1, 1892, par. 6.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—The All-Important Lesson"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Christ Our Example"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Christ Our Example",
+      "chapterTitle": "Chapter 18—Christ Our Example",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Need of Consecrated Teachers"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Treatment of Erring Pupils"
+      },
       "paragraphs": [
         {
           "pageRef": "76.1",
@@ -941,19 +942,19 @@
           "text": "Then let every one look to Christ and copy the divine Model. Let every worker tax his powers to the utmost to work in harmony with the plan of God. Let him learn in the school of Christ, that he may be wise in instructing others. Those who are committed to the care of the teacher in the Sabbath-school will need the wisdom and experience that God can give to the follower of Christ. Let the teacher learn of Christ’s meekness and lowliness of heart, that he may be a true teacher, and win his pupils to Christ, that they, in turn, may become faithful missionaries in the great harvest-field.—Sabbath-School Worker, October 1, 1892, par. 6.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Need of Consecrated Teachers"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Treatment of Erring Pupils"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Treatment of Erring Pupils",
+      "chapterTitle": "Chapter 19—Treatment of Erring Pupils",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Christ Our Example"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Qualifications of Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "77.2",
@@ -973,26 +974,27 @@
         {
           "pageRef": "79.1",
           "text": "If teachers see that it is impossible to bring a student under the discipline of the class, let him be removed to another class, for it may be that another teacher may be able to supply the deficiency. What one teacher lacks, another may possess; but if you can obtain the confidence of the youth, and bind him to your heart through cords of sympathy and love, you may win a soul to Christ. The wayward, self-willed, independent boy may become transformed in character.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Wisdom and Patience Needed"
         },
         {
           "pageRef": "79.2",
           "text": "But while it is necessary to manifest love and sympathy for your pupils, it is a manifest weakness to show partiality, and thus arouse suspicion and jealousy. Children are quick to discern the preferences of the teacher, and the favored student often measures his strength, his aptness, and skill with that of the teacher in the management of the class. He may decide to be master; and, unless the teacher has the grace of Christ, he will manifest weakness, become impatient, exacting, and severe. The leading spirit of the class will generally impart his purpose to other students, and there will be a combined effort to obtain the mastery. If the teacher, through the grace of Christ, is self-controlled, and holds the lines with a steady, patient hand, he will quell the boisterous element, keep his self-respect, and command the respect of his students. When once order is restored, let kindness, gentleness, and affection be manifested. It may be that rebellion will rise again and again, but let not the hasty temper appear. Do not speak sharply to the evil-doer, and discourage a soul who is struggling with the powers of darkness. Be still, and let your heart ascend in prayer to God for help. Angels will come close to your side, and help you to lift up the standard against the enemy; and, instead of cutting off the erring one, you may be enabled to gain a soul for Christ.—Sabbath-School Worker, December 1, 1892.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Christ Our Example"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Qualifications of Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Qualifications of Teachers",
+      "chapterTitle": "Chapter 20—Qualifications of Teachers",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Treatment of Erring Pupils"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Safety in Following Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "80.1",
@@ -1019,19 +1021,19 @@
           "text": "The teacher who would bring his students under discipline must himself first come under the control of Christ. Jesus has said, “He that followeth Me shall not walk in darkness, but shall have the light of life.” With divine enlightenment you can work as Christ worked; for His light may shine through you upon the pathway of every impenitent transgressor with whom you are associated. Are you indeed an instructor in the ways of God? If you are a converted teacher, you will be able to win, not drive, to attract, not repulse, the souls for whom Christ has died. You will guard and care for the sheep and lambs of Christ’s fold. If they stray, you will not leave them to perish, but will go forth to seek and to save that which is lost. All heaven will be ready to aid you in this good work. The angels will aid you in your effort to find the key to the heart of the most incorrigible and unruly. You will receive special grace and strength through Christ, who is able to supply you from His immeasurable fulness. You will then be qualified to be a laborer together with God, one with Christ in your effort to save the lost, and the result of your labor of love will be seen not only in time, but through all eternity.—Sabbath-School Worker, January, 1893.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Treatment of Erring Pupils"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Safety in Following Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Safety in Following Christ",
+      "chapterTitle": "Chapter 21—Safety in Following Christ",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Qualifications of Teachers"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Fresh Themes to be Presented"
+      },
       "paragraphs": [
         {
           "pageRef": "83.1",
@@ -1053,19 +1055,19 @@
           "text": "In selecting officers from time to time, be sure that personal preferences do not rule, but place in positions of trust those whom you are convinced love and fear God, and who will make God their counselor. Without the love and fear of God, however brilliant the intellect may be, there will be failure. Jesus says, “Without Me ye can do nothing.” This matter of choosing officers should not be left to the control of the Sabbath-school scholars. To change the officers frequently will be an advantage to the school; for one man’s mind is not to mould all other minds. He may have some excellent qualifications, and yet in some things be deficient. Another chosen may be efficient where the other was lacking. Different minds and qualities will bring in fresh ideas, fresh lines of thought; and this is essential. But, above everything else, select those who, in the simplicity of their souls, are walking in the truth, who love and fear God, and take their lessons in His school. Such will carry the scholars forward and upward. Under wise teachers the scholars will gain increased interest for the Word of God, and have deeper insight into the Scriptures. Let Christ be the theme of every lesson. The lessons which Christ has given to His disciples are of the highest importance.—Sabbath-School Worker, March 1, 1893, par. 7.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Qualifications of Teachers"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Fresh Themes to be Presented"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Fresh Themes to be Presented",
+      "chapterTitle": "Chapter 22—Fresh Themes to be Presented",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Safety in Following Christ"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—To Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "85.1",
@@ -1082,19 +1084,19 @@
           "text": "If those who are engaged in the work of God are Christians individually, their works will reveal the fact. They will present Christ to those with whom they come in contact. Teachers in Sabbath-school will not occupy the time in unimportant matters, for they will realize that every moment is golden, and should be employed in working with all diligence in the garden of the Lord. The work of Christ in the sanctuary above, presenting His own blood each moment before the mercy-seat, as He makes intercession for us, should have its full impression upon the heart, that we may realize the worth of each moment. Jesus ever liveth to make intercession for us; but one moment carelessly spent can never be recovered. Let teachers and pupils consider this great fact that Christ ceases not to engage in His solemn work in the heavenly sanctuary, and if you wear Christ’s yoke, if you lift Christ’s burden, you will be engaged in a work of like character with that of your Living Head.—Sabbath-School Worker, October 1, 1893, par. 3.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Safety in Following Christ"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—To Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "To Teachers",
+      "chapterTitle": "Chapter 23—To Teachers",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Fresh Themes to be Presented"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Danger of Formalism"
+      },
       "paragraphs": [
         {
           "pageRef": "87.1",
@@ -1111,19 +1113,19 @@
           "text": "The gospel is the power and wisdom of God, if it is correctly represented by those who claim to be Christians. Christ crucified for our sins should humble every soul before God in his own estimation. Christ risen from the dead, ascended on high, our living Intercessor in the presence of God, is the science of salvation, which we need to learn and teach to children and youth. Said Christ, “I sanctify Myself, that they also might be sanctified.” This is the work that ever devolves upon every teacher. There must not be any haphazard work in this matter, for even the work of educating the children in the day schools requires very much of the grace of Christ and the subduing of self. Those who naturally are fretful, easily provoked, and have cherished the habit of criticism, of thinking evil, should find some other kind of work, that will not reproduce any of their unlovely traits of character in the children and youth, for they have cost too much. Heaven sees in the child the undeveloped man or woman, with capabilities and powers that, if correctly guided and developed, with heavenly wisdom, will become the human agencies through whom the divine influences can cooperate, to be laborers together with God. Sharp words and continual censure bewilder the child but never reform him. Keep back that pettish word; keep your own spirit under discipline to Jesus Christ; then will you learn how to pity and sympathize with those brought under your influence.—Sabbath-School Worker, April 1, 1894.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Fresh Themes to be Presented"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Danger of Formalism"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Danger of Formalism",
+      "chapterTitle": "Chapter 24—Danger of Formalism",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—To Teachers"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Holy Spirit Essential to Success"
+      },
       "paragraphs": [
         {
           "pageRef": "89.1",
@@ -1140,19 +1142,19 @@
           "text": "Pride should not be felt in the forms or mechanical workings of the school, but in the good that is accomplished in bringing souls to Jesus Christ. Machines may be made to respond to the will of man, working with perfect exactitude, but they are destitute of souls. So with schools where formality takes a leading place; it is as marble without life. When all connected with the school have a sense of the responsibility of their work, and feel that they are making efforts, not only for time, but for eternity, order and harmony will be seen in every department.—Sabbath-School Worker, October 1, 1895.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—To Teachers"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Holy Spirit Essential to Success"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "The Holy Spirit Essential to Success",
+      "chapterTitle": "Chapter 25—The Holy Spirit Essential to Success",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Danger of Formalism"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Consecration of Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "91.1",
@@ -1172,7 +1174,8 @@
         {
           "pageRef": "92.2",
           "text": "What is the reason that there are many found in our churches who are not settled, rooted, and grounded in the truth? Why are there found in the church those who walk in darkness and have no light, whose testimonies are half-hearted, cold, and full of complaint? Why are there those whose feet seem ready to stray into by and forbidden paths, who always have a pitiful tale to tell of temptation and defeat? Have the members of the church felt their responsibility? Have the elders and deacons of the church looked after the weak and straying ones? And have they realized that the wavering are in danger of losing their souls? Have you tried both by precept and example to plant the feet of the straying on the eternal Rock? Have Sabbath-school teachers and officers realized that they have a work to do in leading the feet of the young into safe paths, and that they should count every selfish interest as nothing, that they may be winners of souls for the Master? There is a decided need of reformation in every branch of the work.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Important Questions"
         },
         {
           "pageRef": "93.1",
@@ -1189,19 +1192,19 @@
           "text": "There is a great field open to the teachers also, and they should seek to understand how to work in such a way as to lead out and develop the minds and hearts of the children. They should have the wisdom that cometh from above, that they may deal successfully with the youth and children. Many teachers are short-sighted, and take a course with the youth that does not tend to good results; and instead of advancement there is retrogression. What both workers and pupils need is the endowment of the Holy Spirit, that there may not be spasmodic reforms, but a steady growth in grace, a constant accession of spiritual life and power.—Sabbath-School Worker, March 1, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Danger of Formalism"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Consecration of Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Consecration of Teachers",
+      "chapterTitle": "Chapter 26—Consecration of Teachers",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Holy Spirit Essential to Success"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Safeguarding the Children"
+      },
       "paragraphs": [
         {
           "pageRef": "95.1",
@@ -1216,7 +1219,8 @@
         {
           "pageRef": "96.1",
           "text": "The one who shall accept the responsibility of teacher, if not fully qualified, if he senses the responsibility of his position, will do his utmost to learn. He will cultivate reverence, cheerfulness, and firmness. Let the deportment be of that character that your class will be educated to have solemn thoughts and reverence toward God. While the ideas may be presented in simplicity, the language, when speaking of God, of Christ, His sufferings, His resurrection, as realities to you, should carry the minds up high above earthly things, and make them feel that they are in the presence of the Infinite One. The Sabbath-school is no place for that class who skim the surface, who talk fluently and in a spirit of levity of eternal, testing truths, which are higher than the heavens and broader than the worlds. The behavior of a class will represent the character of a teacher in the example which they have before them. If they are rude, and continue so, if irreverent, then there is a cause, and the matter needs to be thoroughly probed. The teacher may have reverence and yet be cheerful. And in the place of flippancy of manner, he should be a searcher for the deep things of God. Any affectation will not be natural. Let the class receive the impression that religion is a reality, that it is desirable; for it brings peace and rest and happiness. Let not your class receive the impression that a cold, unsympathetic character is religion. Let the peace and glory of Christ’s presence within make the face speak His love, the lips utter thankfulness and praise.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Teacher’s Example"
         },
         {
           "pageRef": "97.1",
@@ -1228,19 +1232,19 @@
           "text": "The Sabbath-school is not a place of entertainment, to amuse and divert the children, although, rightly conducted, it can be all of this; but it is a place where children and youth are educated, where the Bible is opened to the understanding, line upon line, precept upon precept, here a little and there a little. It is a place where the light of truth is to be imparted. Not all who teach in our Sabbath-schools qualify themselves for the work. Let every teacher feel that he must know more; he must be better acquainted with those with whom he has to deal, better acquainted with the best methods of imparting knowledge; and when he has done the best he can, that he has come far short.—Sabbath-School Worker, June 1, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Holy Spirit Essential to Success"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Safeguarding the Children"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Safeguarding the Children",
+      "chapterTitle": "Chapter 27—Safeguarding the Children",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Consecration of Teachers"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Love the Constraining Power"
+      },
       "paragraphs": [
         {
           "pageRef": "98.2",
@@ -1267,19 +1271,19 @@
           "text": "If they were encouraged to do so, the children would earn means to devote to benevolent purposes, and to the advancement of the cause of God; and their interest would be increased by the fact that they had invested something in these enterprises. Their small donations would be a material aid, and the children themselves would be far better, physically, mentally, and morally, for the effort they had made. Through their diligence and self-denial they would gain a valuable experience, which would help them in making a success of this life as well as in securing the life to come.—Sabbath-School Worker, July 1, 1896, par. 5.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Consecration of Teachers"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Love the Constraining Power"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Love the Constraining Power",
+      "chapterTitle": "Chapter 28—Love the Constraining Power",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Safeguarding the Children"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—God’s Manner of Imparting Knowledge"
+      },
       "paragraphs": [
         {
           "pageRef": "100.1",
@@ -1294,7 +1298,8 @@
         {
           "pageRef": "101.2",
           "text": "The home should be made a school of instruction, rather than a place of monotonous drudgery. The evenings should be cherished as precious seasons, to be devoted to the instruction of the children in the way of righteousness. But how many children are sadly neglected! They are not educated in the home, that they may comprehend the truth of God, and are not trained to love justice and to do judgment. They should be patiently instructed, that they may understand the laws that govern them, and that they may know the springs of their actions. They are to be brought into harmony with the laws of heaven, to cherish the truth as it is in Jesus. In this way they may be fitted to join the society of the angels, and to stand in the presence of the adorable Redeemer.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Influence in the Home"
         },
         {
           "pageRef": "102.1",
@@ -1331,19 +1336,19 @@
           "text": "To mould and fashion the character of children and youth is a work of the very highest importance, and in this work it is essential to present Christ in His matchless love to the mind, that His counter and stronger charms may eclipse the attractions of the world. The youth must not merely see a theory, however logical, but the loving character and glory of Christ. They must be led to behold the riches of the eternal world, until they are encouraged, animated, and won. The love of Jesus must be the motive of all effort. It impels, it constrains, it captivates.—Sabbath-School Worker, August and September, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Safeguarding the Children"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—God’s Manner of Imparting Knowledge"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "God’s Manner of Imparting Knowledge",
+      "chapterTitle": "Chapter 29—God’s Manner of Imparting Knowledge",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Love the Constraining Power"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Fragments"
+      },
       "paragraphs": [
         {
           "pageRef": "105.1",
@@ -1363,26 +1368,23 @@
         {
           "pageRef": "106.2",
           "text": "The servants of Christ are to prepare no set speech to present when brought to trial for their faith. Their preparation is to be made day by day, in treasuring up in their hearts the precious truths of God’s Word, in feeding upon the teaching of Christ, and through prayer strengthening their faith; then, when brought into trial, the Holy Spirit will bring to their remembrance the very truths that will reach the hearts of those who shall come to hear.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "How to Prepare"
         },
         {
           "pageRef": "106.3",
           "text": "God will flash the knowledge obtained by diligent searching of the Scriptures, into their memory at the very time when it is needed. But if they neglect to fill their minds with the gems of truth, if they do not acquaint themselves with the words of Christ, if they have never tasted the power of His grace in trial, then they can not expect that the Holy Spirit will bring His words to their remembrance. They are to serve God daily with their undivided affections, and then trust Him.—Sabbath-School Worker, October, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Love the Constraining Power"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Fragments"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Fragments",
+      "chapterTitle": "Chapter 30—Fragments",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—God’s Manner of Imparting Knowledge"
+      },
       "paragraphs": [
         {
           "pageRef": "107.1",
@@ -1467,7 +1469,8 @@
         {
           "pageRef": "112.1",
           "text": "Religion helps children to study better and to do more faithful work. A little girl of twelve was telling, in a simple way, the evidence that she was a Christian. “I did not like to study, but to play. I was idle at school, and often missed my lessons. Now I learn every lesson well, to please God. I was mischievous at school, when the teachers were not looking at me, making fun for the children to look at. Now I wish to please God by behaving well and keeping the school laws. I was selfish at home, didn’t like to run errands, and was sulky when mother called me from play to help her in work. Now it is a real joy for me to help mother in any way, and to show that I love her.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Religious Experience of Children"
         },
         {
           "pageRef": "112.2",
@@ -1532,7 +1535,8 @@
         {
           "pageRef": "115.2",
           "text": "It is our own character and experience that determine our influence upon others. In order to convince others of the power of Christ’s grace, we must know its power in our own hearts and lives. The gospel we present for the saving of souls must be the gospel by which our own souls are saved. Only through a living faith in Christ as a personal Saviour is it possible to make our influence felt in a skeptical world. If we would draw sinners out of the swift-running current, our own feet must be firmly set upon the Rock, Christ Jesus.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Teacher’s Influence"
         },
         {
           "pageRef": "115.3",
@@ -1572,7 +1576,8 @@
         {
           "pageRef": "118.1",
           "text": "Because there is so much cheapness of character, so much of the counterfeit all around the youth, there is the more need that the teacher’s words, attitude, and deportment should represent the elevated and the true. Children are quick to detect affectation or any other weakness or defect. The teacher can gain the respect of his pupils in no other way than by revealing in his own character the principles which he seeks to teach them....",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Teachers Should Strive to Improve"
         },
         {
           "pageRef": "118.2",
@@ -1627,7 +1632,8 @@
         {
           "pageRef": "121.1",
           "text": "We should exert all the powers of the mind in the study of the Scriptures, and should task the understanding to comprehend, as far as mortals can, the deep things of God; yet we must not forget that the docility and submission of a child is the true spirit of the learner. Scriptural difficulties can never be mastered by the same methods that are employed in grappling with philosophical problems. We should not engage in the study of the Bible with that self-reliance with which so many enter the domains of science, but with a prayerful dependence upon God, and a sincere desire to learn his will. We must come with a humble and teachable spirit to obtain knowledge from the great I AM. Otherwise, evil angels will so blind our minds and harden our hearts that we shall not be impressed by the truth.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Prayerful Study"
         },
         {
           "pageRef": "121.2",
@@ -1639,11 +1645,7 @@
           "text": "The Bible should never be studied without prayer. The Holy Spirit alone can cause us to feel the importance of those things easy to be understood, or prevent us from wresting truths difficult of comprehension. It is the office of heavenly angels to prepare the heart so to comprehend God’s word that we shall be charmed with its beauty, admonished by its warnings, or animated and strengthened by its promises. We should make the psalmist’s petition our own, “Open Thou mine eyes, that I may behold wondrous things out of thy law.” Temptations often appear irresistible because, through neglect of prayer and the study of the Bible, the tempted one cannot readily remember God’s promises and meet Satan with the Scripture weapons. But angels are round about those who are willing to be taught in divine things; and in the time of great necessity, they will bring to their remembrance the very truths which are needed.—The Great Controversy, 599.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—God’s Manner of Imparting Knowledge"
-      }
+      ]
     }
   ]
 }

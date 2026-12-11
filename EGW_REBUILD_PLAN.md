@@ -74,6 +74,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Supplement to Experience and Views (1854) (`exv54`, 1854)** — 4 chapters, 87 paragraphs, 5 inline sub-headings, 10,302 words
 - [x] **The Story of Jesus (`sj`, 1896)** — 32 chapters (+ Preface), 965 paragraphs, 33,151 words
 - [x] **The Southern Work (`sw`, 1898)** — 4 sections (+ Introduction), 240 paragraphs, 19 inline sub-headings, 35,658 words
+- [x] **Testimonies on Sabbath-School Work (`tssw`, 1900)** — 30 chapters (+ Introduction), 238 paragraphs, 28 inline sub-headings, 31,633 words
 
 ---
 
@@ -88,7 +89,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **Life Sketches of James and Ellen White (1880) (`ls80`, 1880)**
 - [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
 - [ ] **The Impending Conflict (`ic`, 1888)**
-- [ ] **Testimonies on Sabbath-School Work (`tssw`, 1900)**
 - [ ] **The Colporteur Evangelist (`cev`, 1920)**
 - [ ] **A Solemn Appeal (`sa`, 1870)**
 - [ ] **Christian Experience and Views (1851) (`exv`, 1851)**
