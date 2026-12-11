@@ -6,47 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Spiritual Gifts. Volume 2",
-      "paragraphs": [
-        {
-          "pageRef": "iii.1",
-          "text": "Having borne my testimony, and scattered, several books containing my visions, in the Eastern, Middle, and Western States, and formed many happy acquaintances, I have felt it my duty to give to my friends and to the world a sketch of my Christian experience, visions, and labors in connection with the rise and progress of the third angel’s message.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.2",
-          "text": "In preparing the following pages, I have labored under great disadvantages, as I have had to depend in many instances, on memory, having kept no journal till within a few years. In several instances I have sent the manuscripts to friends who were present when the circumstances related occurred, for their examination before they were put in print. I have taken great care, and have spent much time, in endeavoring to state the simple facts as correctly as possible.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.3",
-          "text": "I have, however, been much assisted in arriving at dates by the many letters which I wrote to Bro. S. Howland and family, of Topsham, Me. As they for the period of five years had the care of my Henry, I felt it my duty to write to them often, and give them my experience, my joys, trials, and victories. In many instances I have copied from these letters.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.1",
-          "text": "As the cry of Mormonism is often raised, especially in the west, at the introduction of the Bible argument of the perpetuity of spiritual gifts, I have felt anxious that my brethren should know what my experience has been, and where it has been.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.2",
-          "text": "When at Knoxville, Iowa, March, 1860, we learned that a man had been reporting that he knew me and my husband twenty years ago, when we were leaders among the Mormons* at Nauvoo! At that time I was only twelve years old!",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.3",
-          "text": "The statements in this work, backed up by the testimonies of those who have been personally acquainted with my experience and labors for the past sixteen years, may help the minds of some. The tongue of slander will not harm unworthy me. It has been with the hope to benefit, in some degree, the cause of truth, that I have prepared this work. And may God add his blessing, that it may feed and cheer the little flock.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—My Misfortune"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "My Misfortune",
+      "chapterTitle": "Chapter 1—My Misfortune",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Advent Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "7.1",
@@ -98,19 +75,19 @@
           "text": "The same girl who was the cause of my misfortune, was appointed by our teacher as a monitor to assist me in writing, and to aid me in getting my lessons. She always seemed sorry for what she had done, and I was careful not to remind her of the great injury she had done me. She was tender and patient with me, and much of her time seemed sad and thoughtful, as she saw me laboring to get an education. My hand trembled so that I made no progress in writing, and could get no further than the first examples, which are called coarse-hand. As I labored to bend my mind to my studies, the letters of my book would run together, large drops of perspiration would stand upon my brow, and I would become dizzy and faint. I had a bad cough, which prevented me from attending school steadily. My teacher thought it would be too much for me to study, unless my health should be better, and advised me to leave school.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Spiritual Gifts. Volume 2"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Advent Faith"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Advent Faith",
+      "chapterTitle": "Chapter 2—The Advent Faith",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—My Misfortune"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Feelings of Despair"
+      },
       "paragraphs": [
         {
           "pageRef": "12.1",
@@ -149,19 +126,19 @@
           "text": "In 1841 Wm. Miller gave a second course of lectures in Portland, I attended them, and felt that I was not ready for Christ’s coming. And when the invitation was given for those who desired prayers to come forward, I pressed through the crowd, and in taking up this cross found some relief. I began to plead with God for pure religion. I believed the truths I heard Wm. Miller proclaim; but realized that a mere belief in the second coming of Christ would not save me. I must experience the soul-purifying effects of the truth, that when it was preached, it would find a response in my own heart. O, how I longed for a living experience in the things of God. I prayed earnestly for this. My soul was thirsting for full and free salvation, but I knew not how to obtain it.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—My Misfortune"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Feelings of Despair"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Feelings of Despair",
+      "chapterTitle": "Chapter 3—Feelings of Despair",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Advent Faith"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Methodist Church"
+      },
       "paragraphs": [
         {
           "pageRef": "15.1",
@@ -203,19 +180,19 @@
           "text": "I remained in this state a long time, and when I realized what was around me, everything looked glorious and new, as if smiling and praising God. I was then willing to confess Jesus everywhere, and seemed to be shut in with God. I went to the hall where the Advent people worshiped, and there related what the Lord had done for me, and with tears of gratitude declared the wondrous love of God. Bro. Stockman was present. He had recently seen me in deep despair, and as he now saw my captivity turned, he wept aloud, and rejoiced with me. I also related my experience in the Christian meeting house in Portland. The sacrifice that Christ had made to save me from sin and death, looked very great. I could not dwell upon it without weeping. I could then praise God for my misfortune. I was naturally proud and ambitious, and fear that I never should have given my heart to the Lord if I had not been afflicted. For six months not a cloud of darkness passed over my mind.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Advent Faith"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Methodist Church"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Methodist Church",
+      "chapterTitle": "Chapter 4—The Methodist Church",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Feelings of Despair"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Opposition of Formal Brethren"
+      },
       "paragraphs": [
         {
           "pageRef": "21.1",
@@ -254,19 +231,19 @@
             "Isaiah 66:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Feelings of Despair"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Opposition of Formal Brethren"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Opposition of Formal Brethren",
+      "chapterTitle": "Chapter 5—Opposition of Formal Brethren",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Methodist Church"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—My First Vision"
+      },
       "paragraphs": [
         {
           "pageRef": "26.1",
@@ -308,19 +285,19 @@
           "text": "My health failed rapidly. I could only talk in a whisper, or broken tone of voice. One physician said my disease was dropsical consumption; that my right lung was gone, and my left affected. He thought I could not live long, might die very suddenly. It was very difficult for me to breathe lying down, and nights was bolstered almost in a sitting posture, and would often awake with my mouth full of blood.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Methodist Church"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—My First Vision"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "My First Vision",
+      "chapterTitle": "Chapter 6—My First Vision",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Opposition of Formal Brethren"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Call to Travel"
+      },
       "paragraphs": [
         {
           "pageRef": "30.2",
@@ -337,19 +314,19 @@
           "text": "At first I thought I saw two trees. I looked again and saw they were united at the top in one tree. So it was the tree of life, on either side of the river of life. Its branches bowed to the place where we stood; and the fruit was glorious, which looked like gold mixed with silver. We all went under the tree, and sat down to look at the glory of the place, when Brn. Fitch and Stockman, who had preached the gospel of the kingdom, and whom God had laid in the grave to save them, came up to us and asked us what we had passed through while they were sleeping. We tried to call up our greatest trials, but they looked so small compared with the far more exceeding and eternal weight of glory that surrounded us, that we could not speak them out, and we all cried out, Alleluia! heaven is cheap enough, and we touched our golden harps and made heaven’s arches ring.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Opposition of Formal Brethren"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Call to Travel"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Call to Travel",
+      "chapterTitle": "Chapter 7—Call to Travel",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—My First Vision"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Fanaticism in Maine"
+      },
       "paragraphs": [
         {
           "pageRef": "35.1",
@@ -408,7 +385,7 @@
         },
         {
           "pageRef": "42.1",
-          "text": "“When I was down in Egypt’s land, I heard my Saviour was at hand,” &c.",
+          "text": "“When I was down in Egypt’s land,\nI heard my Saviour was at hand,” &c.",
           "targetVerses": []
         },
         {
@@ -478,19 +455,19 @@
           "text": "During family prayer that night, the Spirit of the Lord rested upon me, and I was taken off in vision. A curtain was raised, and the cases of these men, and a few others in union with them, were clearly shown me. They were practising deception upon God’s little flock, meanwhile professing to be chosen servants of the Lord. It was shown me that the Lord would tear off the pious garb they had drawn around themselves, and disclose their dark designs and iniquitous deeds; deeds that some had scarcely thought of. We then returned to Springfield. On the way I fell from the wagon and so injured my side that I had to be carried into the house. That night my suffering was great. Sister Foss joined with me in pleading for God’s blessing, and for relief from pain. About midnight the blessing sought rested upon me. Those in the house were awakened by hearing my voice while in vision. This was the first time I had a view of the voice of God in connection with the time of trouble.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—My First Vision"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Fanaticism in Maine"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Fanaticism in Maine",
+      "chapterTitle": "Chapter 8—Fanaticism in Maine",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Call to Travel"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Vision of the New Earth"
+      },
       "paragraphs": [
         {
           "pageRef": "49.1",
@@ -517,19 +494,19 @@
           "text": "J. T. labored with some success to turn my friends, and even my relatives, against me. Why did he do this? Because I had faithfully related what was shown me respecting his unchristian course. He circulated falsehoods to destroy my influence and justify himself. My lot seemed hard. Discouragements pressed heavily; and the condition of God’s people so filled me with anguish that for two weeks my mind wandered. My relatives thought I could not live; but brethren and sisters who sympathized with me in this affliction, met to pray for me. I soon realized that earnest, effectual prayer was being offered in my behalf. Prayer prevailed. The power of the strong foe was broken, and I was released, and immediately taken off in vision. In this view I saw that a human influence should never afflict me again in like manner. If I felt an influence affecting my testimony, no matter where I might be, I had only to cry to God, and another angel would be sent to my rescue. I already had one guardian angel attending me continually, but when necessary, the Lord would send another to strengthen, and raise me above the power of every earthly influence. Then I saw for the first time the glory of the new earth as follows.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Call to Travel"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Vision of the New Earth"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Vision of the New Earth",
+      "chapterTitle": "Chapter 9—Vision of the New Earth",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Fanaticism in Maine"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Trials and Victories"
+      },
       "paragraphs": [
         {
           "pageRef": "52.1",
@@ -553,37 +530,37 @@
         },
         {
           "pageRef": "56.1",
-          "text": "We have heard from the bright, the holy land, We have heard, and our hearts are glad; For we were a lonely pilgrim band, And weary, and worn and sad. They tell us the pilgrims have a dwelling there— No longer are homeless ones; And we know that the goodly land is fair, Where life’s pure river runs.",
+          "text": "We have heard from the bright, the holy land,\nWe have heard, and our hearts are glad;\nFor we were a lonely pilgrim band,\nAnd weary, and worn and sad.\nThey tell us the pilgrims have a dwelling there—\nNo longer are homeless ones;\nAnd we know that the goodly land is fair,\nWhere life’s pure river runs.",
           "targetVerses": []
         },
         {
           "pageRef": "56.2",
-          "text": "They say green fields are waving there,That never a blight shall know;And the deserts wild are blooming fair,And the roses of Sharon grow.There are lovely birds in the bowers green—Their songs are blithe and sweet;And their warblings gushing ever new,The angels’ harpings greet.",
+          "text": "They say green fields are waving there,\nThat never a blight shall know;\nAnd the deserts wild are blooming fair,\nAnd the roses of Sharon grow.\nThere are lovely birds in the bowers green—\nTheir songs are blithe and sweet;\nAnd their warblings gushing ever new,\nThe angels’ harpings greet.",
           "targetVerses": []
         },
         {
           "pageRef": "56.3",
-          "text": "We have heard of the palms, the robes, the crowns, And the silvery band in white; Of the City fair with pearly gates, All radiant with light. We have heard of the angels there, and saints, With their harps of gold, how they sing; Of the mount, with the fruitful tree of life, Of the leaves that healing bring.",
+          "text": "We have heard of the palms, the robes, the crowns,\nAnd the silvery band in white;\nOf the City fair with pearly gates,\nAll radiant with light.\nWe have heard of the angels there, and saints,\nWith their harps of gold, how they sing;\nOf the mount, with the fruitful tree of life,\nOf the leaves that healing bring.",
           "targetVerses": []
         },
         {
           "pageRef": "56.4",
-          "text": "The King of that country, he is fair, He’s the joy and the light of the place; In his beauty we shall behold him there, And bask in his smiling face. We’ll be there, we’ll be there in a little while; We’ll join the pure and the blest; We’ll have the palm, the robe, the crown, And forever be at rest.",
+          "text": "The King of that country, he is fair,\nHe’s the joy and the light of the place;\nIn his beauty we shall behold him there,\nAnd bask in his smiling face.\nWe’ll be there, we’ll be there in a little while;\nWe’ll join the pure and the blest;\nWe’ll have the palm, the robe, the crown,\nAnd forever be at rest.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Fanaticism in Maine"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Trials and Victories"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Trials and Victories",
+      "chapterTitle": "Chapter 10—Trials and Victories",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Vision of the New Earth"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—Visit to Massachusetts"
+      },
       "paragraphs": [
         {
           "pageRef": "57.1",
@@ -680,19 +657,19 @@
           "text": "At my father’s house in Portland, I was shown that I must go to Portsmouth the next day and bear my testimony there. My sister Sarah traveled with me, and Bro. White accompanied us. I had no means to pay my fare, but prepared to go, trusting in the Lord to open the way. The first car bell was ringing, as I put on my bonnet. I looked out of the window, and saw a good brother driving very fast up to the gate. His horse was reeking with sweat. He quickly entered the house, and asked, “Is there any one here who needs means? I was impressed that some one here needed money.” We hastily related that we were going to Portsmouth at the Lord’s bidding, and had nothing to go with, but resolved to start, trusting in the providence of God to open the way. The brother handed us money enough to carry us to Portsmouth and back. Said he, “Take a seat in my wagon, and I will carry you to the depot.” While on the way he told us he could not hold his horse, he would come with great speed. The distance was twelve miles. We had just taken our seats when the cars started. Here the Lord tested and proved us, and strengthened our faith as we were brought into a very straight place, and were carried through by the manifestation of his providence. I had freedom in bearing my testimony in Portsmouth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Vision of the New Earth"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—Visit to Massachusetts"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Visit to Massachusetts",
+      "chapterTitle": "Chapter 11—Visit to Massachusetts",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Trials and Victories"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—Meeting at Randolph"
+      },
       "paragraphs": [
         {
           "pageRef": "67.1",
@@ -759,19 +736,19 @@
           "text": "I have often seen the lovely Jesus, that he is a person. I asked him if his Father was a person, and had a form like himself. Said Jesus, “I am in the express image of my Father’s Person.” I have often seen that the spiritual view took away the glory of heaven, and that in many minds the throne of David, and the lovely person of Jesus had been burned up in the fire of spiritualism.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Trials and Victories"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Meeting at Randolph"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Meeting at Randolph",
+      "chapterTitle": "Chapter 12—Meeting at Randolph",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—Visit to Massachusetts"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Return to Maine"
+      },
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -808,19 +785,19 @@
           "text": "“In this state she continued all the afternoon until near sunset, when she came out of vision. When E. arose in vision upon her feet, with the heavy open Bible in her hand, and walked the room, uttering the passages of scripture, S., R. and F. were silenced. For the remainder of the time they were troubled, with many others; but they shut their eyes and braved it out without making any acknowledgement of their feelings.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—Visit to Massachusetts"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Return to Maine"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Return to Maine",
+      "chapterTitle": "Chapter 13—Return to Maine",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—Meeting at Randolph"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—Visit to Connecticut"
+      },
       "paragraphs": [
         {
           "pageRef": "79.2",
@@ -929,19 +906,19 @@
           "text": "Our petitions were fervent and agonizing. By faith we claimed the promises of God. We believed the child would recover. From that hour he began to amend. Light from heaven was breaking through the clouds, and shining upon us again. Hope revived. Our prayers were graciously answered. Sister Frances Howland offered to take care of the child, while we should lie down for an hour’s rest. It was daylight when we awoke. The child had slept sweetly through the night, and was fast recovering.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Meeting at Randolph"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Visit to Connecticut"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Visit to Connecticut",
+      "chapterTitle": "Chapter 14—Visit to Connecticut",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Return to Maine"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—Western New York"
+      },
       "paragraphs": [
         {
           "pageRef": "91.1",
@@ -993,19 +970,19 @@
           "text": "“The brethren here are being tried by the gospel straightener. Some here who had to work hard to get a living have been complaining of their lot, and when asked to help in the cause of Christ, have thought very strange. O why should we murmur when we feel the curse, we who have a hope of being freed from it. The promise is, if we suffer with Christ we shall also reign with him. The sufferings of the human race while under the curse, will not raise them to fellow-heirship with Jesus on his throne. This is the lot of mortals in this world. The heir of God, then, is required to suffer still more. Yes, his whole body is to be a living sacrifice unto God. He is to sacrifice his ease, his pleasure, his comfort, his convenience, his will, and his own selfish wishes, for Christ’s cause, or never reign with him on his throne.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Return to Maine"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Western New York"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Western New York",
+      "chapterTitle": "Chapter 15—Western New York",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—Visit to Connecticut"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—Return to Connecticut"
+      },
       "paragraphs": [
         {
           "pageRef": "96.1",
@@ -1067,19 +1044,19 @@
           "text": "Our meetings in that place were cheering to the few who loved the truth. We felt to rejoice that the Lord in his providence had directed us that way. We had enjoyed the presence of God together, and were comforted to find a few who had stood firm all through the scattering, and had held fast the messages through the mist and fog of spiritualism and fanaticism. This dear family helped us on our way after a godly sort. We continued our journey to Brooklyn, and held meetings in Bro. Moody’s house.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Visit to Connecticut"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—Return to Connecticut"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Return to Connecticut",
+      "chapterTitle": "Chapter 16—Return to Connecticut",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—Western New York"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Visit to Mass. and N. H"
+      },
       "paragraphs": [
         {
           "pageRef": "104.1",
@@ -1121,19 +1098,19 @@
           "text": "About this time Bro. Nichols proposed that we should leave Henry at Bro. Howland’s, and he pay one dollar a week for his support. This caused us to feel that the hand of Providence was opening the way for us to give ourselves more fully to the work. Bro. N. sent the pay for ten weeks, when he was requested by Bro. H. to send no more. Bro. Howland’s family had the whole charge of Henry for five years, without any recompense, and provided him all his clothing, except a present I would bring him once a year, as Hannah did Samuel.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Western New York"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Visit to Mass. and N. H"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Visit to Mass. and N. H",
+      "chapterTitle": "Chapter 17—Visit to Mass. and N. H",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—Return to Connecticut"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Publishing and Traveling"
+      },
       "paragraphs": [
         {
           "pageRef": "108.2",
@@ -1190,19 +1167,19 @@
           "text": "But one night I dreamed that many were dying with the cholera. My husband proposed that we should walk out. In our walk I noticed that his eyes looked blood-shot, his countenance flushed, and his lips pale. I told him I feared that he would be an easy subject for the cholera. Said he, “Walk on a little further, and I will show you a sure remedy for the cholera.” As we walked on we came to a bridge over a stream of water. He abruptly left me, and plunged out of sight into the water. I was frightened. But he soon arose, holding his hand a glass of sparkling water. He drank it, saying, “This water cures all manner of diseases.” He plunged in again out of sight, and brought up another glass of clear water, and as he held it up, repeated the same words. I felt sad that he did not offer me some of the water. Said he, “There is a secret spring in the bottom of this river which cures all manner of diseases, and all who obtain it must plunge at a venture. No one can obtain it for another. Each must plunge for it himself.” As he drank the glass of water, I looked at his countenance. His complexion was fair and natural. He seemed to possess health and vigor. When I awoke, all my fears were dispelled, and I trusted my husband to the care of a merciful God, fully believing that he would return him to me in safety.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—Return to Connecticut"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Publishing and Traveling"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Publishing and Traveling",
+      "chapterTitle": "Chapter 18—Publishing and Traveling",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Visit to Mass. and N. H"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Visit to Vermont and Maine"
+      },
       "paragraphs": [
         {
           "pageRef": "114.1",
@@ -1291,19 +1268,19 @@
           "text": "Not long after this, terrible fear seized this woman. A horror rested upon her, and she began to confess. She even went from house to house among her unbelieving neighbors, and confessed that the man she had been living with for years was not her husband, that she ran away from England and left a kind husband and one child. She also confessed that she had professed to understand medicine, and had taken oath that the bottles of mixture she made cost her one dollar, when they cost her only twelve cents. Said that she had taken thirty dollars from a poor man by taking a false oath, and many such wicked acts she confessed, and her repentance seemed to be genuine. In some cases she restored where she had taken away wrongfully. In one instance she started on foot forty miles to confess. We could see the hand of God in this matter. He gave her no rest day nor night, until she confessed her sins publicly, that God’s work might be vindicated.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Visit to Mass. and N. H"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Visit to Vermont and Maine"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Visit to Vermont and Maine",
+      "chapterTitle": "Chapter 19—Visit to Vermont and Maine",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Publishing and Traveling"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Publishing Again"
+      },
       "paragraphs": [
         {
           "pageRef": "127.1",
@@ -1370,19 +1347,19 @@
           "text": "It was quite a disappointment to us not to be able to attend the conference at Oswego. Sunday the horse was able to travel, and Sr. B. and I journeyed on very slowly. As we were within five miles of Oswego it shut in dark, and thundered and lightened, and rained very hard. As we entered Oswego not a person was to be seen. The darkness was intense. We wished to find Bro. Goodwin’s. I was obliged to step from the wagon a number of times, and wait for the lightning’s flash to see where we were. In this way we passed on. Again I stepped from the wagon, and the vivid lightning showed me that we were opposite Bro. G.’s house. Those in the house were perfectly astonished to meet me so late at night in such a fearful storm. The only way they found the horse and wagon was by the lightning’s flash. As we entered the well-lighted, comfortable pilgrim’s home we felt grateful to God that he had preserved us on the road, and that our child was no worse.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Publishing and Traveling"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Publishing Again"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Publishing Again",
+      "chapterTitle": "Chapter 20—Publishing Again",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Visit to Vermont and Maine"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—The Review and Herald"
+      },
       "paragraphs": [
         {
           "pageRef": "136.1",
@@ -1449,19 +1426,19 @@
           "text": "At Utica we parted with Sr. B., my sister S. and our child, and went on our way to the East, while Bro. Abbey took them home with him. We had to make some sacrifice in our feelings to separate from those who were bound to us by tender ties; especially did our hearts cling to little Edson, whose life had been so much in danger. We could not be entirely free from anxious thoughts on his account.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Visit to Vermont and Maine"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—The Review and Herald"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "The Review and Herald",
+      "chapterTitle": "Chapter 21—The Review and Herald",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Publishing Again"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Removal to Saratoga Springs"
+      },
       "paragraphs": [
         {
           "pageRef": "143.2",
@@ -1528,19 +1505,19 @@
           "text": "“I related the vision given me for the church, and those who had acted a part in casting her off confessed to her heartily. It was an affecting time. Many wept aloud. The desponding were encouraged and strengthened. The work of God is going forward. The Lord wrought for the church, and we left them rejoicing, and journeyed to Amsterdam, where we found Bro. B. waiting to take us to his house. We were kindly received by the family, although they had not yet embraced our faith. We had a meeting with them. My husband hung up his chart and talked from it one hour and a half. Then Bro. B. talked very affectingly, expressing his deep interest for his family. Said he, ‘Wife and children, I am going to the kingdom. Will you go with me? If you do not, I shall not remain behind; I shall go if I go alone. If you will not go, it will do you no good to have me lost with you. I shall go, if I go alone. This is the truth; I must save my soul by obeying the truth.’ He plead with his family from a full heart. They were deeply affected. They will attend the conference at West Milton, and may the Lord give Bro. B. his family to go with him is our prayer. The brethren are very anxious we should come to Saratoga Springs to publish the paper. We shall abide by the decision of the church generally.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Publishing Again"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Removal to Saratoga Springs"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Removal to Saratoga Springs",
+      "chapterTitle": "Chapter 22—Removal to Saratoga Springs",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—The Review and Herald"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Removal to Rochester"
+      },
       "paragraphs": [
         {
           "pageRef": "152.1",
@@ -1607,19 +1584,19 @@
           "text": "That afternoon as we united in prayer, the blessing of the Lord rested upon us, and I was again shown the case of this deceived woman, and the danger of the church in listening to such teaching as came from her lips. Her course was calculated to disgrace the cause of God. Mrs. C. had a lawful protector, and with him should she abide, or in his company travel, and that by her fanatical course she had forfeited all claims to christian fellowship. And that the course of H. A. and Mrs. C. should be shunned, and protested against. And if the church did not cut loose from those who pursued such a course, and lift their voice against it, they would incur God’s frown, and be partakers with them in their evil deeds. And that the Lord had sent us to the church with a message, which if received, would save them from greater danger than they yet realized. Many had known, and deeply felt these wrongs, but others had viewed things differently. But they began to breathe free again, and receive strength to bear their plain testimony against wrongs which they knew had existed. They knew that I had not received information from any earthly source, and that the Lord had revealed these things to me; and they testified that I had related the matter better than they could, who were acquainted with all the circumstances. We had another interview with Bro. and Sr. B. The Lord was opening their eyes to see things in their true light. We returned from that journey with feelings of satisfaction, knowing that the Lord had wrought for his people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—The Review and Herald"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Removal to Rochester"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Removal to Rochester",
+      "chapterTitle": "Chapter 23—Removal to Rochester",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Removal to Saratoga Springs"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Eastern Tour"
+      },
       "paragraphs": [
         {
           "pageRef": "160.1",
@@ -1678,27 +1655,27 @@
         },
         {
           "pageRef": "164.2",
-          "text": "He sleeps in Jesus—peaceful rest— No mortal strife invades, his breast; No pain, or sin, or woe, or care, Can reach the silent slumberer there.",
+          "text": "He sleeps in Jesus—peaceful rest—\nNo mortal strife invades, his breast;\nNo pain, or sin, or woe, or care,\nCan reach the silent slumberer there.",
           "targetVerses": []
         },
         {
           "pageRef": "164.3",
-          "text": "He lived, his Saviour to adore, And meekly all his sufferings bore. He loved, and all resigned to God; Nor murmured at his chastening rod.",
+          "text": "He lived, his Saviour to adore,\nAnd meekly all his sufferings bore.\nHe loved, and all resigned to God;\nNor murmured at his chastening rod.",
           "targetVerses": []
         },
         {
           "pageRef": "165.1",
-          "text": "“Does earth attract thee here?” they cried, The dying Christian thus replied: While pointing upward to the sky, “My treasure is laid up on high.”",
+          "text": "“Does earth attract thee here?” they cried,\nThe dying Christian thus replied:\nWhile pointing upward to the sky,\n“My treasure is laid up on high.”",
           "targetVerses": []
         },
         {
           "pageRef": "165.2",
-          "text": "He sleeps in Jesus—soon to rise, When the last trump shall rend the skies; Then burst the fetters of the tomb, To wake in full, immortal bloom.",
+          "text": "He sleeps in Jesus—soon to rise,\nWhen the last trump shall rend the skies;\nThen burst the fetters of the tomb,\nTo wake in full, immortal bloom.",
           "targetVerses": []
         },
         {
           "pageRef": "165.3",
-          "text": "He sleeps in Jesus—cease thy grief; Let this afford thee sweet relief— That, freed from death’s triumphant reign, In heaven will he live again.",
+          "text": "He sleeps in Jesus—cease thy grief;\nLet this afford thee sweet relief—\nThat, freed from death’s triumphant reign,\nIn heaven will he live again.",
           "targetVerses": []
         },
         {
@@ -1711,19 +1688,19 @@
           "text": "Our little Edson was attacked, and we carried him to the great Physician. The disease was stayed in its progress. I took him in my arms, and in the name of Jesus rebuked the disease. He felt relief at once, and as a sister commenced praying for the Lord to heal him, the little fellow of three years looked up in astonishment and said, “They need not pray any more, for the Lord has healed me.” He was very weak. The disease made no further progress, but he gained no strength. Our faith was still to be tried. For three days he ate nothing.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Removal to Saratoga Springs"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Eastern Tour"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Eastern Tour",
+      "chapterTitle": "Chapter 24—Eastern Tour",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Removal to Rochester"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Nathaniel and Anna"
+      },
       "paragraphs": [
         {
           "pageRef": "166.1",
@@ -1805,19 +1782,19 @@
           "text": "He at length seemed to consecrate himself to God, and promised the Lord he would keep the Sabbath and serve him. He soon felt relief. The next morning the physician came, and as he entered, said, “I told my wife about one o’clock this morning that in all probability the young man was out of his trouble.” He was told that he was alive. The physician was surprised, and immediately ascended the stairs to his room, and as he examined his pulse, said, “Young man, you are better, the crisis is past, but it is not my skill that saved you, but a higher power. With good nursing you may get about again.” He gained rapidly, and soon took his place in the Office a converted man.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Removal to Rochester"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Nathaniel and Anna"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Nathaniel and Anna",
+      "chapterTitle": "Chapter 25—Nathaniel and Anna",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Eastern Tour"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Labors in Michigan"
+      },
       "paragraphs": [
         {
           "pageRef": "173.1",
@@ -1899,19 +1876,19 @@
           "text": "The following lines occasioned by his death, were written by Sr. Annie R. Smith: Gone to thy rest, brother! peaceful thy sleep; While o’er thy grave bending, in sorrow we weep, For the loved and the cherished, in life’s early bloom, Borne from our number, to the cold, silent tomb. Sweet be thy slumber! in quiet repose; Beneath the green turf, and the blossoming rose; O, soft is thy pillow, and lowly thy bed; Mournful the cypress that waves o’er the dead. Dark though the opinion that shaded his brow, The truth which he followed illumined it now; In the arms of his Saviour he fell to his rest, Where woes that await us pervade not his breast. Weep not for the Christian whose labor is done; Who, faithful to duty, the treasure has won. The jewel was fitted forever to shine, A gem in the casket, immortal, divine. Not long will earth’s bosom his precious form hide, And death’s gloomy portals from kindred divide; For swiftly approaching, we see the bright day, That brings the glad summons, Arise! come away!",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Eastern Tour"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Labors in Michigan"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Labors in Michigan",
+      "chapterTitle": "Chapter 26—Labors in Michigan",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—Nathaniel and Anna"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Second Visit to Michigan"
+      },
       "paragraphs": [
         {
           "pageRef": "179.1",
@@ -1998,19 +1975,19 @@
           "text": "Again I visited the physician, and as soon as he felt my pulse he said, “Madam, you are better. An entire change has taken place in your system; but the two women who visited me for counsel when you were last here are dead.” I told him it was not his medicine that had cured me, for I could use none of it. And as I was about to relate the wonderful dealings of the Lord with me, a poor laborer rushed into the room, almost beside himself, saying, “Doctor, they say I must die! that I am in consumption!” Large drops of sweat stood upon his brow. The physician tried to calm his excited mind while he examined his lungs. He waited his examination with intense anxiety. The physician shook his head, and told him he could not deceive him; that he had the quick consumption, and must soon die. His feelings overcame him, and he burst into tears. He had no hope in God, and the future to him was a fearful uncertainty. I was obliged to leave. Sister P., who now rests in the grave, had accompanied me, and related to the physician after I left, that the Lord had heard prayer for me, and restored me to health. Said he, “Her case is a mystery. I do not understand it.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Nathaniel and Anna"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Second Visit to Michigan"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Second Visit to Michigan",
+      "chapterTitle": "Chapter 27—Second Visit to Michigan",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Labors in Michigan"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Extreme Trials"
+      },
       "paragraphs": [
         {
           "pageRef": "188.1",
@@ -2077,19 +2054,19 @@
           "text": "We missed Anna very much. We would have kept her with us; but we were obliged to close her eyes in death, and habit her for the tomb, and lay her away to rest. Long had she cherished a hope in Jesus, and she looked forward with pleasing anticipation to the morning of the resurrection. We laid her beside dear Nathaniel in Mount Hope cemetery.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Labors in Michigan"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Extreme Trials"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Extreme Trials",
+      "chapterTitle": "Chapter 28—Extreme Trials",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Second Visit to Michigan"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—Captivity Turned"
+      },
       "paragraphs": [
         {
           "pageRef": "194.2",
@@ -2173,19 +2150,19 @@
           "text": "“We have felt the power and blessing of God for a few weeks past. God has been very merciful. He has wrought in a wonderful manner for my husband. We have brought him to our great Physician in the arms of our faith, and like blind Bartimaeus have cried. ‘Jesus, thou Son of David, have mercy on us;’ and we have been comforted. The healing power of God has been felt. All medicine has been laid aside, and we rely alone upon the arm of our great Physician. We are not yet satisfied. Our faith says, Entire restoration. We have seen the salvation of God, yet we expect to see and feel more. I believe without a doubt that my husband will yet be able to sound the last notes of warning to the world. For weeks past our peace has been like a river. Our souls triumph in God. Gratitude, unspeakable gratitude fills my soul for the tokens of God’s love which we have of late felt and seen. We feel like dedicating ourselves anew to God.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Second Visit to Michigan"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—Captivity Turned"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Captivity Turned",
+      "chapterTitle": "Chapter 29—Captivity Turned",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Extreme Trials"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—The West"
+      },
       "paragraphs": [
         {
           "pageRef": "203.1",
@@ -2262,19 +2239,19 @@
           "text": "I have wished that some mothers could be circumstanced for a short time as I have been for years, then they would prize the blessings they enjoy, and could better sympathize with me in my privations. We have prayed and labored for our children, and have restrained them. We have not neglected the rod, but before using it have first labored to have them see their faults, and then have prayed with them. We have our children understand that we should merit the displeasure of God, if we excused them in sin. And our efforts have been blessed to the good of our children. Their greatest pleasure is to please us. They are not free from faults, but we believe that they will yet be numbered with the lambs of Christ’s fold.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Extreme Trials"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—The West"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "The West",
+      "chapterTitle": "Chapter 30—The West",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—Captivity Turned"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Laodicean Testimony"
+      },
       "paragraphs": [
         {
           "pageRef": "212.2",
@@ -2356,19 +2333,19 @@
           "text": "I have since been shown the snare Satan had contrived to overthrow those at Wawkon [Waukon], and then through their influence, affect others. A disaffected party had settled in W., and honest souls, ignorant of their state of feelings, and reposing confidence in them, felt that it would be a great blessing to enjoy their society, but they were sadly disappointed. Instead of finding freedom, it was bondage. With some, there was a selfish desire for gain, a close, penurious spirit, and they took a course to injure the cause of God, and bring reproach upon the truth. Bro. J. N. L. in discouragement had gone to work at his trade. He was just about to purchase land, and make it his home there, when we visited the place. Satan had prepared things to his own mind. But the Lord sent us to the place in season to break Satan’s snare, that the captives might be released.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—Captivity Turned"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Laodicean Testimony"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Laodicean Testimony",
+      "chapterTitle": "Chapter 31—The Laodicean Testimony",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—The West"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—Systematic Benevolence"
+      },
       "paragraphs": [
         {
           "pageRef": "222.1",
@@ -2418,19 +2395,19 @@
           "text": "Young and old, God is now testing you. You are deciding your own eternal destiny. Your pride, your love to follow the fashions of the world, your vain and empty conversation, your selfishness, are all put in the scale, and the weight of evil is fearfully against you. You are poor, and miserable, and blind, and naked. While evil is increasing and taking deep root, it is choking the good seed which has been sown in the heart, and soon the word will be spoken to the angels of God concerning you, as was given concerning Eli’s house, that your sins shall not be purged with sacrifice nor offering for ever. Many, I saw, were flattering themselves that they were good Christians, who have not a single ray of light from Jesus. They know not what it is to be renewed by the grace of God. They have no living experience for themselves in the things of God. And I saw that the Lord was whetting his sword in heaven to cut them down. O that every cold, lukewarm professor could realize the clean work that God is about to make among his professed people. Dear friends, do not deceive yourselves concerning your condition. You cannot deceive God. Says the True Witness, “I know thy works.” The third angel is leading up a people, step by step, higher and higher. At every step they will be tested.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—The West"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—Systematic Benevolence"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "Systematic Benevolence",
+      "chapterTitle": "Chapter 32—Systematic Benevolence",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Laodicean Testimony"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 33—Vision at Monterey"
+      },
       "paragraphs": [
         {
           "pageRef": "230.1",
@@ -2477,19 +2454,19 @@
           "text": "The True Witness declares, “I know thy works.” The selfish, covetous heart will be tested. Some are not willing to devote to God a very small portion of the increase of their earthly treasure. They would start back with horror if you should speak of the principal. What have they sacrificed for God? Nothing. They profess to believe that Jesus is coming; but their works deny their faith. Every individual will live out all the faith he has. False-hearted professor, Jesus knows thy works. He hates your stinted offerings and lame sacrifices.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Laodicean Testimony"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—Vision at Monterey"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Vision at Monterey",
+      "chapterTitle": "Chapter 33—Vision at Monterey",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 32—Systematic Benevolence"
+      },
+      "nextChapter": {
+        "number": 35,
+        "title": "Chapter 34—Young Sabbath-keepers"
+      },
       "paragraphs": [
         {
           "pageRef": "238.1",
@@ -2633,19 +2610,19 @@
           "text": "I saw that the young do not take the burden nor feel the responsibility of the cause of God. Is it because God has excused them? Oh no. I saw that they excuse themselves. They are eased, and others are burdened. They do not realize that they are not their own. Their strength, their time, is not their own. They are bought with a price. A dear sacrifice was made for them, and unless they possess the spirit of self-denial and sacrifice, they can never possess the immortal inheritance.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—Systematic Benevolence"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 34—Young Sabbath-keepers"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "Young Sabbath-keepers",
+      "chapterTitle": "Chapter 34—Young Sabbath-keepers",
+      "prevChapter": {
+        "number": 34,
+        "title": "Chapter 33—Vision at Monterey"
+      },
+      "nextChapter": {
+        "number": 36,
+        "title": "Chapter 35—Visit to Ohio"
+      },
       "paragraphs": [
         {
           "pageRef": "250.3",
@@ -2842,19 +2819,19 @@
           "text": "The hope of eternal life is not to be taken up upon slight grounds. It is a subject to be settled between God and your own soul; settled for eternity. A supposed hope, and nothing more, will prove your ruin. Since you are to stand or fall by the word of God, it is to that word you must look for testimony in your case. There you can see what is required of you to become a Christian. Do not lay off your armor, nor leave the battle field until you have obtained the victory, and triumph in your Redeemer.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 33—Vision at Monterey"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 35—Visit to Ohio"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "Visit to Ohio",
+      "chapterTitle": "Chapter 35—Visit to Ohio",
+      "prevChapter": {
+        "number": 35,
+        "title": "Chapter 34—Young Sabbath-keepers"
+      },
+      "nextChapter": {
+        "number": 37,
+        "title": "Chapter 36—Visit to Illinois"
+      },
       "paragraphs": [
         {
           "pageRef": "265.1",
@@ -2911,19 +2888,19 @@
           "text": "At the time of the conference at Battle Creek, June, 1858, Sr. Hutchins, who now sleeps in Jesus, was greatly afflicted with sickness, and we all felt that she would then go down into the grave unless the Lord raised her up. While praying for her the power of God rested upon us all, and as it came upon me, I was taken off in vision. In that vision I was shown that in the sudden attack at Jackson, Satan designed to take my life to hinder the work I was about to write; but angels of God were sent to my rescue, to raise me above the effects of Satan’s attack. I saw, among other things, that I should be blest with better health than before the attack at Jackson.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 34—Young Sabbath-keepers"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 36—Visit to Illinois"
-      }
+      ]
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "Visit to Illinois",
+      "chapterTitle": "Chapter 36—Visit to Illinois",
+      "prevChapter": {
+        "number": 36,
+        "title": "Chapter 35—Visit to Ohio"
+      },
+      "nextChapter": {
+        "number": 38,
+        "title": "Chapter 37—Testimony for the Church"
+      },
       "paragraphs": [
         {
           "pageRef": "273.1",
@@ -2950,19 +2927,15 @@
           "text": "But Satan flatters some, through his chosen servants, as he flattered Eve in Eden. Thou shalt not surely die, and tells them there will be a season for repentance, a time of probation, when the filthy can be made pure. The co-workers with Satan and his angels carry the light into the future age, teaching probation after the advent of Christ, which deludes the sinner, and leads the cold-hearted professor to carnal security. He is careless and indifferent, and walks stumblingly over the hours of his probation. The light is made to reach far ahead, where all is total darkness. Michael stands up. Instead of mercy, the deluded sinner feels wrath unmixed with mercy. And they awake too late to this fatal deception. This plan was studied by Satan, and is carried out by ministers who turn the truth of God into a lie.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 35—Visit to Ohio"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 37—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "Testimony for the Church",
+      "chapterTitle": "Chapter 37—Testimony for the Church",
+      "prevChapter": {
+        "number": 37,
+        "title": "Chapter 36—Visit to Illinois"
+      },
       "paragraphs": [
         {
           "pageRef": "277.1",
@@ -3140,7 +3113,8 @@
         {
           "pageRef": "294.1",
           "text": "In bearing the testimony which the Lord has given me for the last fifteen years, I have been opposed by many who became my bitter enemies, especially those whose errors and sins have been revealed to me, and have been exposed by me. Some of these have carried out their feelings of revenge, as might be expected, in attacking the humble instrument, and circulating unfavorable reports against me.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Testimonies"
         },
         {
           "pageRef": "294.2",
@@ -3165,6 +3139,11 @@
         {
           "pageRef": "295.4",
           "text": "A special request is made that if any find incorrect statements in this book they will immediately inform me. The edition will be completed about the first of October; therefore send before that time. E. G. W.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "[Note: The following further account of experiences written after the issuance of the first limited printing of ”Spiritual Gifts“, volume II, on September 18, 1860, was included in subsequent editions. It appears here that the reader may have all that was published in all printings.--Trustees of the Ellen G. White publications.]",
           "targetVerses": []
         },
         {
@@ -3236,12 +3215,388 @@
           "pageRef": "300.2",
           "text": "God’s servants must bear a pointed testimony. It will cut the natural heart, and develop character. Brn. _____ and _____ moved with a perfect restraint upon them while in _____. Such preaching will never do the work that God designs to have accomplished. There is enough scringing, and crippling, and wrapping up pointed truths, which rebuke sin by the ministers of the nominal churches. Unless souls embrace the message aright, and their hearts are prepared to receive it, they had better let it entirely alone.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "In view of the slanderous reports circulated by a few individuals against bro. and sister White, we feel called upon to testify that we have been personally acquainted with them and their course since 1844, and therefore know that any statements that would represent them as being in any wise connected with, or countenancing in any degree, those fanatical abominations into which some in maine and elsewhere were drawn during the years 1844-1846, are wicked and malicious falsehoods. We have never known them to be in the least infected with the spirit or works of fanaticism, but on the contrary, as the untiring and unflinching opposers of the same.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "H. N. Smith, George Cobb,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "S. B. Belden, Lewis O. Stowell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Edward Andrews, Laura T. Stowell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "S. L. Andrews, Lewis B. Stowell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "A. S. Andrews, Marion C. Stowell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Cyprian Stevens, Sarah H. Stowell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Almira T. Stevens, N. N. Lunt,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Paulina R. Stevens, S. H. Lunt,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "F. J. Stevens, R. D. Waterman,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Stockbridge Howland D. W. Wright,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "L. M. Howland, Thomas Worcester,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "F. H. Howland, Lydia Bolton,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "R. D. Howland, P. A. Gammon,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "M. R. Aderton, Abram Barnes,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "S. W. Flanders.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Portland, Me., Aug. 10, 1858.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "As unfavorable reports are in circulation against eld. James White and wife, it is a pleasure to us to testify that we have been personally acquainted with them since 1844. they have had no sympathy with the no-work theory, voluntary humility, spiritual second advent, and spiritual union not in accordance with the law of marriage, but ever raised their voices against these different forms of fanaticism which prevailed with some in New England.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "N. N. Lunt, S. H. Lunt,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Jacob Mills, Thomas Worcester,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dorcas Wright, Phebe A. Gammon,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Elizabeth Haines, [This is Isaiah Libby.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Sr. H. of pages 30 and 69.]",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We bear cheerful testimony to the truthfulness of the statements relative to Elder Dammon, on pages 40, 41. As near as we can recollet we believe the circumstances of his arrest and trial to be fairly stated.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "H. A. Hannaford,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "WM. T. Hannaford, D. S. Hannaford,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "James Ayer, Sen., Mrs. R. W. Wood.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Topsham, Me., Aug. 6, 1860.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "The wonderful manifestation of the power of God in healing Sr. Frances Howland is correctly stated on pages 42-44, except the one who baptized her.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Stockbridge Howland F. H. Howland,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "L. M. Howland, R. D. Howland.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "In our opinion Sr. White has given a fair statement of the fanaticism in Maine, and her labors with the unfortunate victims of it, in pages 49-65.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Edward Andrews, Geo. Cobb,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "S. L. Andrews, Stockbridge Howland",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "A. S. Andrews, L. M. Howland,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Almira T. Stevens, F. H. Howland,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "P. R. Stevens, R. D. Howland,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "F. J. Stevens, Abram Barnes,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. G. Foy, S. W. Flanders.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "H. N. Smith.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We the undersigned know that sister White’s statement in regard to the sickness and recovery of Gilbert N. Collins on pp. 108 and 109 is correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Nancy Collins, G. N. Collins,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Melora A. Ashley.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "From personal knowledge we can testify that the statements on pages 124-127, relative to a certain woman who came among us in Camden, are correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "C. B. Preston, E. A. Preston.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "As to what is stated on pages 133, 134, we know these things to be facts which cannot be gainsaid.*",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Alonzo Abbey, Diana Abbey,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Ira Abbey, Rhoda Abbey.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We have read pages 136-140 of Sr. White’s book, and in our opinion her statements are correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Wm. Harris, Hiram Edson,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "L. M. Harris, Esther M. Edson,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "from a knowledge of the main points stated on pages 152-156, we can say, they are correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "John S. Wager. Mary Wager.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Bristol, Vt., Aug. 17, 1860.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We were personally acquainted with the circumstances of Sr. White’s visit to Vergennes, mentioned on pages 157-159, and regard them correct. It should be H. Allen, Instead of S. Allen.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Henry Gardner, D. S. Gardner.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "C. W. Sperry, R. A. Sperry.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We were present at the meeting at Jackson, described by Sr. White on pages 181, 182, and regard her statement correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "A. A. Dodge, C. Dodge,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "D. R. Palmer, A. Palmer,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Cyrenius Smith, Louisa Smith,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. P. Kellogg, Ann J. Kellogg.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. N. Loughborough.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "From personal knowledge of the leading facts stated on pages 184-188, relative to Sr. White’s suffering with her heart disease, swelling on her eyelid, apoplexy, and miraculous restoration in answer to prayer, we can testify to their truthfulness.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Uriah Smith, S. T. Belden,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "G. W. Amadon, S. B. Belden,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. N. Loughborough, M. J. Loughborough,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Cynthia Bacheller, Roxanna Cornell,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Caroline Orton, Drusilla Lamson,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. W. Bacheller.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We have read the statements of sister White on pp. 219-222 in regard to the visit to Wawkon [Waukon], &C. the statements are correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. N. Loughborough, M. J. Loughborough,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "H. N. Smith.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Jackson, Mich., Aug. 16, 1860.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "We witnessed, in our own house, the sudden prostration and recovery of Sr. White, stated on page 271.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "D. R. Palmer, A. Palmer.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 36—Visit to Illinois"
-      }
+      ]
     }
   ]
 }
