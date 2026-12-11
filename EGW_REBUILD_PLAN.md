@@ -58,3 +58,4 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Testimonies to Ministers and Gospel Workers (`tm`, 1923)** — 86 chapters (+ Preface), 1,577 paragraphs, 305 inline sub-headings, 163,085 words
 - [x] **Gospel Workers (1892) (`gw92`, 1892)** — 3 sections (+ Preface), 1,194 paragraphs, 129 inline sub-headings, 150,175 words
 - [x] **Gospel Workers (1915) (`gw`, 1915)** — 12 sections (+ Preface), 1,600 paragraphs, 233 inline sub-headings, 135,328 words
+- [x] **Counsels to Parents, Teachers, and Students (`ct`, 1913)** — 14 sections (+ Preface), 1,583 paragraphs, 325 inline sub-headings, 140,931 words
