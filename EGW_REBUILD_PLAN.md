@@ -60,3 +60,5 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Gospel Workers (1915) (`gw`, 1915)** — 12 sections (+ Preface), 1,600 paragraphs, 233 inline sub-headings, 135,328 words
 - [x] **Counsels to Parents, Teachers, and Students (`ct`, 1913)** — 14 sections (+ Preface), 1,583 paragraphs, 325 inline sub-headings, 140,931 words
 - [x] **The Spirit of Prophecy, Vol. 4 (`4sp`, 1884)** — 38 chapters (+ Preface), 1,105 paragraphs, 133,665 words
+- [x] **Life Sketches of Ellen G. White (`ls`, 1915)** — 61 chapters (+ Preface), 1,561 paragraphs, 226 inline sub-headings, 131,826 words
+- [x] **The Spirit of Prophecy, Vol. 3 (`3sp`, 1878)** — 72 chapters (+ Preface & explanation), 2,069 paragraphs, 241,728 words
