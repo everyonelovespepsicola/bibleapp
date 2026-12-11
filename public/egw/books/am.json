@@ -6,7 +6,11 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "An Appeal to Mothers",
+      "chapterTitle": "Introductory Remarks",
+      "nextChapter": {
+        "number": 2,
+        "title": "Appeal to Mothers Relative to the Great Cause of the Physical, Mental and Moral Ruin of Many of the Children of Our Time"
+      },
       "paragraphs": [
         {
           "pageRef": "iii.1",
@@ -27,16 +31,21 @@
           "pageRef": "iv.2",
           "text": "But if considerations which connect themselves with this present life are not sufficient to move you, look beyond this state of being, cast your eye over into eternity, ponder its effects upon your eternal destiny, and as you value eternal life, shun a vice which will forever debar you from the presence of him who has said, “Be ye holy for I am holy.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Trustees of the S.D.A. Publishing Association.",
+          "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Appeal to Mothers Relative to the Great Cause of the Physical, Mental and Moral Ruin of Many of the Children of Our Time"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Appeal to Mothers Relative to the Great Cause of the Physical, Mental and Moral Ruin of Many of the Children of Our Time",
+      "prevChapter": {
+        "number": 1,
+        "title": "Introductory Remarks"
+      },
       "paragraphs": [
         {
           "pageRef": "5.1",
@@ -325,11 +334,7 @@
           "text": "Now is the time of preparation. None need to expect that God will do the work of preparing and fitting them up, without their efforts. It is for them to work the works of righteousness, and crowd all the right-doing they can into the little space of time allotted to them before probation closes, that they may have a clean record in Heaven.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "An Appeal to Mothers"
-      }
+      ]
     }
   ]
 }

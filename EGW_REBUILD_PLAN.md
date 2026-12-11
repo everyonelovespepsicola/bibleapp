@@ -78,6 +78,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **The Sanctified Life (`sl`, 1889)** — 11 chapters (+ intro), 203 paragraphs, 59 inline sub-headings, 21,929 words
 - [x] **A Solemn Appeal (`sa`, 1870)** — 5 chapters, 180 paragraphs, 2 inline sub-headings
 - [x] **An Appeal to the Youth (`ay`, 1864)** — 1 section, 110 paragraphs, 19 inline sub-headings, 8,692 words
+- [x] **An Appeal to Mothers (`am`, 1864)** — 2 sections, 62 paragraphs, 7,972 words
 
 ---
 
@@ -96,5 +97,4 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **Christian Experience and Views (1851) (`exv`, 1851)**
 - [ ] **Manual for Canvassers (`mc`, 1902)**
 - [ ] **A Call to Medical Evangelism (`cme`, 1910)**
-- [ ] **An Appeal to Mothers (`am`, 1864)**
 - [ ] **A Word to the Little Flock (`wlf`, 1847)**
