@@ -71,6 +71,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Spiritual Gifts, Vol. 2 (`2sg`, 1860)** — 37 chapters (+ Preface), 604 paragraphs, 73,418 words
 - [x] **Spiritual Gifts, Vol. 3 (`3sg`, 1864)** — 23 chapters (+ Preface), 557 paragraphs, 75,789 words
 - [x] **Spiritual Gifts, Vol. 4a (`4asg`, 1864)** — 19 chapters, 369 paragraphs, 51,315 words
+- [x] **Supplement to Experience and Views (1854) (`exv54`, 1854)** — 4 chapters, 87 paragraphs, 5 inline sub-headings, 10,302 words
 
 ---
 
@@ -94,7 +95,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **The Sanctified Life (`sl`, 1889)**
 - [ ] **Manual for Canvassers (`mc`, 1902)**
 - [ ] **A Call to Medical Evangelism (`cme`, 1910)**
-- [ ] **Supplement to Experience and Views (1854) (`exv54`, 1854)**
 - [ ] **An Appeal to the Youth (`ay`, 1864)**
 - [ ] **An Appeal to Mothers (`am`, 1864)**
 - [ ] **A Word to the Little Flock (`wlf`, 1847)**
