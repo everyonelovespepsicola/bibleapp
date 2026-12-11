@@ -6,8 +6,14 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "An Appeal to the Youth",
+      "chapterTitle": "His Mother’s Letters",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "My Dear Children,",
+          "targetVerses": [],
+          "subHeading": "Volney, Iowa, Dec. 24, 1857"
+        },
         {
           "pageRef": "40.1",
           "text": "Here we are, twelve miles from Waukon. We have had a tedious time in getting thus far. Yesterday our horses for miles had to plow through snow very deep, but on we came, feeling confident that our mission was of God. Last Monday we could get no food that was fit to eat, and therefore rode in the coldest weather I ever saw, from morning until night, with nothing to eat but one apple. Oh, how thankful I shall be to see home, sweet home, again, and my three dear boys, Henry, Edson, and Willie.",
@@ -27,17 +33,18 @@
           "pageRef": "41.1",
           "text": "I hope, dear Henry, that you are a good boy, and are happy in doing right. Continue to strive to be faithful in all things. We received your letter, and were much pleased to hear from you. We think you have made improvements in setting type. Be faithful, children, in all things. The Lord will soon come and take the good and holy to himself. We want you to live among the pure and holy angels in heaven, and wear a crown of gold, and eat of the tree of life. Trust in the Lord at all times. Listen to the voice of conscience. Love God and you will have his approving smile. What a thought, to have the great God, the maker of the heavens and the earth, to smile upon and love you. Dear children, seek for this, pray for it, live for it.",
           "targetVerses": []
-        }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Green Spring, Ohio, March 2, 1858"
-      }
-    },
-    {
-      "chapterNumber": 2,
-      "chapterTitle": "Green Spring, Ohio, March 2, 1858",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Henry and Edson,",
+          "targetVerses": [],
+          "subHeading": "Green Spring, Ohio, March 2, 1858"
+        },
         {
           "pageRef": "42.1",
           "text": "Dear children, your mother has not forgotten you. She thinks of you many times every day. We hope you will be good and faithful children. I have been thinking, what if either of you should be taken sick and die, and your father and mother see you no more? Would you be prepared to die? Do you love God better than any one else? Can you forget your play to think of God, to go away alone and ask him for Jesus’ sake to forgive your sins? I know that much of your time is taken up with your studies, and with doing errands; but, dear children, don’t forget to pray. The Lord loves to have children pray to him. And if you really repent and feel sorry for your sins, God will forgive your sins for Jesus’ sake.",
@@ -57,21 +64,18 @@
           "pageRef": "44.1",
           "text": "Be good to Willie. Love him. Teach him right things. If you do wrong, you not only sin yourselves, but you teach him to sin. When you do wrong, you teach him to do wrong; so double sin rests upon you. Always act as you would like to see Willie act. Always speak pleasantly to him, and try to make him happy.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "An Appeal to the Youth"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Somerville, Mass., Sept. 6, 1859"
-      }
-    },
-    {
-      "chapterNumber": 3,
-      "chapterTitle": "Somerville, Mass., Sept. 6, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Son Henry,",
+          "targetVerses": [],
+          "subHeading": "Somerville, Mass., Sept. 6, 1859"
+        },
         {
           "pageRef": "44.2",
           "text": "We received your letter, and were very glad to hear from you. You must write oftener. Send us a letter at Topsham. Think of everything you have left there and wish us to bring, and we will try to do so.",
@@ -101,21 +105,18 @@
           "pageRef": "47.1",
           "text": "I must close. Do right because you love to. Preserve these letters I write to you, and read them often, and if you should be left without a mother’s care, they will be a help to you.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Green Spring, Ohio, March 2, 1858"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Topsham, Maine, Sept. 20, 1859"
-      }
-    },
-    {
-      "chapterNumber": 4,
-      "chapterTitle": "Topsham, Maine, Sept. 20, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children,",
+          "targetVerses": [],
+          "subHeading": "Topsham, Maine, Sept. 20, 1859"
+        },
         {
           "pageRef": "47.2",
           "text": "We received your letters today. We are now in our old home, at brother Howland’s. I am writing in the room where we first commenced house-keeping. In this room we prayed for you, Henry, and when the hand of death seemed to be upon you, the Lord in mercy raised you up in answer to fervent prayer. In this room we have suffered poverty and trial, yet brother Howland’s family were ever true friends to us in time of need. In this room we have realized the signal power of God, and enjoyed the rich blessing of his salvation. This room is endeared to me by past recollections. It is called my room.",
@@ -125,21 +126,18 @@
           "pageRef": "47.3",
           "text": "I feel very anxious for the salvation of my children. Especially, you, Henry, my eldest son, whose life God has so graciously spared. Dedicate yourself to God in your youth. Love him and serve him. This is our earnest prayer. Render to God a life of cheerful, willing obedience. Tell the Lord your desires, and heartily repent of your sins. Seek his forgiveness with all your heart. Be in earnest and he will be found of you. He will bless you, and give you the sweet evidence that he accepts you. He will love you with more than a father or mother’s love. We want you to be happy, and saved with the redeemed.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Somerville, Mass., Sept. 6, 1859"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Topsham, Maine, Sept. 20, 1859"
-      }
-    },
-    {
-      "chapterNumber": 5,
-      "chapterTitle": "Topsham, Maine, Sept. 20, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Little Willie,",
+          "targetVerses": [],
+          "subHeading": "Topsham, Maine, Sept. 20, 1859"
+        },
         {
           "pageRef": "48.1",
           "text": "I will write you a few lines, as I have written to Henry and Edson. We hope little Willie is well, and happy, and striving to be a good, obedient boy. We shall be glad to see you, my dear boy, again, and hear your loving voice. We want you to be good, pleasant, and lovely; then every one will love you.",
@@ -159,21 +157,18 @@
           "pageRef": "49.2",
           "text": "I thought then how bad I should feel if my little Willie was so disagreeable. Now, Willie, that wicked boy’s pretty clothes and handsome face did not make people love him. His behaviour was bad, and made those who had the care of him ashamed of him. All seemed pleased to get rid of the troublesome little fellow. If Willie acts prettily, if he is gentle, kind, and obedient, his father and mother, and all good people, will love him.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Topsham, Maine, Sept. 20, 1859"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Newport, N. H., Oct. 4, 1859"
-      }
-    },
-    {
-      "chapterNumber": 6,
-      "chapterTitle": "Newport, N. H., Oct. 4, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Henry,",
+          "targetVerses": [],
+          "subHeading": "Newport, N. H., Oct. 4, 1859"
+        },
         {
           "pageRef": "50.1",
           "text": "My heart has been pained to witness the movements of an unfortunate child, without a mind. His skin is fair, his features good; but he has no intellect. Dear Henry, how thankful I felt to the Lord that my dear boys were blessed with intellect. I would not have you, my Henry, like that poor boy, for a house full of gold. How thankful should you be that the Lord has blessed you with quite good health, and with your reason.",
@@ -188,21 +183,18 @@
           "pageRef": "51.1",
           "text": "Dear Henry, acquaint yourself with your own faults. You know where you err, and you are getting to be of that age that you should not depend wholly on us to tell you that you shall not do this, or that, but study before you move. Ask yourself, Is this right? will it lead to evil? will it lead to unfaithfulness? will it lead to deception, or falsehood? shall I feel just as happy after I do this as before? You can, by thus considering, often decide yourself what right is. Do nothing that you would not wish us to know. We shall not be unreasonable. You may, my dear boy, open your whole heart to us, and you need conceal nothing from us. Who are so well calculated to direct or counsel you aright, as your parents? Your interest and welfare is certainly dearer to them than it could be to any others. It is their study how to make you happy, and teach you the ways of the Lord. Trust your parents ever with your heart’s secrets, and they will tenderly counsel you. I must close. Be faithful, be kind, be obedient. Love the dear Saviour.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Topsham, Maine, Sept. 20, 1859"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Enosburg, Vt., Oct. 15, 1859"
-      }
-    },
-    {
-      "chapterNumber": 7,
-      "chapterTitle": "Enosburg, Vt., Oct. 15, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Edson,",
+          "targetVerses": [],
+          "subHeading": "Enosburg, Vt., Oct. 15, 1859"
+        },
         {
           "pageRef": "52.1",
           "text": "The Lord has been very merciful to me on this journey, and has given me better health than I have had for one year. I have felt quite light-hearted, and at times have felt the sweet peace of God resting upon me. How is it with you, Eddie? Are you any homesick, or do you keep so busy you do not find time to be homesick? I suppose your time is all usefully employed. We do not mean that you shall work all the time. Light work will not hurt you, but be healthy exercise for you. We hope you will make some progress in your studies while we are absent. Be faithful, dear Eddie, and take a right course, that those who so kindly care for you may love and respect you. I have been so grateful to hear such good news from you, that you were trying to do right, and that you had not been wrong, or caused the family grief that you are with.",
@@ -212,21 +204,18 @@
           "pageRef": "52.2",
           "text": "I want to tell you a little circumstance. Yesterday we were with a family where there was a poor sick lame boy. He is a cripple for life, and never will be able to walk or run like other boys. We inquired into the case, and found this poor boy’s affliction was caused by his going into a brook of water when he was warm. He has since been a great sufferer. He has an ugly sore on his hip which runs all the time, and one limb is drawn up some inches shorter than the other. He is a pale, sickly, feeble little fellow; has been so five years. You may sometimes think we are too careful of you, and are too particular to keep you out of the river. My dear boy, think of this poor cripple. How easy it is for young children like you to be a little careless, or venturesome, and make themselves cripples or invalids for life. I thought, what if this poor boy was mine; what if I should be compelled to see you suffer so. Oh, how my heart would ache that I had not been more careful of you. Eddie, I could but weep as I thought of these things. Your father and mother love you very much. We instruct and warn you for your good.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Newport, N. H., Oct. 4, 1859"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Brookfield, N. Y., October, 30, 1859"
-      }
-    },
-    {
-      "chapterNumber": 8,
-      "chapterTitle": "Brookfield, N. Y., October, 30, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Henry and Edson,",
+          "targetVerses": [],
+          "subHeading": "Brookfield, N. Y., October, 30, 1859"
+        },
         {
           "pageRef": "53.1",
           "text": "I will write you a few lines. You remember, Henry, in my last letter to you I made a suggestion of what I thought to be a good plan. I do not enforce this; I merely suggest it. I would not bind anything upon you that is tedious or burdensome. But I thought such a plan as I suggested, if you could see the help it would be to you in having a principle, and in forming a good character, you would readily adopt it.",
@@ -246,21 +235,18 @@
           "pageRef": "56.1",
           "text": "You are none too young to be good Christians, and have children’s experience in the Christian life, and know that your sins are washed away in the blood of your Redeemer. Time is short, dear children, and we want you to love God, and be prepared to dwell with pure and good angels in the city of God. Nothing but goodness and purity, honesty and holiness, can enter heaven. The Lord knows you are young, and he will help you to do right, and give you grace to overcome every wrong, every evil. You may not obtain the entire victory at once; but persevere, keep trying. Say, I will do right, I will resist evil, and the Lord will help me.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Enosburg, Vt., Oct. 15, 1859"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Iowa City, Iowa, March 3, 1860"
-      }
-    },
-    {
-      "chapterNumber": 9,
-      "chapterTitle": "Iowa City, Iowa, March 3, 1860",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Henry and Edson,",
+          "targetVerses": [],
+          "subHeading": "Iowa City, Iowa, March 3, 1860"
+        },
         {
           "pageRef": "57.1",
           "text": "It is almost dark. I can write but a few lines this evening. I wish this to be put in the Office tomorrow. I was glad to learn that you had been to visit Mrs. F., and that you enjoyed the visit.",
@@ -297,6 +283,16 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Willie,",
+          "targetVerses": []
+        },
+        {
           "pageRef": "60.2",
           "text": "I have just finished a letter to your brothers, and will write a few lines to you. I should so love to take you, my sweet Willie, in my arms this moment; but this cannot be. I hope we shall be returned home safely, that we can see you all again in our own happy home. Willie, you must be a good boy; you must overcome an impatient spirit. To be impatient, is not to be willing to wait, to want everything you desire in a moment. You must say to yourself, I’ll wait. “He that is slow to anger, is better than the mighty; and he that ruleth his spirit, than he that taketh a city.” Willie, if you would be happy, you must rule well your own spirit. Be obedient to Jenny, love your brothers, and be good all day, and the Lord will love you,—every one will love you.",
           "targetVerses": []
@@ -305,21 +301,18 @@
           "pageRef": "61.1",
           "text": "Willie, dear boy, you have been our sunshine, and I have prayed that you might always be the same pure, sweet Willie. Try to do right. Be kind, be patient and loving. The Lord loves little children, and when they try to do right, he is pleased with them. When you go to your grand-father’s, you must not act rough and boisterous, but gentle and mild. When the boys go to the Office, you must try and not be lonesome. Make yourself contented and happy. Don’t fret, but learn to be patient, my dear boy. We love you very much, and will now say good by for the present.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Brookfield, N. Y., October, 30, 1859"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Iowa City, Iowa, March 14, 1860"
-      }
-    },
-    {
-      "chapterNumber": 10,
-      "chapterTitle": "Iowa City, Iowa, March 14, 1860",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Willie,",
+          "targetVerses": [],
+          "subHeading": "Iowa City, Iowa, March 14, 1860"
+        },
         {
           "pageRef": "61.2",
           "text": "We have not forgotten you, my dear boy. When we see other little children around, we long to get our little Willie in our arms again, and press his little soft cheek, and receive his kiss. In about five weeks we shall be at home again, and then, Willie, we will work in the garden, and tend the flowers and plant the seeds. You must be a good, sweet, little boy, and love to obey Jenny and Lucinda. Give up your will, and when you wish to do anything very much, inquire, Is it not selfish? You must learn to yield your will and your way. It will be a hard lesson for my little boy to learn, but it will in the end be worth more to him than gold. [By the blessing of God and his mother’s instructions, Willie has overcome the impatient spirit which he sometimes manifested when quite young, and he now possesses a most affectionate, amiable, and obedient disposition. A.P.P.] Learn, my dear Willie, to be patient, to wait others’ time and convenience; then you will not get impatient and irritable. The Lord loves those little children who try to do right, and he has promised that they shall be in his kingdom. But wicked children God does not love. He will not take them to the beautiful City, for he only admits the good, obedient, and patient children there. One fretful, disobedient child, would spoil all the harmony of heaven. When you feel tempted to speak impatient and fretful, remember the Lord sees you, and will not love you if you do wrong. When you do right and overcome wrong feelings, the Lord smiles upon you.",
@@ -329,21 +322,18 @@
           "pageRef": "63.1",
           "text": "Although he is in heaven, and you cannot see him, yet he loves you when you do right, and writes it down in his book; and when you do wrong, he puts a black mark against you. Now, dear Willie, try to do right always, and then no black mark will be set down against you; and when Jesus comes he will call for that good boy Willie White, and will put upon your head a wreath of gold, and put in your hand a little harp that you can play upon, and it will send forth beautiful music, and you will never be sick, never be tempted then to do wrong; but will be happy always, and will eat of rich fruit, and will pluck beautiful flowers. Try, try, dear boy, to be good.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Iowa City, Iowa, March 3, 1860"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Marion, Iowa, March 18, 1861"
-      }
-    },
-    {
-      "chapterNumber": 11,
-      "chapterTitle": "Marion, Iowa, March 18, 1861",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children, Henry, Edson, and Willie,",
+          "targetVerses": [],
+          "subHeading": "Marion, Iowa, March 18, 1861"
+        },
         {
           "pageRef": "63.2",
           "text": "We are now at Bro. Snook’s. This is a good home. When I see their little babe, and take it in my arms, I yearn for my own dear babe which we laid in Oak Hill Cemetery; but I will not permit one murmuring thought to arise. I enjoy the society of this family. Sister Snook is an excellent woman.",
@@ -363,21 +353,18 @@
           "pageRef": "64.3",
           "text": "Little Willie, you must be a sweet, good-tempered little boy. May the Lord bless you all, dear children. This is our earnest prayer. Do not fail to write us.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Iowa City, Iowa, March 14, 1860"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Dartmouth, Mass., Sept. 15, 1859"
-      }
-    },
-    {
-      "chapterNumber": 12,
-      "chapterTitle": "Dartmouth, Mass., Sept. 15, 1859",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children,",
+          "targetVerses": [],
+          "subHeading": "Dartmouth, Mass., Sept. 15, 1859"
+        },
         {
           "pageRef": "65.1",
           "text": "You should feel grateful to God for his care over you. Morning and evening you should have an interest in, and respect for, the hour of prayer, and from your hearts offer to God true gratitude. Shut out from your thoughts everything which would divert the mind from God, and while others are praying, fix your thoughts upward. When you pray, tell the dear Saviour just what you want in order to be kept from sin, and that you may have a heart to glorify him. Jesus deserves your gratitude and love. If you lack these things you cannot be children of God. Jesus can give you strength to overcome every fault. He can strengthen you in your purposes to do right. Keep from bad company. If you are annoyed or threatened in the streets by quarrelsome boys, do not retaliate. It is truly noble to forgive and pass over a wrong; but it is mean and cowardly to revenge an injury. Let me entreat you to be above everything like engaging in a dispute, or speaking disrespectfully or sneeringly of those who annoy you, and do not respect themselves enough to behave properly. Such boys are to be pitied. They have but little happiness.",
@@ -387,21 +374,18 @@
           "pageRef": "66.1",
           "text": "Seek to set a noble example to others, and make them happy. Do not repeat things which you have heard to the injury of another. Ever seek to make peace. Jesus says, “Blessed are the peacemakers; for they shall be called the children of God.” If you, my dear children, strive to make peace with one another, and ever love as brothers should, you will be blessed. Reflect, dear boys, if one of you should die and be laid in the silent grave, how bitterly would the living feel over every unkind word that had been spoken, every act which had grieved—all would be revived. Every little unkindness would prove a thorn to wound your heart.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Marion, Iowa, March 18, 1861"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Plum River, Ills. March 25, 1861"
-      }
-    },
-    {
-      "chapterNumber": 13,
-      "chapterTitle": "Plum River, Ills. March 25, 1861",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Sons, Henry, Edson, and Willie,",
+          "targetVerses": [],
+          "subHeading": "Plum River, Ills. March 25, 1861"
+        },
         {
           "pageRef": "66.2",
           "text": "I have been troubled in mind in regard, to you. The evening after the Sabbath I dreamed I was watching over Edson. He had been very sick, and was dying. Oh the anguish of my heart in that hour. I could not have the evidence that he loved God, and was prepared to die. I called Henry to me and told him that he and Willie were all that were left me. The three-fold cord was broken, and how lonely we all felt. I thought in my dream of the death-struggle of my dear babe, and next of Edson, and then of the unprepared state in which he died, and it seemed that my heart would break. I awoke myself weeping aloud.",
@@ -416,21 +400,18 @@
           "pageRef": "68.1",
           "text": "I am not writing to reprove you, children. You have been very kind, obedient children to us—sometimes wayward, but not stubborn. I hope you do not look at others who act wrong, and flatter yourselves that you are righteous, because you do better than they, but think seriously upon the good instruction you have had, and then inquire if you should not be far in advance of what you are. In short, have you not had sufficient light to yield your hearts to God, and love to follow Jesus, and be influenced by his sweet Spirit?",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Dartmouth, Mass., Sept. 15, 1859"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Eagle Harbor, N. Y., July 26, 1861"
-      }
-    },
-    {
-      "chapterNumber": 14,
-      "chapterTitle": "Eagle Harbor, N. Y., July 26, 1861",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children, Henry and Edson,",
+          "targetVerses": [],
+          "subHeading": "Eagle Harbor, N. Y., July 26, 1861"
+        },
         {
           "pageRef": "68.2",
           "text": "We have not forgotten you, dear boys; but we often think of you, and pray that blessing of God may be with you. We are anxious that you should form correct habits. We are from you so much, and you are left so much to yourselves, that you may be in danger of falling into careless habits, which will not increase your happiness, and which may make those around you unhappy. I have just been reading in a book entitled, “How to be a Man.” I will copy a few lines, and you can apply as your case is met. “Slovenliness. A slovenly boy makes himself a deal of needless trouble, and greatly tires the patience of his mother. If you go into his room you find it always in confusion. His things are scattered about, here and there, some on the bed, some on the chairs, and some on the floor, but none in their places. He either has no particular place for anything, or else he takes no pains to put things in their places. He leaves a thing where he uses it. Hence if he wants anything he never knows where to look for it, unless he happens to remember where he used it last. He must waste his time in hunting for it. Hence you will often hear him impatiently inquiring if any one has seen his things, when he ought himself to know where they are. If he goes into another person’s room, whatever article he lays his hand upon is misplaced. And so it is if he uses any of his father’s tools. He never thinks of putting anything where he found it. He throws it down carelessly wherever he happens to be, or else puts it in the wrong place. With these untidy habits, is associated carelessness. He never seems to be thinking what he is about. He lays his hat on a chair, or throws it upon the floor. Thus he tries the patience of his mother, and makes himself unwelcome at his own home.”",
@@ -442,6 +423,16 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Willie,",
+          "targetVerses": []
+        },
+        {
           "pageRef": "71.1",
           "text": "I have just finished a letter to your brothers, and will now write you a few lines. I was glad to hear that you loved to visit grandpa and grandma White. Tell them that we have not forgotten them. We wish them to have a special care for their health. We hope they are well and happy. You must do your part to make them happy. They love you, Willie, very much, because you are not mischievous, and do not make them trouble by disarranging grandfather’s tools. You should never grieve them by being noisy, for this often annoys aged people.",
           "targetVerses": []
@@ -450,21 +441,18 @@
           "pageRef": "71.2",
           "text": "Be mild and gentle. You know that you dislike very much to play with rough, noisy boys. You feel annoyed with their ways. When you notice their failures, never do what you dislike in them. You have been a great comfort to us, because you have always been so anxious to do as we wished you to. This is right. You will be happy as long as you possess this spirit, and are so obedient. Visit your grandparents often, and study to make them happy, and they will always love you. Don’t forget to pray, Willie. You love to go aside with your mother and spend a few moments in prayer. You can do the same although I am not with you. Jesus, the dear Saviour, will hear you just the same when alone. Don’t neglect these seasons of prayer, my dear boy.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Plum River, Ills. March 25, 1861"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Rochester, N. Y., July, 1861"
-      }
-    },
-    {
-      "chapterNumber": 15,
-      "chapterTitle": "Rochester, N. Y., July, 1861",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children, Henry and Edson,",
+          "targetVerses": [],
+          "subHeading": "Rochester, N. Y., July, 1861"
+        },
         {
           "pageRef": "72.1",
           "text": "I will now write some things which are the opposite of slovenly and careless habits, copied from the same book from which the extract in my former letter was taken:",
@@ -479,21 +467,18 @@
           "pageRef": "73.1",
           "text": "We want you, dear boys, to be patterns of neatness and order. Willie looks to you for example. He has great confidence that you do everything about right. Any wrong, careless habits in you, would be learning your youngest brother lessons which would make him unhappy, and cause us much inconvenience and grief. We are absent from you much, and you should feel that a responsibility rests upon you, my dear boys, to strictly guard yourselves from falling into wrong habits, and also save your brother Willie from doing wrong. A noble example before him, will do much to influence him to preserve correct habits. We commit you to God, earnestly praying that his angels may guard you all three, and incline your hearts to love him.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Eagle Harbor, N. Y., July 26, 1861"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Grass River, N. Y. Aug., 1861"
-      }
-    },
-    {
-      "chapterNumber": 16,
-      "chapterTitle": "Grass River, N. Y. Aug., 1861",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children,",
+          "targetVerses": [],
+          "subHeading": "Grass River, N. Y. Aug., 1861"
+        },
         {
           "pageRef": "74.1",
           "text": "We, your father and mother, feel a deep interest for you. You may sometimes think that your parents are too strict, that they watch you too closely; but, dear boys, our love for you is great. We have dedicated you to God. You are his, and we must keep you separate from the world, that you may be the Lord’s. We want your lives to be right and pleasing in his sight. Don’t feel discouraged, my children. Satan is ready to lead your young minds; but go to God, seek him for strength, pray much, give your hearts’ best affections to him.",
@@ -508,21 +493,18 @@
           "pageRef": "75.2",
           "text": "We want you saved. We want you to be just right, and to live for God, and be an honor to his cause. Watch, Edson, against your besetments. Be sober, be watchful, and God will enable you to overcome. My dear little Willie, may the Lord bless you. We shall pray for you. Pray for yourselves.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Rochester, N. Y., July, 1861"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Lodi, Wis., March 5, 1862"
-      }
-    },
-    {
-      "chapterNumber": 17,
-      "chapterTitle": "Lodi, Wis., March 5, 1862",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children,",
+          "targetVerses": [],
+          "subHeading": "Lodi, Wis., March 5, 1862"
+        },
         {
           "pageRef": "76.1",
           "text": "We have been having the most tedious snow-storm I have witnessed since we came from Maine. It commenced to snow last Sabbath, and has snowed and blowed until today, Tuesday. We can say with grateful hearts, the Lord is with us. We have had an unusual degree of freedom in the Lord. We hope you are well at home. We do not forget to pray for you. We believe the Lord will have a care for you, our dear children. We have entrusted you to his care. We are very anxious for your salvation, and pray earnestly that you may be lambs of Christ’s fold, and have the constant watchcare of the good Shepherd. I feel grateful that I can leave you and feel so free in regard to home.",
@@ -537,21 +519,18 @@
           "pageRef": "77.1",
           "text": "Above all things, seek God while in health, that he may be your support and strength if you should be sick or dying. Your parents have the deepest interest for you. But we cannot repent of your sins for you. We cannot take you to heaven. God alone in his love and infinite mercy can save you, and Jesus, the dear Saviour, invites you to his loving arms. He offers you salvation freely, if you will believe in him, love him, and render cheerful obedience. Do so, dear children. “They that seek Me early, shall find Me.” May the Lord lead you, dear children, to his own fold.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Grass River, N. Y. Aug., 1861"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Avon, Wis., July 25, 1862"
-      }
-    },
-    {
-      "chapterNumber": 18,
-      "chapterTitle": "Avon, Wis., July 25, 1862",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children, Henry, Edson, and Willie,",
+          "targetVerses": [],
+          "subHeading": "Avon, Wis., July 25, 1862"
+        },
         {
           "pageRef": "77.2",
           "text": "We arrived safely at this place last evening. We reached Chicago Wednesday evening between the hours of eight and nine, and stopped at the Eagle Hotel. I was very weary. Thursday morning I laid down in my room to rest while your father went out in the city. He returned just in time to take the cars, and brought a basket of fruit—of tomatoes, peaches, and apples. They were very nice. We ate the fruit with our bread taken from home.",
@@ -566,21 +545,18 @@
           "pageRef": "78.2",
           "text": "Return this love by yielding to him the best and holiest affections of your hearts. All that you can do is to give yourselves to him, and obey him. God help you to be faithful, is the prayer of your parents, who sincerely love you.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Lodi, Wis., March 5, 1862"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Newport, N. H., Oct. 23, 1863"
-      }
-    },
-    {
-      "chapterNumber": 19,
-      "chapterTitle": "Newport, N. H., Oct. 23, 1863",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "My Dear Children, Henry, Edson, and Willie,",
+          "targetVerses": [],
+          "subHeading": "Newport, N. H., Oct. 23, 1863"
+        },
         {
           "pageRef": "79.1",
           "text": "We feel somewhat anxious in regard to you. We know that you are with one of the best of families, and we wish you to act in a manner to be esteemed by them. Cultivate habits of refinement. Be elevated in your conversation and all your acts. Be constantly fitting for the society of the good and holy here, and the pure and heavenly in the kingdom of God. Be ever striving to fill some position where you can be of use and do good. Don’t chat and talk merely for the sake of saying something. Never talk unless you have something to say—something which will add to the general information of those with whom you converse. Children, let your aim be to be right, just right. Let not others who love not God be your patterns, but imitate the life of Christ.",
@@ -595,12 +571,13 @@
           "pageRef": "80.1",
           "text": "Watch and pray, children, lest you be overcome by the enemy. Make persevering efforts for everlasting life. Live Christian lives, and ever keep the glory of God in view. Much love to you, my dear children.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Your affectionate Mother.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Avon, Wis., July 25, 1862"
-      }
+      ]
     }
   ]
 }
