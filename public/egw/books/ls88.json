@@ -6,8 +6,17 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Life Sketches of James White and Ellen G. White 1888",
+      "chapterTitle": "Chapter 5—Parentage and Early Life",
+      "nextChapter": {
+        "number": 2,
+        "title": "Chapter 6—Trials and Victories"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "[Note: Pages 1-130 are not E. G. White material.]",
+          "targetVerses": []
+        },
         {
           "pageRef": "131.1",
           "text": "“At the age of nine years an accident happened to me which was to affect my whole life. In company with my twin sister and one of our school-mates I was crossing a common in the city of Portland, Maine, when a girl about thirteen years of age, also a member of our school, becoming angry at some trifle, followed us, threatening to strike us. Our parents had taught us never to contend with any one, but if we were in danger of being abused or injured, to hasten home at once. We were doing this with all speed, but the girl followed us as rapidly, with a stone in her hand. I turned my head to see how far she was behind me, and as I did so, she threw the stone and it hit me on the nose. A blinding, stunning sensation overpowered me, and I fell senseless.",
@@ -1276,15 +1285,19 @@
           "text": "“Elder White suggested that there were conditions specified. ‘If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.’ Said he, ‘Your theory of faith must have a foundation; it is as empty as a flour-barrel with both heads out. True charity never covers up unrepented and unconfessed sins. She only drops her mantle over the faults that are confessed and renounced. True charity is a very delicate personage, never setting her pure foot outside of Bible truth.’ As soon as the views of these people were crossed, they manifested a stubborn, self-righteous spirit that rejected all instruction. Though professing great humility, they were boastful in their sophistry of sanctification, and resisted all appeals to reason. We felt that all our efforts to convince them of their error were useless, as they took the position that they were not learners but teachers.”",
           "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Chapter 6—Trials and Victories"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Trials and Victories",
+      "chapterTitle": "Chapter 6—Trials and Victories",
+      "prevChapter": {
+        "number": 1,
+        "title": "Chapter 5—Parentage and Early Life"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 7—Marriage and United Labors"
+      },
       "paragraphs": [
         {
           "pageRef": "209.1",
@@ -1398,22 +1411,22 @@
         },
         {
           "pageRef": "218.2",
-          "text": "“‘We have heard from the bright, the holy land, We have heard, and our hearts are glad; For we were a lonely pilgrim band, And weary and worn and sad. They tell us the pilgrims have a dwelling there— No longer are homeless ones; And we know that the goodly land is fair, Where life’s pure river runs.",
+          "text": "“‘We have heard from the bright, the holy land,\nWe have heard, and our hearts are glad;\nFor we were a lonely pilgrim band,\nAnd weary and worn and sad.\nThey tell us the pilgrims have a dwelling there—\nNo longer are homeless ones;\nAnd we know that the goodly land is fair,\nWhere life’s pure river runs.",
           "targetVerses": []
         },
         {
           "pageRef": "219.1",
-          "text": "“They say green fields are waving there, That never a blight shall know; And the deserts wild are blooming fair, And the roses of Sharon grow. There are lovely birds in the bowers green— Their songs are blithe and sweet; And their warblings gushing ever new, The angels’ harpings greet.",
+          "text": "“They say green fields are waving there,\nThat never a blight shall know;\nAnd the deserts wild are blooming fair,\nAnd the roses of Sharon grow.\nThere are lovely birds in the bowers green—\nTheir songs are blithe and sweet;\nAnd their warblings gushing ever new,\nThe angels’ harpings greet.",
           "targetVerses": []
         },
         {
           "pageRef": "219.2",
-          "text": "“‘We have heard of the palms, the robes, the crowns, And the silvery band in white; Of the city fair with pearly gates, All radiant with light. We have heard of the angels there and saints, With their harps of gold, how they sing; Of the mount, with the fruitful tree of life, Of the leaves that healing bring.",
+          "text": "“‘We have heard of the palms, the robes, the crowns,\nAnd the silvery band in white;\nOf the city fair with pearly gates,\nAll radiant with light.\nWe have heard of the angels there and saints,\nWith their harps of gold, how they sing;\nOf the mount, with the fruitful tree of life,\nOf the leaves that healing bring.",
           "targetVerses": []
         },
         {
           "pageRef": "219.3",
-          "text": "“‘The King of that country, he is fair, He’s the joy and the light of the place; In his beauty we shall behold him there, And bask in his smiling face. We’ll be there, we’ll be there in a little while; We’ll join the pure and the blest; We’ll have the palm, the robe, the crown, And forever be at rest.’",
+          "text": "“‘The King of that country, he is fair,\nHe’s the joy and the light of the place;\nIn his beauty we shall behold him there,\nAnd bask in his smiling face.\nWe’ll be there, we’ll be there in a little while;\nWe’ll join the pure and the blest;\nWe’ll have the palm, the robe, the crown,\nAnd forever be at rest.’",
           "targetVerses": []
         },
         {
@@ -1601,19 +1614,19 @@
           "text": "“Elder Bates was keeping the Sabbath, and urged its importance. I did not feel its importance, and thought that Elder B. erred in dwelling upon the fourth commandment more than upon the other nine. But the Lord gave me a view of the heavenly sanctuary. The temple of God was opened in heaven, and I was shown the ark of God covered with the mercy-seat. Two angels stood one at either end of the ark, with their wings spread over the mercy-seat, and their faces turned toward it. This my accompanying angel informed me represented all the heavenly host looking with reverential awe toward the law of God which had been written by the finger of God. Jesus raised the cover of the ark, and I beheld the tables of stone on which the ten commandments were written. I was amazed as I saw the fourth commandment in the very center of the ten precepts, with a soft halo of light encircling it. Said the angel, ‘It is the only one of the ten which defines the living God who created the heavens and the earth and all things that are therein. When the foundations of the earth were laid, then was also laid the foundation of the Sabbath. I was shown that if the true Sabbath had been kept there would never have been an infidel or an atheist. The observance of the Sabbath would have preserved the world from idolatry. The fourth commandment has been trampled upon, therefore we are called upon to repair the breach in the law and plead for the broken down Sabbath. The man of sin who exalted himself above God, and thought to change times and laws, brought about the change of the Sabbath from the seventh to the first day of the week. In doing this he made a breach in the law of God. Just prior to the great day of God, a message is sent forth to warn the people to come back to their allegiance to the law of God which antichrist has broken down. Attention must be called to the breach in the law by precept and example. I was shown that the third angel proclaiming the commandments of God and the faith of Jesus, represents the people who receive this message and raise the voice of warning to the world, to keep the commandments of God and his law as the apple of the eye, and that in response to this warning many would embrace the Sabbath of the Lord.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Life Sketches of James White and Ellen G. White 1888"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 7—Marriage and United Labors"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Marriage and United Labors",
+      "chapterTitle": "Chapter 7—Marriage and United Labors",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 6—Trials and Victories"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 8—Publishing and Traveling"
+      },
       "paragraphs": [
         {
           "pageRef": "238.1",
@@ -1937,19 +1950,19 @@
           "text": "“Next they inquired if I believed in the spirit rapping that had just commenced in Rochester. I told them that I believed there was a reality in it, but it was an evil spirit instead of a good one. They looked at each other and said, ‘What blasphemy! I would not repeat those words for my life.’ With religious horror they withdrew from our company, and manifested a fear to approach us afterwards. Some were very curious to know what physician had been attending my child. We told them we had not applied to any earthly physician. A minister and his wife and children were on board. Two of their children were very sick, and the mother inquired in regard to the remedies we had used. I told her the course we had pursued, that we had followed the prescription of the apostle James, chapter 5, and the Lord had wrought for us as no earthly physician could, and we were not afraid to trust our child in his hands, and he was fast improving. The only answer was, ‘If that was my child, and I had no physician, I should know it would die.’ At Utica we parted with Sister B., my sister S. and our child, and went on our way to the East, while Brother Abbey took them home with him. We had to make some sacrifice in our feelings to separate from those who were bound to us by tender ties; especially did our hearts cling to little Edson whose life had been so much in danger. We then journeyed to Vermont and held a conference at Sutton.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 6—Trials and Victories"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 8—Publishing and Traveling"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Publishing and Traveling",
+      "chapterTitle": "Chapter 8—Publishing and Traveling",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 7—Marriage and United Labors"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 9—God’s Providences"
+      },
       "paragraphs": [
         {
           "pageRef": "278.1",
@@ -2048,27 +2061,27 @@
         },
         {
           "pageRef": "290.1",
-          "text": "“He sleeps in Jesus—peaceful rest— No mortal strife invades, his breast; No pain, or sin, or woe, or care, Can reach the silent slumberer there.",
+          "text": "“He sleeps in Jesus—peaceful rest—\nNo mortal strife invades, his breast;\nNo pain, or sin, or woe, or care,\nCan reach the silent slumberer there.",
           "targetVerses": []
         },
         {
           "pageRef": "290.2",
-          "text": "“He lived, his Saviour to adore, And meekly all his sufferings bore. He loved, and all resigned to God; Nor murmured at his chastening rod.",
+          "text": "“He lived, his Saviour to adore,\nAnd meekly all his sufferings bore.\nHe loved, and all resigned to God;\nNor murmured at his chastening rod.",
           "targetVerses": []
         },
         {
           "pageRef": "290.3",
-          "text": "“‘Does earth attract thee here?’ they cried, The dying Christian thus replied: While pointing upward to the sky, ‘My treasure is laid up on high.’",
+          "text": "“‘Does earth attract thee here?’ they cried,\nThe dying Christian thus replied:\nWhile pointing upward to the sky,\n‘My treasure is laid up on high.’",
           "targetVerses": []
         },
         {
           "pageRef": "290.4",
-          "text": "“He sleeps in Jesus—soon to rise, When the last trump shall rend the skies; Then burst the fetters of the tomb, To wake in full, immortal bloom.",
+          "text": "“He sleeps in Jesus—soon to rise,\nWhen the last trump shall rend the skies;\nThen burst the fetters of the tomb,\nTo wake in full, immortal bloom.",
           "targetVerses": []
         },
         {
           "pageRef": "290.5",
-          "text": "“He sleeps in Jesus—cease thy grief; Let this afford thee sweet relief— That, freed from death’s triumphant reign, In heaven will he live again.",
+          "text": "“He sleeps in Jesus—cease thy grief;\nLet this afford thee sweet relief—\nThat, freed from death’s triumphant reign,\nIn heaven will he live again.",
           "targetVerses": []
         },
         {
@@ -2117,8 +2130,18 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "“‘Stephen Pierce.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "295.3",
           "text": "“According to my best recollection, the above account of my mental trials, and the effect of Sister White’s vision, written by my husband, is essentially correct.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Almira Pierce.’",
           "targetVerses": []
         },
         {
@@ -2163,27 +2186,27 @@
         },
         {
           "pageRef": "300.2",
-          "text": "“Gone to thy rest, brother! peaceful thy sleep; While o’er thy grave bending, in sorrow we weep, For the loved and the cherished, in life’s early bloom, Borne from our number, to the cold, silent tomb.",
+          "text": "“Gone to thy rest, brother! peaceful thy sleep;\nWhile o’er thy grave bending, in sorrow we weep,\nFor the loved and the cherished, in life’s early bloom,\nBorne from our number, to the cold, silent tomb.",
           "targetVerses": []
         },
         {
           "pageRef": "300.3",
-          "text": "“Sweet be thy slumber! in quiet repose; Beneath the green turf, and the blossoming rose; Oh, soft is thy pillow, and lowly thy bed; Mournful the cypress that waves o’er the dead.",
+          "text": "“Sweet be thy slumber! in quiet repose;\nBeneath the green turf, and the blossoming rose;\nOh, soft is thy pillow, and lowly thy bed;\nMournful the cypress that waves o’er the dead.",
           "targetVerses": []
         },
         {
           "pageRef": "300.4",
-          "text": "“Dark though the pinion that shaded his brow, The truth which he followed illumined it now; In the arms of his Saviour he fell to his rest, Where woes that await us pervade not his breast.",
+          "text": "“Dark though the pinion that shaded his brow,\nThe truth which he followed illumined it now;\nIn the arms of his Saviour he fell to his rest,\nWhere woes that await us pervade not his breast.",
           "targetVerses": []
         },
         {
           "pageRef": "301.1",
-          "text": "“Weep not for the Christian whose labor is done; Who, faithful to duty, the treasure has won, The jewel was fitted forever to shine, A gem in the casket, immortal, divine.",
+          "text": "“Weep not for the Christian whose labor is done;\nWho, faithful to duty, the treasure has won,\nThe jewel was fitted forever to shine,\nA gem in the casket, immortal, divine.",
           "targetVerses": []
         },
         {
           "pageRef": "301.2",
-          "text": "“Not long will earth’s bosom his precious form hide, And death’s gloomy portals from kindred divine; For swiftly approaching, we see the bright day, That brings the glad summons, Arise! come away!",
+          "text": "“Not long will earth’s bosom his precious form hide,\nAnd death’s gloomy portals from kindred divine;\nFor swiftly approaching, we see the bright day,\nThat brings the glad summons, Arise! come away!",
           "targetVerses": []
         },
         {
@@ -2241,19 +2264,19 @@
           "text": "“Again I visited the physician, and as soon as he felt my pulse he said, ‘Madam, you are better. An entire change has taken place in your system; but the two women who visited me for counsel when you were last here are dead.’ I stated to him that his medicine had not cured me, as I could take none of it. After I left, the doctor said to a friend of mine, ‘Her case is a mystery. I do not understand it.’”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 7—Marriage and United Labors"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 9—God’s Providences"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "God’s Providences",
+      "chapterTitle": "Chapter 9—God’s Providences",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 8—Publishing and Traveling"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 10—Remarkable Experiences and Labors —Loss of the First-Born"
+      },
       "paragraphs": [
         {
           "pageRef": "307.2",
@@ -2499,19 +2522,19 @@
             "Matthew 7:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 8—Publishing and Traveling"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 10—Remarkable Experiences and Labors —Loss of the First-Born"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Remarkable Experiences and Labors —Loss of the First-Born",
+      "chapterTitle": "Chapter 10—Remarkable Experiences and Labors —Loss of the First-Born",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 9—God’s Providences"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Death of Henry N. White"
+      },
       "paragraphs": [
         {
           "pageRef": "328.1",
@@ -2683,19 +2706,15 @@
           "text": "“But Satan flatters some, through his chosen servants, as he flattered Eve in Eden, ‘Thou shalt not surely die;’ and tells them there will be a season for repentance, a time of probation when the filthy can be made pure. The co-workers with Satan and his angels carry the light into the future age, teaching probation after the advent of Christ, which deludes the sinner, and leads the cold-hearted professor to carnal security. They become careless and indifferent, and walk stumblingly over the hours of their probation. The light is made to reach far ahead, where all is total darkness. Michael stands up. Instead of mercy, the deluded sinner feels wrath unmixed with mercy, having awakened too late to the fatal deception. This plan was studied by Satan, and is carried out by ministers who turn the truth of God into a lie.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 9—God’s Providences"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Death of Henry N. White"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
       "chapterTitle": "Death of Henry N. White",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 10—Remarkable Experiences and Labors —Loss of the First-Born"
+      },
       "paragraphs": [
         {
           "pageRef": "342.1",
@@ -2768,6 +2787,11 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "‘Here, Lord, I give myself away,\n‘Tis all that I can do.’",
+          "targetVerses": []
+        },
+        {
           "pageRef": "345.3",
           "text": "“He entreated the forgiveness of god that he had not formed a better Christian character, and set a better example before the world. He then expressed a desire to recover, that he might show his gratitude to his faithful parents, and live a Christian life. He said that his great failure had been in the neglect of secret prayer; and he thought that if his life could be spared, he might be a blessing to the young. While thus engaged in conversation and prayer, the spirit of the lord rested upon him and upon all in the room, and he felt that his confessions were accepted of God, and he praised the Lord for his goodness.",
           "targetVerses": []
@@ -2833,15 +2857,16 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "‘One sweet flower has drooped and faded,\nOne sweet youthful voice has fled,\nOne fair brow the grave has shaded,\nOne dear schoolmate now is dead.’",
+          "targetVerses": []
+        },
+        {
           "pageRef": "350.1",
           "text": "“After the last look had been taken, a large procession of sympathizing friends followed the remains to oak hill cemetery, where the lifeless form of noble henry was laid by the side of his little brother, there to rest till the lifegiver returns to bring them from the land of the enemy.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 10—Remarkable Experiences and Labors —Loss of the First-Born"
-      }
+      ]
     }
   ]
 }

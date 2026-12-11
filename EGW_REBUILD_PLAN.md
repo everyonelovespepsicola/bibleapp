@@ -82,6 +82,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Christian Education (`ce`, 1893)** — 26 chapters, 559 paragraphs, 78,472 words
 - [x] **Christian Experience and Teachings of Ellen G. White (`cet`, 1922)** — 42 chapters, 691 paragraphs, 96 inline sub-headings, 61,948 words
 - [x] **Life Sketches of James and Ellen White (1880) (`ls80`, 1880)** — 9 chapters (incl. James White Ch. 1–4 from Archive.org scan), 1,076 paragraphs
+- [x] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)** — 7 chapters, 552 paragraphs, 72,060 words
 
 ---
 
@@ -89,7 +90,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 
 - [ ] **Healthful Living (`hl`, 1897)**
 - [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
-- [ ] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)**
 - [ ] **Special Testimonies on Education (`spted`, 1897)**
 - [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
 - [ ] **The Impending Conflict (`ic`, 1888)**
