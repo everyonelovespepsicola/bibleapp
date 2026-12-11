@@ -6,7 +6,11 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Christian Education",
+      "chapterTitle": "Note to the Reader",
+      "nextChapter": {
+        "number": 2,
+        "title": "Chapter 1—Proper Education"
+      },
       "paragraphs": [
         {
           "pageRef": "2.1",
@@ -23,15 +27,19 @@
           "text": "Articles credited Ms. have never been published before. Other articles or extracts are credited to the book or periodical from which they were taken.",
           "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Chapter 1—Proper Education"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Proper Education",
+      "chapterTitle": "Chapter 1—Proper Education",
+      "prevChapter": {
+        "number": 1,
+        "title": "Note to the Reader"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Our College"
+      },
       "paragraphs": [
         {
           "pageRef": "5.1",
@@ -252,19 +260,19 @@
           "text": "Young men should not enter upon the work of explaining the Scriptures and lecturing upon the prophecies, when they do not have a knowledge of the important Bible truths they try to explain to others. They may be deficient in the common branches of education, and fail to do the amount of good they otherwise could do, if they had had the advantages of a good school. Ignorance will not increase the humility or spirituality of any professed follower of Christ. The truths of the divine word can be best appreciated by an intellectual Christian. Christ can be better glorified by those who serve him intelligently. The great object of education is to enable us to bring into use the powers which God has given us, in such a manner as will best represent the religion of the Bible and promote the glory of God. For all the talents which God has intrusted to us, we are indebted to him who gave us existence.—“Testimony,” No. 22, first published in 1873.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Christian Education"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Our College"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Our College",
+      "chapterTitle": "Chapter 2—Our College",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—Proper Education"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Pure Education"
+      },
       "paragraphs": [
         {
           "pageRef": "24.1",
@@ -384,19 +392,19 @@
           "text": "Parents do not always move wisely. Many are very exacting in wishing to bring others to their ideas, and become impatient and overbearing if they cannot do this; but when their own children are required to observe rules and regulations at school, and these children fret under the necessary restraint, too often their parents, who profess to love and fear God, join with the children instead of reproving them, and correcting their faults. This often proves the turning point in the character of their children. Rules and order are broken down, and discipline is trampled under foot.—“Testimony,” No. 29.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Proper Education"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Pure Education"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Pure Education",
+      "chapterTitle": "Chapter 3—Pure Education",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Our College"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Our College"
+      },
       "paragraphs": [
         {
           "pageRef": "33.2",
@@ -433,19 +441,19 @@
           "text": "There are modes of recreation which are highly beneficial to both mind and body. An enlightened, discriminating mind will find abundant means for entertainment and diversion, from sources not only innocent, but instructive. Recreation in the open air, the contemplation of the works of God in nature, will be of the highest benefit.—“Testimony,” No. 30, first published in 1881.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Our College"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Our College"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Our College",
+      "chapterTitle": "Chapter 4—Our College",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Pure Education"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Proper Education of the Young"
+      },
       "paragraphs": [
         {
           "pageRef": "36.1",
@@ -587,19 +595,19 @@
           "text": "If facilities for manual labor were provided in connection with our school, and students were required to devote a portion of their time to some active employment, it would prove a safeguard against many of the evil influences that prevail in institutions of learning. Manly, useful occupations, substituted for frivolous and corrupting diversions, would give legitimate scope for the exuberance of youthful life, and would promote sobriety and stability of character. All possible effort should be made to encourage a desire for moral and physical as well as mental improvement. If girls were taught how to cook, especially how to bake good bread, their education would be of far greater value. A knowledge of useful labor would prevent, to a great extent, that sickly sentimentalism which has been, and is still, ruining thousands. The exercise of the muscles as well as the brain will encourage taste for the homely duties of practical life.—“Testimony” No. 31.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Pure Education"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Proper Education of the Young"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Proper Education of the Young",
+      "chapterTitle": "Chapter 5—Proper Education of the Young",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Our College"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—A Knowledge of God"
+      },
       "paragraphs": [
         {
           "pageRef": "45.1",
@@ -681,20 +689,25 @@
           "text": "Many who are teachers of the truth cease to be students, digging, ever digging for truth as for hidden treasures. Their minds reach a common, low standard; but they do not seek to become men of influence,—not for the sake of selfish ambition, but for Christ’s sake, that they may reveal the power of the truth upon the intellect. It is no sin to appreciate literary talent, if it is not idolized; but no one is to strive for vain glory to exalt self. When this is the case, there is an absence of the wisdom that cometh from above, which is first pure, then peaceable, easy to be entreated, full of love and of good fruits.—The Review and Herald, June 21, 1887.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Our College"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—A Knowledge of God"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "A Knowledge of God",
+      "chapterTitle": "Chapter 6—A Knowledge of God",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Proper Education of the Young"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Schools of the Prophets"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "[From “Steps to Christ” by Mrs. E. G. White. By Permission of Fleming H. Revell Co., publishers.]",
+          "targetVerses": []
+        },
         {
           "pageRef": "54.1",
           "text": "Many are the ways in which God is seeking to make himself known to us and to bring us into communion with him. Nature speaks to our senses without ceasing. The open heart will be impressed with the love and glory of God as revealed through the works of his hands. The listening ear can hear and understand the communications of God through the things of nature. The green fields, the lofty trees, the buds and flowers, the passing cloud, the falling rain, the babbling brook, the glories of the heavens, speak to our hearts, and invite us to become acquainted with him who made them all.",
@@ -804,19 +817,19 @@
             "John 16:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Proper Education of the Young"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Schools of the Prophets"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Schools of the Prophets",
+      "chapterTitle": "Chapter 7—The Schools of the Prophets",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—A Knowledge of God"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Teacher of Truth the Only Safe Educator"
+      },
       "paragraphs": [
         {
           "pageRef": "60.1",
@@ -974,19 +987,19 @@
             "1 Corinthians 2:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—A Knowledge of God"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Teacher of Truth the Only Safe Educator"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Teacher of Truth the Only Safe Educator",
+      "chapterTitle": "Chapter 8—The Teacher of Truth the Only Safe Educator",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Schools of the Prophets"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—The Treasure with Which to Store the Mind"
+      },
       "paragraphs": [
         {
           "pageRef": "70.2",
@@ -1074,19 +1087,19 @@
             "Ephesians 3:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Schools of the Prophets"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—The Treasure with Which to Store the Mind"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "The Treasure with Which to Store the Mind",
+      "chapterTitle": "Chapter 9—The Treasure with Which to Store the Mind",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Teacher of Truth the Only Safe Educator"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Science of Salvation the First of Sciences"
+      },
       "paragraphs": [
         {
           "pageRef": "78.1",
@@ -1155,19 +1168,19 @@
             "Psalm 119:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Teacher of Truth the Only Safe Educator"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Science of Salvation the First of Sciences"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "The Science of Salvation the First of Sciences",
+      "chapterTitle": "Chapter 10—The Science of Salvation the First of Sciences",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—The Treasure with Which to Store the Mind"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—Christian Character Exemplified in Teachers and Students"
+      },
       "paragraphs": [
         {
           "pageRef": "83.2",
@@ -1235,19 +1248,19 @@
             "Proverbs 30:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—The Treasure with Which to Store the Mind"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—Christian Character Exemplified in Teachers and Students"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Christian Character Exemplified in Teachers and Students",
+      "chapterTitle": "Chapter 11—Christian Character Exemplified in Teachers and Students",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Science of Salvation the First of Sciences"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—The World by Wisdom Knew not God"
+      },
       "paragraphs": [
         {
           "pageRef": "88.2",
@@ -1312,19 +1325,19 @@
           "text": "Abstain from all evil. Common sins, however insignificant they may be regarded, will impair your moral sense, and extinguish the inward impression of the Spirit of God. The character of the thoughts leaves its imprint upon the soul, and all low conversation pollutes the mind. All evil works ruin to those who commit it. God may and will forgive the repenting sinner, but though forgiven, the soul is marred; the power of the elevated thought possible to the unimpaired mind is destroyed. Through all time the soul bears the scars. Then let us seek for that faith which works by love and purifies the heart, that we may represent the character of Christ to the world.—The Review and Herald, December 8, 1891.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Science of Salvation the First of Sciences"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—The World by Wisdom Knew not God"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "The World by Wisdom Knew not God",
+      "chapterTitle": "Chapter 12—The World by Wisdom Knew not God",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—Christian Character Exemplified in Teachers and Students"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Books in Our Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "93.2",
@@ -1391,19 +1404,19 @@
             "John 15:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—Christian Character Exemplified in Teachers and Students"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Books in Our Schools"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Books in Our Schools",
+      "chapterTitle": "Chapter 13—Books in Our Schools",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—The World by Wisdom Knew not God"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—The Book of Books"
+      },
       "paragraphs": [
         {
           "pageRef": "98.2",
@@ -1477,19 +1490,19 @@
           "text": "Let believers in the truth for this time, turn away from authors that teach infidelity. Let not the works of skeptics appear on your library shelves, where your children can have access to them. Let those who have tasted the good word of God, and the powers of the world to come, no longer deem it an essential feature of a good education to have a knowledge of the writings of those who deny the existence of God, and pour contempt upon his holy word. Give no place to the agents of Satan, since there is nothing by which to vindicate their doings; a clean thing cannot come out of an unclean.—The Review and Herald, November 10, 1891.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—The World by Wisdom Knew not God"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—The Book of Books"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "The Book of Books",
+      "chapterTitle": "Chapter 14—The Book of Books",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Books in Our Schools"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Value of Bible Study"
+      },
       "paragraphs": [
         {
           "pageRef": "105.2",
@@ -1601,19 +1614,19 @@
             "Revelation 22:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Books in Our Schools"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Value of Bible Study"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "The Value of Bible Study",
+      "chapterTitle": "Chapter 15—The Value of Bible Study",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—The Book of Books"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Necessity of Doing Our Best"
+      },
       "paragraphs": [
         {
           "pageRef": "115.1",
@@ -1700,19 +1713,19 @@
           "text": "The Jews were led into error and ruin, and to the rejection of the Lord of glory, because they knew not the Scriptures, nor the power of God. A great work is before us,—to lead men to take God’s word as the rule of their lives, to make no compromise with tradition and custom, but to walk in all the commandments and ordinances of the Lord.—The Review and Herald, July 17, 1888.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—The Book of Books"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Necessity of Doing Our Best"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The Necessity of Doing Our Best",
+      "chapterTitle": "Chapter 16—The Necessity of Doing Our Best",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Value of Bible Study"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Formality, Not Organization, An Evil"
+      },
       "paragraphs": [
         {
           "pageRef": "121.3",
@@ -1824,19 +1837,19 @@
           "text": "If you gain correct ideas on this subject, you will see the necessity of educating and training yourselves so that you may do justice to yourselves, may honor God, and bless others. Put yourselves under patient, efficient teachers, and learn to read in a way that will preserve the melody of the voice. Having an eye single to the glory of God, make the most of the natural capabilities that God has given you, and your intellectual efficiency will increase, and commanding your own powers, you will not become embarrassed by your defects of speech, and your usefulness in the cause of God will be increased. There is need that among our ministers careful attention should be given to the culture of the voice, or many will lie down in untimely graves. The Lord is not glorified by the reflections that are cast upon him, when men attribute to him their sufferings; for the Lord has no pleasure in the suffering and death of his people. He would have them pursue a right course of action, carefully looking after their bodies that they may be in health, and know how to keep the habitation in order. If we neglect to heed the simple laws by which we may preserve health, and fail to cultivate right habits, the Lord will not work a miracle to heal our disorders, while we continue to transgress his laws. Men are sleeping in their graves that the Lord would have had live. They destroyed themselves through lack of knowledge. On many points they were instructed, and yet failed to carry out the instruction given them; but let us become enlightened Christians, walking in the light, and overcoming every defect that we may reap reward in this life, and gain the life eternal hereafter.—Manuscript.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Value of Bible Study"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Formality, Not Organization, An Evil"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Formality, Not Organization, An Evil",
+      "chapterTitle": "Chapter 17—Formality, Not Organization, An Evil",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Necessity of Doing Our Best"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—The Education Most Essential For Gospel Workers"
+      },
       "paragraphs": [
         {
           "pageRef": "134.1",
@@ -1909,19 +1922,19 @@
             "Matthew 13:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Necessity of Doing Our Best"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—The Education Most Essential For Gospel Workers"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "The Education Most Essential For Gospel Workers",
+      "chapterTitle": "Chapter 18—The Education Most Essential For Gospel Workers",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Formality, Not Organization, An Evil"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—To Teachers"
+      },
       "paragraphs": [
         {
           "pageRef": "141.1",
@@ -1953,19 +1966,19 @@
           "text": "Above all other people upon the earth, the man whose mind is enlightened by the opening of the word of God to his understanding, will feel that he must give himself to greater diligence in the perusal of the word of God, and to a diligent study of the sciences, for his hope and calling are greater than any other. The more closely connected man is with the Source of all knowledge and wisdom the more he can be advantaged intellectually as well as spiritually through his relation to God. The knowledge of God is the essential education, and this knowledge every true worker will make it his constant study to obtain.—MS.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Formality, Not Organization, An Evil"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—To Teachers"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "To Teachers",
+      "chapterTitle": "Chapter 19—To Teachers",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—The Education Most Essential For Gospel Workers"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Home Education"
+      },
       "paragraphs": [
         {
           "pageRef": "144.1",
@@ -2164,19 +2177,19 @@
             "Isaiah 40:28"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—The Education Most Essential For Gospel Workers"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Home Education"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Home Education",
+      "chapterTitle": "Chapter 20—Home Education",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—To Teachers"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Parental Responsibility"
+      },
       "paragraphs": [
         {
           "pageRef": "161.2",
@@ -2352,19 +2365,19 @@
           "text": "In whatever else we may fail, let us be thorough in the work for our children. If they go forth from the home training, pure and virtuous, if they fill the least and lowest place in God’s great plan of good for the world, our life-work can never be called a failure.—Christian Temperance and Bible Hygiene, 60-72.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—To Teachers"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Parental Responsibility"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Parental Responsibility",
+      "chapterTitle": "Chapter 21—Parental Responsibility",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Home Education"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Education And Health"
+      },
       "paragraphs": [
         {
           "pageRef": "175.3",
@@ -2460,19 +2473,19 @@
           "text": "Every true Christian will have control of his appetites and passions. Unless he is free from the bondage of appetite, he cannot be a true, obedient servant of Christ. The indulgence of appetite and passion blunts the effect of truth upon the heart. It is impossible for the spirit and power of the truth to sanctify a man, soul, body, and spirit, when he is controlled by sensual desires.—Christian Temperance and Bible Hygiene, 75-80.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Home Education"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Education And Health"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Education And Health",
+      "chapterTitle": "Chapter 22—Education And Health",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Parental Responsibility"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Mental Inebriates"
+      },
       "paragraphs": [
         {
           "pageRef": "182.1",
@@ -2519,19 +2532,19 @@
           "text": "Our institutions of learning should be provided with every facility for instruction regarding the mechanism of the human system. Students should be taught how to breathe, how to read and speak so that the strain will not come on the throat and lungs, but on the abdominal muscles. Teachers need to educate themselves in this direction. Our students should have a thorough training, that they may enter upon active life with an intelligent knowledge of the habitation which God has given them. Teach them that they must be learners as long as they live. And while you are teaching them, remember that they will teach others. Your lesson will be repeated for the benefit of many more than sit before you day by day.—Christian Temperance and Bible Hygiene, 81-84.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Parental Responsibility"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Mental Inebriates"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Mental Inebriates",
+      "chapterTitle": "Chapter 23—Mental Inebriates",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Education And Health"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Literal Week"
+      },
       "paragraphs": [
         {
           "pageRef": "185.2",
@@ -2583,19 +2596,19 @@
           "text": "God would have us avail ourselves of every means of cultivating and strengthening our intellectual powers. We were created for a higher, nobler existence than the life that now is. This time is one of preparation for the future, immortal life. Where can be found grander themes for contemplation, a more interesting subject for thought, than the sublime truths unfolded in the Bible? These truths will do a mighty work for man, if he will but follow what they teach. But how little the Bible is studied! Every unimportant thing is dwelt upon in preference to its themes. If the Bible were read more, if its truths were better understood, we should be a far more enlightened and intelligent people. Angels from the world of light stand by the side of the earnest seeker after truth, to impress and illuminate his mind. He who is dark of understanding may find light through an acquaintance with the Scriptures.—Christian Temperance and Bible Hygiene, 123-126.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Education And Health"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Literal Week"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "The Literal Week",
+      "chapterTitle": "Chapter 24—The Literal Week",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Mental Inebriates"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Fragments"
+      },
       "paragraphs": [
         {
           "pageRef": "190.1",
@@ -2716,19 +2729,15 @@
             "Romans 1:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Mental Inebriates"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Fragments"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Fragments",
+      "chapterTitle": "Chapter 25—Fragments",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Literal Week"
+      },
       "paragraphs": [
         {
           "pageRef": "197.2",
@@ -3410,11 +3419,7 @@
           "text": "I cannot express to you the intense desire of my soul that you should all seek the Lord most earnestly while he may be found. We are in the day of God’s preparation. Let nothing be regarded as of sufficient worth to draw your minds from the work of preparing for the great day of Judgment. Get ready. Let not cold unbelief hold your souls away from God; but let his love burn on the altar of your hearts.—“Testimony,” No. 33, pp. 117, 118.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Literal Week"
-      }
+      ]
     }
   ]
 }

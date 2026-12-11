@@ -79,6 +79,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **A Solemn Appeal (`sa`, 1870)** — 5 chapters, 180 paragraphs, 2 inline sub-headings
 - [x] **An Appeal to the Youth (`ay`, 1864)** — 1 section, 110 paragraphs, 19 inline sub-headings, 8,692 words
 - [x] **An Appeal to Mothers (`am`, 1864)** — 2 sections, 62 paragraphs, 7,972 words
+- [x] **Christian Education (`ce`, 1893)** — 26 chapters, 559 paragraphs, 78,472 words
 
 ---
 
@@ -86,7 +87,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 
 - [ ] **Healthful Living (`hl`, 1897)**
 - [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
-- [ ] **Christian Education (`ce`, 1893)**
 - [ ] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)**
 - [ ] **Special Testimonies on Education (`spted`, 1897)**
 - [ ] **Christian Experience and Teachings of Ellen G. White (`cet`, 1922)**
