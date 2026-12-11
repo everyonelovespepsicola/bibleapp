@@ -6,52 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Spiritual Gifts. Volume 3",
-      "paragraphs": [
-        {
-          "pageRef": "ii.1",
-          "text": "Volumes III and IV of Spiritual Gifts were both issued in 1864, completing this four-volume series. Except for the last half of Volume IV, these two small works are Devoted to a record of the history of mankind from creation to the days of Solomon, the first detailed writing by Mrs. White on this subject.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.2",
-          "text": "Following the historical account, there is in Volume IV an extended article entitled “Health”, in which Mrs. White first presents a comprehensive statement of the momentous health reform vision of June 6, 1863. In this the author passes rapidly from one phase of the great health question to another, laying down the basic principles which form the groundwork of Spirit of prophecy health teaching.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.3",
-          "text": "Volume IV is closed by a grouping of “Testimony” articles selected by Mrs. White from the originally printed pamphlet Testimonies for the Church, Nos. 1 to 10. Her reasons for reprinting the articles in this form she stated at the opening of this last section following page 156.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.4",
-          "text": "Being here reproduced photographically, the pages carry with them, of course, such typographical errors as occurred in the first printing. One outstanding case of this kind will be noted in Volume III, page 301, in line 4 of the last paragraph, where, through inadvertently omitted, creating a seeming historical discrepancy in an incidental reference, which has given some careless readers, who wholly ignored the plain teaching of the earlier chapters, an opportunity to declare that the book teaches that the tower of Babel antedated the flood. This typographical error was soon discovered and was corrected in the next printing of the matter in 1870 in Spirit of Prophecy, Volume I. As corrected in this second printing, the sentence in question, referring to the sacrificial system established at the gate of Eden, reads: “This system was corrupted before the flood, and by those who separated themselves from the faithful followers of God and engaged in the building of the tower of Babel.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.5",
-          "text": "Mention should also be made of the relationship of Spiritual Gifts, Volumes III and IV, to the current editions of the E. G. White books. The later and much fuller Spirit of prophecy writings on early Bible history and on health have been widely distributed not only to the Seventh-day Adventist Church but to the general public in Patriarchs and Prophets (1890) and Ministry of Healing (1905). In these later books the subjects treated so tersely in the initial accounts as given for the church in Spiritual Gifts, have been greatly amplified as many repeated visions opened before the author more detailed information.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.6",
-          "text": "However, as the reading groups greatly broadened to include many who were not acquainted with the source of her information, the author, in keeping with her responsibility, omitted in these later works intended now for the general reader, a few points dealt with in the little volumes that were penned for the church alone. An instance of this is the statement that Adam as created was “more than twice as tall as men now living upon the earth.” (Volume III, p. 34.) This statement is of interest and in full harmony with the declaration of Gen. 6:4 that “there were giants in the earth in those days.” Being, however, so specific in its detail, the author, to avoid unnecessarily prejudicing the reader not informed with regard to her call and work, dropped out of the later account this point not vital to a reception of the general statement of truth presented.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.7",
-          "text": "In this facsimile edition of Spiritual Gifts, Volumes III and IV are bound in one book, as was often the case with the first printing, and the original cover stamp reproduced to make this facsimile volume an exact copy of the much treasured original issue.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface to Facsimile Edition",
       "nextChapter": {
         "number": 2,
         "title": "Preface"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Preface",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface to Facsimile Edition"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Spiritual Gifts"
+      },
       "paragraphs": [
         {
           "pageRef": "v.1",
@@ -77,20 +49,30 @@
           "pageRef": "vi.1",
           "text": "When I commenced writing, I hoped to bring all into this volume, but am obliged to close the history of the Hebrews, take up the cases of Saul, David, Solomon, and others, and treat upon the subject of Health, in another volume.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Battle Creek, July, 1864.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Spiritual Gifts. Volume 3"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Spiritual Gifts"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
       "chapterTitle": "Spiritual Gifts",
+      "prevChapter": {
+        "number": 2,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Facts of Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -427,20 +409,17 @@
           "pageRef": "31.2",
           "text": "If it was necessary that Paul should have a thorn in the flesh, the messenger of Satan, to buffet him, lest he become exalted through the abundance of revelations with which he was favored, it is a reasonable conclusion that all who seek to walk with God, and share all the spiritual blessings of the Christian age, are also in danger of exaltation and the wiles of the devil. If he can push one such to extremes and fanaticism, he disgraces the vital part of Christianity, and gains a greater victory than in holding a hundred souls in cold formality. The history of Luther, the Wesleys, and others, who by the power of a living faith led the church from the dark shades of error and formality to a clearer light, proves the necessity of the mind’s being well balanced with caution. And he who sees no need of caution here is not far from some delusive snare of Satan. But in walking softly and humbly before God, in strict watchfulness and fervent prayer to be kept by the power of God from the wiles of Satan, there is safety. God has great blessings in store for his people, and will bestow them as fast as they can make a right use of them to their good, and his glory. Amen.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J. W.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Preface"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Facts of Faith"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Facts of Faith",
+      "chapterTitle": "Chapter 1—The Creation",
       "paragraphs": [
         {
           "pageRef": "33.1",
@@ -472,19 +451,11 @@
           "text": "In the midst of the garden, near the tree of life, stood the tree of knowledge of good and evil. Of this tree the Lord commanded our first parents not to eat, neither to touch it, lest they die. He told them that they might freely eat of all the trees in the garden except one; but if they ate of that tree they should surely die.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Spiritual Gifts"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 2—The Temptation and Fall"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Temptation and Fall",
+      "chapterTitle": "Chapter 2—The Temptation and Fall",
       "paragraphs": [
         {
           "pageRef": "36.1",
@@ -611,19 +582,11 @@
           "text": "The Son of God pities fallen man. He knows that the law of his Father is as unchanging as himself. He can only see one way of escape for the transgressor. He offers himself to his Father as a sacrifice for man, to take their guilt and punishment upon himself, and redeem them from death by dying in their place, and thus pay the ransom. The Father consents to give his dearly beloved Son to save the fallen race; and through his merits and intercession promises to receive man again into his favor, and to restore holiness to as many as should be willing to accept the atonement thus mercifully offered, and obey his law. For the sake of his dear Son the Father forbears a while the execution of death, and to Christ he commits the fallen race.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Facts of Faith"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 3—Cain and Abel"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Cain and Abel",
+      "chapterTitle": "Chapter 3—Cain and Abel",
       "paragraphs": [
         {
           "pageRef": "47.1",
@@ -650,19 +613,11 @@
           "text": "The curse upon the ground at first had been felt but lightly; but now a double curse rested upon it. Cain and Abel represent the two classes, the righteous and the wicked, the believers and unbelievers, which should exist from the fall of man to the second coming of Christ. Cain slaying his brother Abel represents the wicked who will be envious of the righteous, and will hate them because they are better than themselves. They will be jealous of the righteous, and will persecute and put them to death because their right doing condemns their sinful course.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 2—The Temptation and Fall"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 4—Adam’s Life"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Adam’s Life",
+      "chapterTitle": "Chapter 4—Adam’s Life",
       "paragraphs": [
         {
           "pageRef": "50.2",
@@ -694,19 +649,11 @@
           "text": "The descendants of Cain were not careful to respect the day upon which God rested. They chose their own time for labor and for rest, regardless of Jehovah’s special command. There were two distinct classes upon the earth. One class were in open rebellion against God’s law; while the other class obeyed his commandments, and revered his Sabbath.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 3—Cain and Abel"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 5—Seth and Enoch"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Seth and Enoch",
+      "chapterTitle": "Chapter 5—Seth and Enoch",
       "paragraphs": [
         {
           "pageRef": "53.3",
@@ -778,19 +725,11 @@
           "text": "Seth was of more noble stature than Cain or Abel, and resembled Adam more than any of his other sons. The descendants of Seth had separated themselves from the wicked descendants of Cain. They cherished the knowledge of God’s will, while the ungodly race of Cain had no respect for God and his sacred commandments. But when men multiplied upon the earth, the descendants of Seth saw that the daughters of the descendants of Cain were very beautiful, and they departed from God and displeased him by taking wives as they chose of the idolatrous race of Cain.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 4—Adam’s Life"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 6—Crime before the Flood"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Crime before the Flood",
+      "chapterTitle": "Chapter 6—Crime before the Flood",
       "paragraphs": [
         {
           "pageRef": "60.2",
@@ -827,19 +766,11 @@
           "text": "But if there was one sin above another which called for the destruction of the race by the flood, it was the base crime of amalgamation of man and beast which defaced the image of God, and caused confusion everywhere. God purposed to destroy by a flood that powerful, long-lived race that had corrupted their ways before him. He would not suffer them to live out the days of their natural life, which would be hundreds of years. It was only a few generations back when Adam had access to that tree which was to prolong life. After his disobedience he was not suffered to eat of the tree of life and perpetuate a life of sin. In order for man to possess an endless life he must continue to eat of the fruit of the tree of life. Deprived of that tree, his life would gradually wear out.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 5—Seth and Enoch"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 7—The Flood"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "The Flood",
+      "chapterTitle": "Chapter 7—The Flood",
       "paragraphs": [
         {
           "pageRef": "64.2",
@@ -941,19 +872,11 @@
           "text": "Previous to this time God had given man no permission to eat animal food. Every living substance upon the face of the earth upon which man could subsist had been destroyed, therefore God gave Noah permission to eat of the clean beasts which he had taken with him into the ark. God said to Noah, “Every moving thing that liveth shall be meat for you, even as the green herb have I given you all things.” As God had formerly given them the herb of the ground and fruit of the field, now, in the peculiar circumstances in which they are placed he permits them to eat animal food. Yet I saw that the flesh of animals was not the most healthy article of food for man.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 6—Crime before the Flood"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 8—After the Flood"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "After the Flood",
+      "chapterTitle": "Chapter 8—After the Flood",
       "paragraphs": [
         {
           "pageRef": "76.2",
@@ -1070,19 +993,11 @@
           "text": "It is impossible to describe Adam’s transports of joy as he again beholds Paradise, the garden of Eden, his once happy home, from which, because of his transgression, he had been so long separated. He beholds the lovely flowers and trees, of every description for fruit and beauty, every one of which to designate them he had named while in his innocence. He sees the luxuriant vines, which had once been his delight to train upon bowers and trees. But when he again beholds the wide spread tree of life with its extended branches and glowing fruit, and to him again is granted access to its fruit and leaves, his gratitude is boundless. He first in adoration bows at the feet of the King of glory, and then with the redeemed host swells the song, Worthy, worthy is the Lamb that was slain. Adam had lost Eden by disobeying the commandments of God. He has now regained that lovely garden by repentance and faithful obedience. The curse rested upon him for disobedience, the blessing now for his obedience.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 7—The Flood"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 9—Disguised Infidelity"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Disguised Infidelity",
+      "chapterTitle": "Chapter 9—Disguised Infidelity",
       "paragraphs": [
         {
           "pageRef": "90.1",
@@ -1159,19 +1074,11 @@
           "text": "“The secret things belong unto the Lord our God; but those things which are revealed belong unto us and to our children forever.” Men professing to be ministers of God, raise their voices against the investigation of prophecy, and tell the people that the prophecies, especially of Daniel and John, are obscure, and that we cannot understand them. But some of the very men who oppose the investigation of prophecy because it is obscure, eagerly receive the suppositions of geologists, which dispute the Mosaic record. But if God’s revealed will is so difficult to be understood, certainly men should not rest their faith upon mere suppositions in regard to that which he has not revealed. God’s ways are not as our ways, neither are his thoughts as our thoughts. Human science can never account for his wondrous works. God so ordered that men, beasts, and trees, many times larger than those now upon the earth, and other things, should be buried in the earth at the time of the flood, and there be preserved to evidence to man that the inhabitants of the old world perished by a flood. God designed that the discovery of these things in the earth, should establish the faith of men in inspired history. But men, with their vain reasoning, make a wrong use of these things which God designed should lead them to exalt him. They fall into the same error as did the people before the flood—those things which God gave them as a benefit, they turned into a curse, by making a wrong use of them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 8—After the Flood"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 10—Tower of Babel"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Tower of Babel",
+      "chapterTitle": "Chapter 10—Tower of Babel",
       "paragraphs": [
         {
           "pageRef": "96.1",
@@ -1188,19 +1095,11 @@
           "text": "They exalted themselves against God. But he would not permit them to complete their work. They had built their tower to a lofty height, when the Lord sent two angels to confound them in their work. Men had been appointed for the purpose of receiving word from the workmen at the top of the tower, calling for material for their work, which the first would communicate to the second, and he to the third, until the word reached those upon the ground. As the word was passing from one to another in its descent, the angels confounded their language, and when the word reached the workmen upon the ground, material was called for which had not been required. And after the laborious process of getting the material to the workmen at the top of the tower, it was not that which they wished for. Disappointed and enraged they reproached those whom they supposed were at fault. After this there was no harmony in their work. Angry with one another, and unable to account for the misunderstanding, and strange words among them, they left the work and separated from each other, and scattered abroad in the earth. Up to this time men had spoken but one language. Lightning from heaven as a token of God’s wrath broke off the top of their tower, casting it to the ground. Thus God would show to rebellious man that he is supreme.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 9—Disguised Infidelity"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 11—Abraham"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Abraham",
+      "chapterTitle": "Chapter 11—Abraham",
       "paragraphs": [
         {
           "pageRef": "98.1",
@@ -1312,19 +1211,11 @@
           "text": "Abraham has now fully and nobly borne the test, and by his faithfulness redeemed his lack of perfect trust in God, which lack led him to take Hagar as his wife. After the exhibition of Abraham’s faith and confidence, God renews his promise to him. “And the angel of the Lord called unto Abraham out of heaven the second time, and said, By myself have I sworn, saith the Lord, for because thou has done this thing, and hast not withheld thy son, thine only son, that in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which is upon the sea shore; and thy seed shall possess the gate of his enemies. And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 10—Tower of Babel"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 12—Isaac"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Isaac",
+      "chapterTitle": "Chapter 12—Isaac",
       "paragraphs": [
         {
           "pageRef": "108.3",
@@ -1371,19 +1262,11 @@
           "text": "The course which Abraham pursued in the education of Isaac, which caused him to love a life of noble obedience, is recorded for the benefit of parents, and should lead them to command their households after them. They should instruct their children to yield to, and respect their authority. And they should feel that a responsibility rests upon them to guide the affections of their children, that they may be placed upon persons whom their judgment would teach them would be suitable companions for their sons and their daughters. It is a sad fact that Satan controls the affections of the young to a great extent. And some parents feel that the affections should not be guided or restrained. The course pursued by Abraham, is a rebuke to all such.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 11—Abraham"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 13—Jacob and Esau"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Jacob and Esau",
+      "chapterTitle": "Chapter 13—Jacob and Esau",
       "paragraphs": [
         {
           "pageRef": "113.1",
@@ -1505,19 +1388,11 @@
           "text": "“And Jacob said, O God of my father Abraham, and God of my father Isaac, the Lord which saidst unto me, Return unto thy country, and to thy kindred, and I will deal well with thee. I am not worthy of the least of all the mercies, and of all the truth, which thou hast showed unto thy servant; for with my staff I passed over this Jordan, and now I am become two bands. Deliver me, I pray thee, from the hand of my brother, from the hand of Esau; for I fear him, lest he will come and smite me, and the mother with the children. And thou saidst, I will surely do thee good, and make thy seed as the sand of the sea, which cannot be numbered for multitude.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 12—Isaac"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 14—Jacob and the Angel"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Jacob and the Angel",
+      "chapterTitle": "Chapter 14—Jacob and the Angel",
       "paragraphs": [
         {
           "pageRef": "128.1",
@@ -1599,19 +1474,11 @@
           "text": "Jacob was humbled, and required his family to humble themselves, and to lay off all their ornaments, for he was to make an atonement for their sins, by offering a sacrifice unto God, that he might be entreated for them, and not leave them to be destroyed by other nations. God accepted the efforts of Jacob to remove the wrong from his family, and appeared unto him, and blessed him, and renewed the promise made to him, because his fear was before him. “And Jacob set up a pillar in the place where he talked with him, even a pillar of stone.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 13—Jacob and Esau"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 15—Joseph and his Brethren"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Joseph and his Brethren",
+      "chapterTitle": "Chapter 15—Joseph and his Brethren",
       "paragraphs": [
         {
           "pageRef": "138.1",
@@ -1998,19 +1865,11 @@
           "text": "And because they failed to accomplish their purpose they hardened their hearts to go still further. The king commanded that the male children should be killed as soon as they were born. Satan was the mover in these matters. He knew that a deliver was to be raised up among the Hebrews to rescue them from oppression. He thought that if he could move the king to destroy the male children, the purpose of God would be defeated. The women feared God, and did not as the king of Egypt commanded them, but saved the male children alive. The women dare not murder the Hebrew children, and because they obeyed not the command of the king, the Lord prospered them. As the king of Egypt was informed that his command had not been obeyed he was very angry. He then made his command more urgent and extensive. He charged all his people to keep a strict watch, saying, “Every son that is born ye shall cast into the river, and every daughter ye shall save alive.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 14—Jacob and the Angel"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 16—Moses"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Moses",
+      "chapterTitle": "Chapter 16—Moses",
       "paragraphs": [
         {
           "pageRef": "180.1",
@@ -2197,19 +2056,11 @@
           "text": "But many of the Hebrews were content to remain in bondage rather than to go to a new country and meet with the difficulties attending such a journey. Therefore the Lord did not deliver them by the first display of his signs and wonders before Pharaoh. He over-ruled events to more fully develop the tyrannical spirit of Pharaoh, and that he might manifest his great power to the Egyptians, and also before his people to make them anxious to leave Egypt, and choose the service of God. The task of Moses would have been much easier had not many of the Hebrews become corrupted, and were unwilling to leave Egypt.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 15—Joseph and his Brethren"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 17—The Plagues on Egypt"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "The Plagues on Egypt",
+      "chapterTitle": "Chapter 17—The Plagues on Egypt",
       "paragraphs": [
         {
           "pageRef": "203.1",
@@ -2391,19 +2242,11 @@
           "text": "As Moses told the king of the plague which would come upon them, more dreadful than any that had yet visited Egypt, which would cause all his great counselors to bow down before him, and entreat the Israelites to leave Egypt, the king was exceedingly angry. He was enraged because he could not intimidate Moses, and make him tremble before his kingly authority. But Moses leaned for support upon a mightier arm than that of any earthly monarch.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 16—Moses"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 18—The Passover"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "The Passover",
+      "chapterTitle": "Chapter 18—The Passover",
       "paragraphs": [
         {
           "pageRef": "222.2",
@@ -2440,19 +2283,11 @@
           "text": "The salvation of men depends upon a continual application to their hearts of the cleansing blood of Christ. Therefore, the Lord’s supper was not to be observed only occasionally or yearly, but more frequently than the annual passover. This solemn ordinance commemorates a far greater event than the deliverance of the children of Israel from Egypt. That deliverance was typical of the great atonement which Christ made by the sacrifice of his own life for the final deliverance of his people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 17—The Plagues on Egypt"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 19—Israel Leaves Egypt"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Israel Leaves Egypt",
+      "chapterTitle": "Chapter 19—Israel Leaves Egypt",
       "paragraphs": [
         {
           "pageRef": "228.2",
@@ -2619,19 +2454,11 @@
           "text": "The Israelites left Egypt in haste, yet in order. They were divided into several bodies, and each division had its leader. The obstinacy of Pharaoh was such that after they had buried their dead, and they saw that the dreadful judgments of God had ceased, he repented of having given Moses permission to depart. The Egyptians regretted that they had been so foolish as to think that the death of their first-born was the result of the power of God. They asked in bitterness of one another, Why have we done this and let Israel go from serving us? Pharaoh prepared a well-equipped army, composed of the priests of their idol gods, and of the rulers, and all the great men of his kingdom. They thought if their priests accompanied them, they would be more sure of success. The most mighty of Egypt were selected that they might intimidate the Israelites with the grand display of their power and greatness. They thought that when the news should reach other nations, that they were compelled to yield to the power of the God of Israel whom they had despised, they would be looked upon with derision. But if they should go with great pomp, and bring Israel back with force, they would redeem their glory, and would also have the services of the children of Israel again. They overtook the Hebrews at the Red Sea. This place was appointed for the last display of the power of God before the infatuated Egyptians. In the morning they came up to the Red Sea, and saw the Hebrew host walking upon a dry path prepared for them in the sea, while high walls of water stood upon either side, congealed by the power of God. This exhibition of God’s power only increased their feelings of rebellion, and they had so long resisted such manifestations, that they were hardened, and in their blindness rushed into the path God had miraculously prepared for his people. Then were fulfilled the words which the Lord spake to Moses, “And against all the gods of Egypt, I will execute judgment. I am the Lord.” The judgment of God was manifested in the utter destruction of the Egyptian host.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 18—The Passover"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 20—Their Journeyings"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Their Journeyings",
+      "chapterTitle": "Chapter 20—Their Journeyings",
       "paragraphs": [
         {
           "pageRef": "248.1",
@@ -2723,19 +2550,11 @@
           "text": "Moses was not above being instructed by his father-in-law. God had exalted him greatly and wrought wonders by his hand. Yet Moses did not reason that God had chosen him to instruct others, and had accomplished wonderful things by his hand, and he therefore needed not to be instructed. He gladly listened to the suggestions of his father-in-law, and adopted his plan as a wise arrangement.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 19—Israel Leaves Egypt"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 21—The Law of God"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "The Law of God",
+      "chapterTitle": "Chapter 21—The Law of God",
       "paragraphs": [
         {
           "pageRef": "261.2",
@@ -3187,11 +3006,7 @@
           "text": "Because the people of God had confused ideas of the ceremonial sacrificial offerings, and had heathen traditions confounded with their ceremonial worship, God condescended to give them definite directions, that they might understand the true import of those sacrifices which were to last only till the Lamb of God should be slain, who was the great antitype of all their sacrificial offerings.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 20—Their Journeyings"
-      }
+      ]
     }
   ]
 }

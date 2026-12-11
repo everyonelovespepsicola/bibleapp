@@ -69,6 +69,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Christian Temperance and Bible Hygiene (`ctbh`, 1890)** — 19 chapters (+ Preface), 454 paragraphs, 3 inline sub-headings, 51,822 words
 - [x] **Spiritual Gifts, Vol. 1 (`1sg`, 1858)** — 42 chapters (+ Preface), 324 paragraphs, 51,450 words
 - [x] **Spiritual Gifts, Vol. 2 (`2sg`, 1860)** — 37 chapters (+ Preface), 604 paragraphs, 73,418 words
+- [x] **Spiritual Gifts, Vol. 3 (`3sg`, 1864)** — 23 chapters (+ Preface), 557 paragraphs, 75,789 words
 
 ---
 
@@ -77,7 +78,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **Healthful Living (`hl`, 1897)**
 - [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
 - [ ] **Christian Education (`ce`, 1893)**
-- [ ] **Spiritual Gifts, Vol. 3 (`3sg`, 1864)**
 - [ ] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)**
 - [ ] **Special Testimonies on Education (`spted`, 1897)**
 - [ ] **Christian Experience and Teachings of Ellen G. White (`cet`, 1922)**
