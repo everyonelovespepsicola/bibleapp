@@ -1,27 +1,35 @@
 {
   "id": "spted",
   "title": "Special Testimonies on Education",
-  "abbrev": "SpTEd",
+  "abbrev": "SPTED",
   "year": 1897,
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Special Testimonies On Education",
+      "chapterTitle": "Introduction",
+      "nextChapter": {
+        "number": 2,
+        "title": "Chapter 1—True Education"
+      },
       "paragraphs": [
         {
           "pageRef": "1.1",
           "text": "A large part of the instruction contained in this book has not appeared in print before. It is now published in this form in order that the light which has been given through the Spirit of Prophecy, since “Christian Education” was issued, may be available for all. The date of each article is given, as far as possible, and all matter not otherwise credited is from the original manuscript.",
           "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Chapter 1—True Education"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "True Education",
+      "chapterTitle": "Chapter 1—True Education",
+      "prevChapter": {
+        "number": 1,
+        "title": "Introduction"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Higher Education"
+      },
       "paragraphs": [
         {
           "pageRef": "3.1",
@@ -132,20 +140,25 @@
           "pageRef": "15.2",
           "text": "The students in our schools are to consider the knowledge of God as above everything else. Searching the Scriptures alone will bring the knowledge of the true God and Jesus Christ whom he hath sent. “The preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God. For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.” “Because the foolishness of God is wiser than men; and the weakness of God is stronger than men.” “But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption: that, according as it is written, He that glorieth, let him glory in the Lord.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "March 26, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Special Testimonies On Education"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Higher Education"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Higher Education",
+      "chapterTitle": "Chapter 2—Higher Education",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—True Education"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—The True Higher Education"
+      },
       "paragraphs": [
         {
           "pageRef": "16.1",
@@ -176,21 +189,31 @@
           "pageRef": "20.1",
           "text": "The Bible is designed of God to be the book by which the understanding may be disciplined, the soul guided and directed. To live in the world and yet to be not of the world, is a problem that many professed Christians have never worked out in their practical life. Enlargement of mind will come to a nation only as men return to their allegiance to God. The world is flooded with books on general information, and men apply their minds in searching uninspired histories; but they neglect the most wonderful Book that can give them the most correct ideas and ample understanding.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "The Review and Herald, February 25, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—True Education"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The True Higher Education"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The True Higher Education",
+      "chapterTitle": "Chapter 3—The True Higher Education",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Higher Education"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Importance of Physical Culture"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "(Re-copied November 8, 1896.)",
+          "targetVerses": []
+        },
         {
           "pageRef": "21.1",
           "text": "God is love. The evil that is in the world comes not from his hands, but from our great adversary, whose work it has ever been to deprave man, and enfeeble and pervert his faculties. But God has not left us in the ruin wrought by the fall. Every facility has been placed in reach by our Heavenly Father, that men may, through well-directed efforts, regain their first perfection, and stand complete in Christ. In this work God expects us to do our part. We are his—his purchased possession. The human family cost God and his Son Jesus Christ an infinite price.",
@@ -325,20 +348,25 @@
           "pageRef": "31.2",
           "text": "“I Jesus have sent mine angel to testify unto you these things in the churches. I am the root and the offspring of David, and the bright and morning star. And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Cooranbong, N.S.W., June 12, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Higher Education"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Importance of Physical Culture"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Importance of Physical Culture",
+      "chapterTitle": "Chapter 4—Importance of Physical Culture",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—The True Higher Education"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Manual Training"
+      },
       "paragraphs": [
         {
           "pageRef": "32.1",
@@ -407,20 +435,25 @@
           "pageRef": "36.2",
           "text": "It is the duty of each student, of each individual, to do all in his power to present his body to Christ, a cleansed temple, physically perfect as well as morally free from defilement,—a fit abode for God’s indwelling presence.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 11, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The True Higher Education"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Manual Training"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Manual Training",
+      "chapterTitle": "Chapter 5—Manual Training",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Importance of Physical Culture"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Educational Influence of Surroundings"
+      },
       "paragraphs": [
         {
           "pageRef": "36.3",
@@ -504,19 +537,19 @@
           "text": "Heaven is interested in this work in behalf of the young. The parents and teachers who by wise instruction, in a calm, decided manner, accustom them to think of and care for others, will help them to overcome their selfishness, and will close the door against many temptations. Angels of God will co-operate with these faithful instructors. Angels are not commissioned to do this work themselves; but they will give strength and efficiency to those who, in the fear of God, seek to train the young to a life of usefulness.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Importance of Physical Culture"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Educational Influence of Surroundings"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Educational Influence of Surroundings",
+      "chapterTitle": "Chapter 6—Educational Influence of Surroundings",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Manual Training"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Teachers and Teaching"
+      },
       "paragraphs": [
         {
           "pageRef": "43.1",
@@ -572,20 +605,25 @@
           "pageRef": "46.4",
           "text": "God would have us appreciate his blessings in his created works. How many children there are in the crowded cities that have not even a spot of green grass to set their feet upon. If they could be educated in the country, amid the beauty, peace, and purity of nature, it would seem to them the spot nearest heaven. In retired places, where we are farthest from the corrupting maxims, customs, and excitements of the world, and nearest to the heart of nature, Christ makes his presence real to us, and speaks to our souls of his peace and love.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 11, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Manual Training"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Teachers and Teaching"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Teachers and Teaching",
+      "chapterTitle": "Chapter 7—Teachers and Teaching",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Educational Influence of Surroundings"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Bible in Educational Work"
+      },
       "paragraphs": [
         {
           "pageRef": "47.1",
@@ -668,20 +706,25 @@
           "pageRef": "51.4",
           "text": "The great aim of the teacher should be the perfection of Christian character, in himself and in his students. Teachers, let your lamps be trimmed and burning; and they will not only be lights to your students, but will send out clear and distinct rays to the homes and neighborhoods where your students live, and far beyond into the moral darkness of the world.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 15, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Educational Influence of Surroundings"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Bible in Educational Work"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Bible in Educational Work",
+      "chapterTitle": "Chapter 8—The Bible in Educational Work",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Teachers and Teaching"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—God in Nature"
+      },
       "paragraphs": [
         {
           "pageRef": "52.1",
@@ -757,20 +800,25 @@
           "pageRef": "57.2",
           "text": "“O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 16, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Teachers and Teaching"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—God in Nature"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "God in Nature",
+      "chapterTitle": "Chapter 9—God in Nature",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Bible in Educational Work"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Christ as the Example and Teacher of Youth"
+      },
       "paragraphs": [
         {
           "pageRef": "58.1",
@@ -826,20 +874,25 @@
           "pageRef": "62.2",
           "text": "Educate the children and youth to consider the works of the great Master Artist, and to imitate the attractive graces of nature in their character building. As the love of God wins their hearts, let them weave into their lives the beauty of holiness. So shall they use their capabilities to bless others and honor God.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 20, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Bible in Educational Work"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Christ as the Example and Teacher of Youth"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Christ as the Example and Teacher of Youth",
+      "chapterTitle": "Chapter 10—Christ as the Example and Teacher of Youth",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—God in Nature"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Parable of the Growing Seed"
+      },
       "paragraphs": [
         {
           "pageRef": "62.3",
@@ -910,20 +963,25 @@
           "pageRef": "66.2",
           "text": "Parents and teachers, Jesus is still saying, “Suffer little children to come unto me, and forbid them not.” They are the most susceptible to the teachings of Christianity; their hearts are open to influences of piety and virtue, and strong to retain the impressions received.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "May 17, 1896.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—God in Nature"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Parable of the Growing Seed"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Parable of the Growing Seed",
+      "chapterTitle": "Chapter 11—The Parable of the Growing Seed",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Christ as the Example and Teacher of Youth"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—Character Building"
+      },
       "paragraphs": [
         {
           "pageRef": "67.1",
@@ -1012,19 +1070,19 @@
           "text": "Children are a heritage of the Lord, and are to be trained for his service. This is the work that rests upon parents and teachers with solemn, sacred force, which they cannot evade or ignore. To neglect this work marks them as unfaithful servants; but there is a reward when the seed of truth is early sown in the heart, and carefully tended. Christ concludes the parable, “But when the fruit is brought forth, immediately he putteth in the sickle, because the harvest is come.” When the harvest of the earth is reaped, we shall see the result of our toil; for we shall see those for whom we have labored and prayed gathered into the heavenly garner. So shall we enter into the joy of our Lord, when he shall “see of the travail of his soul, and be satisfied.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Christ as the Example and Teacher of Youth"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Character Building"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Character Building",
+      "chapterTitle": "Chapter 12—Character Building",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Parable of the Growing Seed"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Manifest Working of the Holy Spirit at Battle Creek College"
+      },
       "paragraphs": [
         {
           "pageRef": "72.2",
@@ -1106,19 +1164,19 @@
             "Isaiah 3:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Parable of the Growing Seed"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Manifest Working of the Holy Spirit at Battle Creek College"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "The Manifest Working of the Holy Spirit at Battle Creek College",
+      "chapterTitle": "Chapter 13—The Manifest Working of the Holy Spirit at Battle Creek College",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—Character Building"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—Work and Education"
+      },
       "paragraphs": [
         {
           "pageRef": "77.2",
@@ -1160,20 +1218,25 @@
           "text": "I do not recommend pleasure parties where young people assemble together for mere amusement, to engage in cheap, nonsensical talk, and where loud, boisterous laughter is to be heard. I do not recommend this kind of gathering, where there is a letting down of dignity, and the scene is one of weakness and folly. Many times young men for whom heavenly intelligences have been waiting in order to number them as missionaries for God, are drawn into the gatherings for amusement, and are carried away with Satan’s fascinations. Instead of being afraid to continue their association with girls whose depth of mind is easily measured, whose character is of a cheap order, they become enamored of them, and enter into an engagement. Satan knows that if these young men enter into an engagement with cheap-minded, pleasure-loving, worldly-minded, irreligious young women, they will bind themselves to stumbling-blocks. Their usefulness will be largely crippled, if not utterly destroyed. Even if the young men themselves succeed in making an unreserved surrender to God, yet they will find that they are greatly crippled by being bound to an untrained, undisciplined, unchristlike wife, who is dead to God, dead to piety, and dead to true holiness. Their lives will prove unsatisfying and unhappy. These gatherings for amusement confuse faith, and make the motive mixed and uncertain. The Lord accepts no divided heart. He wants the whole man. He made all there is of man. He offered a complete sacrifice to redeem the body and soul of man. That which he requires of those whom he has created and redeemed, is summed up in these words, “Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.... Thou shalt love thy neighbor as thyself.” God will accept nothing less than this.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Character Building"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Work and Education"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Work and Education",
+      "chapterTitle": "Chapter 14—Work and Education",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Manifest Working of the Holy Spirit at Battle Creek College"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—Speedy Preparation For Work"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "(Copied at Ashfield Camp-ground, October 24, 1894.)",
+          "targetVerses": []
+        },
         {
           "pageRef": "84.1",
           "text": "Our minds have been much exercised day and night in regard to our schools. How shall they be conducted? And what shall be the education and training of the youth? Where shall our Australasian Bible School be located? I was awakened this morning at one o’clock with a heavy burden upon my soul. The subject of education has been presented before me in different lines, in varied aspects, by many illustrations, and with direct specification, now upon one point, and again upon another. I feel, indeed, that we have much to learn. We are ignorant in regard to many things.",
@@ -1373,20 +1436,30 @@
           "pageRef": "105.1",
           "text": "Many farmers have failed to secure adequate returns from their land because they have undertaken the work as though it was a degrading employment; they do not see that there is a blessing in it for themselves and their families. All they can discern is the brand of servitude. Their orchards are neglected, the crops are not put in at the right season, and a mere surface work is done in cultivating the soil. Many neglect their farms in order to keep holidays and to attend horse-races and betting clubs; their money is expended in shows and lotteries and idleness, and then they plead that they cannot obtain money to cultivate the soil and improve their farms; but had they more money, the result would still be the same.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Melbourne,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "February, 1894.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Manifest Working of the Holy Spirit at Battle Creek College"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Speedy Preparation For Work"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Speedy Preparation For Work",
+      "chapterTitle": "Chapter 15—Speedy Preparation For Work",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—Work and Education"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Bible the Most Important Book for Education in Our Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "105.2",
@@ -1702,20 +1775,30 @@
           "pageRef": "145.2",
           "text": "Too many are counting on a long stretch of a tomorrow; but that is a mistake. Let every one be educated in such a way as to show the importance for the special work for today. Let every one work for God and work for souls; let each one show wisdom, and never be found in idleness, waiting for some one to come around and set him to work. The “some one” who could set you to work is overcrowded with responsibilities, and time is lost in waiting for his directions. God will give you wisdom in reforming at once; for the call is still made, “Son, go work today in my vineyard.” Some may still be undecided, yet the call is still heard, “Go work today in my vineyard.” “Today if ye will hear his voice, harden not your hearts.” The Lord prefaces the requirement by the use of the word “son.” How tender, how compassionate, yet withal, how urgent! His invitation to work in his vineyard is also a command. “What! know ye not that your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own? For ye are bought with a price; therefore glorify God in your body, and in your spirit, which are God’s.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Granville, N. S. W., Australia,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "March 21, 1895.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Work and Education"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Bible the Most Important Book for Education in Our Schools"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The Bible the Most Important Book for Education in Our Schools",
+      "chapterTitle": "Chapter 16—The Bible the Most Important Book for Education in Our Schools",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—Speedy Preparation For Work"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—A Divine Example"
+      },
       "paragraphs": [
         {
           "pageRef": "147.1",
@@ -1807,19 +1890,19 @@
           "text": "God has most graciously granted us a probation in which to prepare for the test which will be brought upon us. Every advantage is given us through the mediation of Christ. If the human agent will study the word, he will see that every facility has been freely provided for those who are seeking to be overcomers. The Holy Spirit is present to give strength for victory, and Christ has promised, “Lo, I am with you alway, even unto the end of the world.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Speedy Preparation For Work"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—A Divine Example"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "A Divine Example",
+      "chapterTitle": "Chapter 17—A Divine Example",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Bible the Most Important Book for Education in Our Schools"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Christ’s Example In Contrast With Formalism"
+      },
       "paragraphs": [
         {
           "pageRef": "157.2",
@@ -1848,19 +1931,19 @@
           "text": "The life of Jesus was a life in harmony with God. While he was a child, he thought and spoke as a child, but no trace of sin marred the image of God within him. From the first dawning of intelligence he was continually growing in heavenly grace, and knowledge of truth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Bible the Most Important Book for Education in Our Schools"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Christ’s Example In Contrast With Formalism"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Christ’s Example In Contrast With Formalism",
+      "chapterTitle": "Chapter 18—Christ’s Example In Contrast With Formalism",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—A Divine Example"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—True Principles in Education"
+      },
       "paragraphs": [
         {
           "pageRef": "160.1",
@@ -1912,20 +1995,25 @@
           "text": "“Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord. For he shall be like the heath in the desert, and shall not see when good cometh; but shall inhabit the parched places in the wilderness, in a salt land and not inhabited. Blessed is the man that trusteth in the Lord, and whose hope the Lord is. For he shall be as a tree planted by the waters, and that spreadeth out her roots by the river, and shall not see when heat cometh, but her leaf shall be green; and shall not be careful in the year of drought, neither shall cease from yielding fruit.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—A Divine Example"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—True Principles in Education"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "True Principles in Education",
+      "chapterTitle": "Chapter 19—True Principles in Education",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Christ’s Example In Contrast With Formalism"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Divine Teacher"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "(Copied April 2, 1896.)",
+          "targetVerses": []
+        },
         {
           "pageRef": "164.2",
           "text": "I am constantly burdened in regard to the work that should be done for the youth; for how can they become missionaries for Christ unless a different kind of education be given them? The so-called higher education of the present day is a misnamed deception. Higher education is that which places the Bible as the very foundation of all education. In educating the youth there is need of that wisdom which comes only from God.",
@@ -1985,21 +2073,36 @@
           "pageRef": "169.2",
           "text": "“In the year that king Uzziah died,” says Isaiah, “I saw also the Lord sitting upon a throne, high and lifted up, and his train filled the temple. Above it stood the seraphims: each one had six wings; with twain he covered his face, and with twain he covered his feet, and with twain he did fly. And one cried unto another, and said, Holy, holy, holy, is the Lord of Hosts: the whole earth is full of his glory. And the posts of the door moved at the voice of him that cried, and the house was filled with smoke.” Beholding this grand and glorious representation, the prophet discerned his own imperfections and those of the people with whom he dwelt. “Woe is me!” he said, “for I am undone; because I am a man of unclean lips, and I dwell in the midst of a people of unclean lips: for mine eyes have seen the King, the Lord of Hosts.” O, how many who are engaged in this work of responsibility need to behold God as did Isaiah; for in the presence of his glory and majesty self will sink into nothingness.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Melbourne,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "February 10, 1894.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Christ’s Example In Contrast With Formalism"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Divine Teacher"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "The Divine Teacher",
+      "chapterTitle": "Chapter 20—The Divine Teacher",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—True Principles in Education"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—To Teachers and Students"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "(Copied March 23, 1896.)",
+          "targetVerses": []
+        },
         {
           "pageRef": "170.1",
           "text": "Those who are daily learning of Jesus Christ are fitted to take their position as laborers together with God, and whatever their trade or business may be, they may exert their God-given powers after the similitude of Christ’s character while he tabernacled in the flesh. The young will carry with them just the influence they received in their home life and school education. God holds teachers responsible for their work as educators. They must learn daily in the school of Christ, in order to uplift the youth who have had a lax training at home, who have not formed studious habits, who have little knowledge of the future immortal life, for which the highest price was paid by the God of heaven in giving his only begotten Son to live a life of humiliation and die a most shameful death, “that whosoever believeth in him should not perish, but have everlasting life.”",
@@ -2095,20 +2198,25 @@
           "text": "Study carefully the first chapter of Hebrews. Become interested in the Scriptures. Read and study them diligently. “In them ye think ye have eternal life,” Christ said, “and they are they which testify of me.” It means everything to us to have an experimental and individual knowledge of God and of Jesus Christ, “whom he hath sent.” “For this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—True Principles in Education"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—To Teachers and Students"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "To Teachers and Students",
+      "chapterTitle": "Chapter 21—To Teachers and Students",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Divine Teacher"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Study the Bible for Yourselves"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "To the Teachers and Students in our College at Battle Creek, and in all our Educational Institutions:",
+          "targetVerses": []
+        },
         {
           "pageRef": "180.1",
           "text": "In the night seasons messages have been given to me to give to you in Battle Creek, and to all our schools. While it is in the order of God that the physical powers shall be trained as well as the mental, yet the physical exercise should in character be in complete harmony with the lessons given by Jesus Christ to his disciples. That which is given to the world should be seen in the lives of Christians, so that in education and in self-training the heavenly intelligences should not record in the books that the students and the teachers in our schools are “lovers of pleasures more than lovers of God.” This is the record now being made of a large number, “Lovers of pleasures more than lovers of God.” Thus Satan and his angels are laying their snares for your souls, and he is working in a certain way upon teachers and pupils to induce them to engage in exercises and amusements which become intensely absorbing, but which are of a character to strengthen the lower powers, and create appetites and passions that will take the lead, and counteract most decidedly the operations and working of the Holy Spirit of God upon the human heart.",
@@ -2220,20 +2328,25 @@
           "pageRef": "192.2",
           "text": "There is need of each one in every school and in every institution, being as was Daniel, in such close connection with the Source of all wisdom, that his prayers will enable him to reach the highest standard of his duties in every line, that he may be able to fulfill his scholastic requirements, not only under able teachers, but also under the supervision of heavenly intelligences, knowing that the All-seeing, the Ever-sleepless Eye was upon him. The love and fear of God was before Daniel, and he educated and trained all his powers to respond as far as possible to the loving care of the Great Teacher, conscious of his amenability to God. The four Hebrew children would not allow selfish motives and love of amusements to occupy the golden moments of this life. They worked with a willing heart and ready mind. This is no higher standard than every Christian may attain. God requires of every Christian scholar more than has been given him. Ye are “a spectacle unto the world, and to angels, and to men.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "October, 1893.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Divine Teacher"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Study the Bible for Yourselves"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Study the Bible for Yourselves",
+      "chapterTitle": "Chapter 22—Study the Bible for Yourselves",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—To Teachers and Students"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Our Youth and Children Demand Our Care"
+      },
       "paragraphs": [
         {
           "pageRef": "193.1",
@@ -2267,19 +2380,19 @@
           "text": "Though the Jews had the Scriptures which testified of Christ, they were not able to discern Christ in the Scriptures; and although we have the Old and the New Testament, men wrest the Scriptures to evade their truths; and in their interpretations of the Scriptures, they teach, as did the Pharisees, the maxims and traditions of men for the commandments of God. In Christ’s day the religious leaders had so long presented human ideas before the people, that the teaching of Christ was in every way opposed to their theories and practise. His sermon on the mount virtually contradicted the doctrines of the self-righteous scribes and Pharisees. They had so misrepresented God that he was looked upon as a stern judge, incapable of compassion, mercy, and love. They presented to the people endless maxims and traditions as proceeding from God, when they had no “Thus saith the Lord” for their authority. Though they professed to know and to worship the true and living God, they wholly misrepresented him and the character of God, as represented by his Son, was as an original subject, a new gift to the world. Christ made every effort so to sweep away the misrepresentations of Satan, that the confidence of man in the love of God might be restored. He taught man to address the Supreme Ruler of the universe by the new name—“Our Father.” This name signifies his true relation to us, and when spoken in sincerity by human lips, it is music in the ears of God. Christ leads us to the throne of God by a new and living way, to present him to us in his paternal love. The Review and Herald, September 11, 1894.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—To Teachers and Students"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Our Youth and Children Demand Our Care"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Our Youth and Children Demand Our Care",
+      "chapterTitle": "Chapter 23—Our Youth and Children Demand Our Care",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Study the Bible for Yourselves"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Holy Spirit in the Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "197.1",
@@ -2321,19 +2434,19 @@
           "text": "“Thus saith the Lord, Let not the wise man glory in his wisdom, neither let the mighty man glory in his might, let not the rich man glory in his riches: but let him that glorieth glory in this, that he understandeth and knoweth me, that I am the Lord which exercise loving-kindness, judgment, and righteousness, in the earth: for in these things I delight, saith the Lord.” “He hath showed thee, O man, what is good; and what doth the Lord require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?” “Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? He retaineth not his anger forever, because he delighteth in mercy.” “Wash you; make you clean; put away the evil of your doings from before mine eyes; cease to do evil; learn to do well; seek judgment, relieve the oppressed, judge the fatherless, plead for the widow.” Let us seek to follow the counsel of God in all things: for he is infinite in wisdom. Though we have come short of doing what we might have done for our youth and children in the past, let us now repent and redeem the time. The Lord says, “Though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool. If ye be willing and obedient, ye shall eat the good of the land: but if ye refuse and rebel, ye shall be devoured with the sword.” The Review and Herald, April 28, 1896.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Study the Bible for Yourselves"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Holy Spirit in the Schools"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "The Holy Spirit in the Schools",
+      "chapterTitle": "Chapter 24—The Holy Spirit in the Schools",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Our Youth and Children Demand Our Care"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Diligent and Thorough Education"
+      },
       "paragraphs": [
         {
           "pageRef": "202.1",
@@ -2454,19 +2567,19 @@
           "text": "I urge upon all to whom these words shall come: Review your own course of action, and “take heed to yourselves, lest at any time your hearts be overcharged with surfeiting, and drunkenness, and cares of this life, and so that day come upon you unawares. For as a snare shall it come on all them that dwell on the face of the whole earth.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Our Youth and Children Demand Our Care"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Diligent and Thorough Education"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Diligent and Thorough Education",
+      "chapterTitle": "Chapter 25—Diligent and Thorough Education",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Holy Spirit in the Schools"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—The Essential Education"
+      },
       "paragraphs": [
         {
           "pageRef": "213.1",
@@ -2525,19 +2638,19 @@
           "text": "Those who have this experience will not condescend to engage in the amusements that have been so absorbing and so misleading in their influence, revealing that the soul has not been eating and drinking the words of eternal life. The departure from the simplicity of true godliness on the part of the students was having an influence to weaken character and lessen mental vigor. Their advancement in the sciences was retarded, while if they were like Daniel, hearers and doers of the word of God, they would advance as he did in all branches of learning they entered upon. Being pure minded, they would become strong minded. Every intellectual faculty would be sharpened. Let the Bible be received as the only food for the soul, as it is the very best and most effectual for the purifying and strengthening of the intellect.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Holy Spirit in the Schools"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—The Essential Education"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "The Essential Education",
+      "chapterTitle": "Chapter 26—The Essential Education",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—Diligent and Thorough Education"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—The Great Lesson Book"
+      },
       "paragraphs": [
         {
           "pageRef": "222.1",
@@ -2568,20 +2681,25 @@
           "pageRef": "226.1",
           "text": "How precious are the lessons of this psalm. We might well devote study to the last four psalms of David. The words also of the prophet are very precious: “Will a man leave the snow of Lebanon which cometh from the rock of the field? or shall the cold flowing waters that come from another place be forsaken? Because my people hath forgotten me, they have burned incense to vanity, and they have caused them to stumble in their ways from the ancient paths, to walk in paths, in a way not cast up.” “Thus saith the Lord; Cursed be the man that trusteth in man, and maketh flesh his arm, and whose heart departeth from the Lord. For he shall be like the heath in the desert, and shall not see when good cometh; but shall inhabit the parched places in the wilderness, in a salt land and not inhabited. Blessed is the man that trusteth in the Lord, and whose hope the Lord is. For he shall be as a tree planted by the waters, and that spreadeth out her roots by the river, and shall not see when heat cometh, but her leaf shall be green; and shall not be careful in the year of drought, neither shall cease from yielding fruit.”",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "April 22, 1895.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Diligent and Thorough Education"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—The Great Lesson Book"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "The Great Lesson Book",
+      "chapterTitle": "Chapter 27—The Great Lesson Book",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—The Essential Education"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Books and Authors in Our Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "227.1",
@@ -2597,20 +2715,25 @@
           "pageRef": "228.2",
           "text": "The word is the great lesson book for the students in our schools. The Bible teaches the whole will of God concerning the sons and daughters of Adam. The Bible is the rule of life, teaching us of the character we must form for the future, immortal life. Our faith, our practise, may make us living epistles, known and read of all men. Men need not the dim light of tradition and custom to make the Scriptures comprehensible. It is just as sensible to suppose that the sun, shining in the heavens at noonday, needs the glimmerings of the torchlight of earth to increase its glory. The fables or the utterances of priest or of ministers, are not needed to save the student from error. Consult the divine Oracle, and you have light. In the Bible every duty is made plain, every lesson is comprehensible, able to fit men with a preparation for eternal life. The gift of Christ and the illumination of the Holy Spirit reveal to us the Father and the Son. The word is exactly adapted to make men and women and youth wise unto salvation. In the word is the science of salvation plainly revealed. “All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: that the man of God may be perfect, throughly furnished unto all good works.” “Search the Scriptures,” for therein is the counsel of God, the voice of God speaking to the soul.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "December 1, 1895.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—The Essential Education"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Books and Authors in Our Schools"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Books and Authors in Our Schools",
+      "chapterTitle": "Chapter 28—Books and Authors in Our Schools",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—The Great Lesson Book"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—Fragments"
+      },
       "paragraphs": [
         {
           "pageRef": "229.1",
@@ -2705,20 +2828,26 @@
           "pageRef": "239.1",
           "text": "The well-being, the happiness, of the religious life in the families with which they are connected, the prosperity and piety of the church of which they are members, are largely dependent upon the religious education that the youth have received in our schools.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Granville, N.S.W.,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "June 12, 1895.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—The Great Lesson Book"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—Fragments"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Fragments",
+      "chapterTitle": "Chapter 29—Fragments",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Books and Authors in Our Schools"
+      },
       "paragraphs": [
         {
           "pageRef": "239.2",
@@ -2755,11 +2884,7 @@
           "text": "The Great Teacher calls for every youth to learn the true philosophy of education.—what shall I do to be saved?—MS.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Books and Authors in Our Schools"
-      }
+      ]
     }
   ]
 }

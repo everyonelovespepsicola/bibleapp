@@ -86,14 +86,14 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **A Word to the Little Flock (`wlf`, 1847)** — 4 chapters, 32 paragraphs, 5,490 words
 - [x] **Christian Experience and Views (1851) (`exv`, 1851)** — 22 chapters, 264 paragraphs, 22,800 words
 - [x] **A Call to Medical Evangelism (`cme`, 1910)** — 10 chapters, 182 paragraphs, 88 inline sub-headings, 13,735 words
+- [x] **Healthful Living (`hl`, 1897)** — 45 chapters, 1,278 paragraphs, 73,495 words
+- [x] **Special Testimonies on Education (`spted`, 1897)** — 30 chapters, 485 paragraphs, 68,498 words
 
 ---
 
 ## 4. Remaining Books (27)
 
-- [ ] **Healthful Living (`hl`, 1897)**
 - [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
-- [ ] **Special Testimonies on Education (`spted`, 1897)**
 - [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
 - [ ] **The Impending Conflict (`ic`, 1888)**
 - [ ] **The Colporteur Evangelist (`cev`, 1920)**
