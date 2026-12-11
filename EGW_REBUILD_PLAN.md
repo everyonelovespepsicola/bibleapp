@@ -83,6 +83,8 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Christian Experience and Teachings of Ellen G. White (`cet`, 1922)** — 42 chapters, 691 paragraphs, 96 inline sub-headings, 61,948 words
 - [x] **Life Sketches of James and Ellen White (1880) (`ls80`, 1880)** — 9 chapters (incl. James White Ch. 1–4 from Archive.org scan), 1,076 paragraphs
 - [x] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)** — 7 chapters, 552 paragraphs, 72,060 words
+- [x] **A Word to the Little Flock (`wlf`, 1847)** — 4 chapters, 32 paragraphs, 5,490 words
+- [x] **Christian Experience and Views (1851) (`exv`, 1851)** — 22 chapters, 264 paragraphs, 22,800 words
 
 ---
 
@@ -94,7 +96,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
 - [ ] **The Impending Conflict (`ic`, 1888)**
 - [ ] **The Colporteur Evangelist (`cev`, 1920)**
-- [ ] **Christian Experience and Views (1851) (`exv`, 1851)**
 - [ ] **Manual for Canvassers (`mc`, 1902)**
 - [ ] **A Call to Medical Evangelism (`cme`, 1910)**
-- [ ] **A Word to the Little Flock (`wlf`, 1847)**
+

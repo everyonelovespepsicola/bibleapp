@@ -1,12 +1,16 @@
 {
   "id": "exv",
   "title": "Christian Experience and Views (1851)",
-  "abbrev": "ExV",
+  "abbrev": "EXV",
   "year": 1851,
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "A Sketch of the Christian Experience and Views of Ellen G. White",
+      "chapterTitle": "Preface",
+      "nextChapter": {
+        "number": 2,
+        "title": "Experience and Views"
+      },
       "paragraphs": [
         {
           "pageRef": "2.1",
@@ -40,16 +44,35 @@
           "pageRef": "2.6",
           "text": "We send out this little work with the hope that it will comfort the saints.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "James White.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Saratoga Springs, N.Y.,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "August, 1851.",
+          "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Experience and Views"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Experience and Views",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "To the Remnant scattered Abroad"
+      },
       "paragraphs": [
         {
           "pageRef": "3.1",
@@ -153,19 +176,19 @@
           "text": "Here I will give the view that was first published in 1846. In this view I saw only a very few of the events of the future. More recent views have been more full. I shall therefore leave out a portion and prevent repetition.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "A Sketch of the Christian Experience and Views of Ellen G. White"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "To the Remnant scattered Abroad"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
       "chapterTitle": "To the Remnant scattered Abroad",
+      "prevChapter": {
+        "number": 2,
+        "title": "Experience and Views"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "The Sealing"
+      },
       "paragraphs": [
         {
           "pageRef": "9.4",
@@ -239,19 +262,19 @@
           "text": "Then commenced the jubilee, when the land should rest. I saw the pious slave rise in triumph and victory, and shake off the chains that bound him, while his wicked master was in confusion, and knew not what to do; for the wicked could not understand the words of the voice of God. Soon appeared the great white cloud. It looked more lovely than ever before. On it sat the Son of Man. At first we did not see Jesus on the cloud, but as it drew near the earth, we could behold his lovely person. This cloud, when it first appeared, was the Sign of the Son of Man in heaven. The voice of the Son of God called forth the sleeping saints, clothed with a glorious immortality. The living saints were changed in a moment, and were caught up with them in the cloudy chariot. It looked all over glorious as it rolled upwards. On either side of the chariot were wings, and beneath it wheels. And as the chariot rolled upwards, the wheels cried Holy, and the wings, as they moved, cried Holy, and the retinue of Holy Angels around the cloud cried Holy, Holy, Holy, Lord God Almighty. And the saints in the cloud cried, Glory, Alleluia. And the chariot rolled upwards to the Holy City. Jesus threw open the gates of the Golden City, and led us in. Here we were made welcome, for we had kept the “Commandments of God,” and had a “right to the tree of life.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Experience and Views"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "The Sealing"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
       "chapterTitle": "The Sealing",
+      "prevChapter": {
+        "number": 3,
+        "title": "To the Remnant scattered Abroad"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "God’s Love for His People"
+      },
       "paragraphs": [
         {
           "pageRef": "19.1",
@@ -268,19 +291,19 @@
           "text": "I saw four angels who had a work to do on the earth, and were on their way to accomplish it. Jesus was clothed with priestly garments. He gazed in pity on the remnant, then raised his hands upward, and with a voice of deep pity cried, “My blood, Father, my blood, my blood, my blood.” Then I saw an exceeding bright light come from God, who sat upon the great white throne, and was shed all about Jesus. Then I saw an angel with a commission from Jesus, swiftly flying to the four angels who had a work to do on the earth, and waving something up and down in his hand, and crying with a loud voice, “Hold! hold! hold! hold! until the servants of God are sealed in their foreheads.” I asked my accompanying angel the meaning of what I heard, and what the four angels were about to do. He said to me that it was God that restrained the powers, and that he gave his angels charge over things on the earth, and that the four angels had power from God to hold the four winds, and that they were about to let them go, and while their hands were loosening, and the four winds were about to blow, the merciful eye of Jesus gazed on the remnant that were not sealed, then he raised his hands to the Father and plead with him that he had spilled his blood for them. Then another angel was commissioned to fly swiftly to the four angels, and bid them hold, until the servants of God were sealed with the seal of the living God in their foreheads.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "To the Remnant scattered Abroad"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "God’s Love for His People"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
       "chapterTitle": "God’s Love for His People",
+      "prevChapter": {
+        "number": 4,
+        "title": "The Sealing"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Shaking of the powers of Heaven"
+      },
       "paragraphs": [
         {
           "pageRef": "21.2",
@@ -297,19 +320,19 @@
           "text": "The Lord has given me a view of other worlds. Wings were given me, and an angel attended me from the City to a place that was bright and glorious. The grass of the place was living green, and the birds there warbled a sweet song. The inhabitants of the place were of all sizes, they were noble, majestic and lovely. They bore the express image of Jesus, and their countenances beamed with holy joy, expressive of the freedom and happiness of the place, I asked one of them why they were so much more lovely than those on the earth. The reply was, “We have lived in strict obedience to the commandments of God, and have not fallen by disobedience, like those on the earth.” Then I saw two trees, one looked much like the tree of life in the City. The fruit of both looked beautiful; but of one they could not eat. They had power to eat of both, but were forbidden to eat of one. Then my attending angel said to me, “None in this place have tasted of the forbidden tree; but if they should eat they would fall.” Then I was taken to a world which had seven moons. There I saw good old Enoch, who had been translated. On his right arm he bore a glorious palm, and on each leaf was written Victory. Around his head was a dazzling white wreath, and leaves on the wreath, and in the middle of each leaf was written Purity, and around the leaf were stones of various colors, that shone brighter than the stars, and cast a reflection upon the letters, and magnified them. On the back part of his head was a bow that confined the wreath, and upon the bow was written Holiness. Above the wreath was a lovely crown that shone brighter than the sun. I asked him if this was the place he was taken to from the earth. He said “It is not, the City is my home, and I have come to visit this place.” He moved about the place as if perfectly at home. I begged of my attending angel to let me remain in that place. I could not bear the thought of coming back to this dark world again. Then the angel said, You must go back, and if you are faithful, you, with the 144,000 shall have the privilege of visiting all the worlds and viewing the handiworks of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "The Sealing"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Shaking of the powers of Heaven"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
       "chapterTitle": "Shaking of the powers of Heaven",
+      "prevChapter": {
+        "number": 5,
+        "title": "God’s Love for His People"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "The Open and Shut Door"
+      },
       "paragraphs": [
         {
           "pageRef": "23.1",
@@ -321,19 +344,19 @@
           "text": "Dark, heavy clouds came up, and clashed against each other. The atmosphere parted and rolled back, then we could look up through the open space in Orion, from whence came the voice of God. The Holy City will come down through that open space. I saw that the powers of earth are now being shaken, and that events come in order. War, and rumors of war, sword, famine and pestilence, are first to shake the powers of earth, then the voice of God will shake the Sun, Moon and Stars, and this earth also. I saw that the shaking of the powers in Europe is not (as some teach) the shaking of the powers of heaven, but it is the shaking of the angry nations.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "God’s Love for His People"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "The Open and Shut Door"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
       "chapterTitle": "The Open and Shut Door",
+      "prevChapter": {
+        "number": 6,
+        "title": "Shaking of the powers of Heaven"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "The Trial of our Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "24.2",
@@ -392,19 +415,19 @@
           "text": "I saw that the mysterious signs and wonders, and false reformations would increase, and spread. The reformations that were shown me, were not reformations from error to truth. My accompanying angel bade me look for the travail of soul for sinners as used to be. I looked, but could not see it; for the time for their salvation is past.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Shaking of the powers of Heaven"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "The Trial of our Faith"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
       "chapterTitle": "The Trial of our Faith",
+      "prevChapter": {
+        "number": 7,
+        "title": "The Open and Shut Door"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "To the “Little Flock”"
+      },
       "paragraphs": [
         {
           "pageRef": "27.4",
@@ -441,20 +464,25 @@
           "text": "O, let us live wholly for the Lord, and show by a well ordered life and godly conversation that we have been with Jesus, and are his meek and lowly followers. We must work while the day lasts, for when the dark night of trouble and anguish comes, it will be too late to work for God. Jesus is in his Holy Temple, and will now accept our sacrifices, our prayers, and our confessions of faults and sins, and will now pardon all the transgressions of Israel, that they may be blotted out before he leaves the Sanctuary. When Jesus leaves the Sanctuary, then he that is holy and righteous, will be holy and righteous still; for all their sins will then be blotted out, and they will be sealed with the seal of the living God. But those that are unjust and filthy, will be unjust and filthy still; for then there will be no Priest in the Sanctuary to offer their sacrifices, their confessions, and their prayers before the Father’s throne. Therefore, what is done to rescue souls from the coming storm of wrath, must be done before Jesus leaves the Most Holy Place of the Heavenly Sanctuary.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "The Open and Shut Door"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "To the “Little Flock”"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
       "chapterTitle": "To the “Little Flock”",
+      "prevChapter": {
+        "number": 8,
+        "title": "The Trial of our Faith"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "The Last Plagues and the Judgment"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren,",
+          "targetVerses": []
+        },
         {
           "pageRef": "29.3",
           "text": "The Lord gave me a view, January 26, 1850, which I will relate. I saw that some of the people of God were stupid and dormant, and were but half awake, and did not realize the time we were now living in; and that the “man” with the “dirt-brush” [see Bro. Miller’s dream,] had entered, and that some were in danger of being swept away. I begged of Jesus to save them, to spare them a little longer, and let them see their awful danger, that they might get ready before it should be forever too late. The angel said, “Destruction is coming like a mighty whirlwind.” I begged of the angel to pity, and to save those who loved this world, and were attached to their possessions, and were not willing to cut loose from them, and sacrifice to speed the messengers on their way to feed the hungry sheep, who were perishing for want of spiritual food.",
@@ -522,19 +550,19 @@
           "text": "I saw that the saints will rest in the Holy City, and reign as kings and priests one thousand years; then Jesus will descend with the saints upon the mount of Olives, and the mount will part asunder, and become a mighty plain for the Paradise of God to rest upon. The rest of the earth will not be cleansed until the wicked dead are raised (at the end of the one thousand years) and gather up around the City; for the feet of the wicked will never desecrate the earth made new. Then fire will come down from God out of heaven and devour them; burn them up root and branch. Satan is the root, and his children are the branches. The same fire that will devour the wicked, will purify the earth. Yours in hope of immortality at the appearing of Jesus, E. G. W.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "The Trial of our Faith"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "The Last Plagues and the Judgment"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
       "chapterTitle": "The Last Plagues and the Judgment",
+      "prevChapter": {
+        "number": 9,
+        "title": "To the “Little Flock”"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Texts of Scripture Referred to on Page 8"
+      },
       "paragraphs": [
         {
           "pageRef": "33.1",
@@ -556,19 +584,19 @@
           "text": "Then the wicked saw what they had lost; and fire was breathed from God upon them, and consumed them. This was the Execution of the Judgment. The wicked then received according as the saints in unison with Jesus had meted out to them during the 1000 years. The same fire from God that consumed the wicked, purified the whole earth. The broken ragged mountains melted with fervent heat, the atmosphere, also, and all the stubble was consumed. Then our inheritance opened before us, glorious and beautiful, and we inherited the whole earth made new. We all shouted with a loud voice, Glory, Alleluia.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "To the “Little Flock”"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Texts of Scripture Referred to on Page 8"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
       "chapterTitle": "Texts of Scripture Referred to on Page 8",
+      "prevChapter": {
+        "number": 10,
+        "title": "The Last Plagues and the Judgment"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "A View of Events Occurring at the End of the 2300 Days"
+      },
       "paragraphs": [
         {
           "pageRef": "35.2",
@@ -1242,26 +1270,11 @@
           "text": "And there shall be no night there: and they need no candle, neither light of the sun; for the Lord God giveth them light; and they shall reign for ever and ever. Chap. 22:1-5.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "The Last Plagues and the Judgment"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "A View of Events Occurring at the End of the 2300 Days"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
       "chapterTitle": "A View of Events Occurring at the End of the 2300 Days",
-      "paragraphs": [
-        {
-          "pageRef": "43.1",
-          "text": "I saw a throne, and on it sat the Father and the Son. I gazed on Jesus’ countenance and admired his lovely person. The Father’s person I could not behold, for a cloud of glorious light covered him. I asked Jesus if his Father had a form like himself. He said he had, but I could not behold it, for said he, if you should once behold the glory of his person you would cease to exist. Before the throne I saw the Advent people, the church and the world. I saw a company bowed down before the throne, deeply interested, while the most of them stood disinterested and careless. Those who were bowed before the throne would offer up their prayers and look to Jesus; then he would look to his Father, and appeared to be pleading with him. A light would come from the Father to the Son, and from the Son to the praying company. Then I saw an exceeding bright light come from the Father to the Son, and from the Son it waved over the people before the throne. But few would receive this great light; many came out from under it and immediately resisted it; others were careless and did not cherish the light, and it moved off from them. Some cherished it, and went and bowed down with the little praying company. This company all received the light, and rejoiced in it, as their countenances shone with its glory. And I saw the Father rise from the throne, and in a flaming chariot go into the Holy of Holies, within the vail, and did sit. Then Jesus rose up from the throne, and the most of those who were bowed down arose with him: and I did not see one ray of light pass from Jesus to the careless multitude after he arose, and they were left in perfect darkness. Those who rose up when Jesus did, kept their eyes fixed on him as he left the throne and led them out a little way. Then he raised his right arm and we heard his lovely voice saying, “Wait here—I am going to my Father to receive the kingdom; keep your garments spotless, and in a little while I will return from the wedding and receive you to myself.” And I saw a cloudy chariot, with wheels like flaming fire, and angels were all around it as it came where Jesus was. He stepped into the chariot and was borne to the Holiest where the Father sat. There I beheld Jesus, standing before the Father, a great High Priest. On the hem of his garment was a bell and a pomegranate, a bell and a pomegranate. And I saw those who rose up with Jesus send up their faith to him in the Holiest, and pray—my Father give us thy Spirit. Then Jesus would breathe upon them the Holy Ghost. In the breath was light, power, and much love, joy and peace. Then I turned to look at the company who were still bowed before the throne; they did not know that Jesus had left it. Satan appeared to be by the throne, trying to carry on the work of God. I saw them look up to the throne and pray, Father give us thy Spirit; then Satan would breathe upon them an unholy influence; in it there was light and much power, but no sweet love, joy and peace. Satan’s object was to keep them deceived, and to draw back and deceive God’s children.",
-          "targetVerses": []
-        }
-      ],
       "prevChapter": {
         "number": 11,
         "title": "Texts of Scripture Referred to on Page 8"
@@ -1269,11 +1282,26 @@
       "nextChapter": {
         "number": 13,
         "title": "Duty in View of the Time of Trouble"
-      }
+      },
+      "paragraphs": [
+        {
+          "pageRef": "43.1",
+          "text": "I saw a throne, and on it sat the Father and the Son. I gazed on Jesus’ countenance and admired his lovely person. The Father’s person I could not behold, for a cloud of glorious light covered him. I asked Jesus if his Father had a form like himself. He said he had, but I could not behold it, for said he, if you should once behold the glory of his person you would cease to exist. Before the throne I saw the Advent people, the church and the world. I saw a company bowed down before the throne, deeply interested, while the most of them stood disinterested and careless. Those who were bowed before the throne would offer up their prayers and look to Jesus; then he would look to his Father, and appeared to be pleading with him. A light would come from the Father to the Son, and from the Son to the praying company. Then I saw an exceeding bright light come from the Father to the Son, and from the Son it waved over the people before the throne. But few would receive this great light; many came out from under it and immediately resisted it; others were careless and did not cherish the light, and it moved off from them. Some cherished it, and went and bowed down with the little praying company. This company all received the light, and rejoiced in it, as their countenances shone with its glory. And I saw the Father rise from the throne, and in a flaming chariot go into the Holy of Holies, within the vail, and did sit. Then Jesus rose up from the throne, and the most of those who were bowed down arose with him: and I did not see one ray of light pass from Jesus to the careless multitude after he arose, and they were left in perfect darkness. Those who rose up when Jesus did, kept their eyes fixed on him as he left the throne and led them out a little way. Then he raised his right arm and we heard his lovely voice saying, “Wait here—I am going to my Father to receive the kingdom; keep your garments spotless, and in a little while I will return from the wedding and receive you to myself.” And I saw a cloudy chariot, with wheels like flaming fire, and angels were all around it as it came where Jesus was. He stepped into the chariot and was borne to the Holiest where the Father sat. There I beheld Jesus, standing before the Father, a great High Priest. On the hem of his garment was a bell and a pomegranate, a bell and a pomegranate. And I saw those who rose up with Jesus send up their faith to him in the Holiest, and pray—my Father give us thy Spirit. Then Jesus would breathe upon them the Holy Ghost. In the breath was light, power, and much love, joy and peace. Then I turned to look at the company who were still bowed before the throne; they did not know that Jesus had left it. Satan appeared to be by the throne, trying to carry on the work of God. I saw them look up to the throne and pray, Father give us thy Spirit; then Satan would breathe upon them an unholy influence; in it there was light and much power, but no sweet love, joy and peace. Satan’s object was to keep them deceived, and to draw back and deceive God’s children.",
+          "targetVerses": []
+        }
+      ]
     },
     {
       "chapterNumber": 13,
       "chapterTitle": "Duty in View of the Time of Trouble",
+      "prevChapter": {
+        "number": 12,
+        "title": "A View of Events Occurring at the End of the 2300 Days"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Mysterious Rapping"
+      },
       "paragraphs": [
         {
           "pageRef": "44.1",
@@ -1301,23 +1329,28 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "My dear brethren and sisters",
+          "targetVerses": []
+        },
+        {
           "pageRef": "46.2",
           "text": "Let the commandments of God, and the testimony of Jesus Christ be in your minds continually, and let them crowd worldly thoughts and cares from the mind. When you lie down and when you rise up let them be your meditation. Live and act wholly in reference to the coming of the Son of man. The sealing time is very short, and soon will be over. Now is the time to make our calling and election sure, while the four angels are holding the four winds.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "A View of Events Occurring at the End of the 2300 Days"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Mysterious Rapping"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
       "chapterTitle": "Mysterious Rapping",
+      "prevChapter": {
+        "number": 13,
+        "title": "Duty in View of the Time of Trouble"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Time not Connected with the Message of the Third Angel, Revelation 14:9-12"
+      },
       "paragraphs": [
         {
           "pageRef": "47.1",
@@ -1351,26 +1384,11 @@
           "text": "Said the angel, “Remember, thou art on the enchanted ground.” I saw that we must watch and have on the whole armor, and take the shield of faith, and then we should be able to stand, and the fiery darts of the wicked could not harm us.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Duty in View of the Time of Trouble"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Time not Connected with the Message of the Third Angel, Revelation 14:9-12"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
       "chapterTitle": "Time not Connected with the Message of the Third Angel, Revelation 14:9-12",
-      "paragraphs": [
-        {
-          "pageRef": "48.4",
-          "text": "The Lord has shown me that the message of the third angel must go, and be proclaimed to the scattered children of the Lord, and that it should not be hung on time; for time never will be a test again. I saw that some were getting a false excitement arising from preaching time; that the third angel’s message was stronger than time can be. I saw that this message can stand on its own foundation, and that it needs not time to strengthen it, and that it will go in mighty power, and do its work, and will be cut short in righteousness.",
-          "targetVerses": []
-        }
-      ],
       "prevChapter": {
         "number": 14,
         "title": "Mysterious Rapping"
@@ -1378,11 +1396,26 @@
       "nextChapter": {
         "number": 16,
         "title": "The Messengers"
-      }
+      },
+      "paragraphs": [
+        {
+          "pageRef": "48.4",
+          "text": "The Lord has shown me that the message of the third angel must go, and be proclaimed to the scattered children of the Lord, and that it should not be hung on time; for time never will be a test again. I saw that some were getting a false excitement arising from preaching time; that the third angel’s message was stronger than time can be. I saw that this message can stand on its own foundation, and that it needs not time to strengthen it, and that it will go in mighty power, and do its work, and will be cut short in righteousness.",
+          "targetVerses": []
+        }
+      ]
     },
     {
       "chapterNumber": 16,
       "chapterTitle": "The Messengers",
+      "prevChapter": {
+        "number": 15,
+        "title": "Time not Connected with the Message of the Third Angel, Revelation 14:9-12"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "A view given me June 27th"
+      },
       "paragraphs": [
         {
           "pageRef": "49.1",
@@ -1431,19 +1464,19 @@
             "Psalm 126:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Time not Connected with the Message of the Third Angel, Revelation 14:9-12"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "A view given me June 27th"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
       "chapterTitle": "A view given me June 27th",
+      "prevChapter": {
+        "number": 16,
+        "title": "The Messengers"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "The Blind leading the Blind"
+      },
       "paragraphs": [
         {
           "pageRef": "52.1",
@@ -1490,19 +1523,19 @@
           "text": "As I saw what we must be to inherit glory, and then saw how much Jesus had suffered for us to obtain for us so rich an inheritance, I prayed that we might be baptized into Christ’s sufferings, that we might not shrink at trials, but bear them with patience and joy, knowing what Jesus had suffered, that we might through his poverty and sufferings be made rich. Said the angel, “Deny self, ye must step fast.” I saw that some of us have had time to get the truth, and to advance step by step, and every step we have taken has given us strength to take the next. But now time is almost finished, and what we have been years learning, they will have to learn in a few months. And they will have to unlearn much, and learn again. And those who will not receive the mark of the beast and his image, when the decree goes forth, must have decision now to say, nay, we will not regard the institution of the beast.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "The Messengers"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "The Blind leading the Blind"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
       "chapterTitle": "The Blind leading the Blind",
+      "prevChapter": {
+        "number": 17,
+        "title": "A view given me June 27th"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "A view given me September 7th"
+      },
       "paragraphs": [
         {
           "pageRef": "55.2",
@@ -1519,19 +1552,19 @@
           "text": "Such, I saw, have the carnal mind, therefore, are not subject to the holy law of God. They are not agreed among themselves, yet labor hard with their inferences, to wrest the scriptures to make a breach in God’s law, to change, abolish, or do anything with the fourth commandment rather than to observe it. They wish to silence the flock upon this question, therefore they get up something with the hope that it will quiet them, and many of their followers search their Bibles so little, that their leaders can easily make error appear like truth, and they receive it as such, not looking higher than their leaders.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "A view given me June 27th"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "A view given me September 7th"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
       "chapterTitle": "A view given me September 7th",
+      "prevChapter": {
+        "number": 18,
+        "title": "The Blind leading the Blind"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "The Holiness of God"
+      },
       "paragraphs": [
         {
           "pageRef": "57.1",
@@ -1548,19 +1581,19 @@
           "text": "I saw that we who believe the truth should be very careful and give no occasion for our good to be evil spoken of. We should know that every step we take is in accordance with the Bible; for those who hate the commandments of God will triumph over our missteps and faults, as the wicked did in 1843.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "The Blind leading the Blind"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "The Holiness of God"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
       "chapterTitle": "The Holiness of God",
+      "prevChapter": {
+        "number": 19,
+        "title": "A view given me September 7th"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Prayer and Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "58.1",
@@ -1577,19 +1610,19 @@
           "text": "I saw that many were neglecting the preparation so needful, and were looking to the time of the “refreshing” and “latter rain” to fit them to stand in the day of the Lord, and to live in his sight. O, how many I saw in the time of trouble without a shelter! They had neglected the needful preparation, therefore they could not receive the refreshing that all must have to fit them to live in the sight of a holy God. Those who refuse to be hewed by the prophets, and do not purify their souls in obeying the whole truth, and are willing to believe that their condition is far better than it really is, will come up to the time of the falling of the plagues, and then see that they needed to be hewed and squared for the building. But there will be no time then to do it; and no Mediator to plead their cause before the Father. Before this time, the awfully solemn declaration has gone forth, “He that is unjust, let him be unjust still; and he which is filthy, let him be filthy still; and he that is righteous, let him be righteous still; and he that is holy, let him be holy still.” I saw that none could share the “refreshing,” unless they obtain the victory over every besetment, all pride, selfishness, love of the world, and over every wrong word and action. We should, therefore, be drawing nearer and nearer to the Lord, and be earnestly seeking that preparation necessary to enable us to stand in the battle in the day of the Lord. Let all remember that God is holy, and none but holy beings can ever dwell in his presence.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "A view given me September 7th"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Prayer and Faith"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
       "chapterTitle": "Prayer and Faith",
+      "prevChapter": {
+        "number": 20,
+        "title": "The Holiness of God"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "The Gathering Time"
+      },
       "paragraphs": [
         {
           "pageRef": "59.1",
@@ -1614,19 +1647,15 @@
           "text": "I asked the angel why there was no more faith and power in Israel. Said he, “Ye let go of the arm of the Lord too soon. Press your petitions to the throne, and hold on by strong faith. The promises are sure. Believe ye receive the things ye ask for, and ye shall have them.” I was then pointed to Elijah. He was subject to like passions as we are, and he prayed earnestly. His faith endured the trial. Seven times he prayed before the Lord, and at last the cloud was seen. I saw that we had doubted the sure promises, and wounded the Saviour by our lack of faith. Said the angel, gird the armor about thee, and above all take the shield of faith, for that will guard the heart, the very life from the fiery darts of the wicked. If the Enemy can get the desponding to take their eyes off from Jesus, to look to themselves, to dwell upon their own unworthiness, instead of dwelling upon the worthiness of Jesus, his love, his merits, and his great mercy, he will get away their shield of faith and gain his object, and they will be exposed to his fiery temptations. Therefore, the weak should look to Jesus, and believe that they have faith, then they can exercise faith.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "The Holiness of God"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "The Gathering Time"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
       "chapterTitle": "The Gathering Time",
+      "prevChapter": {
+        "number": 21,
+        "title": "Prayer and Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "61.1",
@@ -1641,6 +1670,11 @@
         {
           "pageRef": "62.1",
           "text": "Then I was pointed to some who are in the great error of believing that it is their duty to go to Old Jerusalem, and think they have a work to do there before the Lord comes. Such a view is calculated to take the mind and interest from the present work of the Lord, under the message of the third angel. For those who think that they are yet to go to Jerusalem, will have their minds there, and their means will be withheld from the cause of present truth, to get themselves and others to Jerusalem. I saw that such a mission would accomplish no real good. That it would take a long while to make a very few of the Jews believe even in the first ‘Advent of Christ,’ much more, to believe in his second Advent. I saw that Satan had greatly deceived some in this thing, and that souls, all around them, in this land, could be helped by them, and led to keep the commandments of God; but they were leaving them to perish. I also saw that Old Jerusalem never would be built up; and that Satan was doing his utmost to lead the minds of the children of the Lord into these things now, in the gathering time, to keep them from throwing their whole interest into the present work of the Lord, and to cause them to neglect the necessary preparation for the day of the Lord.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Reader,",
           "targetVerses": []
         },
         {
@@ -1678,11 +1712,7 @@
           "text": "To those who may circulate this little work, I would say, that it is designed for the sincere only, and not for those who would ridicule the things of the Spirit of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Prayer and Faith"
-      }
+      ]
     }
   ]
 }
