@@ -92,9 +92,11 @@ async function downloadBook(bookMeta) {
   };
 
   const verseIndexEntries = [];
+  const globalVisitedParams = new Set();
 
   for (let cIdx = 0; cIdx < chapterLinks.length; cIdx++) {
     const cLink = chapterLinks[cIdx];
+    if (globalVisitedParams.has(cLink.pageParam)) continue;
     const chapterNumber = cIdx + 1;
     const nextChapterParam = cIdx < chapterLinks.length - 1 ? chapterLinks[cIdx + 1].pageParam : null;
     process.stdout.write(`  [${chapterNumber}/${chapterLinks.length}] ${cLink.title.slice(0, 30)}... `);
@@ -109,6 +111,7 @@ async function downloadBook(bookMeta) {
     try {
       while (currentParam && !visitedParams.has(currentParam)) {
         visitedParams.add(currentParam);
+        globalVisitedParams.add(currentParam);
         subPageCount++;
         const url = `https://m.egwwritings.org/en/book/${currentParam}`;
         const pageHtml = await fetchUrl(url);

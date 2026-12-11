@@ -6,37 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Spirit of Prophecy Volume Two",
-      "paragraphs": [
-        {
-          "pageRef": "4.1",
-          "text": "When the Publishers issued the first volume of this work, they felt that it supplied a want long realized by the Christian world, in illuminating a subject which is of great interest to the Christian mind, the relation of the Son of God to the Father, and His position in heaven, together with the fall of man and the mediatorship of Christ between him and his Creator.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "4.2",
-          "text": "In this second volume the author continues with renewed interest the subject of the mission of Christ, as manifested by his miracles and teachings. The reader will find that this book furnishes invaluable aid in studying the lessons of Christ set forth in the Gospels.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "4.3",
-          "text": "The author, as a religious writer and speaker, has labored for the public during more than twenty years. Being aided in the study of the Scriptures, and in her work as a religious teacher, by the special enlightenment of the Spirit of God, she is peculiarly qualified to present the facts of the Life and Ministry of Christ, in connection with the divine plan of human redemption, and to practically apply the lessons of Jesus to the simple duties of life.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "4.4",
-          "text": "One of the most pleasing features of this book is the plain and simple language with which the author clothes thoughts that glow with truth and beauty.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—The First Advent of Christ"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "The First Advent of Christ",
+      "chapterTitle": "Chapter 1—The First Advent of Christ",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Life of Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -268,19 +255,19 @@
           "text": "This was the reception the Saviour met as he came to a fallen world. He left his heavenly home, his majesty, and riches, and high command, and took upon himself man’s nature, that he might save the fallen race. Instead of men glorifying God for the honor he had conferred upon them in thus sending his Son in the likeness of sinful flesh, by giving him a place in their affections, there seemed to be no rest nor safety for the infant Saviour. Jehovah could not trust to the inhabitants of the world his Son, who came into the world that through his divine power he might redeem fallen man. He who came to bring life to man, met, from the very ones he came to benefit, insult, hatred, and abuse. God could not trust his beloved Son with men while carrying on his benevolent work for their salvation, and final exaltation to his own throne. He sent angels to attend his Son and preserve his life, till his mission on earth should be accomplished, and he should die by the hands of the very men he came to save.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Spirit of Prophecy Volume Two"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Life of Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Life of Christ",
+      "chapterTitle": "Chapter 2—The Life of Christ",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—The First Advent of Christ"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Life and Mission of John"
+      },
       "paragraphs": [
         {
           "pageRef": "30.1",
@@ -392,19 +379,19 @@
           "text": "The self-righteous, unbelieving Jews expected their Saviour and King would come into the world clothed with majesty and power, compelling all Gentiles to yield obedience to him. They did not expect any humiliation and suffering would be manifested in him. They would not receive the meek and lowly Jesus, and acknowledge him to be the Saviour of the world. Had he appeared in splendor, and assumed the authority of the world’s great men, instead of taking the form of a servant, they would have received and worshiped him.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—The First Advent of Christ"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Life and Mission of John"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Life and Mission of John",
+      "chapterTitle": "Chapter 3—Life and Mission of John",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Life of Christ"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Mission of Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "41.1",
@@ -598,19 +585,19 @@
           "text": "Multitudes followed this singular prophet from place to place, and many sacrificed all to obey his instruction. Kings, and the noble of the earth, were attracted to this prophet of God, and heard him gladly. As John saw that the attention of the people was directed to him, thinking that he might be the Coming One, he sought every opportunity to direct the attention of the people to One mightier than himself.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Life of Christ"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Mission of Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Mission of Christ",
+      "chapterTitle": "Chapter 4—The Mission of Christ",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Life and Mission of John"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Death of John"
+      },
       "paragraphs": [
         {
           "pageRef": "58.1",
@@ -782,19 +769,19 @@
           "text": "John saw that these proud Jews were exalting and glorifying themselves by parading their ostentatious piety before the public. They bound portions of the law upon their foreheads and about their wrists, that all might recognize and pay deference to their assumed sanctity. True, God had commanded the children of Israel to place a ribbon of blue in the border of their garments, upon which the ten commandments, in brief, should be embroidered. This was to continually remind them of their duty to love God supremely, and their neighbor as themselves. But the farther they had departed from their primitive purity and simplicity, and the more directly their daily lives were opposed to the law of God, the more particular were they to make broad their phylacteries, and add to the words which God had specified should be traced on the ribbon of blue. Outwardly they were expressing the deepest devotion, while their acts were in strong contrast with their profession.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Life and Mission of John"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Death of John"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The Death of John",
+      "chapterTitle": "Chapter 5—The Death of John",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Mission of Christ"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Temptation of Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "74.2",
@@ -931,19 +918,19 @@
           "text": "Those who were with Christ when he walked a man among men, and listened to his divine teachings under a variety of circumstances—while preaching in the temple walking in the streets, teaching the multitudes by the way, and by the sea-side, and while an invited guest at the table of his host, ever giving words of instruction to meet the cases of all who needed his help; healing, comforting, and reproving, as circumstances required—were more exalted than John the Baptist.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Mission of Christ"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Temptation of Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Temptation of Christ",
+      "chapterTitle": "Chapter 6—Temptation of Christ",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Death of John"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Marriage at Cana"
+      },
       "paragraphs": [
         {
           "pageRef": "85.2",
@@ -1115,19 +1102,19 @@
           "text": "Satan held a counsel with his angels, as to the course they should pursue to prevent the people from having faith in Christ as the Messiah whom the Jews had so long been anxiously expecting. He was disappointed and enraged that he had prevailed nothing against Jesus by his manifold temptations. But he now thought if he could inspire in the hearts of Christ’s own people, unbelief as to his being the Promised One, he might discourage the Saviour in his mission and secure the Jews as his agents to carry out his own diabolical purposes. So he went to work in his subtle manner, endeavoring to accomplish by strategy what he had failed to do by direct, personal effort.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Death of John"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Marriage at Cana"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Marriage at Cana",
+      "chapterTitle": "Chapter 7—The Marriage at Cana",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Temptation of Christ"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Cleansing the Temple"
+      },
       "paragraphs": [
         {
           "pageRef": "98.2",
@@ -1329,19 +1316,19 @@
           "text": "Their unbelief bred malice. Satan controlled their minds, and they cried out against the Saviour with wrath and hatred. The assembly broke up, and the wicked people laid hands upon Jesus, thrusting him from the synagogue, and out of their city, and would have killed him if they had been able to do so. All seemed eager for his destruction. They hurried him to the brow of a steep precipice, intending to cast him headlong from it. Shouts and maledictions filled the air. Some were casting stones and dirt at him; but suddenly he disappeared out of their midst, they knew not how, or when. Angels of God attended Jesus in the midst of that infuriated mob, and preserved his life. The heavenly messengers were by his side in the synagogue, while he was speaking; and they accompanied him when pressed and urged on by the unbelieving, infuriated Jews. These angels blinded the eyes of that maddened throng, and conducted Jesus to a place of safety.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Temptation of Christ"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Cleansing the Temple"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Cleansing the Temple",
+      "chapterTitle": "Chapter 8—Cleansing the Temple",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Marriage at Cana"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Nicodemus Comes to Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "115.1",
@@ -1453,19 +1440,19 @@
           "text": "In the defilement and cleansing of the temple we have a lesson for this time. The same spirit that existed among the Jews, leading them to substitute gain for godliness, and outward pomp for inward purity, curses the Christian world today. It spreads like a defiling leprosy among the professed worshipers of God. Sacred things are brought down to a level with the vain matters of the world. Vice is mistaken for virtue, and righteousness for crime. Temporal business is mingled with the worship of God. Extortion and wicked speculation are practiced by those who profess to be servants of the Most High. Said the inspired apostle, “Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you? If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which temple ye are.” It is necessary that Jesus should occupy his temple in the human heart every day, and cleanse it from the defilement of sin.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Marriage at Cana"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Nicodemus Comes to Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Nicodemus Comes to Christ",
+      "chapterTitle": "Chapter 9—Nicodemus Comes to Christ",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Cleansing the Temple"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Woman of Samaria"
+      },
       "paragraphs": [
         {
           "pageRef": "124.1",
@@ -1677,19 +1664,19 @@
           "text": "Here is a lesson to the followers of Christ, that they should take every proper precaution to avoid disagreement; for in every division of interest, resulting in disputation and unhappy differences in the church, souls are lost that might have been saved in the kingdom of Heaven. In the occurrence of a religious crisis, leading men who profess to be God’s instruments should follow the example of the great Master and that of the noble prophet John. They should stand firm and united in defense of the truth, while they carefully labor to avoid all injurious dissensions.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Cleansing the Temple"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Woman of Samaria"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "The Woman of Samaria",
+      "chapterTitle": "Chapter 10—The Woman of Samaria",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Nicodemus Comes to Christ"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Centurion’s Son"
+      },
       "paragraphs": [
         {
           "pageRef": "140.1",
@@ -1851,19 +1838,19 @@
           "text": "Their blindness was in consequence of their lofty pride and arrogance, looking only for worldly station and emolument. They urged their interpretation of the prophecies upon the Samaritans, who believed that Messiah was to come not only as a Redeemer of the Jews, but of the world. This caused great bitterness toward them from the Jews, who contended that Christ would come to exalt Israel and to bring into subjection all other nations. This perversion of the prophecies led the Samaritans to discard all the sacred writings but those of Moses. But their minds were open to enlightenment, and they received the Saviour’s instruction joyfully and accepted him as the promised Messiah.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Nicodemus Comes to Christ"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Centurion’s Son"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Centurion’s Son",
+      "chapterTitle": "Chapter 11—The Centurion’s Son",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Woman of Samaria"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—Jesus at Bethesda"
+      },
       "paragraphs": [
         {
           "pageRef": "151.1",
@@ -1935,19 +1922,19 @@
           "text": "This case of the centurion should be a lesson to all the followers of Christ. He would have them place implicit faith in him as their Redeemer, ready and willing to save all who come unto him. But he sometimes delays bestowing his precious gifts, in order to impress our hearts with a sense of our deep need of that true piety which entitles us to ask of him what we will. We are to lay by the selfishness that is frequently the sole cause of seeking him, and, confessing our helplessness and bitter need, trust in his promises. He invites all to come unto him who are weary and heavy-laden, and he will give them rest.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Woman of Samaria"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Jesus at Bethesda"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Jesus at Bethesda",
+      "chapterTitle": "Chapter 12—Jesus at Bethesda",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Centurion’s Son"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Jesus at Capernaum"
+      },
       "paragraphs": [
         {
           "pageRef": "156.3",
@@ -2129,19 +2116,19 @@
           "text": "They had signally failed to subvert the authority of Jesus, or to turn from him the respect and attention of the people, many of whom were powerfully affected, and deeply convicted, by his impressive discourse. His mighty works had first arrested their notice and aroused their wonder, and when his searching words disclosed his true character, they were ready to acknowledge his divine authority. On the other hand, his words had thrilled the hearts of the rulers with condemnation for their course. He had pressed their guilt home upon their consciences, yet this only made them more bitter against him, and they were fully determined to take his life. They sent messengers all over the country to warn the people against Jesus, whom they denounced as an impostor. Spies were sent to watch him and report what he said and did. The precious Saviour was now most surely standing under the shadow of the cross.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Centurion’s Son"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Jesus at Capernaum"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Jesus at Capernaum",
+      "chapterTitle": "Chapter 13—Jesus at Capernaum",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—Jesus at Bethesda"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—Choosing the Disciples"
+      },
       "paragraphs": [
         {
           "pageRef": "173.1",
@@ -2273,19 +2260,19 @@
           "text": "The heart of the blessed Saviour, who had worked so great cures, was joyful in the joy he had awakened in the hearts of suffering humanity. He had healed every one who had applied to him for help. His great love for man was stirred to its very depths as he witnessed the suffering of those who had come to him, and he rejoiced in his power to restore them to health and happiness.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Jesus at Bethesda"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Choosing the Disciples"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Choosing the Disciples",
+      "chapterTitle": "Chapter 14—Choosing the Disciples",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Jesus at Capernaum"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Sabbath"
+      },
       "paragraphs": [
         {
           "pageRef": "182.3",
@@ -2427,19 +2414,19 @@
           "text": "The Saviour ate with sinners, he spoke to them the words of life, and many accepted him as their Redeemer. The feast of Christ was holy; but the fasting Pharisees will have their portion with the hypocrites and unbelievers, when Christ shall come in his glory, and those whom they scorned will be gathered into his kingdom.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Jesus at Capernaum"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Sabbath"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "The Sabbath",
+      "chapterTitle": "Chapter 15—The Sabbath",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—Choosing the Disciples"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—Sermon on the Mount"
+      },
       "paragraphs": [
         {
           "pageRef": "193.2",
@@ -2531,19 +2518,19 @@
           "text": "Jesus in turning upon the Pharisees with the question whether it was lawful to do good upon the Sabbath day or evil, to save life or to kill, confronted them with their own wicked purposes. They were following upon his track to find occasion for falsely accusing him; they were hunting his life with bitter hatred and malice, while he was saving life and bringing happiness to many hearts. Was it better to slay upon the Sabbath, as they were planning to do, than to heal the afflicted as he had done? Was it more righteous to have murder in the heart upon God’s holy day, than love to all men which finds expression in deeds of charity and mercy?",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Choosing the Disciples"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—Sermon on the Mount"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Sermon on the Mount",
+      "chapterTitle": "Chapter 16—Sermon on the Mount",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Sabbath"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Leper Healed"
+      },
       "paragraphs": [
         {
           "pageRef": "200.1",
@@ -2780,19 +2767,19 @@
           "text": "The manifestation of hatred never breaks down the malice of our enemies. But love and kindness beget love and kindness in return. Although God faithfully rewards virtue and punishes guilt, yet he does not withhold his blessings from the wicked, although they daily dishonor his name. He allows the sunshine and the showers to fall upon the just and the unjust, bringing alike worldly prosperity to both. If a holy God exercises such forbearance and benevolence toward the rebellious and the idolatrous, how necessary it is that erring man should manifest a like spirit toward his fellow-men. Instead of cursing those who injure him, it is his duty to seek to win them from their evil ways by a kindness similar to that with which Christ treated them who persecuted him. Jesus taught his followers that they should exercise a Christian courtesy toward all who came within their influence, that they should not be forgetful in deeds of mercy, and that when solicited for favors, they should show a benevolence superior to that of the worldling. The children of God should represent the spirit that rules in Heaven. Their principles of action should not be of the same character with the narrow, selfish spirit of the world. Perfection alone can meet the standard of Heaven. As God himself is perfect in his exalted sphere, so should his children be perfect in the humble sphere they occupy. Thus only can they be fit for the companionship of sinless beings in the kingdom of Heaven. Christ addresses to his followers these words that establish the standard of Christian character: “Be ye therefore perfect, even as your Father which is in Heaven is perfect.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Sabbath"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Leper Healed"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "The Leper Healed",
+      "chapterTitle": "Chapter 17—The Leper Healed",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—Sermon on the Mount"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Parable of the Sower"
+      },
       "paragraphs": [
         {
           "pageRef": "225.1",
@@ -2884,19 +2871,19 @@
           "text": "Jesus knew that many of the lepers who would seek him did not deserve the blessing of health, nor would they use it to the honor and glory of God should they obtain it. They had no real faith nor principle, but only a strong desire to be delivered from the certain doom that awaited them. The Saviour also knew that his enemies were ever seeking to limit his work and turn the people from him. If they could use the case of the cleansed leper for that purpose they would do so. But in directing the healed man to present his offering to the priest, as enjoined by the law of Moses, he would convince them that he was not opposed to the Jewish code, if their minds were open to conviction.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—Sermon on the Mount"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Parable of the Sower"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Parable of the Sower",
+      "chapterTitle": "Chapter 18—Parable of the Sower",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Leper Healed"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Other Parables"
+      },
       "paragraphs": [
         {
           "pageRef": "232.1",
@@ -3023,19 +3010,19 @@
           "text": "The parables of Jesus were designed to arouse a spirit of inquiry which would result in a clearer exposition of the truth. As he was thus instructing his disciples in the meaning of his words, the people again gathered about to listen, and his teachings were received and cherished in the minds of many who heard them. These discourses of Jesus were not merely to a class of inferior minds; but there were intelligent and cultivated persons present who were capable of the closest criticism. Scribes, Pharisees, doctors, rulers, lawyers, and the representatives of all nations, were there to hear; yet there were none to gainsay his words in all that vast assembly.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Leper Healed"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Other Parables"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Other Parables",
+      "chapterTitle": "Chapter 19—Other Parables",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Parable of the Sower"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Loaves and Fishes"
+      },
       "paragraphs": [
         {
           "pageRef": "242.1",
@@ -3207,19 +3194,19 @@
           "text": "Thus the Saviour commissioned his disciples to go out into the world and preach his word, to heal the sick, and comfort the sorrowful as they had seen him do, and they went forth, working according to his directions. The mission of God’s servants today is of the same vital importance as that of the apostles whom Christ sent from him with such solemn words of instruction. To accept or to reject the message of Christ will insure the results indicated by the Master to his disciples on that solemn occasion when he commissioned them to teach his word to the people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Parable of the Sower"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Loaves and Fishes"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "The Loaves and Fishes",
+      "chapterTitle": "Chapter 20—The Loaves and Fishes",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Other Parables"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Walking on the Water"
+      },
       "paragraphs": [
         {
           "pageRef": "258.3",
@@ -3301,19 +3288,19 @@
           "text": "The Saviour knew that his days of personal effort for men upon earth were numbered. He who read the hearts of men knew that comparatively few would accept him as their Redeemer, acknowledging themselves lost without his divine aid. The Jews were rejecting the very help that God had sent to save them from utter ruin. They were fastening the chains that bound them in hopeless night. They were bringing upon themselves the certain wrath of God for their blind and obstinate wickedness. Hence the grief of Jesus, and his tears and strong cries for his mistaken people, who spurned his love that would shelter them, and his mercy that would save them from the retribution of their sins. Deep emotion shakes that noble form as he keenly realizes the doom of the people he has come to save. In every trial and emergency, Jesus went to his Heavenly Father for help, and, in those secret interviews, received strength for the work that lay before him. Christians should follow the example of their Saviour, and seek in prayer the strength that will enable them to endure the trials and duties of life. Prayer is the Christian’s defense, the safeguard of his integrity and virtue.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Other Parables"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Walking on the Water"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Walking on the Water",
+      "chapterTitle": "Chapter 21—Walking on the Water",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Loaves and Fishes"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Christ in the Synagogue"
+      },
       "paragraphs": [
         {
           "pageRef": "267.1",
@@ -3399,19 +3386,19 @@
           "text": "But the Roman Catholic church claims that Christ invested Peter with supreme power over the Christian church, and that his successors are divinely authorized to rule the Christian world. In still another place Jesus acknowledges the same power to exist in all the church that is claimed to have been given to Peter alone, upon the authority of the text previously quoted: “Verily I say unto you, Whatsoever ye shall bind on earth shall be bound in Heaven; and whatsoever ye shall loose on earth shall be loosed in Heaven.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Loaves and Fishes"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Christ in the Synagogue"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Christ in the Synagogue",
+      "chapterTitle": "Chapter 22—Christ in the Synagogue",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Walking on the Water"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—The Paralytic"
+      },
       "paragraphs": [
         {
           "pageRef": "274.2",
@@ -3588,19 +3575,19 @@
           "text": "But the faith of Peter never flagged; he followed his Master with unwavering devotion. When those of the disciples who had ardently expected Jesus to make a great display of power, and take his place on David’s throne, left him because they perceived that he had no such intention, Peter and his companions faltered not in their allegiance. The vacillating course of those who praised yesterday, and condemned today, did not affect the faith of the true follower of the Saviour. Peter declares, “Thou art the Son of the living God.” He waited not for kingly honors to crown his Lord, but accepted him in his humiliation. Peter, in his confession of Christ, expressed the faith of the disciples. But notwithstanding this, Jesus knew that neither his believing followers nor any of the Jews had any idea of associating humiliation, suffering and death, with their Messiah. Compassionate Redeemer, who, in the full knowledge of the doom that awaited him, tenderly smoothed the way for his disciples, prepared them for their crowning trial, and strengthened them for the final test!",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Walking on the Water"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—The Paralytic"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "The Paralytic",
+      "chapterTitle": "Chapter 23—The Paralytic",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Christ in the Synagogue"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Woman of Canaan"
+      },
       "paragraphs": [
         {
           "pageRef": "292.1",
@@ -3707,19 +3694,19 @@
           "text": "There was great rejoicing in the home of the healed paralytic, when he came into the midst of his family, carrying with ease the couch upon which he had been slowly borne from their presence but a short time before. They gathered round with tears of joy, scarcely daring to believe their eyes. He stood before them in the full vigor of manhood. Those arms that they had seen lifeless were quick to obey his will; the flesh that had been shrunken and leaden-hued was now fresh and ruddy with health; he walked with a firm, free step; hope was written in every lineament of his countenance; all gloom had disappeared, and an expression of peace and purity had taken the place of the marks of sin and suffering. Glad thanksgivings went up from that house, and God was glorified through his Son, who had restored hope to the hopeless, and strength to the stricken one. This man and his family were ready to lay down their lives for Jesus. No doubt could dim their faith, no unbelief could mar their perfect fealty to Christ, who had brought light into their darkened home.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Christ in the Synagogue"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Woman of Canaan"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Woman of Canaan",
+      "chapterTitle": "Chapter 24—Woman of Canaan",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—The Paralytic"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Christ Stills the Tempest"
+      },
       "paragraphs": [
         {
           "pageRef": "301.1",
@@ -3756,19 +3743,19 @@
           "text": "This was the only miracle that Jesus wrought while on this journey. It was for the performance of this very act that he went into the coast of Tyre and Sidon. He wished to relieve the afflicted woman, and at the same time to leave an example, in this work of mercy toward one of a despised people, for the benefit of his disciples when he should be no longer with them. He wished to lead them from their Jewish exclusiveness to be interested in working for others besides their own people. This act of Christ opened their minds more fully to the labor that lay before them among the Gentiles. Afterward, when the Jews turned still more persistently from the disciples because they declared Jesus to be the Saviour of the world, and when the partition wall between Jew and Gentile was broken down by the death of Christ, this lesson, and similar ones which pointed to a gospel work unrestricted by custom or nationality, brought a powerful influence to bear upon the representatives of Christ in directing their labors.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—The Paralytic"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Christ Stills the Tempest"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Christ Stills the Tempest",
+      "chapterTitle": "Chapter 25—Christ Stills the Tempest",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Woman of Canaan"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Men from the Tombs"
+      },
       "paragraphs": [
         {
           "pageRef": "305.1",
@@ -3825,19 +3812,19 @@
           "text": "Whether on the land or on the sea, sleeping or waking, if we have the Saviour in our hearts there is no need of fear. The call of faith will always meet with a response. We may be rebuked because we have not sought him at the very beginning of trial, but nevertheless, he will accept our humble petitions, wearied as we are in our efforts to save ourselves. Living faith in the Redeemer will smooth the sea of life, and will deliver us from danger in the way that he knows to be the best.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Woman of Canaan"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Men from the Tombs"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Men from the Tombs",
+      "chapterTitle": "Chapter 26—Men from the Tombs",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—Christ Stills the Tempest"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Jairus’ Daughter"
+      },
       "paragraphs": [
         {
           "pageRef": "311.1",
@@ -3914,19 +3901,19 @@
           "text": "Many professed Christians of our time banish Jesus from them for the sake of worldly gain. They may not use the exact words of the Gadarenes, but their acts plainly indicate, that, in their various avocations, they do not desire his presence. The world is exalted above his mercy. The love of gain crowds out the love of Christ. They heed not his injunctions, they slight his reproofs. By dishonesty and avaricious scheming, they virtually petition the blessed Saviour to depart from them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Christ Stills the Tempest"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Jairus’ Daughter"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Jairus’ Daughter",
+      "chapterTitle": "Chapter 27—Jairus’ Daughter",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Men from the Tombs"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—The Transfiguration"
+      },
       "paragraphs": [
         {
           "pageRef": "318.1",
@@ -3998,19 +3985,19 @@
           "text": "Instantly a tremor quivered through the entire body. The pulses of life beat again in the blue-veined temples, the pallid lips opened with a smile, the bosom heaved with returning breath, the waxen lids opened widely as if from sleep, and the dark eyes looked out wonderingly. The girl arose, weak from her long illness, but free from disease. She walked slowly across the room, while the parents wept for joy. Jesus bade them give her food, and charged all the household to tell no one what had been done there. But notwithstanding his injunction to secrecy, the news spread far and near that he had raised the dead to life. A large number were present when the child died, and when they again beheld her alive and well, it was impossible to prevent them from reporting the wonderful deed done by the great Physician.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Men from the Tombs"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—The Transfiguration"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "The Transfiguration",
+      "chapterTitle": "Chapter 28—The Transfiguration",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Jairus’ Daughter"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—Feast of Tabernacles"
+      },
       "paragraphs": [
         {
           "pageRef": "324.2",
@@ -4147,19 +4134,19 @@
           "text": "Previous to his transfiguration, Jesus had told his disciples that there were some then with him who should not see death until they should see the kingdom of God come with power. In the transfiguration on the mount, this promise was fulfilled, for they there saw the kingdom of Christ in miniature. Jesus was clothed with the glory of Heaven, and proclaimed by the Father’s voice to be the Son of God. Moses was present, representing those who will be raised from the dead at the second coming of Christ; and Elijah, who was translated to Heaven without seeing death, represented those who will be living on earth at the time of Christ’s second appearing, and who will be changed from mortal to immortal, and be translated to Heaven without seeing death.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Jairus’ Daughter"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—Feast of Tabernacles"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Feast of Tabernacles",
+      "chapterTitle": "Chapter 29—Feast of Tabernacles",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—The Transfiguration"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Go and Sin No More"
+      },
       "paragraphs": [
         {
           "pageRef": "337.1",
@@ -4321,19 +4308,19 @@
           "text": "“Art thou also of Galilee? Search and look; for out of Galilee ariseth no prophet.” But they were nevertheless unable to carry their purpose, and condemn Jesus without a hearing. They were defeated and crest-fallen for the time, and “every man went unto his own house.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—The Transfiguration"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Go and Sin No More"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Go and Sin No More",
+      "chapterTitle": "Chapter 30—Go and Sin No More",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—Feast of Tabernacles"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—Resurrection of Lazarus"
+      },
       "paragraphs": [
         {
           "pageRef": "349.2",
@@ -4435,19 +4422,19 @@
           "text": "“Your father Abraham rejoiced to see my day; and he saw it, and was glad.” The Jews listened incredulously to this assertion, and said, sneeringly, “Thou art not yet fifty years old, and hast thou seen Abraham?” Jesus, with a lofty dignity that sent a thrill of conviction through their guilty souls, answered, “Verily, verily, I say unto you, Before Abraham was, I am.” For a moment, silence fell upon all the people, as the grand and awful import of these words dawned upon their minds. But the Pharisees, speedily recovering from the influence of his words, and fearing their effect upon the people, commenced to create an uproar, railing at him as a blasphemer. “Then took they up stones to cast at him; but Jesus hid himself, and went out of the temple, going through the midst of them, and so passed by.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—Feast of Tabernacles"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—Resurrection of Lazarus"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "Resurrection of Lazarus",
+      "chapterTitle": "Chapter 31—Resurrection of Lazarus",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—Go and Sin No More"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—Mary’s Offering"
+      },
       "paragraphs": [
         {
           "pageRef": "358.1",
@@ -4599,19 +4586,19 @@
           "text": "It was nearing the time of the passover, and many came to Jerusalem from various parts of the country to purify themselves according to the ceremonial custom of the Jews. There was much talk and speculation among these people concerning Jesus, and they wondered if he would not be present at the feast. “Now both the chief priests and the Pharisees had given a commandment, that if any man knew where he were, he should show it, that they might take him.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Go and Sin No More"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—Mary’s Offering"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "Mary’s Offering",
+      "chapterTitle": "Chapter 32—Mary’s Offering",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—Resurrection of Lazarus"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 33—Riding Into Jerusalem"
+      },
       "paragraphs": [
         {
           "pageRef": "372.1",
@@ -4728,19 +4715,15 @@
           "text": "When we realize the full debt of obligation to our Saviour, we are united to him by closer bonds, and our love will be expressed in all our acts. Jesus will remember every good work done by his children. The self-sacrificing and benevolent will live in his memory and be rewarded. No act of devotion to his cause will be forgotten by him. There is no sacrifice too costly to be offered on the altar of our faith.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—Resurrection of Lazarus"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—Riding Into Jerusalem"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Riding Into Jerusalem",
+      "chapterTitle": "Chapter 33—Riding Into Jerusalem",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 32—Mary’s Offering"
+      },
       "paragraphs": [
         {
           "pageRef": "383.2",
@@ -4852,11 +4835,7 @@
           "text": "Contemplating the fate of the city he had loved, the soul of Jesus yearned over the child of his care. Unrequited love broke the heart of the Son of God. Little did the multitude know of the grief that weighed upon the spirit of Him whom they worshiped. They saw his tears and heard his groans, and for a brief space a mysterious awe interrupted their joyful demonstrations; but they could not understand the meaning of his lamentation over Jerusalem. Meanwhile, reports were brought to the rulers that Jesus was approaching the city attended by a great concourse of people. In trepidation they go out to meet him, hoping to disperse the crowd by means of their authority. As the procession is about to descend the Mount of Olives, it is intercepted by the rulers. They inquire who and what is the cause of all this tumultuous rejoicing. As they, with much authority, repeat their question,—Who is this? the disciples, filled with a spirit of inspiration, are heard above all the noise of the crowd, repeating in eloquent strains the prophecies which answered this question. Adam will tell you, It is the seed of the woman that shall bruise the serpent’s head. Ask Abraham, he will tell you, It is Melchisedek, King of Salem, King of Peace. Jacob will tell you, He is Shiloh of the tribe of Judah. Isaiah will tell you, Immanuel, Wonderful, Counsellor, the Mighty God, the everlasting Father, the Prince of Peace. Jeremiah will tell you, The Branch of David, the Lord, our righteousness. Daniel will tell you, He is the Messiah. Hosea will tell you, He is the Lord God of Hosts, the Lord is his memorial. John the Baptist will tell you, He is the Lamb of God who taketh away the sin of the world. The great Jehovah has proclaimed from his throne, This is my beloved Son. We, his disciples, declare, This is Jesus, the Messiah, the Prince of Life, the Redeemer of the world. And even the Prince of the powers of darkness acknowledges him, saying, “I know thee who thou art, the Holy One of God.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—Mary’s Offering"
-      }
+      ]
     }
   ]
 }
