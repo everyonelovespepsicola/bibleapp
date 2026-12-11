@@ -6,47 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Spirit of Prophecy Volume Four",
-      "paragraphs": [
-        {
-          "pageRef": "iii.1",
-          "text": "It is with much pleasure that we send forth this book, Vol. IV. of the series on “The Great Controversy Between Christ and Satan.” Vol. I., beginning with the fall of Satan, embraces Old-Testament history. Vol. II. contains the life of Christ; Vol. III., the lives of the apostles; and this volume, giving first a sketch of our Lord’s great prophecy (which, in brief, covers the whole dispensation), contains a history of the church in her warfare to her final redemption, and vividly describes the triumph of the people of God, the destruction of Satan and all his followers, and the renewing of the earth, which ends the awful controversy between the son of God and the powers of darkness.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.2",
-          "text": "Apart from the Bible, this series presents the most wonderful and intensely interesting history of the world, from the entering of sin to the complete restitution of all things, that has ever been published. And as the closing events of the dispensation are the most momentous,—the destruction of Satan and all that pertains to his work, and the revealing of the coming glory, being unparalleled by all events that precede them,—so the contents of this book are, in many respects, more deeply interesting than those of the volumes which preceded it. The closing chapters are most thrilling. They will be best appreciated, however, by those who read all the four volumes in connection.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.3",
-          "text": "We would say to those who have felt disappointed because this volume was not issued sooner, that we believe the delay was providential, as the book contains matter of great interest and importance which it would not have contained had it been published sooner. And still this volume does not give all that the writer has to present on the closing scenes of this dispensation. Some matters which could not possibly be inserted in this work (space being limited), will be published separately. As it is, this book is larger than was intended.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.1",
-          "text": "We have faith that the merciful Father is in kindness bestowing upon His waiting people the light and instruction which they specially need in the perils of the last days. God is willing to give His Spirit to those who ask Him, to those who call upon Him in truth. We believe that the writer has received the illumination of the Holy Spirit in preparing these pages,—in laying before us the nature of the great controversy between Christ and Satan, that we may be warned against the snares of the enemy, and prepared for an inheritance with the saints in light.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.2",
-          "text": "While many subjects here presented are of wondrous depth,—relating to “the deep things of God,”—they are presented in language easy to be understood. And we are happy in knowing that the reading of these works leads to greater love for the Holy Scriptures, and to reverence for the God of grace, in whom are all the treasures of wisdom and knowledge.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.3",
-          "text": "That this volume may prove a blessing to all who read it, and redound to the glory of the most high, is the earnest prayer of the",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—Destruction of Jerusalem"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Destruction of Jerusalem",
+      "chapterTitle": "Chapter 1—Destruction of Jerusalem",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Persecution in the First Centuries"
+      },
       "paragraphs": [
         {
           "pageRef": "17.1",
@@ -323,19 +300,19 @@
           "text": "The world is no more ready now to credit the warning than were the Jews in the days of our Saviour. Come when it may, the end will come unawares to the ungodly. When life is going on in its unvarying round; when men are absorbed in pleasure, in business, in traffic, in money-making; when religious leaders are magnifying the world’s progress and enlightenment, and the people are lulled in a false security,—then, as the midnight thief steals within the unguarded dwelling, so shall sudden destruction come upon the careless and ungodly, “and they shall not escape.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Spirit of Prophecy Volume Four"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Persecution in the First Centuries"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Persecution in the First Centuries",
+      "chapterTitle": "Chapter 2—Persecution in the First Centuries",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—Destruction of Jerusalem"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Roman Church"
+      },
       "paragraphs": [
         {
           "pageRef": "39.1",
@@ -468,19 +445,19 @@
             "2 Timothy 3:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Destruction of Jerusalem"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Roman Church"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Roman Church",
+      "chapterTitle": "Chapter 3—The Roman Church",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Persecution in the First Centuries"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Waldenses"
+      },
       "paragraphs": [
         {
           "pageRef": "51.1",
@@ -670,19 +647,19 @@
             "Hosea 4:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Persecution in the First Centuries"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Waldenses"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Waldenses",
+      "chapterTitle": "Chapter 4—The Waldenses",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Roman Church"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Early Reformers"
+      },
       "paragraphs": [
         {
           "pageRef": "66.1",
@@ -921,19 +898,19 @@
             "Revelation 1:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Roman Church"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Early Reformers"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Early Reformers",
+      "chapterTitle": "Chapter 5—Early Reformers",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Waldenses"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Luther’s Separation from Rome"
+      },
       "paragraphs": [
         {
           "pageRef": "85.1",
@@ -1040,19 +1017,19 @@
           "text": "When one witness was forced to let fall the torch of truth, another seized it from his hand, and with undaunted courage held it aloft. The struggle had opened that was to result in the emancipation, not only of individuals and churches, but of nations. Across the gulf of a hundred years, men stretched their hands to grasp the hands of the Lollards of the time of Wycliffe. Under Luther began the Reformation in Germany; Calvin preached the gospel in France, Zwingle in Switzerland. The world was awakened from the slumber of ages, as from land to land were sounded the magic words, “Religious Liberty.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Waldenses"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Luther’s Separation from Rome"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Luther’s Separation from Rome",
+      "chapterTitle": "Chapter 6—Luther’s Separation from Rome",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Early Reformers"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Luther Before the Diet"
+      },
       "paragraphs": [
         {
           "pageRef": "94.1",
@@ -1373,19 +1350,19 @@
           "text": "Opposition is the lot of all whom God employs to present truths specially applicable to their time. There was a present truth,—a truth at that time of special importance,—in the days of Luther; there is a present truth for the church today. But truth is no more desired by the majority today than it was by the papists who opposed Luther. There is the same disposition to accept the theories and traditions of men for the word of God as in former ages. Those who present truth for this time should not expect to be received with greater favor than were earlier reformers. The great controversy between truth and error, between Christ and Satan, is to increase in intensity to the close of this world’s history.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Early Reformers"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Luther Before the Diet"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Luther Before the Diet",
+      "chapterTitle": "Chapter 7—Luther Before the Diet",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Luther’s Separation from Rome"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Progress of the Reformation"
+      },
       "paragraphs": [
         {
           "pageRef": "119.1",
@@ -1714,19 +1691,19 @@
           "text": "As men rejoice in the freedom which the truth brings them, they are inclined to extol those whom God has employed to break the chains of error and superstition. Satan seeks to divert men’s thoughts and affections from God, and fix them upon human agencies; to honor the mere instrument, and to ignore the Hand that directs all the events of providence. Too often, religious leaders who are thus praised and reverenced lose sight of their dependence upon God, and are led to trust in themselves. As a result, they seek to control the minds and consciences of the people, who are disposed to look to them for guidance instead of looking to the word of God. The work of reform is often retarded because of this spirit indulged by its supporters. From this danger, God would guard the cause of the Reformation. He desired that work to receive, not the impress of man, but of God. The eyes of men had been turned to Luther as the expounder of the truth; he was removed that all eyes might be directed to the eternal Author of truth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Luther’s Separation from Rome"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Progress of the Reformation"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Progress of the Reformation",
+      "chapterTitle": "Chapter 8—Progress of the Reformation",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Luther Before the Diet"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Protest of the Princes"
+      },
       "paragraphs": [
         {
           "pageRef": "144.1",
@@ -1897,19 +1874,19 @@
           "text": "In vain were both ecclesiastical and civil authorities invoked to crush the heresy. In vain they resorted to imprisonment, torture, fire, and sword. Thousands of believers sealed their faith with their blood, and yet the work went on. Persecution served only to extend the truth; and the fanaticism which Satan endeavored to unite with it, resulted in making more clear the contrast between the work of Satan and the work of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Luther Before the Diet"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Protest of the Princes"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Protest of the Princes",
+      "chapterTitle": "Chapter 9—Protest of the Princes",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Progress of the Reformation"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Later Reformers"
+      },
       "paragraphs": [
         {
           "pageRef": "156.1",
@@ -2067,19 +2044,19 @@
             "1 Peter 2:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Progress of the Reformation"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Later Reformers"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Later Reformers",
+      "chapterTitle": "Chapter 10—Later Reformers",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Protest of the Princes"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Two Witnesses"
+      },
       "paragraphs": [
         {
           "pageRef": "170.1",
@@ -2293,19 +2270,19 @@
           "text": "The prophet of God declares that in the last days knowledge shall be increased. There are new truths to be revealed to the humble seeker. The teachings of God’s word are to be freed from the errors and superstition with which they have been encumbered. Doctrines that are not sanctioned by the Scriptures have been widely taught, and many have honestly accepted them; but when the truth is revealed, it becomes the duty of every one to accept it. Those who allow worldly interests, desire for popularity, or pride of opinion, to separate them from the truth, must render an account to God for their neglect.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Protest of the Princes"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Two Witnesses"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Two Witnesses",
+      "chapterTitle": "Chapter 11—The Two Witnesses",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Later Reformers"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—God Honors the Humble"
+      },
       "paragraphs": [
         {
           "pageRef": "188.1",
@@ -2396,19 +2373,19 @@
             "Revelation 11:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Later Reformers"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—God Honors the Humble"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "God Honors the Humble",
+      "chapterTitle": "Chapter 12—God Honors the Humble",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Two Witnesses"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—William Miller"
+      },
       "paragraphs": [
         {
           "pageRef": "194.1",
@@ -2503,19 +2480,19 @@
             "Luke 19:44"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Two Witnesses"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—William Miller"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "William Miller",
+      "chapterTitle": "Chapter 13—William Miller",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—God Honors the Humble"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—The First Angel’s Message"
+      },
       "paragraphs": [
         {
           "pageRef": "202.1",
@@ -2759,19 +2736,19 @@
           "text": "It is the lot of God’s servants to suffer opposition and reproach from their contemporaries. Now, as in the time of our Saviour, men build the sepulchers and sound the praises of the dead prophets, while they persecute the living messengers of the Most High. Wm. Miller was despised and hated by the ungodly and unbelieving; but his influence and his labors were a blessing to the world. Under his preaching, thousands of sinners were converted, backsliders were reclaimed, and multitudes were led to study the Scriptures and to find in them a beauty and glory before unknown.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—God Honors the Humble"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—The First Angel’s Message"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "The First Angel’s Message",
+      "chapterTitle": "Chapter 14—The First Angel’s Message",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—William Miller"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Second Angel’s Message"
+      },
       "paragraphs": [
         {
           "pageRef": "222.1",
@@ -2852,19 +2829,19 @@
           "text": "But Jesus and all the heavenly host looked with love and sympathy upon the tried and faithful yet disappointed ones. Could the vail separating the visible from the invisible world have been swept back, angels would have been seen drawing near to these steadfast souls, and shielding them from the shafts of Satan.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—William Miller"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Second Angel’s Message"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "The Second Angel’s Message",
+      "chapterTitle": "Chapter 15—The Second Angel’s Message",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—The First Angel’s Message"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Tarrying Time"
+      },
       "paragraphs": [
         {
           "pageRef": "230.1",
@@ -3000,19 +2977,19 @@
             "2 Thessalonians 2:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—The First Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Tarrying Time"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The Tarrying Time",
+      "chapterTitle": "Chapter 16—The Tarrying Time",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—The Second Angel’s Message"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Midnight Cry"
+      },
       "paragraphs": [
         {
           "pageRef": "241.1",
@@ -3088,19 +3065,19 @@
           "text": "It was not the proclamation of the Advent message that created fanaticism and division. These appeared in the summer of 1844, when Adventists were in a state of doubt and perplexity concerning their real position. The preaching of the first message in 1843, and of the midnight cry in 1844, tended directly to repress fanaticism and dissension. Those who participated in these solemn movements were in harmony; their hearts were filled with love for one another, and for Jesus, whom they expected soon to see. The one faith, the one blessed hope, lifted them above the control of any human influence, and proved a shield against the assaults of Satan.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—The Second Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Midnight Cry"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "The Midnight Cry",
+      "chapterTitle": "Chapter 17—The Midnight Cry",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Tarrying Time"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—The Sanctuary"
+      },
       "paragraphs": [
         {
           "pageRef": "248.1",
@@ -3207,19 +3184,19 @@
           "text": "The people here addressed were in danger of making shipwreck of faith. They had done the will of God in following the guidance of his Spirit and his word; yet they could not understand his purpose in their past experience, nor could they discern the pathway before them, and they were tempted to doubt whether God had indeed been leading them. At this time the words were specially applicable, “Now the just shall live by faith.” As the bright light of the midnight cry had shone upon their pathway, and they had seen the prophecies unsealed, and the rapidly fulfilling signs telling that the coming of Christ was near, Adventists had walked, as it were, by sight. But now, bowed down by disappointed hopes, they could stand only by faith in God and in his word. The scoffing world were saying, “You have been deceived. Give up your faith, and say that the Advent movement was of Satan.” But God’s word declared, “If any man draw back, my soul shall have no pleasure in him.” To renounce their faith now, and deny the power of the Holy Spirit which had attended the message, would be drawing back toward perdition. They were encouraged to steadfastness by the words of Paul, “Cast not away therefore your confidence;” “ye have need of patience;” “for yet a little while, and He that shall come will come, and will not tarry.” Their only safe course was to cherish the light which they had already received of God, hold fast to his promises, and continue to search the Scriptures, and patiently wait and watch to receive further light.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Tarrying Time"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—The Sanctuary"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "The Sanctuary",
+      "chapterTitle": "Chapter 18—The Sanctuary",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Midnight Cry"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—An Open and a Shut Door"
+      },
       "paragraphs": [
         {
           "pageRef": "258.1",
@@ -3334,19 +3311,19 @@
           "text": "It was seen, also, that while the sin-offering pointed to Christ as a sacrifice, and the high priest represented Christ as a mediator, the scape-goat typified Satan, the author of sin, upon whom the sins of the truly penitent will finally be placed. When the high priest, by virtue of the blood of the sin-offering, removed the sins from the sanctuary, he placed them upon the scape-goat. When Christ, by virtue of his own blood, removes the sins of his people from the heavenly sanctuary at the close of his ministration, he will place them upon Satan, who, in the execution of the judgment, must bear the final penalty. The scape-goat was sent away into a land not inhabited, never to come again into the congregation of Israel. So will Satan be forever banished from the presence of God and his people, and he will be blotted from existence in the final destruction of sin and sinners.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Midnight Cry"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—An Open and a Shut Door"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "An Open and a Shut Door",
+      "chapterTitle": "Chapter 19—An Open and a Shut Door",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—The Sanctuary"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Third Angel’s Message"
+      },
       "paragraphs": [
         {
           "pageRef": "268.1",
@@ -3393,19 +3370,19 @@
           "text": "The passing of the time in 1844 was followed by a period of great trial to those who still held the Advent faith. Their only relief, so far as ascertaining their true position was concerned, was the light which directed their minds to the sanctuary above. As has been stated, Adventists were for a short time united in the belief that the door of mercy was shut. This position was soon abandoned. Some renounced their faith in their former reckoning of the prophetic periods, and ascribed to human or Satanic agencies the powerful influence of the Holy Spirit which had attended the Advent movement. Another class firmly held that the Lord had led them in their past experience; and as they waited and watched and prayed to know the will of God, they saw that their great High Priest had entered upon another work of ministration, and, following him by faith, they were led to understand also the closing work of the church, and were prepared to receive and give to the world the warning of the third angel of Revelation 14.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—The Sanctuary"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Third Angel’s Message"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "The Third Angel’s Message",
+      "chapterTitle": "Chapter 20—The Third Angel’s Message",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—An Open and a Shut Door"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—The Third Message Rejected"
+      },
       "paragraphs": [
         {
           "pageRef": "273.1",
@@ -3584,19 +3561,19 @@
           "text": "Since the Reformation, there have been in every generation witnesses for God to uphold the standard of the ancient Sabbath. Though often in the midst of reproach and persecution, a constant testimony has been borne to this truth. Since 1844, in fulfillment of the prophecy of the third angel’s message, the attention of the world has been called to the true Sabbath, and a constantly increasing number are returning to the observance of God’s holy day.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—An Open and a Shut Door"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—The Third Message Rejected"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "The Third Message Rejected",
+      "chapterTitle": "Chapter 21—The Third Message Rejected",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—The Third Angel’s Message"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Modern Revivals"
+      },
       "paragraphs": [
         {
           "pageRef": "287.1",
@@ -3677,19 +3654,19 @@
             "Isaiah 51:7"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—The Third Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Modern Revivals"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Modern Revivals",
+      "chapterTitle": "Chapter 22—Modern Revivals",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—The Third Message Rejected"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—The Investigative Judgment"
+      },
       "paragraphs": [
         {
           "pageRef": "294.1",
@@ -3860,19 +3837,19 @@
           "text": "In setting aside the claims of the law of God, the church has lost sight of the blessings of the gospel. Bible conversion and sanctification,—a radical change of heart and transformation of character,—is the great need of the churches of today. Revivals in which men become members of the church without real conviction of sin, without repentance, and without acknowledging the claims of the law of God, are a cause of weakness to the church, and an occasion of stumbling to the world.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—The Third Message Rejected"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—The Investigative Judgment"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "The Investigative Judgment",
+      "chapterTitle": "Chapter 23—The Investigative Judgment",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Modern Revivals"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Origin of Evil"
+      },
       "paragraphs": [
         {
           "pageRef": "307.1",
@@ -4004,19 +3981,19 @@
           "text": "Every soul that has named the name of Christ has a case pending at the heavenly tribunal. It is court week with us, and the decision passed upon each case will be final.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Modern Revivals"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Origin of Evil"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Origin of Evil",
+      "chapterTitle": "Chapter 24—Origin of Evil",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—The Investigative Judgment"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Enmity Between Man and Satan"
+      },
       "paragraphs": [
         {
           "pageRef": "316.1",
@@ -4132,19 +4109,19 @@
           "text": "In the final execution of the judgment it will be seen that no cause for sin exists. When the Judge of all the earth shall demand of Satan, “Why hast thou rebelled against me, and robbed me of the subjects of my kingdom?” the originator of evil can render no excuse. Every mouth will be stopped, and all the hosts of rebellion will be speechless before the great tribunal.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—The Investigative Judgment"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Enmity Between Man and Satan"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Enmity Between Man and Satan",
+      "chapterTitle": "Chapter 25—Enmity Between Man and Satan",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Origin of Evil"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Agency of Evil Spirits"
+      },
       "paragraphs": [
         {
           "pageRef": "324.1",
@@ -4231,19 +4208,19 @@
           "text": "Satan assailed Christ with his fiercest and most subtle temptations; but he was repulsed in every conflict. Those battles were fought in our behalf; those victories make it possible for us to conquer. Christ will give strength to all who seek it. No man without his own consent can be overcome by Satan. The tempter has no power to control the will or to force the soul to sin. He may distress, but he cannot contaminate. He can cause agony, but not defilement. The fact that Christ has conquered should inspire his followers with courage to fight manfully the battle against sin and Satan.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Origin of Evil"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Agency of Evil Spirits"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Agency of Evil Spirits",
+      "chapterTitle": "Chapter 26—Agency of Evil Spirits",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—Enmity Between Man and Satan"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—The Snares of Satan"
+      },
       "paragraphs": [
         {
           "pageRef": "331.1",
@@ -4312,19 +4289,19 @@
           "text": "The power and malice of Satan and his host might justly alarm us, were it not that we may find shelter and deliverance in the superior power of our Redeemer. We carefully secure our houses with bolts and locks to protect our property and our lives from evil men; but we seldom think of the evil angels who are constantly seeking access to us, and against whose attacks we have no method of defense. If permitted, they can distract our minds, disorder, torment our bodies, destroy our possessions and our lives. Their only delight is in misery and destruction. Fearful is the condition of those who resist the divine claims and yield to Satan’s temptations until God gives them up to the control of evil spirits. But those who follow Christ are ever safe under his watchcare. Angels that excel in strength are sent from Heaven to protect them. The wicked one cannot break through the guard which God has stationed about his people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Enmity Between Man and Satan"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—The Snares of Satan"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "The Snares of Satan",
+      "chapterTitle": "Chapter 27—The Snares of Satan",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Agency of Evil Spirits"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—The First Great Deception"
+      },
       "paragraphs": [
         {
           "pageRef": "337.1",
@@ -4515,19 +4492,19 @@
           "text": "Satan is well aware that the weakest soul who abides in Christ is more than a match for the hosts of darkness, and that, should he reveal himself openly, he would be met and resisted. Therefore he seeks to draw away the soldiers of the cross from their strong fortification, while he lies in ambush with his forces, ready to destroy all who venture upon his ground. No man is safe for a day or an hour without prayer. Especially should we entreat the Lord for wisdom to understand his word. Satan is an expert in quoting Scripture, placing his own interpretation upon passages by which he hopes to cause us to stumble. We should study the Bible with humility of heart, never losing sight of our dependence upon God. While we must constantly guard against the devices of Satan, we should pray in faith continually, “Lead us not into temptation.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Agency of Evil Spirits"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—The First Great Deception"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "The First Great Deception",
+      "chapterTitle": "Chapter 28—The First Great Deception",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—The Snares of Satan"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—Spiritualism"
+      },
       "paragraphs": [
         {
           "pageRef": "351.1",
@@ -4800,19 +4777,19 @@
           "text": "Nowhere in the Sacred Scriptures is found the statement that the righteous go to their reward or the wicked to their punishment at death. The patriarchs and prophets have left no such assurance. Christ and his apostles have given no hint of it. The Bible clearly teaches that the dead do not go immediately to Heaven. They are represented as sleeping until the resurrection. In the very day that the silver cord is loosed and the golden bowl broken, man’s thoughts perish. They that go down to the grave are in silence. They know no more of anything that is done under the sun. Blessed rest for the weary righteous! Time, be it long or short, is but a moment to them. They sleep, they are awakened by the trump of God to a glorious immortality. As they are called forth from their deep slumber, they begin to think just where they ceased. The last sensation was the pang of death, the last thought that they were falling beneath the power of the grave. When they arise from the tomb, their first glad thought will be echoed in the triumphal shout, “O death, where is thy sting? O grave, where is thy victory?”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—The Snares of Satan"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—Spiritualism"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Spiritualism",
+      "chapterTitle": "Chapter 29—Spiritualism",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—The First Great Deception"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Character and Aims of the Papacy"
+      },
       "paragraphs": [
         {
           "pageRef": "370.1",
@@ -4932,19 +4909,19 @@
             "Isaiah 28:17"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—The First Great Deception"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Character and Aims of the Papacy"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Character and Aims of the Papacy",
+      "chapterTitle": "Chapter 30—Character and Aims of the Papacy",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—Spiritualism"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Coming Conflict"
+      },
       "paragraphs": [
         {
           "pageRef": "380.1",
@@ -5164,19 +5141,19 @@
           "text": "The Christian world will learn what Romanism really is, when it is too late to escape the snare. She is silently growing into power. Her doctrines are exerting their influence in legislative halls, in the churches, and in the hearts of men. Throughout the land she is piling up her lofty and massive structures, in the secret recesses of which her former persecutions will be repeated. She is stealthily and unsuspectedly strengthening her forces to further her own ends when the time shall come for her to strike. All that she desires is vantage ground, and this is soon to be given her. In the near future we shall see and shall feel what the purpose of the Roman element is. Whoever shall believe and obey the word of God will thereby incur reproach and persecution.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—Spiritualism"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Coming Conflict"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Coming Conflict",
+      "chapterTitle": "Chapter 31—The Coming Conflict",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—Character and Aims of the Papacy"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—The Scriptures a Safeguard"
+      },
       "paragraphs": [
         {
           "pageRef": "398.1",
@@ -5307,19 +5284,19 @@
           "text": "Our land is in jeopardy. The time is drawing on when its legislators shall so abjure the principles of Protestantism as to give countenance to Romish apostasy. The people for whom God has so marvelously wrought, strengthening them to throw off the galling yoke of popery, will by a national act give vigor to the corrupt faith of Rome, and thus arouse the tyranny which only waits for a touch to start again into cruelty and despotism. With rapid steps are we already approaching this period. When Protestant churches shall seek the support of the secular power, thus following the example of that apostate church, for opposing which their ancestors endured the fiercest persecution, then will there be a national apostasy which will end only in national ruin.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Character and Aims of the Papacy"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—The Scriptures a Safeguard"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "The Scriptures a Safeguard",
+      "chapterTitle": "Chapter 32—The Scriptures a Safeguard",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Coming Conflict"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 33—The Loud Cry"
+      },
       "paragraphs": [
         {
           "pageRef": "411.1",
@@ -5438,19 +5415,19 @@
             "Psalm 1:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Coming Conflict"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—The Loud Cry"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "The Loud Cry",
+      "chapterTitle": "Chapter 33—The Loud Cry",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 32—The Scriptures a Safeguard"
+      },
+      "nextChapter": {
+        "number": 35,
+        "title": "Chapter 34—The Time of Trouble"
+      },
       "paragraphs": [
         {
           "pageRef": "421.1",
@@ -5548,19 +5525,19 @@
           "text": "The message will be carried, as was the midnight cry of 1844, not so much by argument as by the deep conviction of the Spirit of God. The arguments have been presented. The seed has been sown, and now it will spring up and bear fruit. The publications distributed by missionary workers have exerted their influence; yet many whose minds have been impressed have been prevented from fully comprehending the truth or from yielding obedience. Now the rays of light penetrate everywhere, the truth is seen in its clearness, and the honest children of God sever the bands which have held them. Family connections, church relations, are powerless to stay them now. Truth is more precious than all besides. Notwithstanding the agencies combined against the truth, a large number take their stand upon the Lord’s side.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—The Scriptures a Safeguard"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 34—The Time of Trouble"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "The Time of Trouble",
+      "chapterTitle": "Chapter 34—The Time of Trouble",
+      "prevChapter": {
+        "number": 34,
+        "title": "Chapter 33—The Loud Cry"
+      },
+      "nextChapter": {
+        "number": 36,
+        "title": "Chapter 35—God’s People Delivered"
+      },
       "paragraphs": [
         {
           "pageRef": "431.1",
@@ -5816,19 +5793,19 @@
             "Isaiah 26:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 33—The Loud Cry"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 35—God’s People Delivered"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "God’s People Delivered",
+      "chapterTitle": "Chapter 35—God’s People Delivered",
+      "prevChapter": {
+        "number": 35,
+        "title": "Chapter 34—The Time of Trouble"
+      },
+      "nextChapter": {
+        "number": 37,
+        "title": "Chapter 36—Desolation of the Earth"
+      },
       "paragraphs": [
         {
           "pageRef": "452.1",
@@ -6062,19 +6039,19 @@
           "text": "It will be seen that He who is infinite in wisdom could devise no plan for our salvation except the sacrifice of his Son. The compensation for this sacrifice is the joy of peopling the earth with ransomed beings, holy, happy, and immortal. The result of the Saviour’s conflict with the powers of darkness is joy to the redeemed, redounding to the glory of God, throughout eternity. And such is the value of the soul that the Father is satisfied with the price paid; and Christ himself, beholding the fruits of his great sacrifice, is satisfied.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 34—The Time of Trouble"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 36—Desolation of the Earth"
-      }
+      ]
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "Desolation of the Earth",
+      "chapterTitle": "Chapter 36—Desolation of the Earth",
+      "prevChapter": {
+        "number": 36,
+        "title": "Chapter 35—God’s People Delivered"
+      },
+      "nextChapter": {
+        "number": 38,
+        "title": "Chapter 37—The Controversy Ended"
+      },
       "paragraphs": [
         {
           "pageRef": "470.1",
@@ -6151,19 +6128,19 @@
           "text": "During the thousand years between the first and the second resurrection, the Judgment of the wicked dead takes place. The righteous reign as kings and priests unto God; and in union with Christ they judge the wicked, comparing their acts with the statute book, the Bible, and deciding every case according to the deeds done in the body. Then the portion which the wicked must suffer is meted out, according to their works; and it is written against their names in the book of death. Satan also and evil angels are judged by Christ and his people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 35—God’s People Delivered"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 37—The Controversy Ended"
-      }
+      ]
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "The Controversy Ended",
+      "chapterTitle": "Chapter 37—The Controversy Ended",
+      "prevChapter": {
+        "number": 37,
+        "title": "Chapter 36—Desolation of the Earth"
+      },
+      "nextChapter": {
+        "number": 39,
+        "title": "Appendix"
+      },
       "paragraphs": [
         {
           "pageRef": "476.1",
@@ -6394,19 +6371,15 @@
           "text": "Sin and sinners are no more; God’s entire universe is clean; and the great controversy is forever ended.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 36—Desolation of the Earth"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Appendix"
-      }
+      ]
     },
     {
       "chapterNumber": 39,
       "chapterTitle": "Appendix",
+      "prevChapter": {
+        "number": 38,
+        "title": "Chapter 37—The Controversy Ended"
+      },
       "paragraphs": [
         {
           "pageRef": "493.1",
@@ -6459,8 +6432,23 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "2300\n457\n____\n1843 A. D.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "495.2",
           "text": "But it requires 457 full years before Christ, and 1843 full years after Christ, to make the 2300. Now the decree of Artaxerxes did not go into effect at the beginning of the year 457 B. C., but in the autumn of that year; it follows that the 2300 days would not terminate in 1843, but would extend to the autumn of 1844. This is plainly seen by the following simple diagram:—",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "457.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2300.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;end of 1843.\n|__________________________________________|",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; |___________________________________________| \n&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Decree given.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2300.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Days end in 1844.",
           "targetVerses": []
         },
         {
@@ -6739,11 +6727,7 @@
             "Joel 3:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 37—The Controversy Ended"
-      }
+      ]
     }
   ]
 }
