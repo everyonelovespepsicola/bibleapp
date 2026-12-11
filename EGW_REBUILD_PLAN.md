@@ -56,3 +56,5 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Counsels on Health (`ch`, 1923)** — 14 sections (+ Preface), 1,946 paragraphs, 554 inline sub-headings, 178,078 words
 - [x] **Fundamentals of Christian Education (`fe`, 1923)** — 74 chapters (+ Preface), 1,239 paragraphs, 38 inline sub-headings, 176,780 words
 - [x] **Testimonies to Ministers and Gospel Workers (`tm`, 1923)** — 86 chapters (+ Preface), 1,577 paragraphs, 305 inline sub-headings, 163,085 words
+- [x] **Gospel Workers (1892) (`gw92`, 1892)** — 3 sections (+ Preface), 1,194 paragraphs, 129 inline sub-headings, 150,175 words
+- [x] **Gospel Workers (1915) (`gw`, 1915)** — 12 sections (+ Preface), 1,600 paragraphs, 233 inline sub-headings, 135,328 words
