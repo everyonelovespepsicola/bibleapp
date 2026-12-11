@@ -6,32 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Sketches from the Life of Paul",
-      "paragraphs": [
-        {
-          "pageRef": "8.1",
-          "text": "All who have read the life of Christ as presented in volumes two and three of “The Great Controversy,” will welcome another book by the same writer treating in a similar manner upon the life and labors of the apostle Paul. Among the many valuable works upon the life of Paul, this book occupies a field peculiarly its own. The historical narrative is traced down in a clear and connected manner, from the time of Paul’s first dealings with the church as a persecutor, until he was “offered up” as a willing sacrifice for the cause which he had learned to love more than his own life. Besides this, from his labors and sufferings, and from the instruction which he gave to the churches under his care, practical moral lessons are drawn for the church of today. This is the distinctive feature of the book, and is that which makes it particularly valuable.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.2",
-          "text": "The writer of this book, having received especial help from the Spirit of God, is able to throw light upon the teachings of Paul and their application to our own time, as no other authors are prepared to do. She has not suffered herself to be drawn aside to discuss theories, or to indulge in speculation. No extraneous matter is introduced. Consequently much that is contained in other books, which is interesting to the curious, and has a certain value, but which is after all little more than theory, finds no place in this work.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.3",
-          "text": "Of course in a book of this size the vast amount of instruction contained in Paul’s epistles could be considered only in part. Some of these are not referred to, others are passed by with a simple mention, and none of them are fully canvassed. Enough of them are mentioned, however, to enable the reader to enter into the spirit which actuated the great apostle. And if the perusal of this volume shall lead the reader to lay hold upon the hope which sustained Paul in his labors and trials, and shall help him to fight the good fight of faith, the object of its publication will be accomplished.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—Saul the Persecutor"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Saul the Persecutor",
+      "chapterTitle": "Chapter 1—Saul the Persecutor",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Conversion of Saul"
+      },
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -148,19 +140,19 @@
           "text": "Saul was greatly esteemed by the Jews for his zeal in persecuting the believers. After the death of Stephen, he was elected a member of the Sanhedrim council, in consideration of the part he had acted on that occasion. This learned and zealous rabbi was a mighty instrument in the hand of Satan to carry out his rebellion against the Son of God; but he was soon to be employed to build up the church he was now tearing down. A Mightier than Satan had selected Saul to take the place of the martyred Stephen, to preach and suffer for his name, and to spread far and wide the glad tidings of salvation through his blood.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Sketches from the Life of Paul"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Conversion of Saul"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Conversion of Saul",
+      "chapterTitle": "Chapter 2—Conversion of Saul",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—Saul the Persecutor"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Paul Enters Upon His Ministry"
+      },
       "paragraphs": [
         {
           "pageRef": "21.1",
@@ -297,19 +289,19 @@
           "text": "Saul was a learned teacher in Israel; but, while in the midst of his blind error and prejudice, Christ reveals himself to him, and then places him in communication with his church, which is the light of the world. In this case Ananias represents Christ, and also represents Christ’s ministers upon earth, who are appointed to act in his stead. In Christ’s stead, Ananias touches the eyes of Saul that they may receive sight. In Christ’s stead, he places his hands upon him, and, praying in Christ’s name, Saul receives the Holy Ghost. All is done in the name and by the authority of Christ; but the church is the channel of communication.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Saul the Persecutor"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Paul Enters Upon His Ministry"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Paul Enters Upon His Ministry",
+      "chapterTitle": "Chapter 3—Paul Enters Upon His Ministry",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Conversion of Saul"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Ordination of Paul and Barnabas"
+      },
       "paragraphs": [
         {
           "pageRef": "32.2",
@@ -401,19 +393,19 @@
           "text": "Following these events, the conversion of the Ethiopian eunuch under the preaching of Philip, the vision of Peter at Joppa, and the outpouring of the Holy Spirit upon Cornelius and his household, served to convince the apostles and leading brethren at Jerusalem, that God had granted to the Gentiles repentance unto life. Thus was the way preparing for Paul to enter upon his mission.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Conversion of Saul"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Ordination of Paul and Barnabas"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Ordination of Paul and Barnabas",
+      "chapterTitle": "Chapter 4—Ordination of Paul and Barnabas",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Paul Enters Upon His Ministry"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Preaching Among the Heathen"
+      },
       "paragraphs": [
         {
           "pageRef": "40.1",
@@ -570,19 +562,19 @@
           "text": "On this occasion the apostles followed the instruction of Christ: “Whosoever shall not receive you, nor hear you, when ye depart thence, shake off the dust under your feet for a testimony against them. Verily I say unto you, It shall be more tolerable for Sodom and Gomorrah in the day of Judgment, than for that city.” The apostles were not discouraged by this expulsion; they remembered the words of their Master: “Blessed are ye when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake. Rejoice, and be exceeding glad; for great is your reward in Heaven; for so persecuted they the prophets which were before you.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Paul Enters Upon His Ministry"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Preaching Among the Heathen"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Preaching Among the Heathen",
+      "chapterTitle": "Chapter 5—Preaching Among the Heathen",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Ordination of Paul and Barnabas"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Jew and Gentile"
+      },
       "paragraphs": [
         {
           "pageRef": "52.1",
@@ -729,19 +721,19 @@
           "text": "Timothy had been converted through the ministration of Paul, and was an eye-witness of the sufferings of the apostle upon this occasion. He stood by his apparently dead body, and saw him arise, bruised and covered with blood, not with groans or murmurings upon his lips, but with praises to Jesus Christ, that he was permitted to suffer for his name. In one of the epistles of Paul to Timothy he refers to his personal knowledge of this occurrence. Timothy became the most important help to Paul and to the church. He was the faithful companion of the apostle in his trials and in his joys. The father of Timothy was a Greek; but his mother was a Jewess, and he had been thoroughly educated in the Jewish religion.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Ordination of Paul and Barnabas"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Jew and Gentile"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Jew and Gentile",
+      "chapterTitle": "Chapter 6—Jew and Gentile",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Preaching Among the Heathen"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Imprisonment of Paul and Silas"
+      },
       "paragraphs": [
         {
           "pageRef": "62.2",
@@ -873,19 +865,19 @@
           "text": "Peter saw the error into which he had fallen, and immediately set about repairing it as far as possible. God, who knoweth the end from the beginning, permitted Peter to exhibit this weakness of character, in order that he might see that there was nothing in himself whereof he might boast. God also saw that in time to come some would be so deluded as to claim for Peter and his pretended successors, exalted prerogatives which belong only to God; and this history of the apostle’s weakness was to remain as a proof of his human fallibility, and of the fact that he stood in no way above the level of the other apostles.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Preaching Among the Heathen"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Imprisonment of Paul and Silas"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Imprisonment of Paul and Silas",
+      "chapterTitle": "Chapter 7—Imprisonment of Paul and Silas",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Jew and Gentile"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Opposition at Thessalonica"
+      },
       "paragraphs": [
         {
           "pageRef": "72.2",
@@ -1022,19 +1014,19 @@
           "text": "This church did not escape persecution. Says Paul, in his Epistle to the Philippians: “Unto you it is given in the behalf of Christ, not only to believe on him, but also to suffer for his sake; having the same conflict which ye saw in me.” Yet such was their steadfastness in the faith that he declares: “I thank my God upon every remembrance of you, always in every prayer of mine for you all making request with joy, for your fellowship in the gospel from the first day until now.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Jew and Gentile"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Opposition at Thessalonica"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Opposition at Thessalonica",
+      "chapterTitle": "Chapter 8—Opposition at Thessalonica",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Imprisonment of Paul and Silas"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Paul at Berea and Athens"
+      },
       "paragraphs": [
         {
           "pageRef": "81.3",
@@ -1113,19 +1105,19 @@
           "text": "Those who will not themselves accept the truth are most zealous that others shall not receive it; and those are not wanting who perseveringly manufacture falsehoods, and stir up the base passions of the people to make the truth of God of none effect. But the messengers of Christ must arm themselves with watchfulness and prayer, and move forward with faith, firmness, and courage, and, in the name of Jesus, keep at their work, as did the apostles. They must sound the note of warning to the world, teaching the transgressors of the law what sin is, and pointing them to Jesus Christ as its great and only remedy.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Imprisonment of Paul and Silas"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Paul at Berea and Athens"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Paul at Berea and Athens",
+      "chapterTitle": "Chapter 9—Paul at Berea and Athens",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Opposition at Thessalonica"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Paul at Corinth"
+      },
       "paragraphs": [
         {
           "pageRef": "87.1",
@@ -1272,19 +1264,19 @@
           "text": "Inspiration has given us this glance at the life of the Athenians, with all their knowledge, refinement, and art, yet sunken in vice, that it might be seen how God, through his servant, rebuked idolatry, and the sins of a proud, self-sufficient people. The words of Paul become a memorial of the occasion, and give a treasure of knowledge to the church. He was in a position where he might easily have spoken that which would irritate his proud listeners, and bring himself into difficulty. Had his oration been a direct attack upon their gods, and the great men of the city who were before him, he would have been in danger of meeting the fate of Socrates. But he carefully drew their minds away from heathen deities, by revealing to them the true God, whom they were endeavoring to worship, but who was to them unknown, as they themselves confessed by a public inscription.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Opposition at Thessalonica"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Paul at Corinth"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Paul at Corinth",
+      "chapterTitle": "Chapter 10—Paul at Corinth",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Paul at Berea and Athens"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—Epistles to the Thessalonians"
+      },
       "paragraphs": [
         {
           "pageRef": "98.1",
@@ -1446,19 +1438,19 @@
           "text": "It is recorded that Paul labored a year and six months in Corinth. His efforts, however, were not exclusively confined to that city, but he availed himself of the easy communication by land and water with adjacent cities, and labored among them both by letter and personal effort. He made Corinth his headquarters, and his long tarry and successful ministry there gave him influence abroad as well as at home. Several churches were thus raised up under the efforts of the apostle and his co-laborers. The absence of Paul from the churches of his care was partially supplied by communications weighty and powerful, which were received generally as the word of God to them through his obedient servant. These epistles were read in the churches.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Paul at Berea and Athens"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—Epistles to the Thessalonians"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Epistles to the Thessalonians",
+      "chapterTitle": "Chapter 11—Epistles to the Thessalonians",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Paul at Corinth"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—Apollos at Corinth"
+      },
       "paragraphs": [
         {
           "pageRef": "109.2",
@@ -1575,19 +1567,19 @@
           "text": "Thus Paul put to naught the arguments of those who represented him as teaching that the day of Christ was at hand. He charged his brethren not to neglect their duties and resign themselves to idle waiting. After their glowing anticipations of immediate deliverance, the round of daily life and the opposition which they must expect to meet, would appear doubly forbidding. He therefore exhorted them to steadfastness in the faith. Their work had been appointed them of God; by their faithful adherence to the truth they were to communicate to others the light which they had received. He bade them not to become weary in well-doing, and pointed them to his own example of diligence in temporal matters while laboring with untiring zeal in the cause of Christ. He reproved those who had given themselves up to sloth and aimless excitement, and directed that “with quietness they work, and eat their own bread.” He also enjoined upon the church to separate from their fellowship any who should persist in disregarding his instructions. “Yet,” he added, “count him not as an enemy, but admonish him as a brother.” He concluded this epistle also with a prayer, that amid life’s toils and trials the peace of God and the grace of the Lord Jesus Christ might be their consolation and support.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Paul at Corinth"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Apollos at Corinth"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Apollos at Corinth",
+      "chapterTitle": "Chapter 12—Apollos at Corinth",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—Epistles to the Thessalonians"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Paul at Ephesus"
+      },
       "paragraphs": [
         {
           "pageRef": "118.1",
@@ -1729,19 +1721,19 @@
           "text": "Paul and Apollos were in perfect harmony. The latter was disappointed and grieved because of the dissension in the church; he took no advantage of the preference shown himself, nor did he encourage it, but hastily left the field of strife. When Paul afterward urged him to visit Corinth, he declined, and did not again labor there until long after, when the church had reached a better spiritual state.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—Epistles to the Thessalonians"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Paul at Ephesus"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Paul at Ephesus",
+      "chapterTitle": "Chapter 13—Paul at Ephesus",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—Apollos at Corinth"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—Trials and Victories of Paul"
+      },
       "paragraphs": [
         {
           "pageRef": "128.2",
@@ -1918,19 +1910,19 @@
           "text": "The visible and the invisible world are in close contact. Could the veil be lifted, we would see evil angels employing all their arts to deceive and destroy. Wherever an influence is exerted to cause men to forget God, there Satan is exercising his bewitching power. All who venture into scenes of dissipation or irreligious pleasure, or seek the society of the sensualist, the skeptic, or the blasphemer, by personal intercourse or through the medium of the press, are tampering with sorcery. Ere they are aware, the mind is bewildered and the soul polluted. The apostle’s admonition to the Ephesian church should be heeded by the people of God today: “Have no fellowship with the unfruitful works of darkness, but rather reprove them.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Apollos at Corinth"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Trials and Victories of Paul"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Trials and Victories of Paul",
+      "chapterTitle": "Chapter 14—Trials and Victories of Paul",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Paul at Ephesus"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—Paul to the Corinthians"
+      },
       "paragraphs": [
         {
           "pageRef": "140.2",
@@ -2042,19 +2034,19 @@
           "text": "How does this hero of faith tower above the self-indulgent, ease-loving men who are today crowding the ranks of the ministry. When subjected to the ordinary difficulties and trials of life, many feel that their lot is hard. But what have they done or suffered for the cause of Christ? How does their record appear when compared with that of this great apostle? What burden of soul have they felt for the salvation of sinners? They know little of self-denial or sacrifice. They are indebted to the grace of Christ for all the excellences of character which they possess, for every blessing which they enjoy. All that they are, and all that they have, is the purchase of the blood of Christ. As the servants of Christ encounter opposition and persecution, they should not permit their faith to grow dim or their courage to fail. With Christ as a helper, they can resist every foe, and overcome every difficulty. The same obligation rests upon them which impelled the apostle to his unwearied labors. Only those who emulate his fidelity, will share with him the crown of life.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Paul at Ephesus"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Paul to the Corinthians"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Paul to the Corinthians",
+      "chapterTitle": "Chapter 15—Paul to the Corinthians",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—Trials and Victories of Paul"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—Second Epistle to the Corinthians"
+      },
       "paragraphs": [
         {
           "pageRef": "149.1",
@@ -2346,19 +2338,19 @@
           "text": "Those who, like the apostle, have felt a responsibility for beloved churches or institutions, can best appreciate his depression of spirit and self-accusings. The servants of God who bear the burden of his work for this time, share the same experience of labor, conflict, and anxious care that fell to the lot of the great apostle. Burdened by divisions in the church, meeting with ingratitude and betrayal from those to whom they look for sympathy and support, vividly impressed with the peril of churches that are harboring iniquity, compelled to bear a close, searching testimony in reproof of sin, and then weighed down with fear that they may have dealt with too great severity,—the faithful soldiers of the cross find no rest this side of Heaven.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Trials and Victories of Paul"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—Second Epistle to the Corinthians"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Second Epistle to the Corinthians",
+      "chapterTitle": "Chapter 16—Second Epistle to the Corinthians",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—Paul to the Corinthians"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Paul Revisits Corinth"
+      },
       "paragraphs": [
         {
           "pageRef": "172.2",
@@ -2495,19 +2487,19 @@
           "text": "Paul, feeling the overwhelming magnitude of the work, exclaims, “And who is sufficient for these things?” Who is competent to preach Christ in such a way that his enemies shall have no just cause to despise him or the message which he bears? Paul would impress upon believers the solemn responsibility of the gospel ministry. Faithfulness in preaching the word, joined to a pure and consistent life, would alone make the efforts of ministers acceptable to God, and profitable to souls. Ministers of our day, burdened with a sense of the greatness of the work, may well exclaim, with the apostle, “Who is sufficient for these things?”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Paul to the Corinthians"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Paul Revisits Corinth"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Paul Revisits Corinth",
+      "chapterTitle": "Chapter 17—Paul Revisits Corinth",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—Second Epistle to the Corinthians"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Paul’s Last Journey to Jerusalem"
+      },
       "paragraphs": [
         {
           "pageRef": "183.2",
@@ -2624,19 +2616,19 @@
           "text": "It was not to exalt self, but to magnify the grace of God, that Paul thus presented to those who were denying his apostleship, proof that he was “not a whit behind the very chiefest apostles.” Those who sought to belittle his calling and his work were fighting against Christ, whose grace and power were manifested through Paul. Hence the apostle felt that he was forced, by the opposition of his enemies, and even by the course of his brethren, to take a decided stand to maintain his position and authority.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—Second Epistle to the Corinthians"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Paul’s Last Journey to Jerusalem"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Paul’s Last Journey to Jerusalem",
+      "chapterTitle": "Chapter 18—Paul’s Last Journey to Jerusalem",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Paul Revisits Corinth"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Meeting with the Elders"
+      },
       "paragraphs": [
         {
           "pageRef": "194.2",
@@ -2768,19 +2760,19 @@
           "text": "And he could not count upon the sympathy and support of even his own brethren in the faith. The unconverted Jews who had so closely followed upon his track, had not been slow to circulate the most unfavorable reports at Jerusalem, both personally and by letter, concerning him and his work, and some, even of the apostles and elders, had received these reports as truth, making no attempt to contradict them, and manifesting no desire to harmonize with him. Yet in the midst of discouragements, the apostle was not in despair. He trusted that the Voice which had spoken to his own heart would yet speak to the hearts of his countrymen, and that the Master whom his fellow-disciples loved and served would yet unite their hearts with his in the one work of the gospel.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Paul Revisits Corinth"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Meeting with the Elders"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Meeting with the Elders",
+      "chapterTitle": "Chapter 19—Meeting with the Elders",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Paul’s Last Journey to Jerusalem"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Paul a Prisoner"
+      },
       "paragraphs": [
         {
           "pageRef": "207.2",
@@ -2852,19 +2844,19 @@
           "text": "When we consider Paul’s great desire to be in harmony with his brethren, his tenderness of spirit toward the weak in faith, his reverence for the apostles who had been with Christ, and for James, the brother of the Lord, and his purpose to become all things to all men as far as he could do this and not sacrifice principle,—when we consider all this, it is less surprising that he was constrained to deviate from his firm, decided course of action. But instead of accomplishing the desired object, these efforts for conciliation only precipitated the crisis, hastened the predicted sufferings of Paul, separated him from his brethren in his labors, deprived the church of one of its strongest pillars, and brought sorrow to Christian hearts in every land.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Paul’s Last Journey to Jerusalem"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Paul a Prisoner"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Paul a Prisoner",
+      "chapterTitle": "Chapter 20—Paul a Prisoner",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Meeting with the Elders"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Trial at Caesarea"
+      },
       "paragraphs": [
         {
           "pageRef": "214.2",
@@ -3096,19 +3088,19 @@
           "text": "It is a fearful thing for those who profess to be children of God, to cross the line of demarkation that should separate the church from the world. Such are Satan’s most effective agents. He works through them with decision, zeal, and persistency, to devise and execute such enormities against those who are true to God, as the common sinner would seem incapable of. The very light they have slighted makes their darkness tenfold greater than it otherwise would be. When men refuse to accept the light which God in mercy sends them, they know not where they are going. They take only one step at a time away from the right path; but these successive steps lead directly to perdition. They place themselves on Satan’s ground, and his spirit controls them. They cannot perceive the great change in themselves. None are transformed at once; but they enter Satan’s school instead of the school of Christ, and the great deceiver educates them to do his work.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Meeting with the Elders"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Trial at Caesarea"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Trial at Caesarea",
+      "chapterTitle": "Chapter 21—Trial at Caesarea",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Paul a Prisoner"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Paul Appeals to Caesar"
+      },
       "paragraphs": [
         {
           "pageRef": "234.1",
@@ -3250,19 +3242,19 @@
           "text": "A ray of light from Heaven had been permitted to shine upon this wicked man, when Paul reasoned with him concerning righteousness, temperance, and a judgment to come. That was his Heaven-sent opportunity to see and to forsake his sins. But he said to the Spirit of God, “Go thy way for this time; when I have a convenient season, I will call for thee.” He had slighted his last offer of mercy. He was never to receive another call from God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Paul a Prisoner"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Paul Appeals to Caesar"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Paul Appeals to Caesar",
+      "chapterTitle": "Chapter 22—Paul Appeals to Caesar",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Trial at Caesarea"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Address Before Agrippa"
+      },
       "paragraphs": [
         {
           "pageRef": "246.3",
@@ -3339,19 +3331,19 @@
           "text": "The stronger and purer the faith of God’s people, and the firmer their determination to obey him, the more will Satan stir up the rage of those who claim to be righteous, while they trample upon the law of God. In that coming emergency, rulers and magistrates will not interpose in behalf of God’s people. There will be a corrupt harmony with all who have not been obedient to the law of God. In that day, all time-servers, all who have not the genuine work of grace in the heart, will be found wanting. It will require the firmest trust, the most heroic purpose, to hold fast the faith once delivered to the saints.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Trial at Caesarea"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Address Before Agrippa"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Address Before Agrippa",
+      "chapterTitle": "Chapter 23—Address Before Agrippa",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Paul Appeals to Caesar"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Voyage and Shipwreck"
+      },
       "paragraphs": [
         {
           "pageRef": "252.3",
@@ -3448,19 +3440,19 @@
           "text": "Though Agrippa was a Jew, he did not share the bigoted zeal and blind prejudice of the Pharisees. He had no desire to see freedom of thought suppressed by violence. “This man,” he said, “might have been set at liberty, if he had not appealed unto Caesar.” But now that the case had been referred to that higher tribunal, it was beyond the jurisdiction of Festus or Agrippa. Yet, two years afterward, the result of that day’s proceedings saved the life so precious to the cause of God. Festus, finding that his own judgment of the case, on grounds of Roman justice, was sustained from a Jewish stand-point by the protector of the temple, sent a letter to the emperor, stating that no legal charge could be found against the prisoner. And Nero, cruel and unscrupulous as he was, dared not put to death a man whom Lysias, Felix, Festus, and Agrippa pronounced guiltless, and whom even the Sanhedrim could not condemn.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Paul Appeals to Caesar"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Voyage and Shipwreck"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "The Voyage and Shipwreck",
+      "chapterTitle": "Chapter 24—The Voyage and Shipwreck",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Address Before Agrippa"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—Arrival at Rome"
+      },
       "paragraphs": [
         {
           "pageRef": "261.1",
@@ -3592,19 +3584,19 @@
           "text": "“In the same quarters were possessions of the chief man of the island, whose name was Publius; who received us, and lodged us three days courteously. And it came to pass, that the father of Publius lay sick of a fever and of a bloody flux; to whom Paul entered in, and prayed, and laid his hands on him, and healed him. So when this was done, others also, which had diseases in the island, came, and were healed; who also honored us with many honors; and when we departed, they laded us with such things as were necessary.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Address Before Agrippa"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Arrival at Rome"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Arrival at Rome",
+      "chapterTitle": "Chapter 25—Arrival at Rome",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—The Voyage and Shipwreck"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Sojourn at Rome"
+      },
       "paragraphs": [
         {
           "pageRef": "272.1",
@@ -3721,19 +3713,19 @@
           "text": "The truth always involves a cross. Those who will not believe, oppose and deride those who do believe. The fact that its presentation creates a storm of opposition, is no evidence against the truth. The prophets and apostles imperiled their lives because they would conscientiously obey God. And our Saviour declares that “all that will live godly in Christ Jesus shall suffer persecution.” This is the Christian’s legacy.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—The Voyage and Shipwreck"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Sojourn at Rome"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Sojourn at Rome",
+      "chapterTitle": "Chapter 26—Sojourn at Rome",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—Arrival at Rome"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Caesar’s Household"
+      },
       "paragraphs": [
         {
           "pageRef": "280.1",
@@ -3845,19 +3837,19 @@
           "text": "It was not the apostle’s work to violently overturn the established order of society. Had he attempted this, he would have prevented the success of the gospel. But he taught principles that struck at the very foundation of slavery, and that, carried into effect, would surely undermine the whole system. “Where the Spirit of the Lord is, there is liberty.” The religion of Christ has a transforming power upon the receiver. The converted slave became a member of the body of Christ, and as such was to be loved and treated as a brother, a fellow-heir with his master of the blessings of God and the privileges of the gospel. In the same spirit were servants to perform their duties; “not with eye-service, as men-pleasers, but as the servants of Christ, doing the will of God from the heart.” Christianity makes a strong bond of union between master and slave, king and subject, the gospel minister and the most degraded sinner who has found in Christ relief from his burden of crime. They have been washed in the same blood, quickened by the same Spirit; they are made one in Christ Jesus.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Arrival at Rome"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Caesar’s Household"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Caesar’s Household",
+      "chapterTitle": "Chapter 27—Caesar’s Household",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Sojourn at Rome"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Paul at Liberty"
+      },
       "paragraphs": [
         {
           "pageRef": "289.1",
@@ -3999,19 +3991,19 @@
           "text": "The followers of Christ should expect to be regarded by the world with no more favor than was their Master. But he who has God for his friend and helper can afford to spend a long winter of chilling neglect, abuse, and persecution. By the grace which Christ imparts, he can maintain his faith and trust in God under the sorest trials. He recalls the Saviour’s example, and he feels that he can endure affliction and persecution if he may thus gain simplicity of character, lowliness of heart, and an abiding trust in Jesus. The triumph of Christian faith is to suffer, and be strong; to submit, and thus conquer; to be killed all the day long, and yet to live; to bear the cross, and thus win the crown of immortal glory.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Sojourn at Rome"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Paul at Liberty"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Paul at Liberty",
+      "chapterTitle": "Chapter 28—Paul at Liberty",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Caesar’s Household"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Final Arrest"
+      },
       "paragraphs": [
         {
           "pageRef": "301.1",
@@ -4063,19 +4055,19 @@
           "text": "At Jerusalem and at Antioch he had defended Christianity against the narrow restrictions of Judaism. He had preached the gospel to the pagans of Lycaonia, to the fanatics of Galatia, to the colonists of Macedonia, to the frivolous art-worshipers of Athens, to the pleasure-loving merchants of Corinth, to the half-barbarous nations of Dalmatia, to the islanders of Crete, and to slaves, soldiers, and men of rank and station, in the multitudes at Rome. Now he was doing his last work.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Caesar’s Household"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Final Arrest"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "The Final Arrest",
+      "chapterTitle": "Chapter 29—The Final Arrest",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Paul at Liberty"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Paul Before Nero"
+      },
       "paragraphs": [
         {
           "pageRef": "304.3",
@@ -4127,19 +4119,19 @@
           "text": "The desire for love and sympathy was implanted in the heart by God himself. Christ in his hour of agony in Gethsemane, while bearing the guilt of sinful men, longed for the sympathy of his disciples. And Paul, though almost indifferent to hardship and suffering, yearned for sympathy and companionship. God would have his people cherish love and sympathy for one another. Humanity, elevated, ennobled, and rendered Godlike, is worthy of respect and esteem. The sons and daughters of God will be tender-hearted, pitiful, courteous, to all men, “especially unto them who are of the household of faith.” But Paul was bound to his fellow-disciples by a stronger tie than even that of Christian brotherhood. The Lord had revealed himself to Paul in a special manner, and had made him instrumental in the salvation of many souls. Many churches might in truth regard him as their father in the gospel. Such a man, who had sacrificed every earthly consideration in the service of God, had a special claim upon the love and sympathy of his converts and fellow-laborers.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Paul at Liberty"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Paul Before Nero"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Paul Before Nero",
+      "chapterTitle": "Chapter 30—Paul Before Nero",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Final Arrest"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—Paul’s Last Letter"
+      },
       "paragraphs": [
         {
           "pageRef": "310.1",
@@ -4231,19 +4223,19 @@
           "text": "God in his infinite mercy bears long with the transgressors of his law. In the days of Abraham he declared that the idolatrous Amorites should still be spared until the fourth generation; for their iniquity was not yet full, and he could not give command for their destruction. For more than four hundred years he spared them, but when, instead of turning to repentance, they hardened their hearts in iniquity, and made war upon his people, their day of probation closed, and the mandate went forth for their utter extinction. With unerring accuracy, the Infinite One keeps a record of the impiety of nations and individuals. Long is his mercy tendered to them, with calls to repentance; but when their guilt reaches a certain limit, which he has fixed, then mercy ceases her pleadings, and the ministration of wrath begins.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Final Arrest"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—Paul’s Last Letter"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "Paul’s Last Letter",
+      "chapterTitle": "Chapter 31—Paul’s Last Letter",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—Paul Before Nero"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—Martyrdom of Paul and Peter"
+      },
       "paragraphs": [
         {
           "pageRef": "318.2",
@@ -4345,19 +4337,15 @@
           "text": "After describing the scenes of the trial already past, the desertion of his brethren, and the sustaining grace of a covenant-keeping God, and sending greeting to faithful fellow-laborers, Paul closes by commending his beloved Timothy to the guardianship of the Chief Shepherd, who, though the under-shepherds might be stricken down, would still care for his servants and his flock.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Paul Before Nero"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—Martyrdom of Paul and Peter"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "Martyrdom of Paul and Peter",
+      "chapterTitle": "Chapter 32—Martyrdom of Paul and Peter",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—Paul’s Last Letter"
+      },
       "paragraphs": [
         {
           "pageRef": "328.1",
@@ -4424,11 +4412,7 @@
           "text": "Well-nigh a score of centuries have passed since Paul the aged poured out his blood as a witness for the word of God and for the testimony of Christ. No faithful hand recorded for the generations to come, the last scenes in the life of this holy man; but inspiration has preserved for us his dying testimony. Like a trumpet peal has his voice rung out through all the ages, nerving with his own courage thousands of witnesses for Christ, and wakening in thousands of sorrow-stricken hearts the echo of his own triumphant joy: “I am now ready to be offered, and the time of my departure is at hand. I have fought a good fight, I have finished my course, I have kept the faith. Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous Judge, shall give me at that day; and not to me only, but unto all them also that love his appearing.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—Paul’s Last Letter"
-      }
+      ]
     }
   ]
 }

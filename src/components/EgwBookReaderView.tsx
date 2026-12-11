@@ -86,11 +86,13 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     let active = true;
     loadEgwBook(bookAbbrev).then((book) => {
       if (active && book && Array.isArray(book.chapters)) {
-        const mapped: Array<{ number: number; title: string; hasParas: boolean }> = book.chapters.map((c: { chapterNumber?: number; number?: number; chapterTitle?: string; title?: string; paragraphs?: unknown[] }, idx: number) => ({
-          number: c.chapterNumber ?? c.number ?? idx + 1,
-          title: c.chapterTitle ?? c.title ?? `Chapter ${idx + 1}`,
-          hasParas: Array.isArray(c.paragraphs) ? c.paragraphs.length > 0 : true,
-        }));
+        const mapped: Array<{ number: number; title: string; hasParas: boolean }> = book.chapters
+          .filter((c: { paragraphs?: unknown[] }) => !Array.isArray(c.paragraphs) || c.paragraphs.length > 0)
+          .map((c: { chapterNumber?: number; number?: number; chapterTitle?: string; title?: string; paragraphs?: unknown[] }, idx: number) => ({
+            number: c.chapterNumber ?? c.number ?? idx + 1,
+            title: c.chapterTitle ?? c.title ?? `Chapter ${idx + 1}`,
+            hasParas: Array.isArray(c.paragraphs) ? c.paragraphs.length > 0 : true,
+          }));
         setChapters(mapped.map(({ number, title }) => ({ number, title })));
 
         if (!initialPageRef && initialChapterNumber === 1) {
