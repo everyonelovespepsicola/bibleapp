@@ -6,7 +6,11 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "A Solemn Appeal",
+      "chapterTitle": "Chapter 1—Appeal to Mothers",
+      "nextChapter": {
+        "number": 2,
+        "title": "Chapter 2—The Marriage Relation"
+      },
       "paragraphs": [
         {
           "pageRef": "49.1",
@@ -300,16 +304,25 @@
           "targetVerses": [
             "Ezekiel 33:11"
           ]
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Chapter 2—The Marriage Relation"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "The Marriage Relation",
+      "chapterTitle": "Chapter 2—The Marriage Relation",
+      "prevChapter": {
+        "number": 1,
+        "title": "Chapter 1—Appeal to Mothers"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 3—Obedience to the Law of God"
+      },
       "paragraphs": [
         {
           "pageRef": "102.1",
@@ -384,7 +397,8 @@
         {
           "pageRef": "112.1",
           "text": "Children in this age are suffering with their parents, more or less, the penalty of the violation of the laws of health. The course generally pursued with them, from their infancy, is in continual opposition to the laws of their being. They were compelled to receive a miserable inheritance of disease and debility, before their birth, occasioned by the wrong habits of their parents, which will affect them in a greater or less degree through life. This bad state of things is made every way worse by parents’ continuing to follow a wrong course in the physical training of their children during their childhood.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Care of Children"
         },
         {
           "pageRef": "112.2",
@@ -534,7 +548,8 @@
         {
           "pageRef": "130.1",
           "text": "Many mothers feel that they have not time to instruct their children, and in order to get them out of the way, and get rid of their noise and trouble, they send them to school. The school-room is a hard place for children who have inherited enfeebled constitutions. School-rooms generally have not been constructed in reference to health, but in regard to cheapness. The rooms have not been arranged so that they could be ventilated as they should have been, without exposing the children to severe colds. And the seats have seldom been made so that the children could sit with ease, and keep their little, growing frames in a proper posture to insure healthy action of the lungs and heart. Young children can grow into almost any shape, and can, by habits of proper exercise and positions of the body, obtain healthy forms. It is destructive to the health and life of young children for them to sit in the school-room, upon hard, ill-formed benches, from three to five hours a day, inhaling the impure air caused by many breaths. The weak lungs become affected, the brain, from which the nervous energy of the whole system is derived, becomes enfeebled by being called into active exercise before the strength of the mental organs is sufficiently matured to endure fatigue.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Errors In Education"
         },
         {
           "pageRef": "131.1",
@@ -600,20 +615,25 @@
           "pageRef": "139.1",
           "text": "Those who regard the marriage relation as one of God’s sacred ordinances, guarded by his holy precept, will be controlled by the dictates of reason. They will consider carefully the result of every privilege the marriage relation grants. Such will feel that their children are precious jewels committed to their keeping by God, to remove from their natures the rough surface by discipline, that their luster may appear. They will feel under most solemn obligations to so form their characters that they may do good in their life, bless others with their light, and the world be better for their having lived in it, and they be finally fitted for the higher life, the better world, to shine in the presence of God and the Lamb forever.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "A Solemn Appeal"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 3—Obedience to the Law of God"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Obedience to the Law of God",
+      "chapterTitle": "Chapter 3—Obedience to the Law of God",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 2—The Marriage Relation"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 4—Female Modesty"
+      },
       "paragraphs": [
         {
           "pageRef": "140.1",
@@ -678,20 +698,25 @@
           "targetVerses": [
             "Romans 6:12"
           ]
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 2—The Marriage Relation"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 4—Female Modesty"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Female Modesty",
+      "chapterTitle": "Chapter 4—Female Modesty",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 3—Obedience to the Law of God"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 5—Sentimentalism"
+      },
       "paragraphs": [
         {
           "pageRef": "147.1",
@@ -774,20 +799,21 @@
           "pageRef": "156.1",
           "text": "Satan is at the bottom of this; and unless she can be alarmed, and stopped just where she is, he will lead her to ruin. My sisters, you cannot observe too great caution in this matter. If you have tender, loving words and kindly attentions to bestow, let them be given him you have promised before God and angels to love, honor and respect, while you both shall live. Oh! how many lives are made bitter by the walls being broken down which inclose the privacies of every family, calculated to preserve purity and sanctity. A third person is taken into the confidence of the wife, and her private family matters are laid open before the special friend. This is the device of Satan to estrange the hearts of the husband and wife. Oh! that this would cease. What a world of trouble would be saved! Lock the faults of one another within your own hearts. Tell your troubles alone to God. He can give you right counsel and sure consolation, which will be pure, having no bitterness in it.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 3—Obedience to the Law of God"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 5—Sentimentalism"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Sentimentalism",
+      "chapterTitle": "Chapter 5—Sentimentalism",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 4—Female Modesty"
+      },
       "paragraphs": [
         {
           "pageRef": "157.1",
@@ -965,12 +991,13 @@
           "pageRef": "180.2",
           "text": "The corrupting doctrine which has prevailed, that, as viewed from a health standpoint, the sexes must mingle together, has done its mischievous work. When parents and guardians manifest one tithe of the shrewdness which Satan possesses, then can this associating of sexes be nearer harmless. As it is, Satan is most successful in his efforts to bewitch the minds of the youth; and the mingling of boys and girls only increases the evil twentyfold. Let boys and girls be kept employed in useful labor. If they are tired, they will have less inclination to corrupt their own bodies.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E. G. W.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 4—Female Modesty"
-      }
+      ]
     }
   ]
 }
