@@ -53,3 +53,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Testimonies for the Church, Vol. 7 (`7t`, 1902)** — 64 chapters (+ intro), 979 paragraphs, 59 inline sub-headings, 85,238 words
 - [x] **Testimonies for the Church, Vol. 8 (`8t`, 1904)** — 54 chapters (+ intro), 1,264 paragraphs, 144 inline sub-headings, 99,188 words
 - [x] **Testimonies for the Church, Vol. 9 (`9t`, 1909)** — 45 chapters (+ intro), 916 paragraphs, 96 inline sub-headings, 81,714 words
+- [x] **Counsels on Health (`ch`, 1923)** — 14 sections (+ Preface), 1,946 paragraphs, 554 inline sub-headings, 178,078 words
+- [x] **Fundamentals of Christian Education (`fe`, 1923)** — 74 chapters (+ Preface), 1,239 paragraphs, 38 inline sub-headings, 176,780 words
+- [x] **Testimonies to Ministers and Gospel Workers (`tm`, 1923)** — 86 chapters (+ Preface), 1,577 paragraphs, 305 inline sub-headings, 163,085 words
