@@ -90,12 +90,13 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Special Testimonies on Education (`spted`, 1897)** — 30 chapters, 485 paragraphs, 68,498 words
 - [x] **Manual for Canvassers (`mc`, 1902)** — 8 chapters, 181 paragraphs, 21 inline sub-headings, 18,741 words
 - [x] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)** — 10 chapters, 393 paragraphs, 57,453 words
+- [x] **Historical Sketches of Foreign Missions (`hs`, 1886)** — 61 chapters, 636 paragraphs, 82,356 words
+- [x] **The Impending Conflict (`ic`, 1888)** — 9 chapters, 261 paragraphs, 32,361 words
+- [x] **The Colporteur Evangelist (`cev`, 1920)** — 17 chapters, 232 paragraphs, 24,357 words
 
 ---
 
-## 4. Remaining Books (27)
+## 4. Remaining Books (0)
 
-- [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
-- [ ] **The Impending Conflict (`ic`, 1888)**
-- [ ] **The Colporteur Evangelist (`cev`, 1920)**
+All 59 pre-1929 public-domain books are complete!
 
