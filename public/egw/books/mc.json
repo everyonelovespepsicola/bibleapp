@@ -6,22 +6,30 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Manual for Canvassers",
+      "chapterTitle": "Note to the Reader",
+      "nextChapter": {
+        "number": 2,
+        "title": "Chapter 1—Importance of the Work"
+      },
       "paragraphs": [
         {
           "pageRef": "3.1",
           "text": "This manual is made up of matter drawn from theTestimonies for the Church, vol. 4:388-392, 603, 604;5:381, 396-407;from vol. 6, Canvassing Department; and from Gospel Workers, 342, 353, 354, 359, 360, 361, combined with selections from unpublished manuscripts. Since the work of compiling has been done under the direction of the author, it has not been thought necessary to credit each separate selection. To do this would in some cases cut up the matter into fragments, and by breaking the connection, would detract from the interest of the reader.",
           "targetVerses": []
         }
-      ],
-      "nextChapter": {
-        "number": 2,
-        "title": "Chapter 1—Importance of the Work"
-      }
+      ]
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Importance of the Work",
+      "chapterTitle": "Chapter 1—Importance of the Work",
+      "prevChapter": {
+        "number": 1,
+        "title": "Note to the Reader"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Qualifications of the Canvasser"
+      },
       "paragraphs": [
         {
           "pageRef": "5.1",
@@ -85,19 +93,19 @@
           "text": "Every one of us can do something, if we will only take the position that God would have us take. My brethren, every move that you make to enlighten others, brings you nearer into harmony with the God of heaven.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Manual for Canvassers"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Qualifications of the Canvasser"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Qualifications of the Canvasser",
+      "chapterTitle": "Chapter 2—Qualifications of the Canvasser",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—Importance of the Work"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Canvasser a Gospel Worker"
+      },
       "paragraphs": [
         {
           "pageRef": "10.1",
@@ -159,7 +167,8 @@
         {
           "pageRef": "14.2",
           "text": "Some are better adapted than others for doing a certain work; therefore it is not correct to think that every one can be a canvasser. Some have no special adaptability for this work, but they are not, because of this, to be regarded as faithless or unwilling. The Lord is not unreasonable in His requirements. The church is as a garden in which is a variety of flowers, each with its own peculiarities. Though in many respects all may differ, yet each plant and flower has a value of its own.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Selection of Canvassers"
         },
         {
           "pageRef": "14.3",
@@ -196,7 +205,8 @@
           "text": "Very much more efficient work can be done in the canvassing field than has yet been done. The canvasser should not rest satisfied unless he is constantly improving. The Lord desires every one to improve to the utmost the talents committed to his trust. He desires the workers in His cause to study His word diligently, that its practical teaching may have a positive bearing upon their lives. The faithful, youthful Timothy was taught by experienced men of God’s appointment how to study the word and how to explain it. Paul, his father in the gospel, speaking by the Holy Spirit, addressed him in the words: “Thou therefore, my son, be strong in the grace that is in Christ Jesus.” “Study to show thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.” “Hold fast the form of sound words, which thou hast heard of me, in faith and love which is in Christ Jesus.” “And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.” 2 Timothy 2:1, 15; 1:13; 2:2, 3. Here is a thought that we should do well to ponder. Timothy was to make the very best use of his powers in hearing the word of the Lord from the lips of Paul. This instruction he was faithfully to preserve, and entrust to men who would impart the principles of truth.",
           "targetVerses": [
             "2 Timothy 2:1"
-          ]
+          ],
+          "subHeading": "Preparation for Their Work"
         },
         {
           "pageRef": "17.1",
@@ -248,7 +258,8 @@
         {
           "pageRef": "19.5",
           "text": "Among the people who profess present truth there is not a missionary spirit corresponding to our faith. The ring of the true gold in character is wanting. Christian life is more than many take it to be. It does not consist in mere gentleness, patience, meekness, and kindliness. These graces are essential; but there is need of courage, decision, energy, and perseverance also. Many who engage in the work of canvassing are weak, nerveless, spiritless, easily discouraged. They lack push. They have not those positive traits of character that give men power to do something,—the spirit and energy that kindle enthusiasm. The canvasser is engaged in an honorable business, and he should not act as if he were ashamed of it. If he desires that success shall attend his efforts, he must be courageous and hopeful.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Energy and Courage"
         },
         {
           "pageRef": "20.1",
@@ -293,7 +304,8 @@
         {
           "pageRef": "23.1",
           "text": "Of all the gifts that God has bestowed upon men, none is more precious than the gift of speech. It is a talent that should be diligently improved. If sanctified by the Holy Spirit, it is a power for good. It is with the tongue that we convince and persuade; with it we offer prayer and praise to God; and with it we convey rich thoughts of the Redeemer’s love. By a right use of the gift of speech, the canvasser can sow the precious seeds of truth in many hearts.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Improvement in Speech"
         },
         {
           "pageRef": "23.2",
@@ -327,7 +339,8 @@
         {
           "pageRef": "25.2",
           "text": "Those who engage in the service of God have no right to disregard the laws of life and health. We have important responsibilities to fulfil in regard to ourselves. There is much work to be done for God, and He desires us to guard against bringing ourselves into such a condition of health that we shall be unable to help in this work. We should not, by taking on too many burdens, or by indulging any unhealthful habit, unfit ourselves for the service of God. The Lord desires us to be spiritually and physically healthy, that we may exert a pure, wholesome influence. Then He can impart blessings to us to impart to others.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Preserving Health"
         },
         {
           "pageRef": "25.3",
@@ -337,7 +350,8 @@
         {
           "pageRef": "26.1",
           "text": "In your association with unbelievers, do not allow yourselves to be swerved from right principles. If you sit at their table, eat temperately, and only of food that will not confuse the mind. Keep clear of intemperance. You can not afford to weaken your mental or physical powers, lest you become unable to discern spiritual things. Keep the mind in such a condition that God can impress it with the precious truths of His word.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Example in Health Reform"
         },
         {
           "pageRef": "26.2",
@@ -347,7 +361,8 @@
         {
           "pageRef": "26.3",
           "text": "He who in his work meets with trials and temptations, should profit by these experiences, learning to lean more decidedly upon God. He should feel his dependence every moment. No complaint should be cherished in his heart or be uttered by his lips. When successful, he should take no glory to himself, for his success is due to the working of God’s angels upon the heart. And let him remember that both in the time of encouragement and the time of discouragement, the heavenly messengers are always beside him. He should acknowledge the goodness of the Lord, praising Him with cheerfulness.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Enduring Hardness"
         },
         {
           "pageRef": "27.1",
@@ -361,19 +376,19 @@
           "text": "I have described what canvassers ought to be; and may the Lord open your minds to comprehend this subject in its length and breadth, and may you realize your duty to represent the character of Christ by your patient courage and steadfast integrity. Remember that you can deny Him by a lax, undecided character. Young men, if you will take with you into the canvassing field principles of righteousness, you will be respected, and many will believe the truth you advocate, because your daily life will be a bright light which gives light to all that are in the house. Even your enemies, though they may war against your doctrines, will respect you; and your simple words will have a power that will carry conviction of hearts.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Importance of the Work"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Canvasser a Gospel Worker"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Canvasser a Gospel Worker",
+      "chapterTitle": "Chapter 3—The Canvasser a Gospel Worker",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Qualifications of the Canvasser"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Unity of Effort"
+      },
       "paragraphs": [
         {
           "pageRef": "29.1",
@@ -444,7 +459,8 @@
         {
           "pageRef": "35.1",
           "text": "Letters have been received by me making inquiries in regard to the duties of the canvasser. Some have said that in visiting the people they have found favorable opportunities for presenting the truth for this time, and have almost been forced into giving Bible-readings. These opportunities they could not conscientiously neglect. On the other hand, letters come saying that our canvassers are neglecting their work in order to give Bible-readings upon doctrinal subjects, and that the prejudice aroused by these readings has made it difficult for the canvasser to deliver his books; and some are asking counsel in regard to these matters.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Canvasser and Bible Work"
         },
         {
           "pageRef": "35.2",
@@ -531,7 +547,8 @@
           "targetVerses": [
             "Ephesians 5:8",
             "1 Corinthians 6:11"
-          ]
+          ],
+          "subHeading": "A Precious Experience"
         },
         {
           "pageRef": "41.1",
@@ -543,12 +560,14 @@
         {
           "pageRef": "41.2",
           "text": "Let those who gain such an experience in working for the Lord write an account of it for our papers, that others may be encouraged. Let the canvasser tell of the joy and blessing he has received in his ministry as an evangelist. These reports should find a place in our papers; for they are far-reaching in their influence. They will be as sweet fragrance in the church, a savor of life unto life. Thus it is seen that God works with those who cooperate with Him. “Gather up the fragments that remain, that nothing be lost.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Reporting"
         },
         {
           "pageRef": "41.3",
           "text": "There are more difficulties in this work than in some other branches of business; but the lessons learned, the tact and discipline acquired, will fit you for other fields of usefulness, where you can minister to souls. Those who poorly learn their lesson, and are careless and abrupt in approaching persons, would show the same want of tact and skill in dealing with minds, should they enter the ministry.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Canvassing a Preparation for the Ministry"
         },
         {
           "pageRef": "42.1",
@@ -570,19 +589,19 @@
           "text": "These men are frequently turned aside from the convictions of the Spirit of God, and receive a worldly stamp of character, forgetting how much they owe to the Lord, who gave His life for them. They use their powers for their own selfish interests, and refuse to labor in the vineyard of the Lord.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Qualifications of the Canvasser"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Unity of Effort"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Unity of Effort",
+      "chapterTitle": "Chapter 4—Unity of Effort",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Canvasser a Gospel Worker"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Finance"
+      },
       "paragraphs": [
         {
           "pageRef": "44.1",
@@ -647,7 +666,8 @@
         {
           "pageRef": "49.2",
           "text": "A mistake has been made in soliciting subscriptions for our periodicals for only a few weeks, when by a proper effort much longer subscriptions might have been obtained. One yearly subscription is of more value than many for a short time. When the paper is taken for only a few months, the interest often ends with the short subscription. Few renew their subscriptions for a longer period, and thus there is a large outlay of time that brings small returns, when, with a little more tact and perseverance, yearly subscriptions might have been obtained.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Canvassing for Periodicals"
         },
         {
           "pageRef": "50.1",
@@ -662,7 +682,8 @@
         {
           "pageRef": "50.3",
           "text": "In this age the trivial is praised and magnified. There is a call for anything that will create a sensation. The country is flooded with worthless publications, which were written for the sake of making money, while really valuable books are unsold and unread. Those who handle this sensational literature, because by so doing they can make higher wages, are missing precious opportunities of obtaining discipline and intelligence in doing good through cooperation with God. It will require earnest effort to arrest the attention of men and women, and interest them in really valuable books that have the Bible for their foundation. And it will be a still greater task to find conscientious, God-fearing workers who will canvass for these books of highest value for the purpose of diffusing light and a correct knowledge of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Secular Books"
         },
         {
           "pageRef": "51.1",
@@ -692,7 +713,8 @@
         {
           "pageRef": "53.2",
           "text": "Some things of grave importance have not been receiving due attention at our offices of publication. Men in responsible positions should have worked up plans whereby our books could be circulated, and not lie on the shelves, falling dead from the press. Our people are behind the times, and are not following the opening providence of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Circulation and Prices of Our Publications"
         },
         {
           "pageRef": "53.3",
@@ -714,24 +736,25 @@
           "text": "My soul was agonized as I saw the indifference of our people who make so high a profession. The blood of souls will be on the garments of very many who now feel at ease and irresponsible for souls that are perishing around them for want of light and knowledge. They have come in contact with them, but have never warned them, never prayed with or for them, and never made earnest efforts to present the truth to them. There has been a wonderful negligence on this point.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Canvasser a Gospel Worker"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Finance"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Finance",
+      "chapterTitle": "Chapter 5—Finance",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Unity of Effort"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Revival of the Work"
+      },
       "paragraphs": [
         {
           "pageRef": "56.1",
           "text": "The efficient colporteur as well as the minister should have a sufficient remuneration for his services. But none should labor with the expectation of receiving their reward in this life; their eyes should be fixed steadfastly upon the prize at the end of the race.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Wages"
         },
         {
           "pageRef": "56.2",
@@ -758,7 +781,8 @@
           "text": "Economy is needed in every department of the Lord’s work. The natural turn of youth in this age is to neglect and despise economy, and to confound it with narrowness and stinginess. But economy is consistent with the most broad and liberal views and feelings. Where it is not practised, there can be no true liberality. No one should think it beneath him to study the best means of saving the fragments. After Christ had performed a notable miracle, He said, “Gather up the fragments that remain, that nothing be lost.” John 6:12.",
           "targetVerses": [
             "John 6:12"
-          ]
+          ],
+          "subHeading": "Economy"
         },
         {
           "pageRef": "58.1",
@@ -768,7 +792,8 @@
         {
           "pageRef": "58.2",
           "text": "If the canvasser pursues a wrong course, if he utters falsehood or practises deception, he loses his own self-respect. He may not be conscious that God sees him, and is acquainted with every business transaction, that holy angels are weighing his motives and listening to his words, and that his reward will be according to his works; but even if it were possible to conceal his wrong-doing from both human and divine inspection, his own knowledge of the sin is degrading to mind and character. One act does not determine the character, but it breaks down the barrier, and the next temptation is more readily entertained, until finally a habit of prevarication and dishonesty in business is formed, and the man can not be trusted.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Need of Integrity"
         },
         {
           "pageRef": "59.1",
@@ -842,7 +867,8 @@
         {
           "pageRef": "64.2",
           "text": "The loose way in which canvassers, both old and young, have performed their work, shows that they have important lessons to learn. Much haphazard work has been presented before me. Some have established themselves in deficient habits, and this deficiency has been brought into the work of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Debts to the Publishing-Houses"
         },
         {
           "pageRef": "64.3",
@@ -864,19 +890,19 @@
           "text": "All must practise economy. No worker should manage his affairs in a way to incur debt. The practise of drawing money from the treasury before it is earned is a snare. In this way the resources are limited, so that laborers can not be supported in missionary work. When one voluntarily becomes involved in debt, he is entangling himself in one of Satan’s nets which he sets for souls.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Unity of Effort"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Revival of the Work"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Revival of the Work",
+      "chapterTitle": "Chapter 6—Revival of the Work",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Finance"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Message of Our Publications"
+      },
       "paragraphs": [
         {
           "pageRef": "66.1",
@@ -942,7 +968,8 @@
         {
           "pageRef": "72.1",
           "text": "A great and good work may be done by evangelistic canvassing. The Lord has given men tact and capabilities. Those who use these entrusted talents to His glory, weaving Bible principles into the web, will be given success. We are to work and pray, putting our trust in Him who will never fail.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Assurance of Success"
         },
         {
           "pageRef": "72.2",
@@ -954,19 +981,15 @@
           "text": "To every man God has appointed his work; not work in his fields of corn and wheat, but earnest, persevering work for the salvation of souls.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Finance"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Message of Our Publications"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Message of Our Publications",
+      "chapterTitle": "Chapter 7—The Message of Our Publications",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Revival of the Work"
+      },
       "paragraphs": [
         {
           "pageRef": "73.1",
@@ -1006,7 +1029,8 @@
         {
           "pageRef": "76.1",
           "text": "The press is a wonderful means to move the minds and hearts of the people. The men of the world seize the press and make the most of every opportunity to get poisonous literature before the people. If men under the influence of the spirit of the world and of Satan, are earnest to circulate books, tracts, and papers of a corrupting nature, you should be more earnest to get reading-matter of an elevating and saving character before the people.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Wonderful Agency"
         },
         {
           "pageRef": "76.2",
@@ -1026,7 +1050,8 @@
         {
           "pageRef": "77.1",
           "text": "God expects personal service from every one to whom He has entrusted a knowledge of the truth for this time. Not all can go as missionaries to foreign lands, but all can be home missionaries in their families and neighborhoods. In the closing controversy now waging between the forces for good and the hosts of evil, He expects all, laymen as well as ministers, to take part. All who have enlisted as His soldiers are to render faithful service as minutemen, with a keen sense of the responsibility resting upon them individually.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "All to Take Part"
         },
         {
           "pageRef": "77.2",
@@ -1048,11 +1073,7 @@
           "text": "Careless spectators may not appreciate your work or see its importance. They may think it a losing business, a life of thankless labor and self-sacrifice. But the servant of Jesus sees it in the light shining from the cross. His sacrifices appear small in comparison with those of the blessed Master, and he is glad to follow in His steps. The success of his labor affords him the purest joy, and is the richest recompense for a life of patient toil.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Revival of the Work"
-      }
+      ]
     }
   ]
 }

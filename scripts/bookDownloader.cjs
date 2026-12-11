@@ -190,7 +190,7 @@ async function downloadBook(bookMeta) {
 
         if (nextParam && nextParam !== nextChapterParam && !visitedParams.has(nextParam)) {
           currentParam = nextParam;
-          await new Promise(r => setTimeout(r, 500));
+          await new Promise(r => setTimeout(r, 1000));
         } else {
           break;
         }
@@ -247,7 +247,7 @@ async function downloadBook(bookMeta) {
     }
 
     // Gentle delay to respect server
-    await new Promise(r => setTimeout(r, 600));
+    await new Promise(r => setTimeout(r, 1000));
   }
 
   // Save book JSON file
