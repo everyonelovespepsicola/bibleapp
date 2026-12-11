@@ -64,3 +64,4 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **The Spirit of Prophecy, Vol. 3 (`3sp`, 1878)** — 72 chapters (+ Preface & explanation), 2,069 paragraphs, 241,728 words
 - [x] **The Spirit of Prophecy, Vol. 1 (`1sp`, 1870)** — 71 chapters (+ intro), 1,666 paragraphs, 232,739 words
 - [x] **The Spirit of Prophecy, Vol. 2 (`2sp`, 1877)** — 33 chapters (+ Preface), 872 paragraphs, 110,032 words
+- [x] **Early Writings (`ew`, 1882)** — 6 sections (+ Preface), 790 paragraphs, 92 inline sub-headings, 101,179 words

@@ -6,72 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Early Writings",
-      "paragraphs": [
-        {
-          "pageRef": "iii.1",
-          "text": "Rare indeed it is in these changing times that a book lives on through a century in ever-increasing demand and takes its place in current reading by the side of books dealing with present issues. Yet such is the enviable record of Early Writings of Ellen G. White. Through the years there have been many printings of the several editions. It now appears in a fifth American edition.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.2",
-          "text": "This popular little volume is rightly named, being a republication of the first three Ellen G. White books—Christian Experience and Views of Mrs. E. G. White, First printed in 1851; A Supplement to Experience and Views, Issued in 1854; and Spiritual Gifts, Volume I, which appeared in 1858.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.3",
-          "text": "The wide and lasting popularity of Early Writings may be attributed to the unwaning desire to possess and study the messages of information and encouragement which came early to the Church through the prophetic gift.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.4",
-          "text": "The second printing of this matter was made in 1882 in two small volumes—Experience and Views and the Supplement comprising the first, and Spiritual Gifts the second. As to certain additions to the first of these original works and some slight editorial changes made at that time, the publisher’s preface states:",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.5",
-          "text": "“Footnotes giving dates and explanations, and an appendix giving two very interesting dreams, which were mentioned but not related in the original work, will add to the value of this edition. Aside from these, no changes from the original work have been made in the present edition, except the occasional employment of a new word, or a change in the construction of a sentence, to better express the idea, and no portion of the work has been omitted. No shadow of change has been made in any idea or sentiment of the original work, and the verbal changes have been made under the author’s own eye, and with her full approval.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.1",
-          "text": "The two companion books were also reissued as a single volume in 1882 under the title Early Writings. In 1906 the type was reset to make the third American edition, which has had wide distribution, meeting the ever-increasing demand. The paging of this edition became the standard for all reference work and the subsequently published indexes to the writings of Mrs. White.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.2",
-          "text": "The fourth edition of Early Writings was published in 1945. Forty years of printing and reprinting made necessary new printing plates. As the type was reset the content was held page for page with the edition it succeeded. Modern spelling and current forms of punctuation were employed and a new preface reviewed briefly the history of the book.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.3",
-          "text": "This fifth edition is characterized by a historical prologue, added to furnish the reader with a knowledge of the times and circumstances of the various portions of the book and by several appendix notes provided to explain expressions and situations not so well understood now as at the time of writing. There has been no change of the E. G. White text nor change in the paging from the fourth edition which this succeeds, consequently it harmonizes with the Comprehensive Index to the Writings of Ellen G. White.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.4",
-          "text": "In Experience and Views is presented Mrs. White’s first biographical sketch, briefly tracing her experience through the Advent movement of 1840-44. Then follow a number of the earlier visions, many of which had first appeared in print in broadside or periodical article form.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.1",
-          "text": "The Supplement Explains certain expressions of the earlier work which had been misunderstood or misconstrued, and gives additional counsel to the Church. Its publication preceded by one year the first pamphlet bearing the title of Testimony for the Church.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.2",
-          "text": "Spiritual Gifts, Volume I, being the first published account of the long-extended conflict between Christ and His angels and Satan and his angels, is cherished for its vivid descriptions and its compactness, touching as it does only the more salient points. In succeeding years this brief story of the conflict was greatly amplified in the four volumes of The Spirit of Prophecy, Published 1870-84. After wide distribution, this four-book set was replaced by the well-known and widely read Conflict of the Ages series, presenting the account in still more detailed form, as it had been presented to Mrs. White in many revelations. Even though the fuller volumes—Patriarchs and Prophets, Prophets and Kings, The Desire of Ages, The Acts of the Apostles, and The Great Controversy—Present the conflict story in its more complete form, the initial writing of the account as here presented in its brief, clear-cut, simple form, will, with Experience and Views, always be in large demand.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Preface to First Edition of “Experience and Views”"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Preface to First Edition of “Experience and Views”",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Historical Prologue"
+      },
       "paragraphs": [
         {
           "pageRef": "v.3",
@@ -107,23 +59,38 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "James White.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Saratoga Springs, N.Y.,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "August, 1851.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "vi.6",
           "text": "Early Writings Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Early Writings"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Historical Prologue"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
       "chapterTitle": "Historical Prologue",
+      "prevChapter": {
+        "number": 2,
+        "title": "Preface to First Edition of “Experience and Views”"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Experience and Views"
+      },
       "paragraphs": [
         {
           "pageRef": "vii.1",
@@ -148,7 +115,8 @@
         {
           "pageRef": "viii.2",
           "text": "But it was in the United States that the Advent message was most widely proclaimed and received. As Bible prophecies relating to the return of Jesus were accepted by able men and women of many religious faiths, a large following of earnest Adventist believers resulted. It should be noted, however, that no separate and distinct religious organization was formed. The Advent hope led to deep religious revivals that benefited all the Protestant churches and led many skeptics and infidels to publicly confess their faith in the Bible and in God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Great Advent Awakening"
         },
         {
           "pageRef": "viii.3",
@@ -174,7 +142,8 @@
             "Daniel 8:14",
             "Numbers 14:34",
             "Ezekiel 4:6"
-          ]
+          ],
+          "subHeading": "The Reckoning of the Prophetic Periods"
         },
         {
           "pageRef": "x.1",
@@ -260,7 +229,8 @@
         {
           "pageRef": "xv.1",
           "text": "It was with keen anticipation that the Advent believers neared the day of the expected return of their Lord. They saw the fall of 1844 as the time to which the prophecy of Daniel pointed. But these dedicated believers were to suffer severe disappointment. As the disciples of old failing to understand the exact character of events to take place in fulfillment of prophecy relating to the first advent of Jesus suffered disappointment, so the Adventists in 1844 were disappointed concerning the development of prophecy relating to the expected second coming of Christ. Of this, Ellen White wrote in this volume:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Disappointment and Its Aftermath"
         },
         {
           "pageRef": "xv.2",
@@ -275,7 +245,8 @@
         {
           "pageRef": "xvi.1",
           "text": "The experience of this company of believers, and the work they were to do, they found portrayed in the last verses of Revelation 10. The Advent expectation was to be revived. God had led them. He was still leading them. In their midst was a young woman, Ellen Harmon by name, who in December, 1844, barely two months after the disappointment, received a prophetic revelation from God. In this vision the Lord portrayed to her the travels of the Advent people to the New Jerusalem. While this vision did not explain the reason for the Disappointment, which explanation could and did come from Bible study, it gave them assurance that God was leading them and would continue to lead them as they journeyed toward the heavenly city.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Vision Is Given to Ellen Harmon"
         },
         {
           "pageRef": "xvi.2",
@@ -285,7 +256,8 @@
         {
           "pageRef": "xvii.1",
           "text": "At first only a few were identified with this group who were moving forward in advancing light. By the year 1846 they reckoned their numbers as about fifty.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Two Groups of Adventists"
         },
         {
           "pageRef": "xvii.2",
@@ -295,7 +267,8 @@
         {
           "pageRef": "xviii.1",
           "text": "But we must now turn back to those who tenaciously clung to their confidence that prophecy had been fulfilled on October 22, 1844, and who with open minds and hearts stepped forward into the Sabbath and the sanctuary truths as the light of heaven illuminated their pathway. These people were not localized in any one place but were individuals or very small groups here and there throughout the north central and north-eastern part of the United States.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Dawn of the Light on the Sanctuary"
         },
         {
           "pageRef": "xviii.2",
@@ -312,7 +285,8 @@
         {
           "pageRef": "xix.1",
           "text": "While this study was in progress, and before their work was made known, far to the east in the state of Maine, a vision was given to Ellen Harmon in which she was shown the transfer of the ministry of Christ from the holy place to the most holy place at the end of the 2300 days. The record of this vision is found in Early Writings, 54-56.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Truths Confirmed by Vision"
         },
         {
           "pageRef": "xix.2",
@@ -332,7 +306,8 @@
         {
           "pageRef": "xx.2",
           "text": "As we trace the story of the beginning of Sabbathkeeping among the early Adventists, we go to a little church in the township of Washington in the heart of New Hampshire, the state that adjoins Maine on the east and whose western boundary is within sixty miles of the New York state line. Here the members of an independent Christian church in 1843 heard and accepted the preaching of the Advent message. It was an earnest group. Into their midst came a Seventh Day Baptist, Rachel Oakes, who distributed tracts setting forth the binding claims of the fourth commandment. Some in 1844 saw and accepted this Bible truth. One of their number, William Farnsworth, in a Sunday morning service, stood to his feet and declared that he intended to keep God’s Sabbath of the fourth commandment. A dozen others joined him, taking their stand firmly on all of God’s commandments. They were the first Seventh-day Adventists.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Beginnings of Sabbath Observance"
         },
         {
           "pageRef": "xx.3",
@@ -342,7 +317,8 @@
         {
           "pageRef": "xxi.1",
           "text": "James and Ellen White took their stand purely from the scriptural evidence to which their minds had been directed in the Bates tract. Then on the first Sabbath in April, 1847, seven months after they began to keep and teach the Seventh-day Sabbath, the Lord gave a vision to Mrs. White at Topsham, Maine, in which the importance of the Sabbath was stressed. She saw the tables of the law in the ark in the heavenly sanctuary, and a halo of light about the fourth commandment. See pages 32-35 for the account of this vision. The position previously taken from the study of the word of God was confirmed. The vision also helped to broaden the believer’s concept of Sabbath observance. In this revelation, Mrs. White was carried down to the close of time and saw the Sabbath as the great testing truth on which men decide whether to serve God or to serve an apostate power. Looking back in 1874 to this experience, she wrote:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Significance of the Sabbath Revealed"
         },
         {
           "pageRef": "xxii.1",
@@ -352,7 +328,8 @@
         {
           "pageRef": "xxii.2",
           "text": "In the providence of God the several Sabbathkeeping ministers who led out in teaching these new-found truths in company with a number of their followers, came together in 1848 in five Sabbath conferences. Through periods of fasting and prayer they studied the word of God. Elder Bates, the apostle of the Sabbath truth, took the lead in advocating the binding claims of the Sabbath. Hiram Edson and his associates, who attended some of the conferences, were strong in their presentation of the sanctuary light. James White, a careful student of prophecy, focused his attention on events that must take place before Jesus comes again. At these meetings the leading doctrines held today by Seventh-day Adventists were brought together.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Important Sabbath Conferences"
         },
         {
           "pageRef": "xxii.3",
@@ -377,7 +354,8 @@
         {
           "pageRef": "xxiv.1",
           "text": "It was shortly after the fifth of these Sabbath conferences held in 1848 that another meeting was called at the home of Otis Nichols in Dorchester (near Boston), Massachusetts. The brethren were studying and praying concerning their responsibility to herald the light that the Lord had caused to shine upon their pathway. As they studied, Ellen White was taken off in vision, and in this revelation she was shown the duty of the brethren to publish this light. She recounts the incident in Life Sketches.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Pioneers Begin to Publish"
         },
         {
           "pageRef": "xxiv.2",
@@ -397,7 +375,8 @@
         {
           "pageRef": "xxv.2",
           "text": "As James and Ellen White traveled from place to place, staying a few months here and a few months there, they arranged for the publishing of a few issues of the paper. Finally the eleventh and last issue was published at Paris, Maine, in November, 1850. Mrs. White contributed several articles to The Present Truth. Most of these are to be found in the first part of Early Writings, 36-54.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Starting the Review and Herald"
         },
         {
           "pageRef": "xxv.3",
@@ -407,7 +386,8 @@
         {
           "pageRef": "xxvi.1",
           "text": "While living at Saratoga Springs, James White arranged in August, 1851, for the printing of Mrs. White’s first book titled A Sketch of the Christian Experience and Views of Ellen G. White, now pages 11-83 of this work. With its 64 pages, it was only a pamphlet.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Publishing Work Grows"
         },
         {
           "pageRef": "xxvi.2",
@@ -417,7 +397,8 @@
         {
           "pageRef": "xxvi.3",
           "text": "In November, 1855, James and Ellen White and their helpers moved to Battle Creek, Michigan. The press and other pieces of printing equipment were placed in a building erected by several of the Sabbathkeeping Adventists who had furnished the money with which to establish their own printing office. As their work developed in that little city, Battle Creek became the natural headquarters of the Seventh-day Adventist Church. But it was with difficulty that James White maintained the publishing work.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Battle Creek Becomes the Publishing Center"
         },
         {
           "pageRef": "xxvii.1",
@@ -429,7 +410,8 @@
           "text": "In the special efforts which were made to proclaim the Advent message in the summer of 1844, the leaders in the movement had seen their own experience in the parable of the ten virgins recorded in Matthew 25. There had been a “tarrying time” followed by the cry, “Behold the bridegroom cometh; go ye out to meet him.” This was commonly referred to as “the midnight cry.” In her first vision, this was shown to Mrs. White as a bright light set up behind the Adventists at the beginning of the path. In the parable, they read that those who were ready went in with the bridegroom to the marriage, “and the door was shut.” (See Matthew 25:10.) They therefore concluded that on October 22, 1844, the door of mercy was closed to those who failed to accept the message which had been so widely proclaimed. Some years later Ellen White wrote of this:",
           "targetVerses": [
             "Matthew 25:10"
-          ]
+          ],
+          "subHeading": "The “Shut Door” and the “Open Door”"
         },
         {
           "pageRef": "xxvii.3",
@@ -461,7 +443,8 @@
         {
           "pageRef": "xxix.2",
           "text": "Mrs. White then speaks of how the two groups of Advent believers related themselves to the experience of the disappointment of October 22, 1844:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Two Ways Out of the Perplexity"
         },
         {
           "pageRef": "xxix.3",
@@ -491,7 +474,8 @@
         {
           "pageRef": "xxx.4",
           "text": "But with these new opportunities, and with a larger number of people accepting the message, a few discordant elements came into their midst. If these had not been checked, the work would have been greatly injured. But here again we see the providence of God in guiding his people, for on December 24, 1850, in a vision given to Ellen White, she tells us:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Call for Church Organization"
         },
         {
           "pageRef": "xxx.5",
@@ -511,26 +495,47 @@
         {
           "pageRef": "xxxi.3",
           "text": "Reference has been made to the moving of the publishing work from Rochester, New York, to Battle Creek, Michigan, in November, 1855. Elder and Mrs. White made their home in Battle Creek, and after the work was well established there, they were able to continue their travels in the field. It was in connection with a visit to the State of Ohio in February and March, 1858, that the important great controversy vision was given to Mrs. White in the public school-house at Lovett’s Grove. The account of this vision which lasted two hours is found in Life Sketches of Ellen G. White, 161, 162. In September, 1858, Spiritual Gifts, Volume I: The Great Controversy Between Christ and His Angels and Satan and His Angels, was published. This little book of 219 pages constitutes the third and last division of Early Writings.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Great Controversy Vision"
         },
         {
           "pageRef": "xxxii.1",
           "text": "The small publications of the first fifteen years of Mrs. White’s work were to be followed by many larger books dealing with many subjects vital to those who keep the commandments of God and have the faith of Jesus Christ. Nevertheless the earliest writings will always be especially dear to the hearts of all Seventh-day Adventists.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Trustees of the.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White Estate.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Washington, D.C.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "March, 1963.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Preface to First Edition of “Experience and Views”"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Experience and Views"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
       "chapterTitle": "Experience and Views",
+      "prevChapter": {
+        "number": 3,
+        "title": "Historical Prologue"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Supplement"
+      },
       "paragraphs": [
         {
           "pageRef": "11.1",
@@ -568,21 +573,13 @@
           "pageRef": "13.2",
           "text": "From this time, up to December, 1844, my joys, trials, and disappointments were like those of my dear Advent friends around me. At this time I visited one of our Advent sisters, and in the morning we bowed around the family altar. It was not an exciting occasion, and there were but five of us present, all women. While I was praying, the power of God came upon me as I had never felt it before. I was wrapped in a vision of God’s glory, and seemed to be rising higher and higher from the earth, and was shown something of the travels of the Advent people to the Holy City, as narrated below.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Historical Prologue"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "My First Vision"
-      }
-    },
-    {
-      "chapterNumber": 5,
-      "chapterTitle": "My First Vision",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[This view was given soon after the great Advent Disappointment in 1844, and was first published in 1846. Only a few of the events of the future were seen at that time. Later views have been more full. See also Appendix.]",
+          "targetVerses": [],
+          "subHeading": "My First Vision"
+        },
         {
           "pageRef": "13.3",
           "text": "As God has shown me the travels of the Advent people to the Holy City and the rich reward to be given those who wait the return of their Lord from the wedding, it may be my duty to give you a short sketch of what God has revealed to me. The dear saints have many trials to pass through. But our light afflictions, which are but for a moment, will work for us a far more exceeding and eternal weight of glory—while we look not at the things which are seen, for the things which are seen are temporal, but the things which are not seen are eternal. I have tried to bring back a good report and a few grapes from the heavenly Canaan, for which many would stone me, as the congregation bade stone Caleb and Joshua for their report. (Numbers 14:10.) But I declare to you, my brethren and sisters in the Lord, it is a goodly land, and we are well able to go up and possess it.",
@@ -695,7 +692,8 @@
           "text": "And, behold, thou shalt be dumb, and not able to speak, until the day that these things shall be performed, because thou believest not My words, which shall be fulfilled in their season. Luke 1:20.",
           "targetVerses": [
             "Luke 1:20"
-          ]
+          ],
+          "subHeading": "Texts Referred to on Preceding Page"
         },
         {
           "pageRef": "24.2",
@@ -976,25 +974,12 @@
           "targetVerses": [
             "Revelation 22:1"
           ]
-        }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Experience and Views"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Subsequent Visions"
-      }
-    },
-    {
-      "chapterNumber": 6,
-      "chapterTitle": "Subsequent Visions",
-      "paragraphs": [
+        },
         {
           "pageRef": "32.1",
           "text": "The Lord gave me the following view in 1847, while the brethren were assembled on the Sabbath, at Topsham, Maine.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Subsequent Visions"
         },
         {
           "pageRef": "32.2",
@@ -1025,25 +1010,12 @@
           "pageRef": "35.1",
           "text": "Then commenced the jubilee, when the land should rest. I saw the pious slave rise in triumph and victory and shake off the chains that bound him, while his wicked master was in confusion and knew not what to do; for the wicked could not understand the words of the voice of God. Soon appeared the great white cloud. It looked more lovely than ever before. On it sat the Son of man. At first we did not see Jesus on the cloud, but as it drew near the earth we could behold His lovely person. This cloud, when it first appeared, was the sign of the Son of man in heaven. The voice of the Son of God called forth the sleeping saints, clothed with glorious immortality. The living saints were changed in a moment and were caught up with them into the cloudy chariot. It looked all over glorious as it rolled upward. On either side of the chariot were wings, and beneath it wheels. And as the chariot rolled upward, the wheels cried, “Holy,” and the wings, as they moved, cried, “Holy,” and the retinue of holy angels around the cloud cried, “Holy, holy, holy, Lord God Almighty!” And the saints in the cloud cried, “Glory! Alleluia!” And the chariot rolled upward to the Holy City. Jesus threw open the gates of the golden city and led us in. Here we were made welcome, for we had kept the “commandments of God,” and had a “right to the tree of life.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "My First Vision"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "The Sealing"
-      }
-    },
-    {
-      "chapterNumber": 7,
-      "chapterTitle": "The Sealing",
-      "paragraphs": [
+        },
         {
           "pageRef": "36.1",
           "text": "At the commencement of the holy Sabbath, January 5, 1849, we engaged in prayer with Brother Belden’s family at Rocky Hill, Connecticut, and the Holy Ghost fell upon us. I was taken off in vision to the most holy place, where I saw Jesus still interceding for Israel. On the bottom of His garment was a bell and a pomegranate. Then I saw that Jesus would not leave the most holy place until every case was decided either for salvation or destruction, and that the wrath of God could not come until Jesus had finished His work in the most holy place, laid off His priestly attire, and clothed Himself with the garments of vengeance. Then Jesus will step out from between the Father and man, and God will keep silence no longer, but pour out His wrath on those who have rejected His truth. I saw that the anger of the nations, the wrath of God, and the time to judge the dead were separate and distinct, one following the other, also that Michael had not stood up, and that the time of trouble, such as never was, had not yet commenced. The nations are now getting angry, but when our High Priest has finished His work in the sanctuary, He will stand up, put on the garments of vengeance, and then the seven last plagues will be poured out.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Sealing"
         },
         {
           "pageRef": "36.2",
@@ -1069,25 +1041,12 @@
           "pageRef": "38.2",
           "text": "I asked my accompanying angel the meaning of what I heard, and what the four angels were about to do. He said to me that it was God that restrained the powers, and that He gave His angels charge over things on the earth; that the four angels had power from God to hold the four winds, and that they were about to let them go; but while their hands were loosening, and the four winds were about to blow, the merciful eye of Jesus gazed on the remnant that were not sealed, and He raised His hands to the Father and pleaded with Him that He had spilled His blood for them. Then another angel was commissioned to fly swiftly to the four angels and bid them hold, until the servants of God were sealed with the seal of the living God in their foreheads.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Subsequent Visions"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "God’s Love for His People"
-      }
-    },
-    {
-      "chapterNumber": 8,
-      "chapterTitle": "God’s Love for His People",
-      "paragraphs": [
+        },
         {
           "pageRef": "39.1",
           "text": "I have seen the tender love that God has for His people, and it is very great. I saw angels over the saints with their wings spread about them. Each saint had an attending angel. If the saints wept through discouragement, or were in danger, the angels that ever attended them would fly quickly upward to carry the tidings, and the angels in the city would cease to sing. Then Jesus would commission another angel to descend to encourage, watch over, and try to keep them from going out of the narrow path; but if they did not take heed to the watchful care of these angels, and would not be comforted by them, but continued to go astray, the angels would look sad and weep. They would bear the tidings upward, and all the angels in the city would weep, and then with a loud voice say, “Amen.” But if the saints fixed their eyes upon the prize before them and glorified God by praising Him, then the angels would bear the glad tidings to the city, and the angels in the city would touch their golden harps and sing with a loud voice, “Alleluia!” and the heavenly arches would ring with their lovely songs.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "God’s Love for His People"
         },
         {
           "pageRef": "39.2",
@@ -1098,49 +1057,23 @@
           "pageRef": "39.3",
           "text": "The Lord has given me a view of other worlds. Wings were given me, and an angel attended me from the city to a place that was bright and glorious. The grass of the place was living green, and the birds there warbled a sweet song. The inhabitants of the place were of all sizes; they were noble, majestic, and lovely. They bore the express image of Jesus, and their countenances beamed with holy joy, expressive of the freedom and happiness of the place. I asked one of them why they were so much more lovely than those on the earth. The reply was, “We have lived in strict obedience to the commandments of God, and have not fallen by disobedience, like those on the earth.” Then I saw two trees, one looked much like the tree of life in the city. The fruit of both looked beautiful, but of one they could not eat. They had power to eat of both, but were forbidden to eat of one. Then my attending angel said to me, “None in this place have tasted of the forbidden tree; but if they should eat, they would fall.” Then I was taken to a world which had seven moons. There I saw good old Enoch, who had been translated. On his right arm he bore a glorious palm, and on each leaf was written “Victory.” Around his head was a dazzling white wreath, and leaves on the wreath, and in the middle of each leaf was written “Purity,” and around the wreath were stones of various colors, that shone brighter than the stars, and cast a reflection upon the letters and magnified them. On the back part of his head was a bow that confined the wreath, and upon the bow was written “Holiness.” Above the wreath was a lovely crown that shone brighter than the sun. I asked him if this was the place he was taken to from the earth. He said, “It is not; the city is my home, and I have come to visit this place.” He moved about the place as if perfectly at home. I begged of my attending angel to let me remain in that place. I could not bear the thought of coming back to this dark world again. Then the angel said, “You must go back, and if you are faithful, you, with the 144,000, shall have the privilege of visiting all the worlds and viewing the handiwork of God.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "The Sealing"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Shaking of the Powers of Heaven"
-      }
-    },
-    {
-      "chapterNumber": 9,
-      "chapterTitle": "Shaking of the Powers of Heaven",
-      "paragraphs": [
+        },
         {
           "pageRef": "41.1",
           "text": "December 16, 1848, the Lord gave me a view of the shaking of the powers of the heavens. I saw that when the Lord said “heaven,” in giving the signs recorded by Matthew, Mark, and Luke, He meant heaven, and when He said “earth” He meant earth. The powers of heaven are the sun, moon, and stars. They rule in the heavens. The powers of earth are those that rule on the earth. The powers of heaven will be shaken at the voice of God. Then the sun, moon, and stars will be moved out of their places. They will not pass away, but be shaken by the voice of God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Shaking of the Powers of Heaven"
         },
         {
           "pageRef": "41.2",
           "text": "Dark, heavy clouds came up and clashed against each other. The atmosphere parted and rolled back; then we could look up through the open space in Orion, whence came the voice of God. The Holy City will come down through that open space. I saw that the powers of earth are now being shaken and that events come in order. War, and rumors of war, sword, famine, and pestilence are first to shake the powers of earth, then the voice of God will shake the sun, moon, and stars, and this earth also. I saw that the shaking of the powers in Europe is not, as some teach, the shaking of the powers of heaven, but it is the shaking of the angry nations.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "God’s Love for His People"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "The Open and the Shut Door"
-      }
-    },
-    {
-      "chapterNumber": 10,
-      "chapterTitle": "The Open and the Shut Door",
-      "paragraphs": [
+        },
         {
           "pageRef": "42.1",
           "text": "Sabbath, March 24, 1849, we had a sweet and very interesting meeting with the brethren at Topsham, Maine. The Holy Ghost was poured out upon us, and I was taken off in the Spirit to the city of the living God. Then I was shown that the commandments of God and the testimony of Jesus Christ relating to the shut door could not be separated, and that the time for the commandments of God to shine out with all their importance, and for God’s people to be tried on the Sabbath truth, was when the door was opened in the most holy place in the heavenly sanctuary, where the ark is, in which are contained the ten commandments. This door was not opened until the mediation of Jesus was finished in the holy place of the sanctuary in 1844. Then Jesus rose up and shut the door of the holy place, and opened the door into the most holy, and passed within the second veil, where He now stands by the ark, and where the faith of Israel now reaches.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Open and the Shut Door"
         },
         {
           "pageRef": "42.2",
@@ -1203,25 +1136,12 @@
           "pageRef": "45.4",
           "text": "“It is a fearful thing to treat lightly the truth which has convinced our understanding and touched our hearts. We cannot with impunity reject the warnings which God in mercy sends us. A message was sent from heaven to the world in Noah’s day, and the salvation of men depended upon the manner in which they treated that message. Because they rejected the warning, the Spirit of God was withdrawn from the sinful race, and they perished in the waters of the flood. In the time of Abraham, mercy ceased to plead with the guilty inhabitants of Sodom, and all but Lot with his wife and two daughters were consumed by the fire sent down from heaven. So in the days of Christ. The Son of God declared to the unbelieving Jews of that generation, ‘Your house is left unto you desolate.’ Looking down to the last days, the same infinite power declares, concerning those who ‘received not the love of the truth, that they might be saved,’ ‘For this cause God shall send them strong delusion, that they should believe a lie: that they all might be damned who believed not the truth, but had pleasure in unrighteousness.’ As they reject the teachings of His Word, God withdraws His Spirit, and leaves them to the deceptions which they love.”]",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Shaking of the Powers of Heaven"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "The Trial of our Faith"
-      }
-    },
-    {
-      "chapterNumber": 11,
-      "chapterTitle": "The Trial of our Faith",
-      "paragraphs": [
+        },
         {
           "pageRef": "46.1",
           "text": "In this time of trial we need to be encouraged and comforted by one another. The temptations of Satan are greater now than ever before, for he knows that his time is short and that very soon every case will be decided, either for life or for death. It is no time now to sink down beneath discouragement and trial; we must bear up under all our afflictions and trust wholly in the Almighty God of Jacob. The Lord has shown me that His grace is sufficient for all our trials; and although they are greater than ever before, yet if we trust wholly in God, we can overcome every temptation and through His grace come off victorious.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Trial of our Faith"
         },
         {
           "pageRef": "46.2",
@@ -1242,21 +1162,13 @@
           "pageRef": "48.1",
           "text": "Oh, let us live wholly for the Lord and show by a well-ordered life and godly conversation that we have been with Jesus and are His meek and lowly followers. We must work while the day lasts, for when the dark night of trouble and anguish comes, it will be too late to work for God. Jesus is in His holy temple and will now accept our sacrifices, our prayers, and our confessions of faults and sins and will pardon all the transgressions of Israel, that they may be blotted out before He leaves the sanctuary. When Jesus leaves the sanctuary, then they who are holy and righteous will be holy and righteous still; for all their sins will then be blotted out, and they will be sealed with the seal of the living God. But those that are unjust and filthy will be unjust and filthy still; for then there will be no Priest in the sanctuary to offer their sacrifices, their confessions, and their prayers before the Father’s throne. Therefore what is done to rescue souls from the coming storm of wrath must be done before Jesus leaves the most holy place of the heavenly sanctuary.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "The Open and the Shut Door"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "To the “Little Flock”"
-      }
-    },
-    {
-      "chapterNumber": 12,
-      "chapterTitle": "To the “Little Flock”",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brethren,",
+          "targetVerses": [],
+          "subHeading": "To the “Little Flock”"
+        },
         {
           "pageRef": "48.2",
           "text": "The Lord gave me a view, January 26, 1850, which I will relate. I saw that some of the people of God are stupid and dormant and but half awake; they do not realize the time we are now living in, and that the man with the “dirt brush” [See “William Miller’s dream,” page 81.] has entered, and that some are in danger of being swept away. I begged of Jesus to save them, to spare them a little longer, and let them see their awful danger, that they might get ready before it should be forever too late. The angel said, “Destruction is coming like a mighty whirlwind.” I begged of the angel to pity and to save those who loved this world, who were attached to their possessions and were not willing to cut loose from them and sacrifice to speed the messengers on their way to feed the hungry sheep who were perishing for want of spiritual food.",
@@ -1308,25 +1220,12 @@
           "pageRef": "51.3",
           "text": "“The saints will rest in the Holy City and reign as kings and priests one thousand years; then Jesus will descend with the saints upon the Mount of Olives, and the mount will part asunder and become a mighty plain for the Paradise of God to rest upon. The rest of the earth will not be cleansed until the end of the one thousand years, when the wicked dead are raised, and gather up around the city. The feet of the wicked will never desecrate the earth made new. Fire will come down from God out of heaven and devour them—burn them up root and branch. Satan is the root, and his children are the branches. The same fire that will devour the wicked will purify the earth.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "The Trial of our Faith"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "The Last Plagues and the Judgment"
-      }
-    },
-    {
-      "chapterNumber": 13,
-      "chapterTitle": "The Last Plagues and the Judgment",
-      "paragraphs": [
+        },
         {
           "pageRef": "52.1",
           "text": "At the general conference of believers in the present truth, held at Sutton, Vermont, September, 1850, I was shown that the seven last plagues will be poured out after Jesus leaves the sanctuary. Said the angel, “It is the wrath of God and the Lamb that causes the destruction or death of the wicked. At the voice of God the saints will be mighty and terrible as an army with banners, but they will not then execute the judgment written. The execution of the judgment will be at the close of the one thousand years.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Last Plagues and the Judgment"
         },
         {
           "pageRef": "52.2",
@@ -1342,25 +1241,12 @@
           "pageRef": "54.1",
           "text": "Then the wicked saw what they had lost; and fire was breathed from God upon them and consumed them. This was the execution of the judgment. The wicked then received according as the saints, in unison with Jesus, had meted out to them during the one thousand years. The same fire from God that consumed the wicked purified the whole earth. The broken, ragged mountains melted with fervent heat, the atmosphere also, and all the stubble was consumed. Then our inheritance opened before us, glorious and beautiful, and we inherited the whole earth made new. We all shouted with a loud voice, “Glory; Alleluia!”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "To the “Little Flock”"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "End of the 2300 Days"
-      }
-    },
-    {
-      "chapterNumber": 14,
-      "chapterTitle": "End of the 2300 Days",
-      "paragraphs": [
+        },
         {
           "pageRef": "54.2",
           "text": "I saw a throne, and on it sat the Father and the Son. I gazed on Jesus’ countenance and admired His lovely person. The Father’s person I could not behold, for a cloud of glorious light covered Him. I asked Jesus if His Father had a form like Himself. He said He had, but I could not behold it, for said He, “If you should once behold the glory of His person, you would cease to exist.” Before the throne I saw the Advent people—the church and the world. I saw two companies, one bowed down before the throne, deeply interested, while the other stood uninterested and careless. Those who were bowed before the throne would offer up their prayers and look to Jesus; then He would look to His Father, and appear to be pleading with Him. A light would come from the Father to the Son and from the Son to the praying company. Then I saw an exceeding bright light come from the Father to the Son, and from the Son it waved over the people before the throne. But few would receive this great light. Many came out from under it and immediately resisted it; others were careless and did not cherish the light, and it moved off from them. Some cherished it, and went and bowed down with the little praying company. This company all received the light and rejoiced in it, and their countenances shone with its glory.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "End of the 2300 Days"
         },
         {
           "pageRef": "55.1",
@@ -1371,25 +1257,12 @@
           "pageRef": "56.1",
           "text": "I turned to look at the company who were still bowed before the throne; they did not know that Jesus had left it. Satan appeared to be by the throne, trying to carry on the work of God. I saw them look up to the throne, and pray, “Father, give us Thy Spirit.” Satan would then breathe upon them an unholy influence; in it there was light and much power, but no sweet love, joy, and peace. Satan’s object was to keep them deceived and to draw back and deceive God’s children.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "The Last Plagues and the Judgment"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Duty in View of the Time of Trouble"
-      }
-    },
-    {
-      "chapterNumber": 15,
-      "chapterTitle": "Duty in View of the Time of Trouble",
-      "paragraphs": [
+        },
         {
           "pageRef": "56.2",
           "text": "The Lord has shown me repeatedly that it is contrary to the Bible to make any provision for our temporal wants in the time of trouble. I saw that if the saints had food laid up by them or in the field in the time of trouble, when sword, famine, and pestilence are in the land, it would be taken from them by violent hands and strangers would reap their fields. Then will be the time for us to trust wholly in God, and He will sustain us. I saw that our bread and water will be sure at that time, and that we shall not lack or suffer hunger; for God is able to spread a table for us in the wilderness. If necessary He would send ravens to feed us, as He did to feed Elijah, or rain manna from heaven, as He did for the Israelites.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Duty in View of the Time of Trouble"
         },
         {
           "pageRef": "56.3",
@@ -1415,27 +1288,14 @@
           "pageRef": "58.2",
           "text": "My dear brethren and sisters, let the commandments of God and the testimony of Jesus Christ be in your minds continually and let them crowd out worldly thoughts and cares. When you lie down and when you rise up, let them be your meditation. Live and act wholly in reference to the coming of the Son of man. The sealing time is very short, and will soon be over. Now is the time, while the four angels are holding the four winds, to make our calling and election sure.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "End of the 2300 Days"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "“Mysterious Rapping”"
-      }
-    },
-    {
-      "chapterNumber": 16,
-      "chapterTitle": "“Mysterious Rapping”",
-      "paragraphs": [
+        },
         {
           "pageRef": "59.1",
           "text": "August 24, 1850, I saw that the “mysterious rapping” was the power of Satan; some of it was directly from him, and some indirectly, through his agents, but it all proceeded from Satan. It was his work that he accomplished in different ways; yet many in the churches and the world were so enveloped in gross darkness that they thought and held forth that it was the power of God. Said the angel, “Should not a people seek unto their God? for the living to the dead?” Should the living go to the dead for knowledge? The dead know not anything. For the living God do ye go to the dead? They have departed from the living God to converse with the dead who know not anything. (See Isaiah 8:19, 20.).",
           "targetVerses": [
             "Isaiah 8:19"
-          ]
+          ],
+          "subHeading": "“Mysterious Rapping”"
         },
         {
           "pageRef": "59.2",
@@ -1451,25 +1311,12 @@
           "pageRef": "60.2",
           "text": "Said the angel, “Remember, thou art on the enchanted ground.” I saw that we must watch and have on the whole armor and take the shield of faith, and then we shall be able to stand, and the fiery darts of the wicked cannot harm us.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Duty in View of the Time of Trouble"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "The Messengers"
-      }
-    },
-    {
-      "chapterNumber": 17,
-      "chapterTitle": "The Messengers",
-      "paragraphs": [
+        },
         {
           "pageRef": "61.1",
           "text": "The Lord has often given me a view of the situation and wants of the scattered jewels who have not yet come to the light of the present truth, and has shown that the messengers should speed their way to them as fast as possible, to give them the light. Many all around us only need to have their prejudices removed and the evidences of our present position spread out before them from the Word, and they will joyfully receive the present truth. The messengers should watch for souls as they that must give account. Theirs must be a life of toil and anguish of spirit, while the weight of the precious but often-wounded cause of Christ rests upon them. They will have to lay aside worldly interests and comforts and make it their first object to do all in their power to advance the cause of present truth and save perishing souls.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Messengers"
         },
         {
           "pageRef": "61.2",
@@ -1502,25 +1349,12 @@
           "targetVerses": [
             "Psalm 126:5"
           ]
-        }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "“Mysterious Rapping”"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Mark of the Beast"
-      }
-    },
-    {
-      "chapterNumber": 18,
-      "chapterTitle": "Mark of the Beast",
-      "paragraphs": [
+        },
         {
           "pageRef": "64.1",
           "text": "In a view given June 27, 1850, my accompanying angel said, “Time is almost finished. Do you reflect the lovely image of Jesus as you should?” Then I was pointed to the earth and saw that there would have to be a getting ready among those who have of late embraced the third angel’s message. Said the angel, “Get ready, get ready, get ready. Ye will have to die a greater death to the world than ye have ever yet died.” I saw that there was a great work to do for them and but little time in which to do it.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Mark of the Beast"
         },
         {
           "pageRef": "64.2",
@@ -1556,25 +1390,12 @@
           "pageRef": "67.2",
           "text": "As I saw what we must be in order to inherit glory, and then saw how much Jesus had suffered to obtain for us so rich an inheritance, I prayed that we might be baptized into Christ’s sufferings, that we might not shrink at trials, but bear them with patience and joy, knowing what Jesus had suffered that we through His poverty and sufferings might be made rich. Said the angel, “Deny self; ye must step fast.” Some of us have had time to get the truth and to advance step by step, and every step we have taken has given us strength to take the next. But now time is almost finished, and what we have been years learning, they will have to learn in a few months. They will also have much to unlearn and much to learn again. Those who would not receive the mark of the beast and his image when the decree goes forth, must have decision now to say, Nay, we will not regard the institution of the beast.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "The Messengers"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "The Blind Leading the Blind"
-      }
-    },
-    {
-      "chapterNumber": 19,
-      "chapterTitle": "The Blind Leading the Blind",
-      "paragraphs": [
+        },
         {
           "pageRef": "68.1",
           "text": "I have seen how the blind guides were laboring to make souls as blind as themselves, little realizing what is coming upon them. They are exalting themselves against the truth, and as it triumphs, many who have looked on these teachers as men of God and have looked to them for light, are troubled. They inquire of these leaders relative to the Sabbath, and they, with the object of getting rid of the fourth commandment, will answer them thereto. I saw that real honesty was not regarded in taking the many positions that were taken against the Sabbath. The main object is to get around the Sabbath of the Lord and observe another day than that sanctified and hallowed by Jehovah. If they are driven from one position, they take an opposite one, even a position that they had but just before condemned as unsound.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Blind Leading the Blind"
         },
         {
           "pageRef": "68.2",
@@ -1585,25 +1406,12 @@
           "pageRef": "69.1",
           "text": "Such, I saw, have the carnal mind, therefore are not subject to the holy law of God. They are not agreed among themselves, yet labor hard with their inferences to wrest the Scriptures to make a breach in God’s law, to change, abolish, or do anything with the fourth commandment rather than to observe it. They wish to silence the flock upon this question; therefore they get up something with the hope that it will quiet them and that many of their followers will search their Bibles so little that their leaders can easily make error appear like truth, and they receive it as such, not looking higher than their leaders.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Mark of the Beast"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Preparation for the End"
-      }
-    },
-    {
-      "chapterNumber": 20,
-      "chapterTitle": "Preparation for the End",
-      "paragraphs": [
+        },
         {
           "pageRef": "69.2",
           "text": "At Oswego, New York, September 7, 1850, the Lord showed me that a great work must be done for His people before they could stand in the battle in the day of the Lord. I was pointed to those who claim to be Adventists, but who reject the present truth, and saw that they were crumbling and that the hand of the Lord was in their midst to divide and scatter them now in the gathering time, so that the precious jewels among them, who have formerly been deceived, may have their eyes opened to see their true state. And now when the truth is presented to them by the Lord’s messengers, they are prepared to listen, and see its beauty and harmony, and to leave their former associates and errors, embrace the precious truth and stand where they can define their position.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Preparation for the End"
         },
         {
           "pageRef": "69.3",
@@ -1629,25 +1437,12 @@
           "pageRef": "71.2",
           "text": "I saw that many were neglecting the preparation so needful and were looking to the time of “refreshing” and the “latter rain” to fit them to stand in the day of the Lord and to live in His sight. Oh, how many I saw in the time of trouble without a shelter! They had neglected the needful preparation; therefore they could not receive the refreshing that all must have to fit them to live in the sight of a holy God. Those who refuse to be hewed by the prophets and fail to purify their souls in obeying the whole truth, and who are willing to believe that their condition is far better than it really is, will come up to the time of the falling of the plagues, and then see that they needed to be hewed and squared for the building. But there will be no time then to do it and no Mediator to plead their cause before the Father. Before this time the awfully solemn declaration has gone forth, “He that is unjust, let him be unjust still: and he which is filthy, let him be filthy still: and he that is righteous, let him be righteous still: and he that is holy, let him be holy still.” I saw that none could share the “refreshing” unless they obtain the victory over every besetment, over pride, selfishness, love of the world, and over every wrong word and action. We should, therefore, be drawing nearer and nearer to the Lord and be earnestly seeking that preparation necessary to enable us to stand in the battle in the day of the Lord. Let all remember that God is holy and that none but holy beings can ever dwell in His presence.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "The Blind Leading the Blind"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Prayer and Faith"
-      }
-    },
-    {
-      "chapterNumber": 21,
-      "chapterTitle": "Prayer and Faith",
-      "paragraphs": [
+        },
         {
           "pageRef": "72.1",
           "text": "I have frequently seen that the children of the Lord neglect prayer, especially secret prayer, altogether too much; that many do not exercise that faith which it is their privilege and duty to exercise, often waiting for that feeling which faith alone can bring. Feeling is not faith; the two are distinct. Faith is ours to exercise, but joyful feeling and the blessing are God’s to give. The grace of God comes to the soul through the channel of living faith, and that faith it is in our power to exercise.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Prayer and Faith"
         },
         {
           "pageRef": "72.2",
@@ -1667,25 +1462,12 @@
           "pageRef": "73.2",
           "text": "I asked the angel why there was no more faith and power in Israel. He said, “Ye let go of the arm of the Lord too soon. Press your petitions to the throne, and hold on by strong faith. The promises are sure. Believe ye receive the things ye ask for, and ye shall have them.” I was then pointed to Elijah. He was subject to like passions as we are, and he prayed earnestly. His faith endured the trial. Seven times he prayed before the Lord, and at last the cloud was seen. I saw that we had doubted the sure promises, and wounded the Saviour by our lack of faith. Said the angel, “Gird the armor about thee, and above all take the shield of faith; for that will guard the heart, the very life, from the fiery darts of the wicked.” If the enemy can lead the desponding to take their eyes off from Jesus, and look to themselves, and dwell upon their own unworthiness, instead of dwelling upon the worthiness of Jesus, His love, His merits, and His great mercy, he will get away their shield of faith and gain his object; they will be exposed to his fiery temptations. The weak should therefore look to Jesus, and believe in Him; they then exercise faith.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Preparation for the End"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "The Gathering Time"
-      }
-    },
-    {
-      "chapterNumber": 22,
-      "chapterTitle": "The Gathering Time",
-      "paragraphs": [
+        },
         {
           "pageRef": "74.1",
           "text": "September 23, the Lord showed me that He had stretched out His hand the second time to recover the remnant of His people, [See page 86.] and that efforts must be redoubled in this gathering time. In the scattering, Israel was smitten and torn, but now in the gathering time God will heal and bind up His people. In the scattering, efforts made to spread the truth had but little effect, accomplished but little or nothing; but in the gathering, when God has set His hand to gather His people, efforts to spread the truth will have their designed effect. All should be united and zealous in the work. I saw that it was wrong for any to refer to the scattering for examples to govern us now in the gathering; for if God should do no more for us now than He did then, Israel would never be gathered. I have seen that the 1843 chart was directed by the hand of the Lord, and that it should not be altered; that the figures were as He wanted them; that His hand was over and hid a mistake in some of the figures, so that none could see it, until His hand was removed. [This applies to the chart used during the 1843 movement, and has special reference to the calculation of the prophetic periods as it appeared on that chart. The next sentence explains that there was an inaccuracy which in the providence of God was suffered to exist. But this does not preclude the publication of a chart subsequently which would correct the mistake, after the 1843 movement was past, and the calculation as then made had served its purpose.]",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Gathering Time"
         },
         {
           "pageRef": "74.2",
@@ -1702,6 +1484,11 @@
         {
           "pageRef": "75.2",
           "text": "Then I was pointed to some who are in the great error of believing that it is their duty to go to Old Jerusalem, [See Appendix.] and think they have a work to do there before the Lord comes. Such a view is calculated to take the mind and interest from the present work of the Lord, under the message of the third angel; for those who think that they are yet to go to Jerusalem will have their minds there, and their means will be withheld from the cause of present truth to get themselves and others there. I saw that such a mission would accomplish no real good, that it would take a long while to make a very few of the Jews believe even in the first advent of Christ, much more to believe in His second advent. I saw that Satan had greatly deceived some in this thing and that souls all around them in this land could be helped by them and led to keep the commandments of God, but they were leaving them to perish. I also saw that Old Jerusalem never would be built up; and that Satan was doing his utmost to lead the minds of the children of the Lord into these things now, in the gathering time, to keep them from throwing their whole interest into the present work of the Lord, and to cause them to neglect the necessary preparation for the day of the Lord.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Reader,",
           "targetVerses": []
         },
         {
@@ -1738,21 +1525,13 @@
           "pageRef": "78.2",
           "text": "To those who may circulate this little work, I would say that it is designed for the sincere only and not for those who would ridicule the things of the Spirit of God.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Prayer and Faith"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Mrs. White’s Dreams"
-      }
-    },
-    {
-      "chapterNumber": 23,
-      "chapterTitle": "Mrs. White’s Dreams",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[Referred to on Page 12]",
+          "targetVerses": [],
+          "subHeading": "Mrs. White’s Dreams"
+        },
         {
           "pageRef": "78.3",
           "text": "I dreamed of seeing a temple to which many people were flocking. Only those who took refuge in that temple would be saved when time should close. All who remained outside would be forever lost. The multitudes without, who were going their various ways, were deriding and ridiculing those who were entering the temple, and told them that this plan of safety was a cunning deception, that, in fact, there was no danger whatever to avoid. They even laid hold of some to prevent them from hastening within the walls.",
@@ -1802,21 +1581,13 @@
           "pageRef": "81.1",
           "text": "My guide now opened the door, and we both passed out. He bade me take up again all the things I had left without. This done, he handed me a green cord coiled up closely. This he directed me to place next my heart, and when I wished to see Jesus, take from my bosom and stretch it to the utmost. He cautioned me not to let it remain coiled for any length of time, lest it should become knotted and difficult to straighten. I placed the cord near my heart and joyfully descended the narrow stairs, praising the Lord and joyfully telling all whom I met where they could find Jesus. This dream gave me hope. The green cord represented faith to my mind, and the beauty and simplicity of trusting in God began to dawn upon my benighted soul.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "The Gathering Time"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "William Miller’s Dream"
-      }
-    },
-    {
-      "chapterNumber": 24,
-      "chapterTitle": "William Miller’s Dream",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[Referred to on Page 48]",
+          "targetVerses": [],
+          "subHeading": "William Miller’s Dream"
+        },
         {
           "pageRef": "81.2",
           "text": "I dreamed that God, by an unseen hand, sent me a curiously wrought casket about ten inches long by six square, made of ebony and pearls curiously inlaid. To the casket there was a key attached. I immediately took the key and opened the casket, when, to my wonder and surprise, I found it filled with all sorts and sizes of jewels, diamonds, precious stones, and gold and silver coin of every dimension and value, beautifully arranged in their several places in the casket; and thus arranged they reflected a light and glory equaled only to the sun.",
@@ -1887,20 +1658,26 @@
           "text": "I looked into the casket, but my eyes were dazzled with the sight. They shone with ten times their former glory. I thought they had been scoured in the sand by the feet of those wicked persons who had scattered and trod them in the dust. They were arranged in beautiful order in the casket, every one in its place, without any visible pains of the man who cast them in. I shouted with very joy, and that shout awoke me.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Mrs. White’s Dreams"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Supplement"
-      }
+      ]
     },
     {
-      "chapterNumber": 25,
+      "chapterNumber": 5,
       "chapterTitle": "Supplement",
+      "prevChapter": {
+        "number": 4,
+        "title": "Experience and Views"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Spiritual Gifts, Vol. 1"
+      },
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Christian Friends,",
+          "targetVerses": [],
+          "subHeading": "An Explanation"
+        },
         {
           "pageRef": "85.1",
           "text": "As I have given a brief sketch of my experience and views, published in 1851, it seems to be my duty to notice some points in that little work, also to give more recent views.",
@@ -2041,25 +1818,12 @@
           "pageRef": "96.1",
           "text": "I was shown that the truth once published now, will stand, for it is the truth for the last days; it will live, and less need be said upon it in future. Numberless words need not be put upon paper to justify what speaks for itself and shines in its clearness. Truth is straight, plain, clear, and stands out boldly in its own defense; but it is not so with error. It is so winding and twisting that it needs a multitude of words to explain it in its crooked form. I saw that all the light they had received in some places had come from the paper; that souls had received the truth in this way, and then talked it to others; and that now in places where there are several, they had been raised up by this silent messenger. It was their only preacher. The cause of truth should not be hindered in its onward progress for want of means.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "William Miller’s Dream"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Gospel Order"
-      }
-    },
-    {
-      "chapterNumber": 26,
-      "chapterTitle": "Gospel Order",
-      "paragraphs": [
+        },
         {
           "pageRef": "97.1",
           "text": "The Lord has shown that gospel order has been too much feared and neglected. [The Adventists were of all churches, and at first they had no idea of forming another church. After 1844 there was great confusion, and the majority were strongly opposed to any organization, holding that it was inconsistent with the perfect liberty of the gospel. The testimony and labors of Mrs White have always been opposed to fanaticism, and in the instruction given through her, organization in some form was early insisted upon, as necessary to prevent confusion.] Formality should be shunned; but, in so doing, order should not be neglected. There is order in heaven. There was order in the church when Christ was upon the earth, and after his departure order was strictly observed among his apostles. And now in these last days, while God is bringing his children into the unity of the faith, there is more real need of order than ever before; for, as God unites his children, Satan and his evil angels are very busy to prevent this unity and to destroy it. Therefore men are hurried into the field who lack wisdom and judgment, perhaps not ruling well their own house, and not having order or government over the few that God has given them charge of at home; yet they feel capable of having charge of the flock. They make many wrong moves, and those unacquainted with our faith judge all the messengers to be like these self-sent men. Thus the cause of God is reproached, and the truth shunned by many unbelievers who would otherwise be candid and anxiously inquire, are these things so?",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Gospel Order"
         },
         {
           "pageRef": "97.2",
@@ -2120,21 +1884,18 @@
           "pageRef": "104.1",
           "text": "I saw that the servants of God should not go over and over the same field of labor, but should be searching out souls in new places. Those who are already established in the truth should not demand so much of their labor; for they ought to be able to stand alone, and strengthen others about them, while the messengers of God visit the dark and lonely places, setting the truth before those who are not now enlightened as to the present truth.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Supplement"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Church Difficulties"
-      }
-    },
-    {
-      "chapterNumber": 27,
-      "chapterTitle": "Church Difficulties",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[From The Review and Herald, August 11, 1853.]",
+          "targetVerses": [],
+          "subHeading": "Church Difficulties"
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters,",
+          "targetVerses": []
+        },
         {
           "pageRef": "104.2",
           "text": "As error is fast progressing, we should seek to be awake in the cause of God, and realize the time in which we live. Darkness is to cover the earth, and gross darkness the people. And as nearly all around us are being enveloped in the thick darkness of error and delusion, it becomes us to shake off stupidity and live near to God, where we can draw divine rays of light and glory from the countenance of Jesus. As darkness thickens and error increases, we should obtain a more thorough knowledge of the truth and be prepared to maintain our position from the Scriptures.",
@@ -2164,21 +1925,13 @@
           "pageRef": "107.1",
           "text": "How much easier it would be to affect the heart and how much more would God be glorified if His servants were free from discouragement and trial, that they might with a free spirit present the truth in its beauty. Those who have been guilty of requiring so much labor of God’s servants and burdening them with trials which belong to themselves to settle, will have to give account to God for all the time and means that have been spent to gratify themselves, thereby satisfying the enemy. They should be in a situation to help their brethren. They should never defer their trials and difficulties to burden a whole meeting, or wait until some of the messengers come to settle them; but they should get right before God themselves, have their trials all out of the way, and be prepared when laborers come to hold up their hands instead of weakening them.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Gospel Order"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Hope of the Church"
-      }
-    },
-    {
-      "chapterNumber": 28,
-      "chapterTitle": "Hope of the Church",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[From The Review and Herald, June 10, 1852.]",
+          "targetVerses": [],
+          "subHeading": "Hope of the Church"
+        },
         {
           "pageRef": "107.2",
           "text": "As I have of late looked around to find the humble followers of the meek and lowly Jesus, my mind has been much exercised. Many who profess to be looking for the speedy coming of Christ are becoming conformed to this world and seek more earnestly the applause of those around them than the approbation of God. They are cold and formal, like the nominal churches from which they but a short time since separated. The words addressed to the Laodicean church describe their present condition perfectly. (See Revelation 3:14-20.) They are “neither cold nor hot,” but “lukewarm.” And unless they heed the counsel of the “faithful and true Witness,” and zealously repent and obtain “gold tried in the fire,” “white raiment,” and “eye-salve,” He will spew them out of His mouth.",
@@ -2218,21 +1971,18 @@
           "pageRef": "110.2",
           "text": "With such a prospect as this before us, such a glorious hope, such a redemption that Christ has purchased for us by His own blood, shall we hold our peace? Shall we not praise God even with a loud voice, as did the disciples when Jesus rode into Jerusalem? Is not our prospect far more glorious than was theirs? Who dare then forbid us glorifying God, even with a loud voice, when we have such a hope, big with immortality, and full of glory? We have tasted of the powers of the world to come, and long for more. My whole being cries out after the living God, and I shall not be satisfied until I am filled with all His fullness.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Church Difficulties"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Preparation for Christ’s Coming"
-      }
-    },
-    {
-      "chapterNumber": 29,
-      "chapterTitle": "Preparation for Christ’s Coming",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "[From The Review and Herald, February 17, 1853.]",
+          "targetVerses": [],
+          "subHeading": "Preparation for Christ’s Coming"
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters,",
+          "targetVerses": []
+        },
         {
           "pageRef": "111.1",
           "text": "Do we believe with all the heart that Christ is soon coming and that we are now having the last message of mercy that is ever to be given to a guilty world? Is our example what it should be? Do we, by our lives and holy conversation, show to those around us that we are looking for the glorious appearing of our Lord and Saviour Jesus Christ, who shall change these vile bodies and fashion them like unto His glorious body? I fear that we do not believe and realize these things as we should. Those who believe the important truths that we profess, should act out their faith. There is too much seeking after amusements and things to take the attention in this world; the mind is left to run too much upon dress, and the tongue is engaged too often in light and trifling conversation, which gives the lie to our profession, for our conversation is not in heaven, whence we look for the Saviour.",
@@ -2272,25 +2022,12 @@
           "pageRef": "114.1",
           "text": "Let us, then, cheerfully suffer something for Jesus’ sake, crucify self daily, and be partakers of Christ’s sufferings here, that we may be made partakers with Him of His glory, and be crowned with glory, honor, immortality, and eternal life.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Hope of the Church"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Faithfulness in Social Meeting"
-      }
-    },
-    {
-      "chapterNumber": 30,
-      "chapterTitle": "Faithfulness in Social Meeting",
-      "paragraphs": [
+        },
         {
           "pageRef": "114.2",
           "text": "The Lord has shown me that great interest should be taken by Sabbathkeepers to keep up their meetings and make them interesting. There is great necessity of more interest and energy being manifested in this direction. All should have something to say for the Lord, for by so doing they will be blest. A book of remembrance is written of those who do not forsake the assembling of themselves together, but speak often one to another. The remnant are to overcome by the blood of the Lamb and the word of their testimony. Some expect to overcome alone by the blood of the Lamb, without making any special effort of their own. I saw that God has been merciful in giving us the power of speech. He has given us a tongue, and we are accountable to Him for its use. We should glorify God with our mouth, speaking in honor of the truth and of His unbounded mercy, and overcome by the word of our testimony through the blood of the Lamb.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Faithfulness in Social Meeting"
         },
         {
           "pageRef": "115.1",
@@ -2340,25 +2077,12 @@
           "pageRef": "118.1",
           "text": "I then saw the third angel. Said my accompanying angel, “Fearful is his work. Awful is his mission. He is the angel that is to select the wheat from the tares, and seal, or bind, the wheat for the heavenly garner. These things should engross the whole mind, the whole attention.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Preparation for Christ’s Coming"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "To the Inexperienced"
-      }
-    },
-    {
-      "chapterNumber": 31,
-      "chapterTitle": "To the Inexperienced",
-      "paragraphs": [
+        },
         {
           "pageRef": "118.2",
           "text": "Some, I saw, have not a realizing sense of the importance of the truth or of its effect, and moving from the impulse of the moment or from excitement, often follow their feelings and disregard church order. Such seem to think that religion consists chiefly in making a noise. [See Appendix.] Some who have but just received the truth of the third angel’s message are ready to reprove and teach those who have been established in the truth for years, and who have suffered for its sake and felt its sanctifying power. Those who are so puffed up by the enemy will have to feel the sanctifying influence of the truth and obtain a realizing sense of how it found them—“wretched, and miserable, and poor, and blind, and naked.” When the truth begins to purify them and purge away their dross and tin, as it surely will when it is received in the love of it, the one who has this great work done for him will not feel that he is rich and increased in goods and has need of nothing.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "To the Inexperienced"
         },
         {
           "pageRef": "118.3",
@@ -2389,63 +2113,24 @@
           "pageRef": "121.1",
           "text": "Said the angel. “Ye have been picking at straws—dwelling upon little trials—and sinners must be lost as a consequence.” God is willing to work for us in our meetings, and it is His pleasure to work. But Satan says, “I will hinder the work.” His agents say, “Amen.” Professed believers in the truth dwell upon their petty trials and difficulties which Satan has magnified before them. Time is wasted that can never be recalled. The enemies of the truth have seen our weakness, God has been grieved, Christ wounded. Satan’s object is accomplished, his plans have succeeded, and he triumphs.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Faithfulness in Social Meeting"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Self-Denial"
-      }
-    },
-    {
-      "chapterNumber": 32,
-      "chapterTitle": "Self-Denial",
-      "paragraphs": [
+        },
         {
           "pageRef": "121.2",
           "text": "I saw that there was danger of the saints making too great preparations for conferences; that some were cumbered with too much serving; that the appetite must be denied. There is danger of some attending the meetings for the loaves and fishes. I saw that all those who are indulging self by using the filthy weed tobacco, should lay it aside and put their means to a better use. Those make a sacrifice who deprive themselves of some gratification and take the means they formerly used to gratify the appetite and put it into the treasury of the Lord. Like the widow’s two mites, such gifts will be noticed of God. The amount may be small; but if all will do this, it will tell in the treasury. If all would study to be more economical in their articles of dress, depriving themselves of some things which are not actually necessary and should lay aside such useless and injurious things as tea and coffee, giving to the cause what these cost, they would receive more blessings here and a reward in heaven. Many think that because God has given them the means, they may live almost above want, can have rich food, and clothe themselves abundantly, and that it is no virtue to deny themselves when they have enough. Such do not sacrifice. If they would live a little poorer and give to the cause of God to help forward the truth, it would be a sacrifice on their part, and when God rewards every man according to his works, it would be remembered by Him.",
-          "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "To the Inexperienced"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Irreverence"
-      }
-    },
-    {
-      "chapterNumber": 33,
-      "chapterTitle": "Irreverence",
-      "paragraphs": [
+          "targetVerses": [],
+          "subHeading": "Self-Denial"
+        },
         {
           "pageRef": "122.1",
           "text": "I saw that God’s holy name should be used with reverence and awe. The words God Almighty are coupled together and used by some in prayer in a careless, thoughtless manner, which is displeasing to Him. Such have no realizing sense of God or the truth, or they would not speak so irreverently of the great and dreadful God, who is soon to judge them in the last day. Said the angel, “Couple them not together; for fearful is His name.” Those who realize the greatness and majesty of God, will take His name on their lips with holy awe. He dwelleth in light unapproachable; no man can see Him and live. I saw that these things will have to be understood and corrected before the church can prosper.",
-          "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Self-Denial"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "False Shepherds"
-      }
-    },
-    {
-      "chapterNumber": 34,
-      "chapterTitle": "False Shepherds",
-      "paragraphs": [
+          "targetVerses": [],
+          "subHeading": "Irreverence"
+        },
         {
           "pageRef": "123.1",
           "text": "I have been shown that the false shepherds were drunk, but not with wine; they stagger, but not with strong drink. The truth of God is sealed up to them; they cannot read it. When they are interrogated as to what the seventh-day Sabbath is, whether or not it is the true Sabbath of the Bible, they lead the mind to fables. I saw that these prophets were like the foxes of the desert. They have not gone up into the gaps, they have not made up the hedge that the people of God may stand in the battle in the day of the Lord. When the minds of any get stirred up, and they begin to inquire of these false shepherds about the truth, they take the easiest and best manner to effect their object and quiet the minds of the inquiring ones, even changing their own position to do it. Light has shone on many of these shepherds, but they would not acknowledge it and have changed their position a number of times to evade the truth and get away from the conclusions that they must come to if they continued in their former position. The power of truth tore up their foundation, but instead of yielding to it they would get up another platform that they were not satisfied with themselves.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "False Shepherds"
         },
         {
           "pageRef": "123.2",
@@ -2471,25 +2156,12 @@
           "pageRef": "125.1",
           "text": "I saw that we have no time to throw away in listening to fables. Our minds should not be thus diverted, but should be occupied with the present truth, and seeking wisdom that we may obtain a more thorough knowledge of our position, that with meekness we may be able to give a reason of our hope from the Scriptures. While false doctrines and dangerous errors are pressed upon the mind, it cannot be dwelling upon the truth which is to fit and prepare the house of Israel to stand in the day of the Lord.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Irreverence"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "God’s Gift to Man"
-      }
-    },
-    {
-      "chapterNumber": 35,
-      "chapterTitle": "God’s Gift to Man",
-      "paragraphs": [
+        },
         {
           "pageRef": "125.2",
           "text": "I have been shown the great love and condescension of God in giving His Son to die that man might find pardon and live. I was shown Adam and Eve, who were privileged to behold the beauty and loveliness of the Garden of Eden and were permitted to eat of all the trees in the garden except one. But the serpent tempted Eve, and she tempted her husband, and they both ate of the forbidden tree. They broke God’s command, and became sinners. The news spread through heaven, and every harp was hushed. The angels sorrowed, and feared lest Adam and Eve would again put forth the hand and eat of the tree of life and be immortal sinners. But God said that He would drive the transgressors from the garden, and by cherubim and a flaming sword would guard the way of the tree of life, so that man could not approach unto it and eat of its fruit, which perpetuates immortality.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "God’s Gift to Man"
         },
         {
           "pageRef": "126.1",
@@ -2511,24 +2183,25 @@
           "text": "But the work which was assigned the angels was to ascend and descend with strengthening balm from glory to soothe the Son of God in His life of suffering. They administered unto Jesus. Also, their work was to guard and keep the subjects of grace from the evil angels and from the darkness which was constantly thrown around them by Satan. I saw that it was impossible for God to change His law in order to save lost, perishing man; therefore He suffered His darling Son to die for man’s transgressions.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "False Shepherds"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Spiritual Gifts, Vol. 1"
-      }
+      ]
     },
     {
-      "chapterNumber": 36,
+      "chapterNumber": 6,
       "chapterTitle": "Spiritual Gifts, Vol. 1",
+      "prevChapter": {
+        "number": 5,
+        "title": "Supplement"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Appendix"
+      },
       "paragraphs": [
         {
           "pageRef": "133.1",
           "text": "The gift of prophecy was manifested in the church during the Jewish dispensation. If it disappeared for a few centuries, on account of the corrupt state of the church toward the close of that dispensation, it reappeared at its close to usher in the Messiah. Zacharias, the father of John the Baptist, “was filled with the Holy Ghost, and prophesied.” Simeon, a just and devout man who was “waiting for the consolation of Israel,” came by the Spirit into the temple, and prophesied of Jesus as “a light to lighten the Gentiles, and the glory of Thy people Israel”; and Anna, a prophetess, “spake of Him to all them that looked for redemption in Jerusalem.” And there was no greater prophet than John the Baptist, who was chosen of God to introduce to Israel “the Lamb of God, which taketh away the sin of the world.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Introduction"
         },
         {
           "pageRef": "133.2",
@@ -2575,6 +2248,11 @@
         {
           "pageRef": "136.1",
           "text": "This text does foretell the cessation of spiritual gifts, also of faith and hope. But when were they to cease? We still look forward to the time when—",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Hope shall change to glad fruition, faith to sight, and prayer to praise.”",
           "targetVerses": []
         },
         {
@@ -2697,25 +2375,17 @@
             "Revelation 22:9",
             "1 Corinthians 1:4"
           ]
-        }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "God’s Gift to Man"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "The Fall of Satan"
-      }
-    },
-    {
-      "chapterNumber": 37,
-      "chapterTitle": "The Fall of Satan",
-      "paragraphs": [
+        },
+        {
+          "pageRef": "",
+          "text": "Roswell F. Cottrell",
+          "targetVerses": []
+        },
         {
           "pageRef": "145.1",
           "text": "Satan was once an honored angel in heaven, next to Christ. His countenance, like those of the other angels, was mild and expressive of happiness. His forehead was high and broad, showing great intelligence. His form was perfect; his bearing noble and majestic. But when God said to His Son, “Let us make man in our image,” Satan was jealous of Jesus. He wished to be consulted concerning the formation of man, and because he was not, he was filled with envy, jealousy, and hatred. He desired to receive the highest honors in heaven next to God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Fall of Satan"
         },
         {
           "pageRef": "145.2",
@@ -2731,25 +2401,12 @@
           "pageRef": "146.2",
           "text": "When Satan became fully conscious that there was no possibility of his being brought again into favor with God, his malice and hatred began to be manifest. He consulted with his angels, and a plan was laid to still work against God’s government. When Adam and Eve were placed in the beautiful garden, Satan was laying plans to destroy them. In no way could this happy couple be deprived of their happiness if they obeyed God. Satan could not exercise his power upon them unless they should first disobey God and forfeit His favor. Some plan must therefore be devised to lead them to disobedience that they might incur God’s frown and be brought under the more direct influence of Satan and his angels. It was decided that Satan should assume another form and manifest an interest for man. He must insinuate against God’s truthfulness and create doubt whether God did mean just what He said; next, he must excite their curiosity, and lead them to pry into the unsearchable plans of God—the very sin of which Satan had been guilty—and reason as to the cause of His restrictions in regard to the tree of knowledge.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Spiritual Gifts, Vol. 1"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "The Fall of Man"
-      }
-    },
-    {
-      "chapterNumber": 38,
-      "chapterTitle": "The Fall of Man",
-      "paragraphs": [
+        },
         {
           "pageRef": "147.1",
           "text": "Holy angels often visited the garden, and gave instruction to Adam and Eve concerning their employment and also taught them concerning the rebellion and fall of Satan. The angels warned them of Satan and cautioned them not to separate from each other in their employment, for they might be brought in contact with this fallen foe. The angels also enjoined upon them to follow closely the directions God had given them, for in perfect obedience only were they safe. Then this fallen foe could have no power over them.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Fall of Man"
         },
         {
           "pageRef": "147.2",
@@ -2770,25 +2427,12 @@
           "pageRef": "149.1",
           "text": "Then Satan triumphed. He had made others suffer by his fall. He had been shut out of heaven, they out of Paradise.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "The Fall of Satan"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "The Plan of Salvation"
-      }
-    },
-    {
-      "chapterNumber": 39,
-      "chapterTitle": "The Plan of Salvation",
-      "paragraphs": [
+        },
         {
           "pageRef": "149.2",
           "text": "Sorrow filled heaven, as it was realized that man was lost, and that world which God had created was to be filled with mortals doomed to misery, sickness, and death, and there was no way of escape for the offender. The whole family of Adam must die. I saw the lovely Jesus and beheld an expression of sympathy and sorrow upon His countenance. Soon I saw Him approach the exceeding bright light which enshrouded the Father. Said my accompanying angel, He is in close converse with His Father. The anxiety of the angels seemed to be intense while Jesus was communing with His Father. Three times He was shut in by the glorious light about the Father, and the third time He came from the Father, His person could be seen. His countenance was calm, free from all perplexity and doubt, and shone with benevolence and loveliness, such as words cannot express. He then made known to the angelic host that a way of escape had been made for lost man. He told them that He had been pleading with His Father, and had offered to give His life a ransom, to take the sentence of death upon Himself, that through Him man might find pardon; that through the merits of His blood, and obedience to the law of God, they could have the favor of God, and be brought into the beautiful garden, and eat of the fruit of the tree of life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Plan of Salvation"
         },
         {
           "pageRef": "149.3",
@@ -2829,25 +2473,12 @@
           "pageRef": "152.3",
           "text": "I was shown Satan as he once was, a happy, exalted angel. Then I was shown him as he now is. He still bears a kingly form. His features are still noble, for he is an angel fallen. But the expression of his countenance is full of anxiety, care, unhappiness, malice, hate, mischief, deceit, and every evil. That brow which was once so noble, I particularly noticed. His forehead commenced from his eyes to recede. I saw that he had so long bent himself to evil that every good quality was debased, and every evil trait was developed. His eyes were cunning, sly, and showed great penetration. His frame was large, but the flesh hung loosely about his hands and face. As I beheld him, his chin was resting upon his left hand. He appeared to be in deep thought. A smile was upon his countenance, which made me tremble, it was so full of evil and satanic slyness. This smile is the one he wears just before he makes sure of his victim, and as he fastens the victim in his snare, this smile grows horrible.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 38,
-        "title": "The Fall of Man"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "The First Advent Of Christ"
-      }
-    },
-    {
-      "chapterNumber": 40,
-      "chapterTitle": "The First Advent Of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "153.1",
           "text": "I was carried down to the time when Jesus was to take upon Himself man’s nature, humble Himself as a man, and suffer the temptations of Satan.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The First Advent Of Christ"
         },
         {
           "pageRef": "153.2",
@@ -2918,25 +2549,12 @@
           "pageRef": "157.3",
           "text": "Satan exulted when Jesus laid aside His power and glory and left heaven. He thought that the Son of God was then placed in his power. The temptation took so easily with the holy pair in Eden that he hoped by his satanic power and cunning to overthrow even the Son of God, and thereby save his own life and kingdom. If he could tempt Jesus to depart from the will of His Father, his object would be gained. But Jesus met the tempter with the rebuke, “Get thee behind Me, Satan.” He was to bow only to His Father. Satan claimed the kingdom of earth as his and insinuated to Jesus that all His sufferings might be saved: that He need not die to obtain the kingdoms of this world; if He would worship him He might have all the possessions of earth and the glory of reigning over them. But Jesus was steadfast. He knew that the time was to come when He would by His own life redeem the kingdom from Satan, and that, after a season, all in heaven and earth would submit to Him. He chose His life of suffering and His dreadful death, as the way appointed by His Father that He might become a lawful heir to the kingdoms of earth and have them given into His hands as an everlasting possession. Satan also will be given into His hands to be destroyed by death, nevermore to annoy Jesus or the saints in glory.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 39,
-        "title": "The Plan of Salvation"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "The Ministry of Christ"
-      }
-    },
-    {
-      "chapterNumber": 41,
-      "chapterTitle": "The Ministry of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "158.1",
           "text": "After Satan had ended his temptations, he departed from Jesus for a season, and angels prepared Him food in the wilderness, and strengthened Him, and the blessing of His Father rested upon Him. Satan had failed in his fiercest temptations; yet he looked forward to the period of Jesus’ ministry, when he should at different times try his cunning against Him. He still hoped to prevail against Him by stirring up those who would not receive Jesus, to hate and seek to destroy Him. Satan held a special council with his angels. They were disappointed and enraged that they had prevailed nothing against the Son of God. They decided that they must be more cunning and use their power to the utmost to inspire unbelief in the minds of His own nation as to His being the Saviour of the world, and in this way discourage Jesus in His mission. No matter how exact the Jews might be in their ceremonies and sacrifices, if they could be kept blinded as to the prophecies and be made to believe that the Messiah was to appear as a mighty worldly king, they might be led to despise and reject Jesus.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Ministry of Christ"
         },
         {
           "pageRef": "159.1",
@@ -2972,25 +2590,12 @@
           "pageRef": "161.2",
           "text": "While Satan was laying his plans, Jesus was carefully opening to His disciples the sufferings through which He must pass—that He would be crucified and that He would rise again the third day. But their understanding seemed dull, and they could not comprehend what He told them.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 40,
-        "title": "The First Advent Of Christ"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "The Transfiguration"
-      }
-    },
-    {
-      "chapterNumber": 42,
-      "chapterTitle": "The Transfiguration",
-      "paragraphs": [
+        },
         {
           "pageRef": "162.1",
           "text": "The faith of the disciples was greatly strengthened at the transfiguration, when they were permitted to behold Christ’s glory and to hear the voice from heaven testifying to His divine character. God chose to give the followers of Jesus strong proof that He was the promised Messiah, that in their bitter sorrow and disappointment at His crucifixion, they would not entirely cast away their confidence. At the transfiguration the Lord sent Moses and Elijah to talk with Jesus concerning His sufferings and death. Instead of choosing angels to converse with His Son, God chose those who had themselves experienced the trials of earth.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Transfiguration"
         },
         {
           "pageRef": "162.2",
@@ -3031,25 +2636,12 @@
           "pageRef": "164.3",
           "text": "Jesus had told His disciples that there were some standing with Him who should not taste of death till they should see the kingdom of God come with power. At the transfiguration this promise was fulfilled. The countenance of Jesus was there changed and shone like the sun. His raiment was white and glistening. Moses was present to represent those who will be raised from the dead at the second appearing of Jesus. And Elijah, who was translated without seeing death, represented those who will be changed to immortality at Christ’s second coming and will be translated to heaven without seeing death. The disciples beheld with astonishment and fear the excellent majesty of Jesus and the cloud that overshadowed them, and heard the voice of God in terrible majesty, saying, “This is My beloved Son; hear Him.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 41,
-        "title": "The Ministry of Christ"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "The Betrayal of Christ"
-      }
-    },
-    {
-      "chapterNumber": 43,
-      "chapterTitle": "The Betrayal of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "165.1",
           "text": "I was carried down to the time when Jesus ate the Passover supper with His disciples. Satan had deceived Judas and led him to think that he was one of Christ’s true disciples; but his heart had ever been carnal. He had seen the mighty works of Jesus, he had been with Him through His ministry, and had yielded to the overpowering evidence that He was the Messiah; but Judas was close and covetous; he loved money. He complained in anger of the costly ointment poured upon Jesus. Mary loved her Lord. He had forgiven her sins, which were many, and had raised from the dead her much-loved brother, and she felt that nothing was too dear to bestow upon Jesus. The more precious the ointment, the better could she express her gratitude to her Saviour by devoting it to Him. Judas, as an excuse for his covetousness, urged that the ointment might have been sold and given to the poor. But it was not because he had any care for the poor; for he was selfish, and often appropriated to his own use that which was entrusted to his care to be given unto the poor. Judas had been inattentive to the comfort and even to the wants of Jesus, and to excuse his covetousness he often referred to the poor. This act of generosity on the part of Mary was a most cutting rebuke of his covetous disposition. The way was prepared for Satan’s temptation to find a ready reception in the heart of Judas.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Betrayal of Christ"
         },
         {
           "pageRef": "165.2",
@@ -3082,25 +2674,12 @@
           "pageRef": "168.1",
           "text": "The disciples feared for their own lives, and they all forsook Him and fled. Jesus was left alone in the hands of the murderous mob. Oh, what a triumph of Satan then! And what sadness and sorrow with the angels of God! Many companies of holy angels, each with a tall commanding angel at their head, were sent to witness the scene. They were to record every insult and cruelty imposed upon the Son of God, and to register every pang of anguish which Jesus should suffer; for the very men who joined in this dreadful scene are to see it all again in living characters.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 42,
-        "title": "The Transfiguration"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "The Trial of Christ"
-      }
-    },
-    {
-      "chapterNumber": 44,
-      "chapterTitle": "The Trial of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "169.1",
           "text": "The angels as they left heaven, in sadness laid off their glittering crowns. They could not wear them while their Commander was suffering and was to wear a crown of thorns. Satan and his angels were busy in the judgment hall to destroy human feeling and sympathy. The very atmosphere was heavy and polluted by their influence. The chief priests and elders were inspired by them to insult and abuse Jesus in a manner the most difficult for human nature to bear. Satan hoped that such mockery and violence would call forth from the Son of God some complaint or murmur; or that He would manifest His divine power, and wrench Himself from the grasp of the multitude, and that thus the plan of salvation might at last fail.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Trial of Christ"
         },
         {
           "pageRef": "169.2",
@@ -3171,25 +2750,12 @@
           "pageRef": "175.1",
           "text": "Satan’s rage was great as he saw that all the cruelty which he had led the Jews to inflict on Jesus had not called forth from Him the slightest murmur. Although He had taken upon Himself man’s nature, He was sustained by a Godlike fortitude, and departed not in the least from the will of His Father.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 43,
-        "title": "The Betrayal of Christ"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "The Crucifixion of Christ"
-      }
-    },
-    {
-      "chapterNumber": 45,
-      "chapterTitle": "The Crucifixion of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "175.2",
           "text": "The Son of God was delivered to the people to be crucified; with shouts of triumph they led the dear Saviour away. He was weak and faint from weariness, pain, and loss of blood by the scourging and blows which He had received; yet the heavy cross upon which He was soon to be nailed was laid upon Him. Jesus fainted beneath the burden. Three times the cross was placed upon His shoulders, and three times He fainted. One of His followers, a man who had not openly professed faith in Christ, yet believed on Him, was next seized. Upon him the cross was laid, and he bore it to the fatal spot. Companies of angels were marshaled in the air above the place. A number of Christ’s disciples followed Him to Calvary, in sorrow, and with bitter weeping. They called to mind His triumphal ride into Jerusalem but a few days before, when they had followed Him, crying, “Hosanna in the highest!” and strewing their garments and the beautiful palm branches in the way. They had thought that He was then to take the kingdom and reign a temporal prince over Israel. How changed the scene! How blighted their prospects! Not with rejoicing, not with cheerful hopes, but with hearts stricken with fear and despair they now slowly, sadly followed Him who had been disgraced and humbled, and who was about to die.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Crucifixion of Christ"
         },
         {
           "pageRef": "176.1",
@@ -3265,25 +2831,12 @@
           "pageRef": "181.1",
           "text": "Christ’s murderers feared that He might yet come to life and escape them. They therefore asked of Pilate a watch to guard the sepulcher until the third day. This was granted, and the stone at the door was sealed, lest His disciples should steal Him away and say that He had risen from the dead.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 44,
-        "title": "The Trial of Christ"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "The Resurrection of Christ"
-      }
-    },
-    {
-      "chapterNumber": 46,
-      "chapterTitle": "The Resurrection of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "181.2",
           "text": "The disciples rested on the Sabbath, sorrowing for the death of their Lord, while Jesus, the King of glory, lay in the tomb. As night drew on, soldiers were stationed to guard the Saviour’s resting place, while angels, unseen, hovered above the sacred spot. The night wore slowly away, and while it was yet dark, the watching angels knew that the time for the release of God’s dear Son, their loved Commander, had nearly come. As they were waiting with the deepest emotion the hour of His triumph, a mighty angel came flying swiftly from heaven. His face was like the lightning, and his garments white as snow. His light dispersed the darkness from his track and caused the evil angels, who had triumphantly claimed the body of Jesus, to flee in terror from his brightness and glory. One of the angelic host who had witnessed the scene of Christ’s humiliation, and was watching His resting place, joined the angel from heaven, and together they came down to the sepulcher. The earth trembled and shook as they approached, and there was a great earthquake.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Resurrection of Christ"
         },
         {
           "pageRef": "182.1",
@@ -3376,25 +2929,12 @@
           "pageRef": "190.1",
           "text": "His anxious followers gladly listened to His teachings, eagerly feasting upon every word which fell from His holy lips. Now they certainly knew that He was the Saviour of the world. His words sank deep into their hearts, and they sorrowed that they must soon be parted from their heavenly Teacher and no longer hear comforting, gracious words from His lips. But again their hearts were warmed with love and exceeding joy, as Jesus told them that He would go and prepare mansions for them and come again and receive them, that they might be ever with Him. He promised also to send the Comforter, the Holy Spirit, to guide them into all truth. “And He lifted up His hands, and blessed them.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 45,
-        "title": "The Crucifixion of Christ"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "The Ascension of Christ"
-      }
-    },
-    {
-      "chapterNumber": 47,
-      "chapterTitle": "The Ascension of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "190.2",
           "text": "All heaven was waiting the hour of triumph when Jesus should ascend to His Father. Angels came to receive the King of glory and to escort Him triumphantly to heaven. After Jesus had blessed His disciples, He was parted from them and taken up. And as He led the way upward, the multitude of captives who were raised at His resurrection followed. A multitude of the heavenly host were in attendance, while in heaven an innumerable company of angels awaited His coming. As they ascended to the Holy City, the angels who escorted Jesus cried out, “Lift up your heads, O ye gates; and be ye lift up, ye everlasting doors; and the King of glory shall come in.” The angels in the city cried out with rapture, “Who is this King of glory?” The escorting angels answered in triumph, “The Lord strong and mighty, the Lord mighty in battle! Lift up your heads, O ye gates; even lift them up, ye everlasting doors; and the King of glory shall come in!” Again the waiting angels asked, “Who is this King of glory?” and the escorting angels answered in melodious strains, “The Lord of hosts, He is the King of glory.” And the heavenly train passed into the city of God. Then all the heavenly host surrounded their majestic Commander, and with the deepest adoration bowed before Him and cast their glittering crowns at His feet. And then they touched their golden harps, and in sweet, melodious strains filled all heaven with rich music and songs to the Lamb who was slain, yet lives again in majesty and glory.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Ascension of Christ"
         },
         {
           "pageRef": "191.1",
@@ -3405,25 +2945,12 @@
           "pageRef": "191.2",
           "text": "Satan again counseled with his angels, and with bitter hatred against God’s government told them that while he retained his power and authority upon earth their efforts must be tenfold stronger against the followers of Jesus. They had prevailed nothing against Christ but must overthrow His followers, if possible. In every generation they must seek to ensnare those who would believe in Jesus. He related to his angels that Jesus had given His disciples power to rebuke them and cast them out, and to heal those whom they should afflict. Then Satan’s angels went forth like roaring lions, seeking to destroy the followers of Jesus.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 46,
-        "title": "The Resurrection of Christ"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "The Disciples of Christ"
-      }
-    },
-    {
-      "chapterNumber": 48,
-      "chapterTitle": "The Disciples of Christ",
-      "paragraphs": [
+        },
         {
           "pageRef": "192.1",
           "text": "With mighty power the disciples preached a crucified and risen Saviour. Signs and wonders were wrought by them in the name of Jesus; the sick were healed; and a man who had been lame from his birth was restored to perfect soundness and entered with Peter and John into the temple, walking and leaping and praising God in the sight of all the people. The news spread, and the people began to press around the disciples. Many ran together, greatly astonished at the cure that had been wrought.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Disciples of Christ"
         },
         {
           "pageRef": "192.2",
@@ -3479,25 +3006,12 @@
           "pageRef": "196.2",
           "text": "I saw that angels of God were commissioned to guard with special care the sacred, important truths which were to serve as an anchor to the disciples of Christ through every generation. The Holy Spirit especially rested upon the apostles, who were witnesses of our Lord’s crucifixion, resurrection, and ascension—important truths which were to be the hope of Israel. All were to look to the Saviour of the world as their only hope, and walk in the way which He had opened by the sacrifice of His own life, and keep God’s law and live. I saw the wisdom and goodness of Jesus in giving power to the disciples to carry on the same work for which He had been hated and slain by the Jews. In His name they had power over the works of Satan. A halo of light and glory centered about the time of Jesus’ death and resurrection, immortalizing the sacred truth that He was the Saviour of the world.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 47,
-        "title": "The Ascension of Christ"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "The Death of Stephen"
-      }
-    },
-    {
-      "chapterNumber": 49,
-      "chapterTitle": "The Death of Stephen",
-      "paragraphs": [
+        },
         {
           "pageRef": "197.1",
           "text": "Disciples multiplied greatly in Jerusalem, and many of the priests were obedient to the faith. Stephen, full of faith, was doing great wonders and miracles among the people. The Jewish leaders were stirred to greater anger as they saw priests turning from their traditions, and from the sacrifices and offerings, and accepting Jesus as the great sacrifice. With power from on high, Stephen reproved the unbelieving priests and elders, and exalted Jesus before them. They could not withstand the wisdom and power with which he spoke, and as they found that they could prevail nothing against him, they hired men to swear falsely that they had heard him speak blasphemous words against Moses and against God. They stirred up the people and took Stephen, and, through false witnesses, accused him of speaking against the temple and the law. They testified that they had heard him say that this Jesus of Nazareth would destroy the customs which Moses gave them.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Death of Stephen"
         },
         {
           "pageRef": "198.1",
@@ -3513,25 +3027,12 @@
           "pageRef": "199.1",
           "text": "I saw that Stephen was a mighty man of God, especially raised up to fill an important place in the church. Satan exulted in his death; for he knew that the disciples would greatly feel his loss. But Satan’s triumph was short; for in that company, witnessing the death of Stephen, there was one to whom Jesus was to reveal Himself. Saul took no part in casting the stones at Stephen, yet he consented to his death. He was zealous in persecuting the church of God, hunting them, seizing them in their houses, and delivering them to those who would slay them. Saul was a man of ability and education; his zeal and learning caused him to be highly esteemed by the Jews, while he was feared by many of the disciples of Christ. His talents were effectively employed by Satan in carrying forward his rebellion against the Son of God, and those who believed in Him. But God can break the power of the great adversary and set free those who are led captive by him. Christ had selected Saul as a “chosen vessel” to preach His name, to strengthen His disciples in their work, and to more than fill the place of Stephen.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 48,
-        "title": "The Disciples of Christ"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "The Conversion of Saul"
-      }
-    },
-    {
-      "chapterNumber": 50,
-      "chapterTitle": "The Conversion of Saul",
-      "paragraphs": [
+        },
         {
           "pageRef": "200.1",
           "text": "As Saul journeyed to Damascus, with letters authorizing him to take men or women who were preaching Jesus, and bring them bound to Jerusalem, evil angels exulted around him. But suddenly a light from heaven shone round about him, which made the evil angels flee and caused him to fall quickly to the ground. He heard a voice saying, “Saul, Saul, why persecutest thou Me?” Saul inquired, “Who art Thou, Lord?” And the Lord said, “I am Jesus whom thou persecutest: it is hard for thee to kick against the pricks.” And Saul, trembling and astonished, said, “Lord, what wilt Thou have me to do?” And the Lord said, “Arise, and go into the city, and it shall be told thee what thou must do.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Conversion of Saul"
         },
         {
           "pageRef": "200.2",
@@ -3552,25 +3053,12 @@
           "pageRef": "201.2",
           "text": "As Saul thus boldly preached Jesus, he exerted a powerful influence. He had a knowledge of the Scriptures, and after his conversion a divine light shone upon the prophecies concerning Jesus, which enabled him clearly and boldly to present the truth and to correct any perversion of the Scriptures. With the Spirit of God resting upon him, he would in a clear and forcible manner carry his hearers down through the prophecies to the time of Christ’s first advent and show them that the scriptures had been fulfilled which referred to His sufferings, death, and resurrection.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 49,
-        "title": "The Death of Stephen"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "The Jews Decide to Kill Paul"
-      }
-    },
-    {
-      "chapterNumber": 51,
-      "chapterTitle": "The Jews Decide to Kill Paul",
-      "paragraphs": [
+        },
         {
           "pageRef": "202.1",
           "text": "As the chief priests and rulers witnessed the effect of the relation of Paul’s experience, they were moved with hatred against him. They saw that he boldly preached Jesus and wrought miracles in His name, that multitudes listened to him and turned from their traditions and looked upon the Jewish leaders as the murderers of the Son of God. Their anger was kindled, and they assembled to consult as to what was best to be done to put down the excitement. They agreed that the only safe course was to put Paul to death. But God knew of their intention, and angels were commissioned to guard him, that he might live to fulfill his mission.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Jews Decide to Kill Paul"
         },
         {
           "pageRef": "202.2",
@@ -3611,25 +3099,12 @@
           "pageRef": "205.2",
           "text": "The wonderful news of the manifestation of the power of God in opening the prison doors, and in the conversion of the keeper and his family, was soon spread abroad. The rulers heard of these things, and were afraid, and sent to the jailer, requesting him to let Paul and Silas go. But Paul would not leave the prison in a private manner; he was not willing that the manifestation of the power of God should be concealed. He said unto them, “They have beaten us openly uncondemned, being Romans, and have cast us into prison; and now do they thrust us out privily? nay verily; but let them come themselves and fetch us out.” When these words were told to the magistrates, and it was known that the apostles were Roman citizens, the rulers were alarmed for fear they would make complaint to the emperor of their unlawful treatment. And they came and besought them, and brought them out, and desired them to depart out of the city.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 50,
-        "title": "The Conversion of Saul"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Paul Visits Jerusalem"
-      }
-    },
-    {
-      "chapterNumber": 52,
-      "chapterTitle": "Paul Visits Jerusalem",
-      "paragraphs": [
+        },
         {
           "pageRef": "206.1",
           "text": "After Paul’s conversion, he visited Jerusalem and there preached Jesus and the wonders of His grace. He related his miraculous conversion, which so enraged the priests and rulers that they sought to take his life. But that he might be saved, Jesus again appeared to him in a vision while he was praying, and said unto him, “Get thee quickly out of Jerusalem: for they will not receive thy testimony concerning Me.” Paul answered, “Lord, they know that I imprisoned and beat in every synagogue them that believed on Thee: and when the blood of Thy martyr Stephen was shed, I also was standing by, and consenting unto his death, and kept the raiment of them that slew him.” Paul thought that the Jews in Jerusalem could not resist his testimony; that they would consider that the great change in him could be wrought only by the power of God. But the reply was more decided than before: “Depart: for I will send thee far hence unto the Gentiles.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Paul Visits Jerusalem"
         },
         {
           "pageRef": "206.2",
@@ -3670,25 +3145,12 @@
           "pageRef": "209.2",
           "text": "When the soldier pierced the side of Jesus as He hung upon the cross, there came out two distinct streams, one of blood, the other of water. The blood was to wash away the sins of those who should believe in His name, and the water was to represent that living water which is obtained from Jesus to give life to the believer.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 51,
-        "title": "The Jews Decide to Kill Paul"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "The Great Apostasy"
-      }
-    },
-    {
-      "chapterNumber": 53,
-      "chapterTitle": "The Great Apostasy",
-      "paragraphs": [
+        },
         {
           "pageRef": "210.1",
           "text": "I was carried forward to the time when heathen idolaters cruelly persecuted and killed the Christians. Blood flowed in torrents. The noble, the learned, and the common people were alike slain without mercy. Wealthy families were reduced to poverty, because they would not yield their religion. Notwithstanding the persecution and sufferings which these Christians endured, they would not lower the standard. They kept their religion pure. I saw that Satan exulted and triumphed over their sufferings. But God looked upon His faithful martyrs with great approbation. The Christians who lived in that fearful time were greatly beloved of Him, because they were willing to suffer for His sake. Every suffering endured by them increased their reward in heaven.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Great Apostasy"
         },
         {
           "pageRef": "210.2",
@@ -3724,25 +3186,12 @@
           "pageRef": "213.1",
           "text": "The blood of Christ and of the disciples, whom they had put to death, was upon them, and they were visited with terrible judgments. The curse of God followed them, and they were a byword and a derision to the heathen and to so-called Christians. They were degraded, shunned, and detested, as if the brand of Cain were upon them. Yet I saw that God had marvelously preserved this people and scattered them over the world that they might be looked upon as specially visited by the curse of God. I saw that God had forsaken the Jews as a nation; but that individuals among them will yet be converted and be enabled to tear the veil from their hearts and see that the prophecy concerning them has been fulfilled; they will receive Jesus as the Saviour of the world and see the great sin of their nation in rejecting and crucifying Him.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Paul Visits Jerusalem"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "The Mystery of Iniquity"
-      }
-    },
-    {
-      "chapterNumber": 54,
-      "chapterTitle": "The Mystery of Iniquity",
-      "paragraphs": [
+        },
         {
           "pageRef": "213.2",
           "text": "It has ever been the design of Satan to draw the minds of the people from Jesus to man, and to destroy individual accountability. Satan failed in his design when he tempted the Son of God; but he succeeded better when he came to fallen man. Christianity became corrupted. Popes and priests presumed to take an exalted position, and taught the people to look to them for the pardon of their sins, instead of looking to Christ for themselves.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Mystery of Iniquity"
         },
         {
           "pageRef": "214.1",
@@ -3793,25 +3242,12 @@
           "pageRef": "217.2",
           "text": "I was shown that the law of God would stand fast forever, and exist in the new earth to all eternity. At the creation, when the foundations of the earth were laid, the sons of God looked with admiration upon the work of the Creator, and all the heavenly host shouted for joy. It was then that the foundation of the Sabbath was laid. At the close of the six days of creation, God rested on the seventh day from all His work which He had made; and He blessed the seventh day and sanctified it, because that in it He had rested from all His work. The Sabbath was instituted in Eden before the fall, and was observed by Adam and Eve, and all the heavenly host. God rested on the seventh day, and blessed and hallowed it. I saw that the Sabbath never will be done away; but that the redeemed saints, and all the angelic host, will observe it in honor of the great Creator to all eternity.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 53,
-        "title": "The Great Apostasy"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Death Not Eternal Life in Misery"
-      }
-    },
-    {
-      "chapterNumber": 55,
-      "chapterTitle": "Death Not Eternal Life in Misery",
-      "paragraphs": [
+        },
         {
           "pageRef": "218.1",
           "text": "Satan commenced his deception in Eden. He said to Eve, “Ye shall not surely die.” This was Satan’s first lesson upon the immortality of the soul, and he has carried on this deception from that time to the present, and will carry it on until the captivity of God’s children shall be turned. I was pointed to Adam and Eve in Eden. They partook of the forbidden tree, and then the flaming sword was placed around the tree of life, and they were driven from the garden, lest they should partake of the tree of life, and be immortal sinners. The fruit of this tree was to perpetuate immortality. I heard an angel ask, “Who of the family of Adam have passed that flaming sword, and have partaken of the tree of life?” I heard another angel answer, “Not one of the family of Adam has passed that flaming sword, and partaken of that tree; therefore there is not an immortal sinner.” The soul that sinneth, it shall die an everlasting death—a death from which there will be no hope of resurrection; and then the wrath of God will be appeased.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Death Not Eternal Life in Misery"
         },
         {
           "pageRef": "218.2",
@@ -3862,25 +3298,12 @@
           "pageRef": "221.2",
           "text": "Satan looks with great satisfaction upon those who profess the name of Christ, yet closely adhere to the delusions which he himself has originated. His work is still to devise new delusions, and his power and art in this direction continually increase. He led his representatives, the popes and the priests, to exalt themselves, and to stir up the people to bitterly persecute and destroy those who were not willing to accept his delusions. Oh, the sufferings and agony which the precious followers of Christ were made to endure! Angels have kept a faithful record of it all. Satan and his evil angels exultingly told the angels who ministered to these suffering saints that they were all to be killed, so that there would not be left a true Christian upon the earth. I saw that the church of God was then pure. There was no danger of men with corrupt hearts coming into it; for the true Christian, who dared to declare his faith, was in danger of the rack, the stake, and every torture which Satan and his evil angels could invent or inspire in the mind of man.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 54,
-        "title": "The Mystery of Iniquity"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "The Reformation"
-      }
-    },
-    {
-      "chapterNumber": 56,
-      "chapterTitle": "The Reformation",
-      "paragraphs": [
+        },
         {
           "pageRef": "222.1",
           "text": "Notwithstanding all the persecution of the saints, living witnesses for God’s truth were raised up on every hand. Angels of the Lord were doing the work committed to their trust. They were searching in the darkest places and selecting out of the darkness men who were honest in heart. These were all buried up in error, yet God called them, as He did Saul, to be chosen vessels to bear His truth and raise their voices against the sins of His professed people. Angels of God moved upon the hearts of Martin Luther, Melanchthon, and others in different places, and caused them to thirst for the living testimony of the Word of God. The enemy had come in like a flood, and the standard must be raised against him. Luther was the one chosen to breast the storm, stand up against the ire of a fallen church, and strengthen the few who were faithful to their holy profession. He was ever fearful of offending God. He tried through works to obtain His favor, but was not satisfied until a gleam of light from heaven drove the darkness from his mind and led him to trust, not in works, but in the merits of the blood of Christ. He could then come to God for himself, not through popes or confessors, but through Jesus Christ alone.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Reformation"
         },
         {
           "pageRef": "223.1",
@@ -3911,25 +3334,12 @@
           "pageRef": "225.2",
           "text": "But Satan was not satisfied. He could only have power over the body. He could not make believers yield their faith and hope. And even in death they triumphed with a bright hope of immortality at the resurrection of the just. They had more than mortal energy. They dared not sleep for a moment, but kept the Christian armor girded about them, prepared for a conflict, not merely with spiritual foes, but with Satan in the form of men whose constant cry was, “Give up your faith, or die.” These few Christians were strong in God, and more precious in His sight than half a world who bear the name of Christ, and yet are cowards in His cause. While the church was persecuted, its members were united and loving; they were strong in God. Sinners were not permitted to unite with the church. Those only who are willing to forsake all for Christ could be His disciples. These loved to be poor, humble, and Christlike.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Death Not Eternal Life in Misery"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "The Church and the World United"
-      }
-    },
-    {
-      "chapterNumber": 57,
-      "chapterTitle": "The Church and the World United",
-      "paragraphs": [
+        },
         {
           "pageRef": "226.1",
           "text": "After this I saw Satan consulting with his angels and considering what they had gained. True, they had, through fear of death, kept some timid souls from embracing the truth; but many, even of the most timid, had received the truth, and thereupon their fears and timidity immediately left them. As these witnessed the death of their brethren and beheld their firmness and patience, they knew that God and angels assisted them to endure such sufferings, and they grew bold and fearless. And when called to yield their own lives, they maintained their faith with such patience and firmness as caused even their murderers to tremble. Satan and his angels decided that there was a more successful way to destroy souls, one that would be more certain in the end. Although Christians were made to suffer, their steadfastness, and the bright hope that cheered them, caused the weakest to grow strong and enabled them to approach the rack and the flames undaunted. They imitated the noble bearing of Christ when before His murderers, and by their constancy and the glory of God which rested upon them, they convinced many others of the truth.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Church and the World United"
         },
         {
           "pageRef": "226.2",
@@ -3955,25 +3365,12 @@
           "pageRef": "228.2",
           "text": "Jesus and all the heavenly host looked with disgust upon the scene; yet God had a message for the church that was sacred and important. If received, it would make a thorough reformation in the church, revive the living testimony that would purge out hypocrites and sinners, and bring the church again into favor with God.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 56,
-        "title": "The Reformation"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "William Miller"
-      }
-    },
-    {
-      "chapterNumber": 58,
-      "chapterTitle": "William Miller",
-      "paragraphs": [
+        },
         {
           "pageRef": "229.1",
           "text": "God sent His angel to move upon the heart of a farmer who had not believed the Bible, to lead him to search the prophecies. Angels of God repeatedly visited that chosen one, to guide his mind and open to his understanding prophecies which had ever been dark to God’s people. The commencement of the chain of truth was given to him, and he was led on to search for link after link, until he looked with wonder and admiration upon the Word of God. He saw there a perfect chain of truth. That Word which he had regarded as uninspired now opened before his vision in its beauty and glory. He saw that one portion of Scripture explains another, and when one passage was closed to his understanding, he found in another part of the Word that which explained it. He regarded the sacred Word of God with joy and with the deepest respect and awe.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "William Miller"
         },
         {
           "pageRef": "229.2",
@@ -4004,25 +3401,12 @@
           "pageRef": "232.1",
           "text": "Angels of God accompanied William Miller in his mission. He was firm and undaunted, fearlessly proclaiming the message committed to his trust. A world lying in wickedness and a cold, worldly church were enough to call into action all his energies and lead him willingly to endure toil, privation, and suffering. Although opposed by professed Christians and the world, and buffeted by Satan and his angels, he ceased not to preach the everlasting gospel to crowds wherever he was invited, sounding far and near the cry, “Fear God, and give glory to Him; for the hour of His judgment is come.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 57,
-        "title": "The Church and the World United"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "The First Angel’s Message"
-      }
-    },
-    {
-      "chapterNumber": 59,
-      "chapterTitle": "The First Angel’s Message",
-      "paragraphs": [
+        },
         {
           "pageRef": "232.2",
           "text": "I saw that God was in the proclamation of the time in 1843. It was His design to arouse the people and bring them to a testing point, where they should decide for or against the truth. Ministers were convinced of the correctness of the positions taken on the prophetic periods, and some renounced their pride, and left their salaries and their churches to go forth from place to place to give the message. But as the message from heaven could find a place in the hearts of but few of the professed ministers of Christ, the work was laid upon many who were not preachers. Some left their fields to sound the message, while others were called from their shops and their merchandise. And even some professional men were compelled to leave their professions to engage in the unpopular work of giving the first angel’s message.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The First Angel’s Message"
         },
         {
           "pageRef": "232.3",
@@ -4073,25 +3457,12 @@
           "pageRef": "237.1",
           "text": "The believers in this message were oppressed in the churches. For a time, those who would not receive the message were restrained by fear from acting out the sentiments of their hearts; but the passing of the time revealed their true feelings. They wished to silence the testimony which the waiting ones felt compelled to bear, that the prophetic periods extended to 1844. With clearness the believers explained their mistake and gave the reasons why they expected their Lord in 1844. Their opposers could bring no arguments against the powerful reasons offered. Yet the anger of the churches was kindled; they were determined not to listen to evidence, and to shut the testimony out of the churches, so the others could not hear it. Those who dared not withhold from others the light which God had given them, were shut out of the churches; but Jesus was with them, and they were joyful in the light of His countenance. They were prepared to receive the message of the second angel.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 58,
-        "title": "William Miller"
-      },
-      "nextChapter": {
-        "number": 60,
-        "title": "The Second Angel’s Message"
-      }
-    },
-    {
-      "chapterNumber": 60,
-      "chapterTitle": "The Second Angel’s Message",
-      "paragraphs": [
+        },
         {
           "pageRef": "237.2",
           "text": "As the churches refused to receive the first angel’s message, they rejected the light from heaven and fell from the favor of God. They trusted to their own strength, and by opposing the first message placed themselves where they could not see the light of the second angel’s message. But the beloved of God, who were oppressed, accepted the message, “Babylon is fallen,” and left the churches.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Second Angel’s Message"
         },
         {
           "pageRef": "238.1",
@@ -4122,25 +3493,12 @@
           "pageRef": "239.2",
           "text": "The fear that had rested upon many of the people did not at once disappear; they did not immediately triumph over the disappointed ones. But as no visible tokens of God’s wrath appeared, they recovered from the fear which they had felt and commenced their ridicule and scoffing. The people of God were again proved and tested. The world laughed and mocked and reproached them; and those who had believed without a doubt that Jesus would ere then have come to raise the dead, and change the living saints, and take the kingdom, to possess it forever, felt as did the disciples at the sepulcher of Christ, “They have taken away my Lord, and I know not where they have laid Him.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 59,
-        "title": "The First Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 61,
-        "title": "The Advent Movement Illustrated"
-      }
-    },
-    {
-      "chapterNumber": 61,
-      "chapterTitle": "The Advent Movement Illustrated",
-      "paragraphs": [
+        },
         {
           "pageRef": "240.1",
           "text": "I saw a number of companies that seemed to be bound together by cords. Many in these companies were in total darkness; their eyes were directed downward to the earth, and there seemed to be no connection between them and Jesus. But scattered through these different companies were persons whose countenances looked light, and whose eyes were raised to heaven. Beams of light from Jesus, like rays from the sun, were imparted to them. An angel bade me look carefully, and I saw an angel watching over every one of those who had a ray of light, while evil angels surrounded those who were in darkness. I heard the voice of an angel cry, “Fear God, and give glory to Him; for the hour of His judgment is come.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Advent Movement Illustrated"
         },
         {
           "pageRef": "240.2",
@@ -4193,25 +3551,12 @@
           "pageRef": "245.1",
           "text": "I saw that the disappointment of those who believed in the coming of the Lord in 1844 was not equal to the disappointment of the first disciples. Prophecy was fulfilled in the first and second angels’ messages. They were given at the right time and accomplished the work which God designed to accomplish by them.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 60,
-        "title": "The Second Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 62,
-        "title": "Another Illustration"
-      }
-    },
-    {
-      "chapterNumber": 62,
-      "chapterTitle": "Another Illustration",
-      "paragraphs": [
+        },
         {
           "pageRef": "245.2",
           "text": "I was shown the interest which all heaven had taken in the work going on upon the earth. Jesus commissioned a mighty angel to descend and warn the inhabitants of the earth to prepare for His second appearing. As the angel left the presence of Jesus in heaven, an exceedingly bright and glorious light went before him. I was told that his mission was to lighten the earth with his glory and warn man of the coming wrath of God. Multitudes received the light. Some of these seemed to be very solemn, while others were joyful and enraptured. All who received the light turned their faces toward heaven and glorified God. Though it was shed upon all, some merely came under its influence, but did not heartily receive it. Many were filled with great wrath. Ministers and people united with the vile and stoutly resisted the light shed by the mighty angel. But all who received it withdrew from the world and were closely united with one another.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Another Illustration"
         },
         {
           "pageRef": "246.1",
@@ -4257,25 +3602,12 @@
           "pageRef": "249.2",
           "text": "Very many raised their voices to cry, “Behold, the Bridegroom cometh!” and left their brethren who did not love the appearing of Jesus, and who would not suffer them to dwell upon His second coming. I saw Jesus turn His face from those who rejected and despised His coming, and then He bade angels lead His people out from among the unclean, lest they should be defiled. Those who were obedient to the message stood out free and united. A holy light shone upon them. They renounced the world, sacrificed their earthly interests, gave up their earthly treasures, and directed their anxious gaze to heaven, expecting to see their loved Deliverer. A holy light beamed upon their countenances, telling of the peace and joy which reigned within. Jesus bade His angels go and strengthen them, for the hour of their trial drew on. I saw that these waiting ones were not yet tried as they must be. They were not free from errors. And I saw the mercy and goodness of God in sending a warning to the people of the earth, and repeated messages to lead them to a diligent searching of heart, and study of the Scriptures, that they might divest themselves of errors which have been handed down from the heathen and papists. Through these messages God has been bringing out His people where He can work for them in greater power, and where they can keep all His commandments.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 61,
-        "title": "The Advent Movement Illustrated"
-      },
-      "nextChapter": {
-        "number": 63,
-        "title": "The Sanctuary"
-      }
-    },
-    {
-      "chapterNumber": 63,
-      "chapterTitle": "The Sanctuary",
-      "paragraphs": [
+        },
         {
           "pageRef": "250.1",
           "text": "I was shown the grievous disappointment of the people of God that they did not see Jesus at the expected time. They knew not why their Saviour did not come; for they could see no evidence that prophetic time had not ended. Said the angel, “Has God’s word failed? Has God failed to fulfill His promises? No; He has fulfilled all that He promised. Jesus has risen up and shut the door of the holy place of the heavenly sanctuary and has opened a door into the most holy place and entered in to cleanse the sanctuary. All who wait patiently shall understand the mystery. Man has erred; but there has been no failure on the part of God. All was accomplished that God promised; but man erroneously believed the earth to be the sanctuary to be cleansed at the end of the prophetic periods. It is man’s expectation, not the promise of God, that has failed.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Sanctuary"
         },
         {
           "pageRef": "251.1",
@@ -4306,25 +3638,12 @@
           "pageRef": "253.1",
           "text": "As Jesus died on Calvary, He cried, “It is finished,” and the veil of the temple was rent in twain, from the top to the bottom. This was to show that the services of the earthly sanctuary were forever finished, and that God would no more meet with the priests in their earthly temple, to accept their sacrifices. The blood of Jesus was then shed, which was to be offered by Himself in the heavenly sanctuary. As the priest entered the most holy once a year to cleanse the earthly sanctuary, so Jesus entered the most holy of the heavenly, at the end of the 2300 days of Daniel 8, in 1844, to make a final atonement for all who could be benefited by His mediation, and thus to cleanse the sanctuary.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 62,
-        "title": "Another Illustration"
-      },
-      "nextChapter": {
-        "number": 64,
-        "title": "The Third Angel’s Message"
-      }
-    },
-    {
-      "chapterNumber": 64,
-      "chapterTitle": "The Third Angel’s Message",
-      "paragraphs": [
+        },
         {
           "pageRef": "254.1",
           "text": "As the ministration of Jesus closed in the holy place, and He passed into the holiest, and stood before the ark containing the law of God, He sent another mighty angel with a third message to the world. A parchment was placed in the angel’s hand, and as he descended to the earth in power and majesty, he proclaimed a fearful warning, with the most terrible threatening ever borne to man. This message was designed to put the children of God upon their guard, by showing them the hour of temptation and anguish that was before them. Said the angel, “They will be brought into close combat with the beast and his image. Their only hope of eternal life is to remain steadfast. Although their lives are at stake, they must hold fast the truth.” The third angel closes his message thus: “Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.” As he repeated these words, he pointed to the heavenly sanctuary. The minds of all who embrace this message are directed to the most holy place, where Jesus stands before the ark, making His final intercession for all those for whom mercy still lingers and for those who have ignorantly broken the law of God. This atonement is made for the righteous dead as well as for the righteous living. It includes all who died trusting in Christ, but who, not having received the light upon God’s commandments, had sinned ignorantly in transgressing its precepts.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Third Angel’s Message"
         },
         {
           "pageRef": "254.2",
@@ -4365,25 +3684,12 @@
           "pageRef": "258.2",
           "text": "God suffered him to fall under the power of Satan, the dominion of death, and hid him in the grave from those who were constantly drawing him from the truth. Moses erred as he was about to enter the Promised Land. So also, I saw that William Miller erred as he was soon to enter the heavenly Canaan, in suffering his influence to go against the truth. Others led him to this; others must account for it. But angels watch the precious dust of this servant of God, and he will come forth at the sound of the last trump.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 63,
-        "title": "The Sanctuary"
-      },
-      "nextChapter": {
-        "number": 65,
-        "title": "A Firm Platform"
-      }
-    },
-    {
-      "chapterNumber": 65,
-      "chapterTitle": "A Firm Platform",
-      "paragraphs": [
+        },
         {
           "pageRef": "258.3",
           "text": "I saw a company who stood well guarded and firm, giving no countenance to those who would unsettle the established faith of the body. God looked upon them with approbation. I was shown three steps—the first, second, and third angels’ messages. Said my accompanying angel, “Woe to him who shall move a block or stir a pin of these messages. The true understanding of these messages is of vital importance. The destiny of souls hangs upon the manner in which they are received.” I was again brought down through these messages, and saw how dearly the people of God had purchased their experience. It had been obtained through much suffering and severe conflict. God had led them along step by step, until He had placed them upon a solid, immovable platform. I saw individuals approach the platform and examine the foundation. Some with rejoicing immediately stepped upon it. Others commenced to find fault with the foundation. They wished improvements made, and then the platform would be more perfect, and the people much happier. Some stepped off the platform to examine it and declared it to be laid wrong. But I saw that nearly all stood firm upon the platform and exhorted those who had stepped off to cease their complaints; for God was the Master Builder, and they were fighting against Him. They recounted the wonderful work of God, which had led them to the firm platform, and in union raised their eyes to heaven and with a loud voice glorified God. This affected some of those who had complained and left the platform, and they with humble look again stepped upon it.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Firm Platform"
         },
         {
           "pageRef": "259.1",
@@ -4399,25 +3705,12 @@
           "pageRef": "261.1",
           "text": "I saw that God has honest children among the nominal Adventists and the fallen churches, and before the plagues shall be poured out, ministers and people will be called out from these churches and will gladly receive the truth. Satan knows this; and before the loud cry of the third angel is given, he raises an excitement in these religious bodies, that those who have rejected the truth may think that God is with them. He hopes to deceive the honest and lead them to think that God is still working for the churches. But the light will shine, and all who are honest will leave the fallen churches, and take their stand with the remnant.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 64,
-        "title": "The Third Angel’s Message"
-      },
-      "nextChapter": {
-        "number": 66,
-        "title": "Spiritualism"
-      }
-    },
-    {
-      "chapterNumber": 66,
-      "chapterTitle": "Spiritualism",
-      "paragraphs": [
+        },
         {
           "pageRef": "262.1",
           "text": "The rapping delusion was presented before me, and I saw that Satan has power to bring before us the appearance of forms purporting to be our relatives or friends who sleep in Jesus. It will be made to appear as if these friends were actually present, the words they uttered while here, with which we were familiar, will be spoken, and the same tone of voice that they had while living will fall upon the ear. All this is to deceive the world and ensnare them into the belief of this delusion.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Spiritualism"
         },
         {
           "pageRef": "262.2",
@@ -4463,25 +3756,12 @@
           "pageRef": "265.2",
           "text": "Here is a channel wholly devoted to himself, under his control, and he can make the world believe what he will. The book that is to judge him and his followers, he puts back into the shade, just where he wants it. The Saviour of the world he makes to be no more than a common man; and as the Roman guard that watched the tomb of Jesus spread the lying report that the chief priests and elders put into their mouths, so will the poor, deluded followers of these pretended spiritual manifestations repeat and try to make it appear that there is nothing miraculous about our Saviour’s birth, death, and resurrection. After putting Jesus in the background, they attract the attention of the world to themselves and to their miracles and lying wonders, which, they declare, far exceed the works of Christ. Thus the world is taken in the snare and lulled to a feeling of security, not to find out their awful deception until the seven last plagues shall be poured out. Satan laughs as he sees his plan succeed so well and the whole world taken in the snare.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 65,
-        "title": "A Firm Platform"
-      },
-      "nextChapter": {
-        "number": 67,
-        "title": "Covetousness"
-      }
-    },
-    {
-      "chapterNumber": 67,
-      "chapterTitle": "Covetousness",
-      "paragraphs": [
+        },
         {
           "pageRef": "266.1",
           "text": "I saw that Satan bade his angels lay their snares especially for those who were looking for Christ’s second appearing and keeping all the commandments of God. Satan told his angels that the churches were asleep. He would increase his power and lying wonders, and he could hold them. “But,” he said, “the sect of Sabbathkeepers we hate; they are continually working against us, and taking from us our subjects, to keep the hated law of God. Go, make the possessors of lands and money drunk with cares. If you can make them place their affections upon these things, we shall have them yet. They may profess what they please, only make them care more for money than for the success of Christ’s kingdom or the spread of the truths we hate. Present the world before them in the most attractive light, that they may love and idolize it. We must keep in our ranks all the means of which we can gain control. The more means the followers of Christ devote to His service, the more will they injure our kingdom by getting our subjects. As they appoint meetings in different places, we are in danger. Be very vigilant then. Cause disturbance and confusion if possible. Destroy love for one another. Discourage and dishearten their ministers; for we hate them. Present every plausible excuse to those who have means, lest they hand it out. Control the money matters if you can, and drive their ministers to want and distress. This will weaken their courage and zeal. Battle every inch of ground. Make covetousness and love of earthly treasures the ruling traits of their character. As long as these traits rule, salvation and grace stand back. Crowd every attraction around them, and they will be surely ours. And not only are we sure of them, but their hateful influence will not be exercised to lead others to heaven. When any shall attempt to give, put within them a grudging disposition, that it may be sparingly.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Covetousness"
         },
         {
           "pageRef": "267.1",
@@ -4497,25 +3777,12 @@
           "pageRef": "268.2",
           "text": "Satan and his angels mark all the mean and covetous acts of these persons and present them to Jesus and His holy angels, saying reproachfully, “These are Christ’s followers! They are preparing to be translated!” Satan compares their course with passages of Scripture in which it is plainly rebuked and then taunts the heavenly angels, saying, “These are following Christ and His Word! These are the fruit of Christ’s sacrifice and redemption!” Angels turn in disgust from the scene. God requires a constant doing on the part of His people; and when they become weary of well-doing, He becomes weary of them. I saw that He is greatly displeased with the least manifestation of selfishness on the part of His professed people, for whom Jesus spared not His own precious life. Every selfish, covetous person will fall out by the way. Like Judas, who sold his Lord, they will sell good principles and a noble, generous disposition for a little of earth’s gain. All such will be sifted out from God’s people. Those who want heaven must, with all the energy which they possess, be encouraging the principles of heaven. Instead of withering up with selfishness, their souls should be expanding with benevolence. Every opportunity should be improved in doing good to one another and thus cherishing the principles of heaven. Jesus was presented to me as the perfect pattern. His life was without selfish interest, but ever marked with disinterested benevolence.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 66,
-        "title": "Spiritualism"
-      },
-      "nextChapter": {
-        "number": 68,
-        "title": "The Shaking"
-      }
-    },
-    {
-      "chapterNumber": 68,
-      "chapterTitle": "The Shaking",
-      "paragraphs": [
+        },
         {
           "pageRef": "269.1",
           "text": "I saw some, with strong faith and agonizing cries, pleading with God. Their countenances were pale and marked with deep anxiety, expressive of their internal struggle. Firmness and great earnestness was expressed in their countenances; large drops of perspiration fell from their foreheads. Now and then their faces would light up with the marks of God’s approbation, and again the same solemn, earnest, anxious look would settle upon them.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Shaking"
         },
         {
           "pageRef": "269.2",
@@ -4566,25 +3833,12 @@
           "pageRef": "272.3",
           "text": "Soon I heard the voice of God, which shook the heavens and the earth. There was a mighty earthquake. Buildings were shaken down on every side. I then heard a triumphant shout of victory, loud, musical, and clear. I looked upon the company, who, a short time before, were in such distress and bondage. Their captivity was turned. A glorious light shone upon them. How beautiful they then looked! All marks of care and weariness were gone, and health and beauty were seen in every countenance. Their enemies, the heathen around them, fell like dead men; they could not endure the light that shone upon the delivered, holy ones. This light and glory remained upon them, until Jesus was seen in the clouds of heaven, and the faithful, tried company were changed in a moment, in the twinkling of an eye, from glory to glory. And the graves were opened, and the saints came forth, clothed with immortality, crying, “Victory over death and the grave”; and together with the living saints they were caught up to meet their Lord in the air, while rich, musical shouts of glory and victory were upon every immortal tongue.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 67,
-        "title": "Covetousness"
-      },
-      "nextChapter": {
-        "number": 69,
-        "title": "The Sins of Babylon"
-      }
-    },
-    {
-      "chapterNumber": 69,
-      "chapterTitle": "The Sins of Babylon",
-      "paragraphs": [
+        },
         {
           "pageRef": "273.1",
           "text": "I saw that since the second angel proclaimed the fall of the churches, they have been growing more and more corrupt. They bear the name of being Christ’s followers; yet it is impossible to distinguish them from the world. Ministers take their texts from the Word of God, but preach smooth things. To this the natural heart feels no objection. It is only the spirit and power of the truth and the salvation of Christ that are hateful to the carnal heart. There is nothing in the popular ministry that stirs the wrath of Satan, makes the sinner tremble, or applies to the heart and conscience the fearful realities of a judgment soon to come. Wicked men are generally pleased with a form of piety without true godliness, and they will aid and support such a religion.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Sins of Babylon"
         },
         {
           "pageRef": "273.2",
@@ -4610,25 +3864,12 @@
           "pageRef": "276.1",
           "text": "I saw that the slave master [See Appendix.] will have to answer for the soul of his slave whom he has kept in ignorance; and the sins of the slave will be visited upon the master. God cannot take to heaven the slave who has been kept in ignorance and degradation, knowing nothing of God or the Bible, fearing nothing but his master’s lash, and holding a lower position than the brutes. But He does the best thing for him that a compassionate God can do. He permits him to be as if he had not been, while the master must endure the seven last plagues and then come up in the second resurrection and suffer the second, most awful death. Then the justice of God will be satisfied.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 68,
-        "title": "The Shaking"
-      },
-      "nextChapter": {
-        "number": 70,
-        "title": "The Loud Cry"
-      }
-    },
-    {
-      "chapterNumber": 70,
-      "chapterTitle": "The Loud Cry",
-      "paragraphs": [
+        },
         {
           "pageRef": "277.1",
           "text": "I saw angels hurrying to and fro in heaven, descending to the earth, and again ascending to heaven, preparing for the fulfillment of some important event. Then I saw another mighty angel commissioned to descend to the earth, to unite his voice with the third angel, and give power and force to his message. Great power and glory were imparted to the angel, and as he descended, the earth was lightened with his glory. The light which attended this angel penetrated everywhere, as he cried mightily, with a strong voice, “Babylon the great is fallen, is fallen, and is become the habitation of devils, and the hold of every foul spirit, and a cage of every unclean and hateful bird.” The message of the fall of Babylon, as given by the second angel, is repeated, with the additional mention of the corruptions which have been entering the churches since 1844. The work of this angel comes in at the right time to join in the last great work of the third angel’s message as it swells to a loud cry. And the people of God are thus prepared to stand in the hour of temptation, which they are soon to meet. I saw a great light resting upon them, and they united to fearlessly proclaim the third angel’s message.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Loud Cry"
         },
         {
           "pageRef": "277.2",
@@ -4644,25 +3885,12 @@
           "pageRef": "278.2",
           "text": "Servants of God, endowed with power from on high with their faces lighted up, and shining with holy consecration, went forth to proclaim the message from heaven. Souls that were scattered all through the religious bodies answered to the call, and the precious were hurried out of the doomed churches, as Lot was hurried out of Sodom before her destruction. God’s people were strengthened by the excellent glory which rested upon them in rich abundance and prepared them to endure the hour of temptation. I heard everywhere a multitude of voices saying, “Here is the patience of the saints: here are they that keep the commandments of God, and the faith of Jesus.”",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 69,
-        "title": "The Sins of Babylon"
-      },
-      "nextChapter": {
-        "number": 71,
-        "title": "The Third Message Closed"
-      }
-    },
-    {
-      "chapterNumber": 71,
-      "chapterTitle": "The Third Message Closed",
-      "paragraphs": [
+        },
         {
           "pageRef": "279.1",
           "text": "I was pointed down to the time when the third angel’s message was closing. The power of God had rested upon His people; they had accomplished their work and were prepared for the trying hour before them. They had received the latter rain, or refreshing from the presence of the Lord, and the living testimony had been revived. The last great warning had sounded everywhere, and it had stirred up and enraged the inhabitants of the earth who would not receive the message.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Third Message Closed"
         },
         {
           "pageRef": "279.2",
@@ -4693,25 +3921,12 @@
           "pageRef": "282.1",
           "text": "Many of the wicked were greatly enraged as they suffered the effects of the plagues. It was a scene of fearful agony. Parents were bitterly reproaching their children, and children their parents, brothers their sisters, and sisters their brothers. Loud, wailing cries were heard in every direction, “It was you who kept me from receiving the truth which would have saved me from this awful hour.” The people turned upon their ministers with bitter hate and reproached them, saying, “You have not warned us. You told us that all the world was to be converted, and cried, Peace, peace, to quiet every fear that was aroused. You have not told us of this hour; and those who warned us of it you declared to be fanatics and evil men, who would ruin us.” But I saw that the ministers did not escape the wrath of God. Their suffering was tenfold greater than that of their people.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 70,
-        "title": "The Loud Cry"
-      },
-      "nextChapter": {
-        "number": 72,
-        "title": "The Time of Trouble"
-      }
-    },
-    {
-      "chapterNumber": 72,
-      "chapterTitle": "The Time of Trouble",
-      "paragraphs": [
+        },
         {
           "pageRef": "282.2",
           "text": "I saw the saints leaving the cities and villages, and associating together in companies, and living in the most solitary places. Angels provided them food and water, while the wicked were suffering from hunger and thirst. Then I saw the leading men of the earth consulting together, and Satan and his angels busy around them. I saw a writing, copies of which were scattered in different parts of the land, giving orders that unless the saints should yield their peculiar faith, give up the Sabbath, and observe the first day of the week, the people were at liberty after a certain time to put them to death. But in this hour of trial the saints were calm and composed, trusting in God and leaning upon His promise that a way of escape would be made for them. In some places, before the time for the decree to be executed, the wicked rushed upon the saints to slay them; but angels in the form of men of war fought for them. Satan wished to have the privilege of destroying the saints of the Most High; but Jesus bade His angels watch over them. God would be honored by making a covenant with those who had kept His law, in the sight of the heathen round about them; and Jesus would be honored by translating, without their seeing death, the faithful, waiting ones who had so long expected Him.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Time of Trouble"
         },
         {
           "pageRef": "283.1",
@@ -4732,25 +3947,12 @@
           "pageRef": "284.2",
           "text": "As the saints left the cities and villages, they were pursued by the wicked, who sought to slay them. But the swords that were raised to kill God’s people broke and fell as powerless as a straw. Angels of God shielded the saints. As they cried day and night for deliverance, their cry came up before the Lord.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 71,
-        "title": "The Third Message Closed"
-      },
-      "nextChapter": {
-        "number": 73,
-        "title": "Deliverance of the Saints"
-      }
-    },
-    {
-      "chapterNumber": 73,
-      "chapterTitle": "Deliverance of the Saints",
-      "paragraphs": [
+        },
         {
           "pageRef": "285.1",
           "text": "It was at midnight that God chose to deliver His people. As the wicked were mocking around them, suddenly the sun appeared, shining in his strength, and the moon stood still. The wicked looked upon the scene with amazement, while the saints beheld with solemn joy the tokens of their deliverance. Signs and wonders followed in quick succession. Everything seemed turned out of its natural course. The streams ceased to flow. Dark, heavy clouds came up and clashed against each other. But there was one clear place of settled glory, whence came the voice of God like many waters, shaking the heavens and the earth. There was a mighty earthquake. The graves were opened, and those who had died in faith under the third angel’s message, keeping the Sabbath, came forth from their dusty beds, glorified, to hear the covenant of peace that God was to make with those who had kept His law.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Deliverance of the Saints"
         },
         {
           "pageRef": "285.2",
@@ -4776,25 +3978,12 @@
           "pageRef": "287.2",
           "text": "On each side of the cloudy chariot were wings, and beneath it were living wheels; and as the chariot rolled upward, the wheels cried, “Holy,” and the wings, as they moved, cried, “Holy,” and the retinue of holy angels around the cloud cried, “Holy, holy, holy, Lord God Almighty!” And the saints in the cloud cried, “Glory! Alleluia!” And the chariot rolled upward to the Holy City. Before entering the city, the saints were arranged in a perfect square, with Jesus in the midst. He stood head and shoulders above the saints and above the angels. His majestic form and lovely countenance could be seen by all in the square.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 72,
-        "title": "The Time of Trouble"
-      },
-      "nextChapter": {
-        "number": 74,
-        "title": "The Saints’ Reward"
-      }
-    },
-    {
-      "chapterNumber": 74,
-      "chapterTitle": "The Saints’ Reward",
-      "paragraphs": [
+        },
         {
           "pageRef": "288.1",
           "text": "Then I saw a very great number of angels bring from the city glorious crowns—a crown for every saint, with his name written thereon. As Jesus called for the crowns, angels presented them to Him, and with His own right hand, the lovely Jesus placed the crowns on the heads of the saints. In the same manner the angels brought the harps, and Jesus presented them also to the saints. The commanding angels first struck the note, and then every voice was raised in grateful, happy praise, and every hand skillfully swept over the strings of the harp, sending forth melodious music in rich and perfect strains. Then I saw Jesus lead the redeemed company to the gate of the city. He laid hold of the gate and swung it back on its glittering hinges and bade the nations that had kept the truth enter in. Within the city there was everything to feast the eye. Rich glory they beheld everywhere. Then Jesus looked upon His redeemed saints; their countenances were radiant with glory; and as He fixed His loving eyes upon them, He said, with His rich, musical voice, “I behold the travail of My soul, and am satisfied. This rich glory is yours to enjoy eternally. Your sorrows are ended. There shall be no more death, neither sorrow nor crying, neither shall there be any more pain.” I saw the redeemed host bow and cast their glittering crowns at the feet of Jesus, and then, as His lovely hand raised them up, they touched their golden harps and filled all heaven with their rich music and songs to the Lamb.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Saints’ Reward"
         },
         {
           "pageRef": "289.1",
@@ -4805,25 +3994,12 @@
           "pageRef": "289.2",
           "text": "Language is altogether too feeble to attempt a description of heaven. As the scene rises before me, I am lost in amazement. Carried away with the surpassing splendor and excellent glory, I lay down the pen, and exclaim, “Oh, what love! what wondrous love!” The most exalted language fails to describe the glory of heaven or the matchless depths of a Saviour’s love.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 73,
-        "title": "Deliverance of the Saints"
-      },
-      "nextChapter": {
-        "number": 75,
-        "title": "The Earth Desolated"
-      }
-    },
-    {
-      "chapterNumber": 75,
-      "chapterTitle": "The Earth Desolated",
-      "paragraphs": [
+        },
         {
           "pageRef": "289.3",
           "text": "My attention was again directed to the earth. The wicked had been destroyed, and their dead bodies were lying upon its surface. The wrath of God in the seven last plagues had been visited upon the inhabitants of the earth, causing them to gnaw their tongues from pain and to curse God. The false shepherds had been the signal objects of Jehovah’s wrath. Their eyes had consumed away in their holes, and their tongues in their mouths, while they stood upon their feet. After the saints had been delivered by the voice of God, the wicked multitude turned their rage upon one another. The earth seemed to be deluged with blood, and dead bodies were from one end of it to the other.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Earth Desolated"
         },
         {
           "pageRef": "290.1",
@@ -4844,25 +4020,12 @@
           "pageRef": "291.1",
           "text": "After the judgment of the wicked dead had been finished, at the end of the one thousand years, Jesus left the city, and the saints and a train of the angelic host followed Him. Jesus descended upon a great mountain, which as soon as His feet touched it, parted asunder and became a mighty plain. Then we looked up and saw the great and beautiful city, with twelve foundations, and twelve gates, three on each side, and an angel at each gate. We cried out, “The city! the great city! it is coming down from God out of heaven!” And it came down in all its splendor and dazzling glory and settled in the mighty plain which Jesus had prepared for it.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 74,
-        "title": "The Saints’ Reward"
-      },
-      "nextChapter": {
-        "number": 76,
-        "title": "The Second Resurrection"
-      }
-    },
-    {
-      "chapterNumber": 76,
-      "chapterTitle": "The Second Resurrection",
-      "paragraphs": [
+        },
         {
           "pageRef": "292.1",
           "text": "Then Jesus and all the retinue of holy angels, and all the redeemed saints, left the city. The angels surrounded their Commander and escorted Him on His way, and the train of redeemed saints followed. Then, in terrible, fearful majesty, Jesus called forth the wicked dead; and they came up with the same feeble, sickly bodies that went into the grave. What a spectacle! what a scene! At the first resurrection all came forth in immortal bloom; but at the second the marks of the curse are visible on all. The kings and noblemen of the earth, the mean and low, the learned and unlearned, come forth together. All behold the Son of man; and those very men who despised and mocked Him, who put the crown of thorns upon His sacred brow, and smote Him with the reed, behold Him in all His kingly majesty. Those who spit upon Him in the hour of His trial now turn from His piercing gaze and from the glory of His countenance. Those who drove the nails through His hands and feet now look upon the marks of His crucifixion. Those who thrust the spear into His side behold the marks of their cruelty on His body. And they know that He is the very one whom they crucified and derided in His expiring agony. And then there arises one long protracted wail of agony, as they flee to hide from the presence of the King of kings and Lord of lords.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Second Resurrection"
         },
         {
           "pageRef": "292.2",
@@ -4878,25 +4041,12 @@
           "pageRef": "293.2",
           "text": "Satan succeeds in deceiving them, and all immediately begin to prepare themselves for battle. There are many skillful men in that vast army, and they construct all kinds of implements of war. Then with Satan at their head, the multitude move on. Kings and warriors follow close after Satan, and the multitude follow after in companies. Each company has its leader, and order is observed as they march over the broken surface of the earth to the Holy City. Jesus closes the gates of the city, and this vast army surround it, and place themselves in battle array, expecting a fierce conflict. Jesus and all the angelic host and all the saints, with the glittering crowns upon their heads, ascend to the top of the wall of the city. Jesus speaks with majesty, saying, “Behold, ye sinners, the reward of the just! And behold, My redeemed, the reward of the wicked!” The vast multitude behold the glorious company on the walls of the city. And as they witness the splendor of their glittering crowns and see their faces radiant with glory, reflecting the image of Jesus, and then behold the unsurpassed glory and majesty of the King of kings and Lord of lords, their courage fails. A sense of the treasure and glory which they have lost rushes upon them, and they realize that the wages of sin is death. They see the holy, happy company whom they have despised, clothed with glory, honor, immortality, and eternal life, while they are outside the city with every mean and abominable thing.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 75,
-        "title": "The Earth Desolated"
-      },
-      "nextChapter": {
-        "number": 77,
-        "title": "The Second Death"
-      }
-    },
-    {
-      "chapterNumber": 77,
-      "chapterTitle": "The Second Death",
-      "paragraphs": [
+        },
         {
           "pageRef": "294.1",
           "text": "Satan rushes into the midst of his followers and tries to stir up the multitude to action. But fire from God out of heaven is rained upon them, and the great men, and mighty men, the noble, the poor and miserable, are all consumed together. I saw that some were quickly destroyed, while others suffered longer. They were punished according to the deeds done in the body. Some were many days consuming, and just as long as there was a portion of them unconsumed, all the sense of suffering remained. Said the angel, “The worm of life shall not die; their fire shall not be quenched as long as there is the least particle for it to prey upon.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Second Death"
         },
         {
           "pageRef": "294.2",
@@ -4908,19 +4058,15 @@
           "text": "Said the angel, “Satan is the root, his children are the branches. They are now consumed root and branch. They have died an everlasting death. They are never to have a resurrection, and God will have a clean universe.” I then looked and saw the fire which had consumed the wicked, burning up the rubbish and purifying the earth. Again I looked and saw the earth purified. There was not a single sign of the curse. The broken, uneven surface of the earth now looked like a level, extensive plain. God’s entire universe was clean, and the great controversy was forever ended. Wherever we looked, everything upon which the eye rested was beautiful and holy. And all the redeemed host, old and young, great and small, cast their glittering crowns at the feet of their Redeemer, and prostrated themselves in adoration before Him, and worshiped Him that liveth forever and ever. The beautiful new earth, with all its glory, was the eternal inheritance of the saints. The kingdom and dominion, and the greatness of the kingdom under the whole heaven, was then given to the saints of the Most High, who were to possess it forever, even forever and ever.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 76,
-        "title": "The Second Resurrection"
-      },
-      "nextChapter": {
-        "number": 78,
-        "title": "Appendix"
-      }
+      ]
     },
     {
-      "chapterNumber": 78,
+      "chapterNumber": 7,
       "chapterTitle": "Appendix",
+      "prevChapter": {
+        "number": 6,
+        "title": "Spiritual Gifts, Vol. 1"
+      },
       "paragraphs": [
         {
           "pageRef": "297.1",
@@ -5180,11 +4326,7 @@
             "Revelation 6:15"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 77,
-        "title": "The Second Death"
-      }
+      ]
     }
   ]
 }
