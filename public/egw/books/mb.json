@@ -6,32 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Thoughts From the Mount of Blessing",
-      "paragraphs": [
-        {
-          "pageRef": "v.1",
-          "text": "Hundreds of thousands of copies of Thoughts From the Mount of Blessing have been printed and distributed in nearly a score of languages since it was first published in 1896. In English-reading countries several editions with identical textual content but with variations in format and pagination have been widely distributed. To eliminate confusion in the use of the volume in reference work, a standard page has been adopted which will serve as the basis of present and subsequent printings.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.2",
-          "text": "In several former editions, in an endeavor to achieve a certain format, selections from verses of poetry were, with the consent of the author, inserted by the publishers in a number of places throughout the text. In this edition, only poetry selected and made a part of the text by the author herself is retained. The addition of both scripture and subject indexes makes this volume more useful.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.3",
-          "text": "That the lessons drawn from the teachings of the master herein set forth may continue to enlighten, encourage, and bless mankind, is the sincere wish of the publishers and",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Foreword",
       "nextChapter": {
         "number": 2,
         "title": "Preface"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Preface",
+      "prevChapter": {
+        "number": 1,
+        "title": "Foreword"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 1—On the Mountainside"
+      },
       "paragraphs": [
         {
           "pageRef": "vii.1",
@@ -68,19 +60,19 @@
           "text": "Thoughts From the Mount of Blessing Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Thoughts From the Mount of Blessing"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 1—On the Mountainside"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "On the Mountainside",
+      "chapterTitle": "Chapter 1—On the Mountainside",
+      "prevChapter": {
+        "number": 2,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 2—The Beatitudes"
+      },
       "paragraphs": [
         {
           "pageRef": "1.1",
@@ -149,26 +141,27 @@
           "text": "All hearts thrilled with the proud hope that Israel was soon to be honored before the nations as the chosen of the Lord, and Jerusalem exalted as the head of a universal kingdom.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Preface"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Beatitudes"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Beatitudes",
+      "chapterTitle": "Chapter 2—The Beatitudes",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 1—On the Mountainside"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 3—The Spirituality of the Law"
+      },
       "paragraphs": [
         {
           "pageRef": "6.1",
           "text": "As something strange and new, these words fall upon the ears of the wondering multitude. Such teaching is contrary to all they have ever heard from priest or rabbi. They see in it nothing to flatter their pride or to feed their ambitious hopes. But there is about this new Teacher a power that holds them spellbound. The sweetness of divine love flows from His very presence as the fragrance from a flower. His words fall like “rain upon the mown grass: as showers that water the earth.” Psalm 72:6. All feel instinctively that here is One who reads the secrets of the soul, yet who comes near to them with tender compassion. Their hearts open to Him, and, as they listen, the Holy Spirit unfolds to them something of the meaning of that lesson which humanity in all ages so needs to learn.",
           "targetVerses": [
             "Psalm 72:6"
-          ]
+          ],
+          "subHeading": "“He opened His mouth, and taught them, saying, Blessed are the poor in spirit: for theirs is the kingdom of heaven.”—Matthew 5:2, 3."
         },
         {
           "pageRef": "6.2",
@@ -223,7 +216,8 @@
           "text": "The mourning here brought to view is true heart sorrow for sin. Jesus says, “I, if I be lifted up from the earth, will draw all men unto Me.” John 12:32. And as one is drawn to behold Jesus uplifted on the cross, he discerns the sinfulness of humanity. He sees that it is sin which scourged and crucified the Lord of glory. He sees that, while he has been loved with unspeakable tenderness, his life has been a continual scene of ingratitude and rebellion. He has forsaken his best Friend and abused heaven’s most precious gift. He has crucified to himself the Son of God afresh and pierced anew that bleeding and stricken heart. He is separated from God by a gulf of sin that is broad and black and deep, and he mourns in brokenness of heart.",
           "targetVerses": [
             "John 12:32"
-          ]
+          ],
+          "subHeading": "“Blessed are they that mourn: for they shall be comforted.”—Matthew 5:4."
         },
         {
           "pageRef": "10.1",
@@ -298,7 +292,8 @@
         {
           "pageRef": "13.2",
           "text": "Throughout the Beatitudes there is an advancing line of Christian experience. Those who have felt their need of Christ, those who have mourned because of sin and have sat with Christ in the school of affliction, will learn meekness from the divine Teacher.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Blessed are the meek.”—Matthew 5:5."
         },
         {
           "pageRef": "14.1",
@@ -391,7 +386,8 @@
             "1 John 4:16",
             "Psalm 119:172",
             "Romans 13:10"
-          ]
+          ],
+          "subHeading": "“Blessed are they which do hunger and thirst after righteousness: for they shall be filled.”—Matthew 5:6."
         },
         {
           "pageRef": "18.2",
@@ -474,7 +470,8 @@
           "text": "The heart of man is by nature cold and dark and unloving; whenever one manifests a spirit of mercy and forgiveness, he does it not of himself, but through the influence of the divine Spirit moving upon his heart. “We love, because He first loved us.” 1 John 4:19 , R.V.",
           "targetVerses": [
             "1 John 4:19"
-          ]
+          ],
+          "subHeading": "“Blessed are the merciful: for they shall obtain mercy.”—Matthew 5:7."
         },
         {
           "pageRef": "22.1",
@@ -524,7 +521,8 @@
         {
           "pageRef": "24.2",
           "text": "The Jews were so exacting in regard to ceremonial purity that their regulations were extremely burdensome. Their minds were occupied with rules and restrictions and the fear of outward defilement, and they did not perceive the stain that selfishness and malice impart to the soul.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Blessed are the pure in heart: for they shall see God.”—Matthew 5:8."
         },
         {
           "pageRef": "24.3",
@@ -584,7 +582,8 @@
           "targetVerses": [
             "Isaiah 9:6",
             "Romans 5:1"
-          ]
+          ],
+          "subHeading": "“Blessed are the peacemakers: for they shall be called the children of God.”—Matthew 5:9."
         },
         {
           "pageRef": "27.3",
@@ -614,7 +613,8 @@
         {
           "pageRef": "29.1",
           "text": "Jesus does not present to His followers the hope of attaining earthly glory and riches, and of having a life free from trial, but He presents to them the privilege of walking with their Master in the paths of self-denial and reproach, because the world knows them not.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Blessed are they which are persecuted for righteousness’ sake: for theirs is the kingdom of heaven.”—Matthew 5:10."
         },
         {
           "pageRef": "29.2",
@@ -654,7 +654,8 @@
           "text": "Ever since his fall, Satan has worked by means of deception. As he has misrepresented God, so, through his agents, he misrepresents the children of God. The Saviour says, “The reproaches of them that reproached Thee are fallen upon Me.” Psalm 69:9. In like manner they fall upon His disciples.",
           "targetVerses": [
             "Psalm 69:9"
-          ]
+          ],
+          "subHeading": "“Blessed are ye, when men shall revile you.”—Matthew 5:11."
         },
         {
           "pageRef": "32.1",
@@ -719,7 +720,8 @@
           "targetVerses": [
             "Titus 2:11",
             "John 17:19"
-          ]
+          ],
+          "subHeading": "“Ye are the salt of the earth.”—Matthew 5:13."
         },
         {
           "pageRef": "36.1",
@@ -758,7 +760,8 @@
         {
           "pageRef": "38.2",
           "text": "As Jesus taught the people, He made His lessons interesting and held the attention of His hearers by frequent illustrations from the scenes of nature about them. The people had come together while it was yet morning. The glorious sun, climbing higher and higher in the blue sky, was chasing away the shadows that lurked in the valleys and among the narrow defiles of the mountains. The glory of the eastern heavens had not yet faded out. The sunlight flooded the land with its splendor; the placid surface of the lake reflected the golden light and mirrored the rosy clouds of morning. Every bud and flower and leafy spray glistened with dewdrops. Nature smiled under the benediction of a new day, and the birds sang sweetly among the trees. The Saviour looked upon the company before Him, and then to the rising sun, and said to His disciples, “Ye are the light of the world.” As the sun goes forth on its errand of love, dispelling the shades of night and awakening the world to life, so the followers of Christ are to go forth on their mission, diffusing the light of heaven upon those who are in the darkness of error and sin.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Ye are the light of the world.”—Matthew 5:14."
         },
         {
           "pageRef": "39.1",
@@ -849,24 +852,25 @@
           "text": "Trials patiently borne, blessings gratefully received, temptations manfully resisted, meekness, kindness, mercy, and love habitually revealed, are the lights that shine forth in the character in contrast with the darkness of the selfish heart, into which the light of life has never shone.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 1—On the Mountainside"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 3—The Spirituality of the Law"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Spirituality of the Law",
+      "chapterTitle": "Chapter 3—The Spirituality of the Law",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 2—The Beatitudes"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 4—The True Motive in Service"
+      },
       "paragraphs": [
         {
           "pageRef": "45.1",
           "text": "It was Christ who, amid thunder and flame, had proclaimed the law upon Mount Sinai. The glory of God, like devouring fire, rested upon its summit, and the mountain quaked at the presence of the Lord. The hosts of Israel, lying prostrate upon the earth, had listened in awe to the sacred precepts of the law. What a contrast to the scene upon the mount of the Beatitudes! Under the summer sky, with no sound to break the stillness but the song of birds, Jesus unfolded the principles of His kingdom. Yet He who spoke to the people that day in accents of love, was opening to them the principles of the law proclaimed upon Sinai.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“I am not come to destroy, but to fulfill.”—Matthew 5:17."
         },
         {
           "pageRef": "45.2",
@@ -875,7 +879,7 @@
         },
         {
           "pageRef": "45.3",
-          "text": "“The Lord came from Sinai, And rose from Seir unto them; He shined forth from Mount Paran, And He came from the ten thousands of holy ones: At His right hand was a fiery law unto them. Yea, He loveth the tribes; All their holy ones are in Thy hand: And they sat down at Thy feet; Everyone received of Thy words.” Deuteronomy 33:2, 3 , R.V., margin.",
+          "text": "“The Lord came from Sinai,\nAnd rose from Seir unto them;\nHe shined forth from Mount Paran,\nAnd He came from the ten thousands of holy ones:\nAt His right hand was a fiery law unto them.\nYea, He loveth the tribes;\nAll their holy ones are in Thy hand:\nAnd they sat down at Thy feet;\nEveryone received of Thy words.” Deuteronomy 33:2, 3 , R.V., margin.",
           "targetVerses": [
             "Deuteronomy 33:2"
           ]
@@ -982,7 +986,8 @@
           "text": "That is, he shall have no place therein. For he who willfully breaks one commandment, does not, in spirit and truth, keep any of them. “Whosoever shall keep the whole law, and yet offend in one point, he is guilty of all.” James 2:10.",
           "targetVerses": [
             "James 2:10"
-          ]
+          ],
+          "subHeading": "“Whosoever ... shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven.”—Matthew 5:19."
         },
         {
           "pageRef": "51.3",
@@ -1007,7 +1012,8 @@
         {
           "pageRef": "53.1",
           "text": "The scribes and Pharisees had accused not only Christ but His disciples as sinners because of their disregard of the rabbinical rites and observances. Often the disciples had been perplexed and troubled by censure and accusation from those whom they had been accustomed to revere as religious teachers. Jesus unveiled the deception. He declared that the righteousness upon which the Pharisees set so great value was worthless. The Jewish nation had claimed to be the special, loyal people who were favored of God; but Christ represented their religion as devoid of saving faith. All their pretensions of piety, their human inventions and ceremonies, and even their boasted performance of the outward requirements of the law, could not avail to make them holy. They were not pure in heart or noble and Christlike in character.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Except your righteousness shall exceed the righteousness of the scribes and Pharisees, ye shall in no case enter into the kingdom of heaven.”—Matthew 5:20."
         },
         {
           "pageRef": "53.2",
@@ -1048,7 +1054,8 @@
           "text": "Through Moses the Lord had said, “Thou shalt not hate thy brother in thine heart.... Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbor as thyself.” Leviticus 19:17, 18. The truths which Christ presented were the same that had been taught by the prophets, but they had become obscured through hardness of heart and love of sin.",
           "targetVerses": [
             "Leviticus 19:17"
-          ]
+          ],
+          "subHeading": "“Everyone who is angry with his brother shall be in danger of the judgment.”—Matthew 5:22, R. V."
         },
         {
           "pageRef": "55.3",
@@ -1100,7 +1107,8 @@
         {
           "pageRef": "58.1",
           "text": "The love of God is something more than a mere negation; it is a positive and active principle, a living spring, ever flowing to bless others. If the love of Christ dwells in us, we shall not only cherish no hatred toward our fellows, but we shall seek in every way to manifest love toward them.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Be reconciled to thy brother.”—Matthew 5:24."
         },
         {
           "pageRef": "58.2",
@@ -1125,7 +1133,8 @@
         {
           "pageRef": "59.3",
           "text": "The Jews prided themselves on their morality and looked with horror upon the sensual practices of the heathen. The presence of the Roman officers whom the imperial rule had brought into Palestine was a continual offense to the people, for with these foreigners had come in a flood of heathen customs, lust, and dissipation. In Capernaum, Roman officials with their gay paramours haunted the parades and promenades, and often the sound of revelry broke upon the stillness of the lake as their pleasure boats glided over the quiet waters. The people expected to hear from Jesus a stern denunciation of this class, but what was their astonishment as they listened to words that laid bare the evil of their own hearts!",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.”—Matthew 5:28."
         },
         {
           "pageRef": "60.1",
@@ -1137,7 +1146,8 @@
         {
           "pageRef": "60.2",
           "text": "To prevent disease from spreading to the body and destroying life, a man would submit to part even with his right hand. Much more should he be willing to surrender that which imperils the life of the soul.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“If thy right hand causeth thee to stumble, cut it off, and cast it from thee.”—Matthew 5:30, R. V."
         },
         {
           "pageRef": "60.3",
@@ -1184,7 +1194,8 @@
         {
           "pageRef": "63.1",
           "text": "Among the Jews a man was permitted to put away his wife for the most trivial offenses, and the woman was then at liberty to marry again. This practice led to great wretchedness and sin. In the Sermon on the Mount Jesus declared plainly that there could be no dissolution of the marriage tie, except for unfaithfulness to the marriage vow. “Everyone,” He said, “that putteth away his wife, saving for the cause of fornication, maketh her an adulteress: and whosoever shall marry her when she is put away committeth adultery.” R.V.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Is it lawful for a man to put away his wife?”—Matthew 19:3."
         },
         {
           "pageRef": "63.2",
@@ -1223,7 +1234,8 @@
         {
           "pageRef": "66.1",
           "text": "The reason for this command is given: We are not to swear “by the heaven, for it is the throne of God; nor by the earth, for it is the footstool of His feet; nor by Jerusalem, for it is the city of the great King. Neither shalt thou swear by thy head, for thou canst not make one hair white or black.” R.V.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Swear not at all.”—Matthew 5:34."
         },
         {
           "pageRef": "66.2",
@@ -1291,7 +1303,8 @@
         {
           "pageRef": "69.2",
           "text": "Occasions of irritation to the Jews were constantly arising from their contact with the Roman soldiery. Detachments of troops were stationed at different points throughout Judea and Galilee, and their presence reminded the people of their own degradation as a nation. With bitterness of soul they heard the loud blast of the trumpet and saw the troops forming around the standard of Rome and bowing in homage to this symbol of her power. Collisions between the people and the soldiers were frequent, and these inflamed the popular hatred. Often as some Roman official with his guard of soldiers hastened from point to point, he would seize upon the Jewish peasants who were laboring in the field and compel them to carry burdens up the mountainside or render any other service that might be needed. This was in accordance with the Roman law and custom, and resistance to such demands only called forth taunts and cruelty. Every day deepened in the hearts of the people the longing to cast off the Roman yoke. Especially among the bold, rough-handed Galileans the spirit of insurrection was rife. Capernaum, being a border town, was the seat of a Roman garrison, and even while Jesus was teaching, the sight of a company of soldiers recalled to His hearers the bitter thought of Israel’s humiliation. The people looked eagerly to Christ, hoping that He was the One who was to humble the pride of Rome.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Resist not him that is evil: but whosoever smiteth thee on thy right cheek, turn to him the other also.”—Matthew 5:39, R. V."
         },
         {
           "pageRef": "70.1",
@@ -1342,13 +1355,14 @@
         },
         {
           "pageRef": "73.1",
-          "text": "“Who gives himself with his alms feeds three, Himself, his hungering neighbor, and Me.”",
+          "text": "“Who gives himself with his alms feeds three,\nHimself, his hungering neighbor, and Me.”",
           "targetVerses": []
         },
         {
           "pageRef": "73.2",
           "text": "The Saviour’s lesson, “Resist not him that is evil,” was a hard saying for the revengeful Jews, and they murmured against it among themselves. But Jesus now made a still stronger declaration:",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Love your enemies.”—Matthew 5:44."
         },
         {
           "pageRef": "73.3",
@@ -1394,7 +1408,8 @@
           "text": "The word “therefore” implies a conclusion, an inference from what has gone before. Jesus has been describing to His hearers the unfailing mercy and love of God, and He bids them therefore to be perfect. Because your heavenly Father “is kind unto the unthankful and to the evil” (Luke 6:35), because He has stooped to lift you up, therefore, said Jesus, you may become like Him in character, and stand without fault in the presence of men and angels.",
           "targetVerses": [
             "Luke 6:35"
-          ]
+          ],
+          "subHeading": "“Be ye therefore perfect, even as your Father which is in heaven is perfect.”—Matthew 5:48."
         },
         {
           "pageRef": "76.2",
@@ -1418,7 +1433,7 @@
         },
         {
           "pageRef": "77.3",
-          "text": "“His glory is His children’s good; His joy, His tender Fatherhood.”",
+          "text": "“His glory is His children’s good;\nHis joy, His tender Fatherhood.”",
           "targetVerses": []
         },
         {
@@ -1436,24 +1451,25 @@
             "Romans 8:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Beatitudes"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 4—The True Motive in Service"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The True Motive in Service",
+      "chapterTitle": "Chapter 4—The True Motive in Service",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 3—The Spirituality of the Law"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 5—The Lord’s Prayer"
+      },
       "paragraphs": [
         {
           "pageRef": "79.1",
           "text": "The words of Christ on the mount were an expression of that which had been the unspoken teaching of His life, but which the people had failed to comprehend. They could not understand how, having such great power, He neglected to use it in securing what they regarded as the chief good. Their spirit and motives and methods were the opposite of His. While they claimed to be very jealous for the honor of the law, self-glory was the real object which they sought; and Christ would make it manifest to them that the lover of self is a transgressor of the law.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Take heed that ye do not your righteousness before men, to be seen of them.”—Matthew 6:1, margin."
         },
         {
           "pageRef": "79.2",
@@ -1532,7 +1548,8 @@
         {
           "pageRef": "83.3",
           "text": "The Pharisees had stated hours for prayer; and when, as often came to pass, they were abroad at the appointed time, they would pause wherever they might be—perhaps in the street or the market place, amid the hurrying throngs of men—and there in a loud voice rehearse their formal prayers. Such worship, offered merely for self-glorification, called forth unsparing rebuke from Jesus. He did not, however, discountenance public prayer, for He Himself prayed with His disciples and in the presence of the multitude. But He teaches that private prayer is not to be made public. In secret devotion our prayers are to reach the ears of none but the prayer-hearing God. No curious ear is to receive the burden of such petitions.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“When thou prayest, thou shalt not be as the hypocrites are.”—Matthew 6:5."
         },
         {
           "pageRef": "84.1",
@@ -1575,7 +1592,8 @@
         {
           "pageRef": "86.1",
           "text": "The heathen looked upon their prayers as having in themselves merit to atone for sin. Hence the longer the prayer the greater the merit. If they could become holy by their own efforts they would have something in themselves in which to rejoice, some ground for boasting. This idea of prayer is an outworking of the principle of self-expiation which lies at the foundation of all systems of false religion. The Pharisees had adopted this pagan idea of prayer, and it is by no means extinct in our day, even among those who profess to be Christians. The repetition of set, customary phrases, when the heart feels no need of God, is of the same character as the “vain repetitions” of the heathen.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“When ye pray, use not vain repetitions, as the heathen do.”—Matthew 6:7."
         },
         {
           "pageRef": "86.2",
@@ -1585,7 +1603,8 @@
         {
           "pageRef": "87.1",
           "text": "The fasting which the word of God enjoins is something more than a form. It does not consist merely in refusing food, in wearing sackcloth, in sprinkling ashes upon the head. He who fasts in real sorrow for sin will never court display.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“When ye fast, be not, as the hypocrites.”—Matthew 6:16."
         },
         {
           "pageRef": "87.2",
@@ -1616,7 +1635,8 @@
         {
           "pageRef": "88.3",
           "text": "Treasure laid up on earth will not endure; thieves break through and steal; moth and rust corrupt; fire and storm sweep away your possessions. And “where your treasure is, there will your heart be also.” Treasure laid up on the earth will engross the mind to the exclusion of heavenly things.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Lay not up for yourselves treasures upon earth.”—Matthew 6:19."
         },
         {
           "pageRef": "88.4",
@@ -1671,7 +1691,8 @@
           "text": "Singleness of purpose, wholehearted devotion to God, is the condition pointed out by the Saviour’s words. Let the purpose be sincere and unwavering to discern the truth and to obey it at whatever cost, and you will receive divine enlightenment. Real piety begins when all compromise with sin is at an end. Then the language of the heart will be that of the apostle Paul: “This one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.” “I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: for whom I have suffered the loss of all things, and do count them but dung, that I may win Christ.” Philippians 3:13, 14, 8.",
           "targetVerses": [
             "Philippians 3:13"
-          ]
+          ],
+          "subHeading": "“If ... thine eye be single, thy whole body shall be full of light.”—Matthew 6:22."
         },
         {
           "pageRef": "91.3",
@@ -1703,7 +1724,8 @@
         {
           "pageRef": "93.2",
           "text": "Christ does not say that man will not or shall not serve two masters, but that he cannot. The interests of God and the interests of mammon have no union or sympathy. Just where the conscience of the Christian warns him to forbear, to deny himself, to stop, just there the worldling steps over the line, to indulge his selfish propensities. On one side of the line is the self-denying follower of Christ; on the other side is the self-indulgent world lover, pandering to fashion, engaging in frivolity, and pampering himself in forbidden pleasure. On that side of the line the Christian cannot go.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“No man can serve two masters.”—Matthew 6:24."
         },
         {
           "pageRef": "94.1",
@@ -1725,7 +1747,8 @@
         {
           "pageRef": "95.2",
           "text": "He who has given you life knows your need of food to sustain it. He who created the body is not unmindful of your need of raiment. Will not He who has bestowed the greater gift bestow also what is needed to make it complete?",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Be not anxious.”—Matthew 6:25, R. V."
         },
         {
           "pageRef": "95.3",
@@ -1734,7 +1757,7 @@
         },
         {
           "pageRef": "95.4",
-          "text": "“No sparrow falls without His care, No soul bows low but Jesus knows; For He is with us everywhere, And marks each bitter tear that flows. And He will never, never, never Forsake the soul that trusts Him ever.”",
+          "text": "“No sparrow falls without His care,\nNo soul bows low but Jesus knows;\nFor He is with us everywhere,\nAnd marks each bitter tear that flows.\nAnd He will never, never, never\nForsake the soul that trusts Him ever.”",
           "targetVerses": []
         },
         {
@@ -1775,7 +1798,8 @@
         {
           "pageRef": "98.2",
           "text": "The people who listened to the words of Christ were still anxiously watching for some announcement of the earthly kingdom. While Jesus was opening to them the treasures of heaven, the question uppermost in many minds was, How will a connection with Him advance our prospects in the world? Jesus shows that in making the things of the world their supreme anxiety they were like the heathen nations about them, living as if there were no God, whose tender care is over His creatures.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Seek ye first the kingdom of God.”—Matthew 6:33."
         },
         {
           "pageRef": "99.1",
@@ -1806,7 +1830,8 @@
         {
           "pageRef": "100.1",
           "text": "If you have given yourself to God, to do His work, you have no need to be anxious for tomorrow. He whose servant you are, knows the end from the beginning. The events of tomorrow, which are hidden from your view, are open to the eyes of Him who is omnipotent.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Be not therefore anxious for the morrow.... Sufficient unto the day is the evil thereof.”—Matthew 6:34, R. V."
         },
         {
           "pageRef": "100.2",
@@ -1833,24 +1858,25 @@
           "text": "If you will seek the Lord and be converted every day; if you will of your own spiritual choice be free and joyous in God; if with gladsome consent of heart to His gracious call you come wearing the yoke of Christ,—the yoke of obedience and service,—all your murmurings will be stilled, all your difficulties will be removed, all the perplexing problems that now confront you will be solved.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 3—The Spirituality of the Law"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 5—The Lord’s Prayer"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "The Lord’s Prayer",
+      "chapterTitle": "Chapter 5—The Lord’s Prayer",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 4—The True Motive in Service"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 6—Not Judging, but Doing"
+      },
       "paragraphs": [
         {
           "pageRef": "102.1",
           "text": "The Lord’s Prayer was twice given by our Saviour, first to the multitude in the Sermon on the Mount, and again, some months later, to the disciples alone. The disciples had been for a short time absent from their Lord, when on their return they found Him absorbed in communion with God. Seeming unconscious of their presence, He continued praying aloud. The Saviour’s face was irradiated with a celestial brightness. He seemed to be in the very presence of the Unseen, and there was a living power in His words as of one who spoke with God.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“After this manner therefore pray ye.”—Matthew 6:9."
         },
         {
           "pageRef": "102.2",
@@ -1874,7 +1900,8 @@
           "text": "Jesus teaches us to call His Father our Father. He is not ashamed to call us brethren. Hebrews 2:11. So ready, so eager, is the Saviour’s heart to welcome us as members of the family of God, that in the very first words we are to use in approaching God He places the assurance of our divine relationship, “Our Father.”",
           "targetVerses": [
             "Hebrews 2:11"
-          ]
+          ],
+          "subHeading": "“When ye pray, say, Our Father.”—Luke 11:2."
         },
         {
           "pageRef": "104.1",
@@ -1935,7 +1962,8 @@
           "text": "To hallow the name of the Lord requires that the words in which we speak of the Supreme Being be uttered with reverence. “Holy and reverend is His name.” Psalm 111:9. We are never in any manner to treat lightly the titles or appellations of the Deity. In prayer we enter the audience chamber of the Most High; and we should come before Him with holy awe. The angels veil their faces in His presence. The cherubim and the bright and holy seraphim approach His throne with solemn reverence. How much more should we, finite, sinful beings, come in a reverent manner before the Lord, our Maker!",
           "targetVerses": [
             "Psalm 111:9"
-          ]
+          ],
+          "subHeading": "“Hallowed be Thy name.”—Matthew 6:9."
         },
         {
           "pageRef": "106.3",
@@ -1956,7 +1984,8 @@
         {
           "pageRef": "107.2",
           "text": "God is our Father, who loves and cares for us as His children; He is also the great King of the universe. The interests of His kingdom are our interests, and we are to work for its upbuilding.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Thy kingdom come.”—Matthew 6:10."
         },
         {
           "pageRef": "107.3",
@@ -1991,7 +2020,8 @@
         {
           "pageRef": "109.1",
           "text": "The will of God is expressed in the precepts of His holy law, and the principles of this law are the principles of heaven. The angels of heaven attain unto no higher knowledge than to know the will of God, and to do His will is the highest service that can engage their powers.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Thy will be done in earth, as it is in heaven.”—Matthew 6:10."
         },
         {
           "pageRef": "109.2",
@@ -2012,7 +2042,8 @@
           "text": "The first half of the prayer Jesus has taught us is in regard to the name and kingdom and will of God—that His name may be honored, His kingdom established, His will performed. When you have thus made God’s service your first interest, you may ask with confidence that your own needs may be supplied. If you have renounced self and given yourself to Christ you are a member of the family of God, and everything in the Father’s house is for you. All the treasures of God are opened to you, both the world that now is and that which is to come. The ministry of angels, the gift of His Spirit, the labors of His servants—all are for you. The world, with everything in it, is yours so far as it can do you good. Even the enmity of the wicked will prove a blessing by disciplining you for heaven. If “ye are Christ’s,” “all things are yours.” 1 Corinthians 3:23, 21.",
           "targetVerses": [
             "1 Corinthians 3:23"
-          ]
+          ],
+          "subHeading": "“Give us this day our daily bread.”—Matthew 6:11."
         },
         {
           "pageRef": "110.3",
@@ -2060,7 +2091,8 @@
         {
           "pageRef": "113.2",
           "text": "Jesus teaches that we can receive forgiveness from God only as we forgive others. It is the love of God that draws us unto Him, and that love cannot touch our hearts without creating love for our brethren.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Forgive us our sins; for we also forgive everyone that is indebted to us.”—Luke 11:4."
         },
         {
           "pageRef": "113.3",
@@ -2105,7 +2137,8 @@
           "text": "Temptation is enticement to sin, and this does not proceed from God, but from Satan and from the evil of our own hearts. “God cannot be tempted with evil, and He Himself tempteth no man.” James 1:13 , R.V.",
           "targetVerses": [
             "James 1:13"
-          ]
+          ],
+          "subHeading": "“Bring us not into temptation, but deliver us from the evil one.”—Matthew 6:13, R. V."
         },
         {
           "pageRef": "116.3",
@@ -2169,7 +2202,8 @@
           "text": "The last like the first sentence of the Lord’s Prayer, points to our Father as above all power and authority and every name that is named. The Saviour beheld the years that stretched out before His disciples, not, as they had dreamed, lying in the sunshine of worldly prosperity and honor, but dark with the tempests of human hatred and satanic wrath. Amid national strife and ruin, the steps of the disciples would be beset with perils, and often their hearts would be oppressed by fear. They were to see Jerusalem a desolation, the temple swept away, its worship forever ended, and Israel scattered to all lands, like wrecks on a desert shore. Jesus said, “Ye shall hear of wars and rumors of wars.” “Nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places. All these are the beginning of sorrows.” Matthew 24:6-8. Yet Christ’s followers were not to fear that their hope was lost or that God had forsaken the earth. The power and the glory belong unto Him whose great purposes would still move on unthwarted toward their consummation. In the prayer that breathes their daily wants, the disciples of Christ were directed to look above all the power and dominion of evil, unto the Lord their God, whose kingdom ruleth over all and who is their Father and everlasting Friend.",
           "targetVerses": [
             "Matthew 24:6"
-          ]
+          ],
+          "subHeading": "“Thine is the kingdom, and the power, and the glory.”—Matthew 6:13."
         },
         {
           "pageRef": "120.2",
@@ -2190,24 +2224,21 @@
             "1 Chronicles 29:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 4—The True Motive in Service"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 6—Not Judging, but Doing"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Not Judging, but Doing",
+      "chapterTitle": "Chapter 6—Not Judging, but Doing",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 5—The Lord’s Prayer"
+      },
       "paragraphs": [
         {
           "pageRef": "123.1",
           "text": "The effort to earn salvation by one’s own works inevitably leads men to pile up human exactions as a barrier against sin. For, seeing that they fail to keep the law, they will devise rules and regulations of their own to force themselves to obey. All this turns the mind away from God to self. His love dies out of the heart, and with it perishes love for his fellow men. A system of human invention, with its multitudinous exactions, will lead its advocates to judge all who come short of the prescribed human standard. The atmosphere of selfish and narrow criticism stifles the noble and generous emotions, and causes men to become self-centered judges and petty spies.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Judge not, that ye be not judged.”—Matthew 7:1."
         },
         {
           "pageRef": "123.2",
@@ -2235,13 +2266,14 @@
         },
         {
           "pageRef": "124.3",
-          "text": "“These clumsy feet, still in the mire, Go crushing blossoms without end; These hard, well-meaning hands we thrust Among the heartstrings of a friend.”",
+          "text": "“These clumsy feet, still in the mire,\nGo crushing blossoms without end;\nThese hard, well-meaning hands we thrust\nAmong the heartstrings of a friend.”",
           "targetVerses": []
         },
         {
           "pageRef": "125.1",
           "text": "Even the sentence, “Thou that judgest doest the same things,” does not reach the magnitude of his sin who presumes to criticize and condemn his brother. Jesus said, “Why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye?”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Why beholdest thou the mote that is in thy brother’s eye?”—Matthew 7:3."
         },
         {
           "pageRef": "125.2",
@@ -2304,7 +2336,8 @@
         {
           "pageRef": "129.1",
           "text": "Jesus here refers to a class who have no desire to escape from the slavery of sin. By indulgence in the corrupt and vile their natures have become so degraded that they cling to the evil and will not be separated from it. The servants of Christ should not allow themselves to be hindered by those who would make the gospel only a matter of contention and ridicule.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Give not that which is holy unto the dogs.”—Matthew 7:6."
         },
         {
           "pageRef": "129.2",
@@ -2314,7 +2347,8 @@
         {
           "pageRef": "130.1",
           "text": "To leave no chance for unbelief, misunderstanding, or misinterpretation of His words, the Lord repeats the thrice-given promise. He longs to have those who would seek after God believe in Him who is able to do all things. Therefore He adds, “For everyone that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you.”—Matthew 7:7."
         },
         {
           "pageRef": "130.2",
@@ -2370,7 +2404,8 @@
         {
           "pageRef": "134.1",
           "text": "On the assurance of the love of God toward us, Jesus enjoins love to one another, in one comprehensive principle covering all the relations of human fellowship.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Therefore all things whatsoever ye would that men should do to you, do ye even so to them.”—Matthew 7:12."
         },
         {
           "pageRef": "134.2",
@@ -2436,7 +2471,8 @@
         {
           "pageRef": "138.1",
           "text": "In the time of Christ the people of Palestine lived in walled towns, which were mostly situated upon hills or mountains. The gates, which were closed at sunset, were approached by steep, rocky roads, and the traveler journeying homeward at the close of the day often had to press his way in eager haste up the difficult ascent in order to reach the gate before nightfall. The loiterer was left without.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Strait is the gate, and narrow is the way, which leadeth unto life.”—Matthew 7:14."
         },
         {
           "pageRef": "138.2",
@@ -2480,7 +2516,8 @@
         {
           "pageRef": "141.1",
           "text": "The belated traveler, hurrying to reach the city gate by the going down of the sun, could not turn aside for any attractions by the way. His whole mind was bent on the one purpose of entering the gate. The same intensity of purpose, said Jesus, is required in the Christian life. I have opened to you the glory of character, which is the true glory of My kingdom. It offers you no promise of earthly dominion; yet it is worthy of your supreme desire and effort. I do not call you to battle for the supremacy of the world’s great empire, but do not therefore conclude that there is no battle to be fought nor victories to be won. I bid you strive, agonize, to enter into My spiritual kingdom.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Strive to enter in at the strait gate.”—Luke 13:24."
         },
         {
           "pageRef": "141.2",
@@ -2532,7 +2569,8 @@
         {
           "pageRef": "145.1",
           "text": "Teachers of falsehood will arise to draw you away from the narrow path and the strait gate. Beware of them; though concealed in sheep’s clothing, inwardly they are ravening wolves. Jesus gives a test by which false teachers may be distinguished from the true. “Ye shall know them by their fruits,” He says. “Do men gather grapes of thorns, or figs of thistles?”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“Beware of false prophets.”—Matthew 7:15."
         },
         {
           "pageRef": "145.2",
@@ -2571,7 +2609,8 @@
         {
           "pageRef": "147.1",
           "text": "The people had been deeply moved by the words of Christ. The divine beauty of the principles of truth attracted them; and Christ’s solemn warnings had come to them as the voice of the heart-searching God. His words had struck at the very root of their former ideas and opinions; to obey His teaching would require a change in all their habits of thought and action. It would bring them into collision with their religious teachers; for it would involve the overthrow of the whole structure which for generations the rabbis had been rearing. Therefore, while the hearts of the people responded to His words, few were ready to accept them as the guide of life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "“It fell not; for it was founded upon the rock.”—Matthew 7:25, R. V."
         },
         {
           "pageRef": "147.2",
@@ -2622,7 +2661,7 @@
         },
         {
           "pageRef": "150.3",
-          "text": "“That which shares the life of God, With Him surviveth all.”",
+          "text": "“That which shares the life of God,\nWith Him surviveth all.”",
           "targetVerses": []
         },
         {
@@ -2654,11 +2693,7 @@
             "Isaiah 28:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 5—The Lord’s Prayer"
-      }
+      ]
     }
   ]
 }

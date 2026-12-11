@@ -6,47 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Patriarchs and Prophets",
-      "paragraphs": [
-        {
-          "pageRef": "17.1",
-          "text": "The publishers send out this work from a conviction that it throws light upon a subject of paramount importance and universal interest, and one on which light is to be greatly desired; that it presents truths too little known or too widely ignored. The great controversy between truth and error, between light and darkness, between the power of God and the attempted usurpations of the enemy of all righteousness, is the one great spectacle which it is reasonable to suppose must engage the attention of all worlds. That such a controversy exists as the result of sin, that it is to pass through various stages of progress, and end at last in a manner to redound to the glory of God and the higher exaltation of His loyal servants, is as certain as that the Bible is a revelation from God to men. That word reveals the great features of this controversy, a conflict which embraces the redemption of a world; and there are special epochs when these questions assume unwonted interest, and it becomes a matter of the first importance to understand our relation thereto.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.2",
-          "text": "Such a time is the present, for all things indicate that we may now confidently cherish the hope that this long controversy is drawing near its close. Yet many now seem disposed to relegate to the realm of fable that portion of the record opening to our view the steps by which our world became involved in this great issue; and others, though avoiding this extreme view, seem nevertheless inclined to regard it as obsolete and unimportant, and are thus led to treat it with neglect.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.3",
-          "text": "But who would not wish to look into the secret causes of so strange a defection; to discern its spirit, to mark its consequences, and to learn how to avoid its results? With such themes this volume deals. It tends to foster a living interest in those portions of God’s word most often neglected. It clothes with new meaning the promises and prophecies of the sacred record, vindicates the ways of God in dealing with rebellion, and shows forth the wonderful grace of God in devising a way of salvation for sinful man. Thus we are taken down in the history of this work to a time when the plans and purposes of God had been clearly unfolded to the chosen people.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "18.1",
-          "text": "Though dealing with themes so exalted, themes that stir the heart to its depths and awaken the liveliest emotions of the mind, the style of the book is lucid, and the language plain and direct. We commend this volume to all who take pleasure in studying the divine plan of human redemption and who feel any interest in the relation of their own souls to Christ’s atoning work; and to all others we commend it, that it may awaken in them an interest in these things.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "18.2",
-          "text": "That its perusal may be blessed to the good of those who read, and result in turning the feet of many into the way of life, is the earnest prayer of the—",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "18.3",
-          "text": "Patriarchs and Prophets Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Introduction"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Introduction",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 1—Why was Sin Permitted?"
+      },
       "paragraphs": [
         {
           "pageRef": "19.1",
@@ -212,19 +189,19 @@
           "text": "All things are to be treated according to the apostle’s rule: “Prove all things; hold fast that which is good;” and to be tested by the Saviour’s standard: “By their fruits ye shall know them.” Appealing to this standard in behalf of what claims to be a manifestation of the gift of prophecy, we commend this volume to the consideration of those who believe that the Bible is the word of God, and that the church is the body of which Christ is head.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Patriarchs and Prophets"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 1—Why was Sin Permitted?"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Why was Sin Permitted?",
+      "chapterTitle": "Chapter 1—Why was Sin Permitted?",
+      "prevChapter": {
+        "number": 2,
+        "title": "Introduction"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 2—The Creation"
+      },
       "paragraphs": [
         {
           "pageRef": "33.1",
@@ -243,7 +220,7 @@
         },
         {
           "pageRef": "33.3",
-          "text": "“Strong is Thy hand, and high is Thy right hand.Righteousness and judgment are the foundation of Thy throne:Mercy and truth go before Thy face.Blessed is the people that know the joyful sound:They walk, O Lord, in the light of Thy countenance.In Thy name do they rejoice all the day:And in Thy righteousness are they exalted.For Thou art the glory of their strength: ...For our shield belongeth unto Jehovah,And our king to the Holy One.” Psalm 89:13-18, R.V. [Note: In this text and in some other Bible quotations used in this book the word “Jehovah” is employed instead of “Lord,” as rendered in the American Supplement to the Revised Version.]",
+          "text": "“Strong is Thy hand, and high is Thy right hand.\nRighteousness and judgment are the foundation of Thy throne:\nMercy and truth go before Thy face.\nBlessed is the people that know the joyful sound:\nThey walk, O Lord, in the light of Thy countenance.\nIn Thy name do they rejoice all the day:\nAnd in Thy righteousness are they exalted.\nFor Thou art the glory of their strength: ...\nFor our shield belongeth unto Jehovah,\nAnd our king to the Holy One.” Psalm 89:13-18, R.V. [Note: In this text and in some other Bible quotations used in this book the word “Jehovah” is employed instead of “Lord,” as rendered in the American Supplement to the Revised Version.]",
           "targetVerses": [
             "Psalm 89:13"
           ]
@@ -407,19 +384,19 @@
             "Deuteronomy 32:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Introduction"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Creation"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Creation",
+      "chapterTitle": "Chapter 2—The Creation",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 1—Why was Sin Permitted?"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 3—The Temptation and Fall"
+      },
       "paragraphs": [
         {
           "pageRef": "44.1",
@@ -559,18 +536,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 1—Why was Sin Permitted?"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 3—The Temptation and Fall"
-      }
+      "basedOn": "This chapter is based on Genesis 1 and 2."
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Temptation and Fall",
+      "chapterTitle": "Chapter 3—The Temptation and Fall",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 2—The Creation"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 4—The Plan of Redemption"
+      },
       "paragraphs": [
         {
           "pageRef": "52.1",
@@ -779,18 +757,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Creation"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 4—The Plan of Redemption"
-      }
+      "basedOn": "This chapter is based on Genesis 3."
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The Plan of Redemption",
+      "chapterTitle": "Chapter 4—The Plan of Redemption",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 3—The Temptation and Fall"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 5—Cain and Abel Tested"
+      },
       "paragraphs": [
         {
           "pageRef": "63.1",
@@ -936,19 +915,19 @@
           "text": "If the law could be changed, man might have been saved without the sacrifice of Christ; but the fact that it was necessary for Christ to give His life for the fallen race, proves that the law of God will not release the sinner from its claims upon him. It is demonstrated that the wages of sin is death. When Christ died, the destruction of Satan was made certain. But if the law was abolished at the cross, as many claim, then the agony and death of God’s dear Son were endured only to give to Satan just what he asked; then the prince of evil triumphed, his charges against the divine government were sustained. The very fact that Christ bore the penalty of man’s transgression is a mighty argument to all created intelligences that the law is changeless; that God is righteous, merciful, and self-denying; and that infinite justice and mercy unite in the administration of His government.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 3—The Temptation and Fall"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 5—Cain and Abel Tested"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Cain and Abel Tested",
+      "chapterTitle": "Chapter 5—Cain and Abel Tested",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 4—The Plan of Redemption"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 6—Seth and Enoch"
+      },
       "paragraphs": [
         {
           "pageRef": "71.1",
@@ -1072,18 +1051,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 4—The Plan of Redemption"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 6—Seth and Enoch"
-      }
+      "basedOn": "This chapter is based on Genesis 4: 1-15."
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Seth and Enoch",
+      "chapterTitle": "Chapter 6—Seth and Enoch",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 5—Cain and Abel Tested"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 7—The Flood"
+      },
       "paragraphs": [
         {
           "pageRef": "80.1",
@@ -1246,18 +1226,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 5—Cain and Abel Tested"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 7—The Flood"
-      }
+      "basedOn": "This chapter is based on Genesis 4:25 to 6:2."
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Flood",
+      "chapterTitle": "Chapter 7—The Flood",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 6—Seth and Enoch"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 8—After the Flood"
+      },
       "paragraphs": [
         {
           "pageRef": "90.1",
@@ -1456,18 +1437,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 6—Seth and Enoch"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 8—After the Flood"
-      }
+      "basedOn": "This chapter is based on Genesis 6 and 7."
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "After the Flood",
+      "chapterTitle": "Chapter 8—After the Flood",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 7—The Flood"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 9—The Literal Week"
+      },
       "paragraphs": [
         {
           "pageRef": "105.1",
@@ -1578,18 +1560,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 7—The Flood"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 9—The Literal Week"
-      }
+      "basedOn": "This chapter is based on Genesis 7:20 to 9:17."
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "The Literal Week",
+      "chapterTitle": "Chapter 9—The Literal Week",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 8—After the Flood"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 10—The Tower of Babel"
+      },
       "paragraphs": [
         {
           "pageRef": "111.1",
@@ -1704,19 +1687,19 @@
             "Romans 1:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 8—After the Flood"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 10—The Tower of Babel"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Tower of Babel",
+      "chapterTitle": "Chapter 10—The Tower of Babel",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 9—The Literal Week"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 11—The Call of Abraham"
+      },
       "paragraphs": [
         {
           "pageRef": "117.1",
@@ -1838,18 +1821,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 9—The Literal Week"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 11—The Call of Abraham"
-      }
+      "basedOn": "This chapter is based on Genesis 9:25-27; 11:1-9."
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "The Call of Abraham",
+      "chapterTitle": "Chapter 11—The Call of Abraham",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 10—The Tower of Babel"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 12—Abraham in Canaan"
+      },
       "paragraphs": [
         {
           "pageRef": "125.1",
@@ -1951,18 +1935,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 10—The Tower of Babel"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 12—Abraham in Canaan"
-      }
+      "basedOn": "This chapter is based on Genesis 12."
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Abraham in Canaan",
+      "chapterTitle": "Chapter 12—Abraham in Canaan",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 11—The Call of Abraham"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 13—The Test of Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "132.1",
@@ -2188,18 +2173,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 11—The Call of Abraham"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 13—The Test of Faith"
-      }
+      "basedOn": "This chapter is based on Genesis 13 to 15; 17:1-16; 18."
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "The Test of Faith",
+      "chapterTitle": "Chapter 13—The Test of Faith",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 12—Abraham in Canaan"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 14—Destruction of Sodom"
+      },
       "paragraphs": [
         {
           "pageRef": "145.1",
@@ -2364,18 +2350,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 12—Abraham in Canaan"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 14—Destruction of Sodom"
-      }
+      "basedOn": "This chapter is based on Genesis 16; 17: 18-20; 21:1-14; 22:1-19."
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Destruction of Sodom",
+      "chapterTitle": "Chapter 14—Destruction of Sodom",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 13—The Test of Faith"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 15—The Marriage of Isaac"
+      },
       "paragraphs": [
         {
           "pageRef": "156.1",
@@ -2613,18 +2600,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 13—The Test of Faith"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 15—The Marriage of Isaac"
-      }
+      "basedOn": "This chapter is based on Genesis 19."
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The Marriage of Isaac",
+      "chapterTitle": "Chapter 15—The Marriage of Isaac",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 14—Destruction of Sodom"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 16—Jacob and Esau"
+      },
       "paragraphs": [
         {
           "pageRef": "171.1",
@@ -2738,18 +2726,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 14—Destruction of Sodom"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 16—Jacob and Esau"
-      }
+      "basedOn": "This chapter is based on Genesis 24."
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Jacob and Esau",
+      "chapterTitle": "Chapter 16—Jacob and Esau",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 15—The Marriage of Isaac"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 17—Jacob’s Flight and Exile"
+      },
       "paragraphs": [
         {
           "pageRef": "177.1",
@@ -2846,18 +2835,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 15—The Marriage of Isaac"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 17—Jacob’s Flight and Exile"
-      }
+      "basedOn": "This chapter is based on Genesis 25: 19-34; 27."
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Jacob’s Flight and Exile",
+      "chapterTitle": "Chapter 17—Jacob’s Flight and Exile",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 16—Jacob and Esau"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 18—The Night of Wrestling"
+      },
       "paragraphs": [
         {
           "pageRef": "183.1",
@@ -3048,18 +3038,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 16—Jacob and Esau"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 18—The Night of Wrestling"
-      }
+      "basedOn": "This chapter is based on Genesis 28 to 31."
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "The Night of Wrestling",
+      "chapterTitle": "Chapter 18—The Night of Wrestling",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 17—Jacob’s Flight and Exile"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 19—The Return to Canaan"
+      },
       "paragraphs": [
         {
           "pageRef": "195.1",
@@ -3187,18 +3178,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 17—Jacob’s Flight and Exile"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 19—The Return to Canaan"
-      }
+      "basedOn": "This chapter is based on Genesis 32 and 33."
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "The Return to Canaan",
+      "chapterTitle": "Chapter 19—The Return to Canaan",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 18—The Night of Wrestling"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 20—Joseph in Egypt"
+      },
       "paragraphs": [
         {
           "pageRef": "204.1",
@@ -3377,18 +3369,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 18—The Night of Wrestling"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 20—Joseph in Egypt"
-      }
+      "basedOn": "This chapter is based on Genesis 34; 35; 37."
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Joseph in Egypt",
+      "chapterTitle": "Chapter 20—Joseph in Egypt",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 19—The Return to Canaan"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 21—Joseph and His Brothers"
+      },
       "paragraphs": [
         {
           "pageRef": "213.1",
@@ -3532,18 +3525,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 19—The Return to Canaan"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 21—Joseph and His Brothers"
-      }
+      "basedOn": "This chapter is based on Genesis 39 to 41."
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Joseph and His Brothers",
+      "chapterTitle": "Chapter 21—Joseph and His Brothers",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 20—Joseph in Egypt"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 22—Moses"
+      },
       "paragraphs": [
         {
           "pageRef": "224.1",
@@ -3757,7 +3751,7 @@
         },
         {
           "pageRef": "235.3",
-          "text": "“Reuben, thou art my first-born, My might, and the beginning of my strength, The excellency of dignity, and the excellency of power.”",
+          "text": "“Reuben, thou art my first-born,\nMy might, and the beginning of my strength,\nThe excellency of dignity, and the excellency of power.”",
           "targetVerses": []
         },
         {
@@ -3767,7 +3761,7 @@
         },
         {
           "pageRef": "235.5",
-          "text": "“Unstable as water, Thou shalt not excel.”",
+          "text": "“Unstable as water,\nThou shalt not excel.”",
           "targetVerses": []
         },
         {
@@ -3782,7 +3776,7 @@
         },
         {
           "pageRef": "235.8",
-          "text": "“I will divide them in Jacob, And scatter them in Israel.”",
+          "text": "“I will divide them in Jacob,\nAnd scatter them in Israel.”",
           "targetVerses": []
         },
         {
@@ -3797,7 +3791,7 @@
         },
         {
           "pageRef": "236.2",
-          "text": "“Judah, thou art he whom thy brethren shall praise:Thy hand shall be in the neck of thine enemies;Thy father’s children shall bow down before thee.Judah is a lion’s whelp:From the prey, my son, thou art gone up:He stooped down, he couched as a lion,And as an old lion: who shall rouse him up?The scepter shall not depart from Judah,Nor a lawgiver from between his feet,Until Shiloh come;And unto Him shall the gathering of the people be.”",
+          "text": "“Judah, thou art he whom thy brethren shall praise:\nThy hand shall be in the neck of thine enemies;\nThy father’s children shall bow down before thee.\nJudah is a lion’s whelp:\nFrom the prey, my son, thou art gone up:\nHe stooped down, he couched as a lion,\nAnd as an old lion: who shall rouse him up?\nThe scepter shall not depart from Judah,\nNor a lawgiver from between his feet,\nUntil Shiloh come;\nAnd unto Him shall the gathering of the people be.”",
           "targetVerses": []
         },
         {
@@ -3812,7 +3806,7 @@
         },
         {
           "pageRef": "236.5",
-          "text": "“Joseph is a fruitful bough, Even a fruitful bough by a well; Whose branches run over the wall: The archers have sorely grieved him, And shot at him, and hated him: But his bow abode in strength, And the arms of his hands were made strong By the hands of the mighty God of Jacob; (From thence is the shepherd, the stone of Israel;). Even by the God of thy father, who shall help thee; And by the Almighty, who shall bless thee With blessings of heaven above, Blessings of the deep that lieth under, Blessings of the breasts, and of the womb: The blessings of thy father have prevailed Above the blessings of my progenitors Unto the utmost bound of the everlasting hills: They shall be on the head of Joseph, And on the crown of the head of him that was separate from his brethren.”",
+          "text": "“Joseph is a fruitful bough,\nEven a fruitful bough by a well;\nWhose branches run over the wall:\nThe archers have sorely grieved him,\nAnd shot at him, and hated him:\nBut his bow abode in strength,\nAnd the arms of his hands were made strong\nBy the hands of the mighty God of Jacob;\n(From thence is the shepherd, the stone of Israel;). Even by the God of thy father, who shall help thee;\nAnd by the Almighty, who shall bless thee\nWith blessings of heaven above,\nBlessings of the deep that lieth under,\nBlessings of the breasts, and of the womb:\nThe blessings of thy father have prevailed\nAbove the blessings of my progenitors\nUnto the utmost bound of the everlasting hills:\nThey shall be on the head of Joseph,\nAnd on the crown of the head of him that was separate from\nhis brethren.”",
           "targetVerses": []
         },
         {
@@ -3881,18 +3875,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 20—Joseph in Egypt"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 22—Moses"
-      }
+      "basedOn": "This chapter is based on Genesis 41:54-56; 42 to 50."
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Moses",
+      "chapterTitle": "Chapter 22—Moses",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 21—Joseph and His Brothers"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 23—The Plagues of Egypt"
+      },
       "paragraphs": [
         {
           "pageRef": "241.1",
@@ -4147,18 +4142,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 21—Joseph and His Brothers"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 23—The Plagues of Egypt"
-      }
+      "basedOn": "This chapter is based on Exodus 1 to 4."
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "The Plagues of Egypt",
+      "chapterTitle": "Chapter 23—The Plagues of Egypt",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 22—Moses"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 24—The Passover"
+      },
       "paragraphs": [
         {
           "pageRef": "257.1",
@@ -4422,18 +4418,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 22—Moses"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 24—The Passover"
-      }
+      "basedOn": "This chapter is based on Exodus 5 to 10."
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "The Passover",
+      "chapterTitle": "Chapter 24—The Passover",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 23—The Plagues of Egypt"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 25—The Exodus"
+      },
       "paragraphs": [
         {
           "pageRef": "273.1",
@@ -4538,18 +4535,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 23—The Plagues of Egypt"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 25—The Exodus"
-      }
+      "basedOn": "This chapter is based on Exodus 11; 12: 1-32."
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "The Exodus",
+      "chapterTitle": "Chapter 25—The Exodus",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 24—The Passover"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 26—From the Red Sea to Sinai"
+      },
       "paragraphs": [
         {
           "pageRef": "281.1",
@@ -4659,7 +4657,7 @@
         },
         {
           "pageRef": "288.1",
-          "text": "“I will sing unto Jehovah, for He hath triumphed gloriously; The horse and his rider hath He thrown into the sea. The Lord is my strength and my song, And He is become my salvation: This is my God, and I will praise Him; My father’s God, and I will exalt Him. The Lord is a man of war: Jehovah is His name. Pharaoh’s chariots and his host hath He cast into the sea: And his chosen captains are sunk in the Red Sea. The deeps cover them: They went down into the depths like a stone. Thy right hand, O Lord, is glorious in power, Thy right hand, O Lord, dasheth in pieces the enemy.... Who is like unto Thee, O Lord, among the gods? Who is like Thee, glorious in holiness, Fearful in praises, doing wonders? ... Thou in Thy mercy hast led the people which Thou has redeemed: Thou hast guided them in Thy strength to Thy holy habitation. The peoples have heard, they tremble.... Terror and dread falleth upon them; By the greatness of Thine arm they are as still as a stone; Till Thy people pass over, O Lord, Till the people pass over which Thou hast purchased. Thou shalt bring them in, and plant them in the mountain of Thine inheritance, The place, O Lord, which Thou hast made for Thee to dwell in.” Exodus 15:1-16, R.V.",
+          "text": "“I will sing unto Jehovah, for He hath triumphed gloriously;\nThe horse and his rider hath He thrown into the sea.\nThe Lord is my strength and my song,\nAnd He is become my salvation:\nThis is my God, and I will praise Him;\nMy father’s God, and I will exalt Him.\nThe Lord is a man of war:\nJehovah is His name. Pharaoh’s chariots and his host hath He cast into the sea:\nAnd his chosen captains are sunk in the Red Sea.\nThe deeps cover them:\nThey went down into the depths like a stone.\nThy right hand, O Lord, is glorious in power,\nThy right hand, O Lord, dasheth in pieces the enemy....\nWho is like unto Thee, O Lord, among the gods?\nWho is like Thee, glorious in holiness,\nFearful in praises, doing wonders? ...\nThou in Thy mercy hast led the people which Thou has redeemed:\nThou hast guided them in Thy strength to Thy holy habitation.\nThe peoples have heard, they tremble....\nTerror and dread falleth upon them;\nBy the greatness of Thine arm they are as still as a stone;\nTill Thy people pass over, O Lord,\nTill the people pass over which Thou hast purchased.\nThou shalt bring them in, and plant them in the mountain of\nThine inheritance,\nThe place, O Lord, which Thou hast made for Thee to dwell in.” Exodus 15:1-16, R.V.",
           "targetVerses": [
             "Exodus 15:1"
           ]
@@ -4709,18 +4707,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 24—The Passover"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 26—From the Red Sea to Sinai"
-      }
+      "basedOn": "This chapter is based on Exodus 12:34-51; 13 to 15."
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "From the Red Sea to Sinai",
+      "chapterTitle": "Chapter 26—From the Red Sea to Sinai",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 25—The Exodus"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 27—The Law Given to Israel"
+      },
       "paragraphs": [
         {
           "pageRef": "291.1",
@@ -4915,18 +4914,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 25—The Exodus"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 27—The Law Given to Israel"
-      }
+      "basedOn": "This chapter is based on Exodus 15:22-27; 16 to 18."
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "The Law Given to Israel",
+      "chapterTitle": "Chapter 27—The Law Given to Israel",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 26—From the Red Sea to Sinai"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 28—Idolatry at Sinai"
+      },
       "paragraphs": [
         {
           "pageRef": "303.1",
@@ -5222,18 +5222,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 26—From the Red Sea to Sinai"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 28—Idolatry at Sinai"
-      }
+      "basedOn": "This chapter is based on Exodus 19 to 24."
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Idolatry at Sinai",
+      "chapterTitle": "Chapter 28—Idolatry at Sinai",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 27—The Law Given to Israel"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 29—Satan’s Enmity Against the Law"
+      },
       "paragraphs": [
         {
           "pageRef": "315.1",
@@ -5491,18 +5492,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 27—The Law Given to Israel"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 29—Satan’s Enmity Against the Law"
-      }
+      "basedOn": "This chapter is based on Exodus 32 to 34."
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Satan’s Enmity Against the Law",
+      "chapterTitle": "Chapter 29—Satan’s Enmity Against the Law",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 28—Idolatry at Sinai"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 30—The Tabernacle and Its Services"
+      },
       "paragraphs": [
         {
           "pageRef": "331.1",
@@ -5730,19 +5732,19 @@
             "Isaiah 61:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 28—Idolatry at Sinai"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 30—The Tabernacle and Its Services"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Tabernacle and Its Services",
+      "chapterTitle": "Chapter 30—The Tabernacle and Its Services",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 29—Satan’s Enmity Against the Law"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 31—The Sin of Nadab and Abihu"
+      },
       "paragraphs": [
         {
           "pageRef": "343.1",
@@ -6023,18 +6025,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 29—Satan’s Enmity Against the Law"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 31—The Sin of Nadab and Abihu"
-      }
+      "basedOn": "This chapter is based on Exodus 25 to 40; Leviticus 4 and 16."
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "The Sin of Nadab and Abihu",
+      "chapterTitle": "Chapter 31—The Sin of Nadab and Abihu",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 30—The Tabernacle and Its Services"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 32—The Law and the Covenants"
+      },
       "paragraphs": [
         {
           "pageRef": "359.1",
@@ -6091,18 +6094,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 30—The Tabernacle and Its Services"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 32—The Law and the Covenants"
-      }
+      "basedOn": "This chapter is based on Leviticus 10:1-11."
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "The Law and the Covenants",
+      "chapterTitle": "Chapter 32—The Law and the Covenants",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 31—The Sin of Nadab and Abihu"
+      },
+      "nextChapter": {
+        "number": 35,
+        "title": "Chapter 33—From Sinai to Kadesh"
+      },
       "paragraphs": [
         {
           "pageRef": "363.1",
@@ -6327,19 +6331,19 @@
             "James 1:17"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 31—The Sin of Nadab and Abihu"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 33—From Sinai to Kadesh"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "From Sinai to Kadesh",
+      "chapterTitle": "Chapter 33—From Sinai to Kadesh",
+      "prevChapter": {
+        "number": 34,
+        "title": "Chapter 32—The Law and the Covenants"
+      },
+      "nextChapter": {
+        "number": 36,
+        "title": "Chapter 34—The Twelve Spies"
+      },
       "paragraphs": [
         {
           "pageRef": "374.1",
@@ -6592,18 +6596,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 32—The Law and the Covenants"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 34—The Twelve Spies"
-      }
+      "basedOn": "This chapter is based on Numbers 11 and 12."
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "The Twelve Spies",
+      "chapterTitle": "Chapter 34—The Twelve Spies",
+      "prevChapter": {
+        "number": 35,
+        "title": "Chapter 33—From Sinai to Kadesh"
+      },
+      "nextChapter": {
+        "number": 37,
+        "title": "Chapter 35—The Rebellion of Korah"
+      },
       "paragraphs": [
         {
           "pageRef": "387.1",
@@ -6745,18 +6750,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 33—From Sinai to Kadesh"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 35—The Rebellion of Korah"
-      }
+      "basedOn": "This chapter is based on Numbers 13 and 14."
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "The Rebellion of Korah",
+      "chapterTitle": "Chapter 35—The Rebellion of Korah",
+      "prevChapter": {
+        "number": 36,
+        "title": "Chapter 34—The Twelve Spies"
+      },
+      "nextChapter": {
+        "number": 38,
+        "title": "Chapter 36—In the Wilderness"
+      },
       "paragraphs": [
         {
           "pageRef": "395.1",
@@ -6970,19 +6976,19 @@
             "Hebrews 10:26"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 34—The Twelve Spies"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 36—In the Wilderness"
-      }
+      ]
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "In the Wilderness",
+      "chapterTitle": "Chapter 36—In the Wilderness",
+      "prevChapter": {
+        "number": 37,
+        "title": "Chapter 35—The Rebellion of Korah"
+      },
+      "nextChapter": {
+        "number": 39,
+        "title": "Chapter 37—The Smitten Rock"
+      },
       "paragraphs": [
         {
           "pageRef": "406.1",
@@ -7095,19 +7101,19 @@
             "Psalm 78:32"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 35—The Rebellion of Korah"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Chapter 37—The Smitten Rock"
-      }
+      ]
     },
     {
       "chapterNumber": 39,
-      "chapterTitle": "The Smitten Rock",
+      "chapterTitle": "Chapter 37—The Smitten Rock",
+      "prevChapter": {
+        "number": 38,
+        "title": "Chapter 36—In the Wilderness"
+      },
+      "nextChapter": {
+        "number": 40,
+        "title": "Chapter 38—The Journey Around Edom"
+      },
       "paragraphs": [
         {
           "pageRef": "411.1",
@@ -7284,18 +7290,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 36—In the Wilderness"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "Chapter 38—The Journey Around Edom"
-      }
+      "basedOn": "This chapter is based on Numbers 20: 1-13."
     },
     {
       "chapterNumber": 40,
-      "chapterTitle": "The Journey Around Edom",
+      "chapterTitle": "Chapter 38—The Journey Around Edom",
+      "prevChapter": {
+        "number": 39,
+        "title": "Chapter 37—The Smitten Rock"
+      },
+      "nextChapter": {
+        "number": 41,
+        "title": "Chapter 39—The Conquest of Bashan"
+      },
       "paragraphs": [
         {
           "pageRef": "422.1",
@@ -7498,18 +7505,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 39,
-        "title": "Chapter 37—The Smitten Rock"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "Chapter 39—The Conquest of Bashan"
-      }
+      "basedOn": "This chapter is based on Numbers 20: 14-29; 21:1-9."
     },
     {
       "chapterNumber": 41,
-      "chapterTitle": "The Conquest of Bashan",
+      "chapterTitle": "Chapter 39—The Conquest of Bashan",
+      "prevChapter": {
+        "number": 40,
+        "title": "Chapter 38—The Journey Around Edom"
+      },
+      "nextChapter": {
+        "number": 42,
+        "title": "Chapter 40—Balaam"
+      },
       "paragraphs": [
         {
           "pageRef": "433.1",
@@ -7586,18 +7594,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 40,
-        "title": "Chapter 38—The Journey Around Edom"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "Chapter 40—Balaam"
-      }
+      "basedOn": "This chapter is based on Deuteronomy 2; 3: 1-11."
     },
     {
       "chapterNumber": 42,
-      "chapterTitle": "Balaam",
+      "chapterTitle": "Chapter 40—Balaam",
+      "prevChapter": {
+        "number": 41,
+        "title": "Chapter 39—The Conquest of Bashan"
+      },
+      "nextChapter": {
+        "number": 43,
+        "title": "Chapter 41—Apostasy at the Jordan"
+      },
       "paragraphs": [
         {
           "pageRef": "438.1",
@@ -7749,7 +7758,7 @@
         },
         {
           "pageRef": "444.4",
-          "text": "“The king of Moab hath brought me from Aram, Out of the mountains of the east, Saying, Come, curse me Jacob, And come, defy Israel. How shall I curse, whom God hath not cursed? Or how shall I defy, whom the Lord hath not defied? For from the top of the rocks I see him , And from the hills I behold him : Lo, the people shall dwell alone, And shall not be reckoned among the nations. Who can count the dust of Jacob, And the number of the fourth part of Israel? Let me die the death of the righteous, And let my last end be like his!”",
+          "text": "“The king of Moab hath brought me from Aram,\nOut of the mountains of the east,\nSaying, Come, curse me Jacob,\nAnd come, defy Israel.\nHow shall I curse, whom God hath not cursed?\nOr how shall I defy, whom the Lord hath not defied?\nFor from the top of the rocks I see him ,\nAnd from the hills I behold him :\nLo, the people shall dwell alone,\nAnd shall not be reckoned among the nations.\nWho can count the dust of Jacob,\nAnd the number of the fourth part of Israel?\nLet me die the death of the righteous,\nAnd let my last end be like his!”",
           "targetVerses": []
         },
         {
@@ -7789,7 +7798,7 @@
         },
         {
           "pageRef": "448.5",
-          "text": "“God is not a man, that He should lie; Neither the son of man, that He should repent: Hath He said, and shall He not do it? Or hath He spoken, and shall He not make it good? Behold, I have received commandment to bless: And He hath blessed; and I cannot reverse it. He hath not beheld iniquity in Jacob, Neither hath He seen perverseness in Israel: The Lord his God is with him, And the shout of a king is among them.”",
+          "text": "“God is not a man, that He should lie;\nNeither the son of man, that He should repent:\nHath He said, and shall He not do it?\nOr hath He spoken, and shall He not make it good?\nBehold, I have received commandment to bless:\nAnd He hath blessed; and I cannot reverse it.\nHe hath not beheld iniquity in Jacob,\nNeither hath He seen perverseness in Israel:\nThe Lord his God is with him,\nAnd the shout of a king is among them.”",
           "targetVerses": []
         },
         {
@@ -7804,7 +7813,7 @@
         },
         {
           "pageRef": "449.3",
-          "text": "“How goodly are thy tents, O Jacob, And thy tabernacles, O Israel! As the valleys are they spread forth, as gardens by the river’s side, As the trees of lignaloes which the Lord hath planted, and as cedar trees beside the waters. He shall pour the water out of his buckets, and his seed shall be in many waters, And his King shall be higher than Agag, and his kingdom shall be exalted.... He couched, he lay down as a lion, and as a great lion: who shall stir him up? Blessed is he that blesseth thee, and cursed is he that curseth thee.”",
+          "text": "“How goodly are thy tents, O Jacob,\nAnd thy tabernacles, O Israel!\nAs the valleys are they spread forth, as gardens by the river’s side,\nAs the trees of lignaloes which the Lord hath planted, and as cedar\ntrees beside the waters.\nHe shall pour the water out of his buckets, and his seed shall be in\nmany waters,\nAnd his King shall be higher than Agag, and his kingdom shall be\nexalted....\nHe couched, he lay down as a lion, and as a great lion: who shall\nstir him up?\nBlessed is he that blesseth thee, and cursed is he that curseth thee.”",
           "targetVerses": []
         },
         {
@@ -7833,7 +7842,7 @@
         },
         {
           "pageRef": "451.2",
-          "text": "There shall come a Star out of Jacob, and a Scepter shall rise out of Israel, And shall smite the corners of Moab, and destroy all the children of Sheth.”",
+          "text": "There shall come a Star out of Jacob, and a Scepter shall rise out of\nIsrael,\nAnd shall smite the corners of Moab, and destroy all the children of\nSheth.”",
           "targetVerses": []
         },
         {
@@ -7869,18 +7878,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 41,
-        "title": "Chapter 39—The Conquest of Bashan"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "Chapter 41—Apostasy at the Jordan"
-      }
+      "basedOn": "This chapter is based on Numbers 22 to 24."
     },
     {
       "chapterNumber": 43,
-      "chapterTitle": "Apostasy at the Jordan",
+      "chapterTitle": "Chapter 41—Apostasy at the Jordan",
+      "prevChapter": {
+        "number": 42,
+        "title": "Chapter 40—Balaam"
+      },
+      "nextChapter": {
+        "number": 44,
+        "title": "Chapter 42—The Law Repeated"
+      },
       "paragraphs": [
         {
           "pageRef": "453.1",
@@ -8047,18 +8057,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 42,
-        "title": "Chapter 40—Balaam"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "Chapter 42—The Law Repeated"
-      }
+      "basedOn": "This chapter is based on Numbers 25."
     },
     {
       "chapterNumber": 44,
-      "chapterTitle": "The Law Repeated",
+      "chapterTitle": "Chapter 42—The Law Repeated",
+      "prevChapter": {
+        "number": 43,
+        "title": "Chapter 41—Apostasy at the Jordan"
+      },
+      "nextChapter": {
+        "number": 45,
+        "title": "Chapter 43—The Death of Moses"
+      },
       "paragraphs": [
         {
           "pageRef": "462.1",
@@ -8191,18 +8202,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 43,
-        "title": "Chapter 41—Apostasy at the Jordan"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Death of Moses"
-      }
+      "basedOn": "This chapter is based on Deuteronomy 4 to 6; 28."
     },
     {
       "chapterNumber": 45,
-      "chapterTitle": "The Death of Moses",
+      "chapterTitle": "Chapter 43—The Death of Moses",
+      "prevChapter": {
+        "number": 44,
+        "title": "Chapter 42—The Law Repeated"
+      },
+      "nextChapter": {
+        "number": 46,
+        "title": "Chapter 44—Crossing the Jordan"
+      },
       "paragraphs": [
         {
           "pageRef": "469.1",
@@ -8245,7 +8257,7 @@
         },
         {
           "pageRef": "471.2",
-          "text": "“There is none like unto God, O Jeshurun, Who rideth upon the heaven for thy help, And in His excellency on the skies. The eternal God is thy dwelling place, And underneath are the everlasting arms: And He thrust out the enemy from before thee, And said, Destroy. And Israel dwelleth in safety, The fountain of Jacob alone, In a land of corn and wine; Yea, His heavens drop down dew. Happy art thou, O Israel: Who is like unto thee, a people saved by Jehovah, The shield of thy help.” Deuteronomy 33:26-29, R.V.",
+          "text": "“There is none like unto God, O Jeshurun,\nWho rideth upon the heaven for thy help,\nAnd in His excellency on the skies.\nThe eternal God is thy dwelling place,\nAnd underneath are the everlasting arms:\nAnd He thrust out the enemy from before thee,\nAnd said, Destroy.\nAnd Israel dwelleth in safety,\nThe fountain of Jacob alone,\nIn a land of corn and wine;\nYea, His heavens drop down dew.\nHappy art thou, O Israel:\nWho is like unto thee, a people saved by Jehovah,\nThe shield of thy help.” Deuteronomy 33:26-29, R.V.",
           "targetVerses": [
             "Deuteronomy 33:26"
           ]
@@ -8372,18 +8384,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 44,
-        "title": "Chapter 42—The Law Repeated"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "Chapter 44—Crossing the Jordan"
-      }
+      "basedOn": "This chapter is based on Deuteronomy 31 to 34."
     },
     {
       "chapterNumber": 46,
-      "chapterTitle": "Crossing the Jordan",
+      "chapterTitle": "Chapter 44—Crossing the Jordan",
+      "prevChapter": {
+        "number": 45,
+        "title": "Chapter 43—The Death of Moses"
+      },
+      "nextChapter": {
+        "number": 47,
+        "title": "Chapter 45—The Fall of Jericho"
+      },
       "paragraphs": [
         {
           "pageRef": "481.1",
@@ -8483,18 +8496,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Death of Moses"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "Chapter 45—The Fall of Jericho"
-      }
+      "basedOn": "This chapter is based on Joshua 1 to 5:12."
     },
     {
       "chapterNumber": 47,
-      "chapterTitle": "The Fall of Jericho",
+      "chapterTitle": "Chapter 45—The Fall of Jericho",
+      "prevChapter": {
+        "number": 46,
+        "title": "Chapter 44—Crossing the Jordan"
+      },
+      "nextChapter": {
+        "number": 48,
+        "title": "Chapter 46—The Blessings and the Curses"
+      },
       "paragraphs": [
         {
           "pageRef": "487.1",
@@ -8687,18 +8701,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 46,
-        "title": "Chapter 44—Crossing the Jordan"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "Chapter 46—The Blessings and the Curses"
-      }
+      "basedOn": "This chapter is based on Joshua 5:13-15; 6; 7."
     },
     {
       "chapterNumber": 48,
-      "chapterTitle": "The Blessings and the Curses",
+      "chapterTitle": "Chapter 46—The Blessings and the Curses",
+      "prevChapter": {
+        "number": 47,
+        "title": "Chapter 45—The Fall of Jericho"
+      },
+      "nextChapter": {
+        "number": 49,
+        "title": "Chapter 47—League With the Gibeonites"
+      },
       "paragraphs": [
         {
           "pageRef": "499.1",
@@ -8779,18 +8794,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 47,
-        "title": "Chapter 45—The Fall of Jericho"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "Chapter 47—League With the Gibeonites"
-      }
+      "basedOn": "This chapter is based on Joshua 8."
     },
     {
       "chapterNumber": 49,
-      "chapterTitle": "League With the Gibeonites",
+      "chapterTitle": "Chapter 47—League With the Gibeonites",
+      "prevChapter": {
+        "number": 48,
+        "title": "Chapter 46—The Blessings and the Curses"
+      },
+      "nextChapter": {
+        "number": 50,
+        "title": "Chapter 48—The Division of Canaan"
+      },
       "paragraphs": [
         {
           "pageRef": "505.1",
@@ -8896,19 +8912,19 @@
             "Revelation 16:17"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 48,
-        "title": "Chapter 46—The Blessings and the Curses"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "Chapter 48—The Division of Canaan"
-      }
+      ]
     },
     {
       "chapterNumber": 50,
-      "chapterTitle": "The Division of Canaan",
+      "chapterTitle": "Chapter 48—The Division of Canaan",
+      "prevChapter": {
+        "number": 49,
+        "title": "Chapter 47—League With the Gibeonites"
+      },
+      "nextChapter": {
+        "number": 51,
+        "title": "Chapter 49—The Last Words of Joshua"
+      },
       "paragraphs": [
         {
           "pageRef": "510.1",
@@ -9136,18 +9152,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 49,
-        "title": "Chapter 47—League With the Gibeonites"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "Chapter 49—The Last Words of Joshua"
-      }
+      "basedOn": "This chapter is based on Joshua 10:40-43; 11; 14 to 22."
     },
     {
       "chapterNumber": 51,
-      "chapterTitle": "The Last Words of Joshua",
+      "chapterTitle": "Chapter 49—The Last Words of Joshua",
+      "prevChapter": {
+        "number": 50,
+        "title": "Chapter 48—The Division of Canaan"
+      },
+      "nextChapter": {
+        "number": 52,
+        "title": "Chapter 50—Tithes and Offerings"
+      },
       "paragraphs": [
         {
           "pageRef": "521.1",
@@ -9215,18 +9232,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 50,
-        "title": "Chapter 48—The Division of Canaan"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Chapter 50—Tithes and Offerings"
-      }
+      "basedOn": "This chapter is based on Joshua 23 and 24."
     },
     {
       "chapterNumber": 52,
-      "chapterTitle": "Tithes and Offerings",
+      "chapterTitle": "Chapter 50—Tithes and Offerings",
+      "prevChapter": {
+        "number": 51,
+        "title": "Chapter 49—The Last Words of Joshua"
+      },
+      "nextChapter": {
+        "number": 53,
+        "title": "Chapter 51—God’s Care for the Poor"
+      },
       "paragraphs": [
         {
           "pageRef": "525.1",
@@ -9346,19 +9364,19 @@
             "Malachi 3:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 51,
-        "title": "Chapter 49—The Last Words of Joshua"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "Chapter 51—God’s Care for the Poor"
-      }
+      ]
     },
     {
       "chapterNumber": 53,
-      "chapterTitle": "God’s Care for the Poor",
+      "chapterTitle": "Chapter 51—God’s Care for the Poor",
+      "prevChapter": {
+        "number": 52,
+        "title": "Chapter 50—Tithes and Offerings"
+      },
+      "nextChapter": {
+        "number": 54,
+        "title": "Chapter 52—The Annual Feasts"
+      },
       "paragraphs": [
         {
           "pageRef": "530.1",
@@ -9515,19 +9533,19 @@
           "text": "The principles which God has enjoined, would prevent the terrible evils that in all ages have resulted from the oppression of the rich toward the poor and the suspicion and hatred of the poor toward the rich. While they might hinder the amassing of great wealth and the indulgence of unbounded luxury, they would prevent the consequent ignorance and degradation of tens of thousands whose ill-paid servitude is required to build up these colossal fortunes. They would bring a peaceful solution of those problems that now threaten to fill the world with anarchy and bloodshed.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Chapter 50—Tithes and Offerings"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "Chapter 52—The Annual Feasts"
-      }
+      ]
     },
     {
       "chapterNumber": 54,
-      "chapterTitle": "The Annual Feasts",
+      "chapterTitle": "Chapter 52—The Annual Feasts",
+      "prevChapter": {
+        "number": 53,
+        "title": "Chapter 51—God’s Care for the Poor"
+      },
+      "nextChapter": {
+        "number": 55,
+        "title": "Chapter 53—The Earlier Judges"
+      },
       "paragraphs": [
         {
           "pageRef": "537.1",
@@ -9551,7 +9569,7 @@
         },
         {
           "pageRef": "538.1",
-          "text": "“The winter is past, The rain is over and gone; The flowers appear on the earth; The time of the singing of birds is come, And the voice of the turtle is heard in our land; The fig tree ripeneth her green figs, And the vines are in blossom, They give forth their fragrance.” Song of Solomon 2:11-13, R.V.",
+          "text": "“The winter is past,\nThe rain is over and gone;\nThe flowers appear on the earth;\nThe time of the singing of birds is come,\nAnd the voice of the turtle is heard in our land;\nThe fig tree ripeneth her green figs,\nAnd the vines are in blossom,\nThey give forth their fragrance.” Song of Solomon 2:11-13, R.V.",
           "targetVerses": [
             "Song of Solomon 2:11"
           ]
@@ -9568,7 +9586,7 @@
         },
         {
           "pageRef": "538.4",
-          "text": "“I was glad when they said unto me, Let us go unto the house of the Lord. Our feet are standing Within thy gates, O Jerusalem.... Whither the tribes go up, even the tribes of the Lord, ... To give thanks unto the name of Jehovah.... Pray for the peace of Jerusalem: They shall prosper that love thee.” Psalm 122:1-6, R.V.",
+          "text": "“I was glad when they said unto me,\nLet us go unto the house of the Lord.\nOur feet are standing\nWithin thy gates, O Jerusalem....\nWhither the tribes go up, even the tribes of the Lord, ...\nTo give thanks unto the name of Jehovah....\nPray for the peace of Jerusalem:\nThey shall prosper that love thee.” Psalm 122:1-6, R.V.",
           "targetVerses": [
             "Psalm 122:1"
           ]
@@ -9580,14 +9598,14 @@
         },
         {
           "pageRef": "538.6",
-          "text": "“Shall I lift up mine eyes to the hills? Whence should my help come? My help cometh from Jehovah, Which made heaven and earth.” Psalm 121:1, 2 (margin).",
+          "text": "“Shall I lift up mine eyes to the hills?\nWhence should my help come?\nMy help cometh from Jehovah,\nWhich made heaven and earth.” Psalm 121:1, 2 (margin).",
           "targetVerses": [
             "Psalm 121:1"
           ]
         },
         {
           "pageRef": "538.7",
-          "text": "“They that trust in the Lord Are as Mount Zion, which cannot be moved, but abideth forever. As the mountains are round about Jerusalem, So the Lord is round about His people, From this time forth and forevermore.” Psalm 125:1, 2, R.V.",
+          "text": "“They that trust in the Lord\nAre as Mount Zion, which cannot be moved, but abideth forever.\nAs the mountains are round about Jerusalem,\nSo the Lord is round about His people,\nFrom this time forth and forevermore.” Psalm 125:1, 2, R.V.",
           "targetVerses": [
             "Psalm 125:1"
           ]
@@ -9599,14 +9617,14 @@
         },
         {
           "pageRef": "539.2",
-          "text": "“Great is the Lord, and greatly to be praised In the city of our God, in the mountain of His holiness. Beautiful for situation, the joy of the whole earth, Is Mount Zion, on the sides of the north, The city of the great King.” Psalm 48:1, 2.",
+          "text": "“Great is the Lord, and greatly to be praised\nIn the city of our God, in the mountain of His holiness.\nBeautiful for situation, the joy of the whole earth,\nIs Mount Zion, on the sides of the north,\nThe city of the great King.” Psalm 48:1, 2.",
           "targetVerses": [
             "Psalm 48:1"
           ]
         },
         {
           "pageRef": "539.3",
-          "text": "“Peace be within thy walls, And prosperity within thy palaces.” “Open to me the gates of righteousness: I will go into them, and I will praise the Lord.” “I will pay my vows unto the Lord Now in the presence of all His people, In the courts of the Lord’s house, In the midst of thee, O Jerusalem, Praise ye the Lord.” Psalm 122:7; 118:19; 116:18, 19.",
+          "text": "“Peace be within thy walls,\nAnd prosperity within thy palaces.”\n“Open to me the gates of righteousness:\nI will go into them, and I will praise the Lord.”\n“I will pay my vows unto the Lord\nNow in the presence of all His people,\nIn the courts of the Lord’s house,\nIn the midst of thee, O Jerusalem,\nPraise ye the Lord.” Psalm 122:7; 118:19; 116:18, 19.",
           "targetVerses": [
             "Psalm 122:7"
           ]
@@ -9679,34 +9697,35 @@
         },
         {
           "pageRef": "542.2",
-          "text": "“The wilderness and the solitary place shall be glad for them; And the desert shall rejoice, and blossom as the rose. It shall blossom abundantly, and rejoice even with joy and singing: The glory of Lebanon shall be given unto it, The excellency of Carmel and Sharon; They shall see the glory of the Lord, and the excellency of our God.",
+          "text": "“The wilderness and the solitary place shall be glad for them;\nAnd the desert shall rejoice, and blossom as the rose.\nIt shall blossom abundantly, and rejoice even with joy and\nsinging:\nThe glory of Lebanon shall be given unto it,\nThe excellency of Carmel and Sharon;\nThey shall see the glory of the Lord, and the excellency of our\nGod.",
           "targetVerses": []
         },
         {
           "pageRef": "542.3",
-          "text": "“Then the eyes of the blind shall be opened, And the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart, And the tongue of the dumb sing: “For in the wilderness shall waters break out, And streams in the desert. And the parched ground shall become a pool, And the thirsty land springs of water: ... “And an highway shall be there, and a way, And it shall be called The way of holiness; The unclean shall not pass over it; But it shall be for those: The wayfaring men, though fools, shall not err therein.",
+          "text": "“Then the eyes of the blind shall be opened,\nAnd the ears of the deaf shall be unstopped.\nThen shall the lame man leap as an hart,\nAnd the tongue of the dumb sing:\n“For in the wilderness shall waters break out,\nAnd streams in the desert.\nAnd the parched ground shall become a pool,\nAnd the thirsty land springs of water: ...\n“And an highway shall be there, and a way,\nAnd it shall be called The way of holiness;\nThe unclean shall not pass over it;\nBut it shall be for those:\nThe wayfaring men, though fools, shall not err therein.",
           "targetVerses": []
         },
         {
           "pageRef": "542.4",
-          "text": "“No lion shall be there, Nor any ravenous beast shall go up thereon, It shall not be found there; But the redeemed shall walk there: “And the ransomed of the Lord shall return, And come to Zion with songs And everlasting joy upon their heads: They shall obtain joy and gladness, And sorrow and sighing shall flee away.” Isaiah 35:1, 2, 5-10.",
+          "text": "“No lion shall be there,\nNor any ravenous beast shall go up thereon,\nIt shall not be found there;\nBut the redeemed shall walk there:\n“And the ransomed of the Lord shall return,\nAnd come to Zion with songs\nAnd everlasting joy upon their heads:\nThey shall obtain joy and gladness,\nAnd sorrow and sighing shall flee away.” Isaiah 35:1, 2, 5-10.",
           "targetVerses": [
             "Isaiah 35:1"
           ]
         }
       ],
-      "prevChapter": {
-        "number": 53,
-        "title": "Chapter 51—God’s Care for the Poor"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Chapter 53—The Earlier Judges"
-      }
+      "basedOn": "This chapter is based on Leviticus 23."
     },
     {
       "chapterNumber": 55,
-      "chapterTitle": "The Earlier Judges",
+      "chapterTitle": "Chapter 53—The Earlier Judges",
+      "prevChapter": {
+        "number": 54,
+        "title": "Chapter 52—The Annual Feasts"
+      },
+      "nextChapter": {
+        "number": 56,
+        "title": "Chapter 54—Samson"
+      },
       "paragraphs": [
         {
           "pageRef": "543.1",
@@ -9989,18 +10008,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 54,
-        "title": "Chapter 52—The Annual Feasts"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "Chapter 54—Samson"
-      }
+      "basedOn": "This chapter is based on Judges 6 to 8; 10."
     },
     {
       "chapterNumber": 56,
-      "chapterTitle": "Samson",
+      "chapterTitle": "Chapter 54—Samson",
+      "prevChapter": {
+        "number": 55,
+        "title": "Chapter 53—The Earlier Judges"
+      },
+      "nextChapter": {
+        "number": 57,
+        "title": "Chapter 55—The Child Samuel"
+      },
       "paragraphs": [
         {
           "pageRef": "560.1",
@@ -10150,18 +10170,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Chapter 53—The Earlier Judges"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "Chapter 55—The Child Samuel"
-      }
+      "basedOn": "This chapter is based on Judges 13 to 16."
     },
     {
       "chapterNumber": 57,
-      "chapterTitle": "The Child Samuel",
+      "chapterTitle": "Chapter 55—The Child Samuel",
+      "prevChapter": {
+        "number": 56,
+        "title": "Chapter 54—Samson"
+      },
+      "nextChapter": {
+        "number": 58,
+        "title": "Chapter 56—Eli and His Sons"
+      },
       "paragraphs": [
         {
           "pageRef": "569.1",
@@ -10215,7 +10236,7 @@
         },
         {
           "pageRef": "571.3",
-          "text": "“My heart rejoiceth in the Lord; Mine horn is exalted in the Lord; My mouth is enlarged over mine enemies; Because I rejoice in Thy salvation. There is none holy as the Lord: For there is none beside Thee: Neither is there any rock like our God. Talk no more so exceeding proudly; Let not arrogancy come out of your mouth; For Jehovah is a God of knowledge, And by Him actions are weighed.... The Lord killeth, and maketh alive: He bringeth down to the grave, and bringeth up. The Lord maketh poor, and maketh rich: He bringeth low, and lifteth up. He raiseth up the poor out of the dust, And lifteth up the beggar from the dunghill, To set them among princes, And to make them inherit the throne of glory: For the pillars of the earth are the Lord’s, And He hath set the world upon them. He will keep the feet of His saints, And the wicked shall be silent in darkness; For by strength shall no man prevail. The adversaries of the Lord shall be broken to pieces; Out of heaven shall He thunder upon them: The Lord shall judge the ends of the earth; And He shall give strength unto His king, And exalt the horn of His anointed.”",
+          "text": "“My heart rejoiceth in the Lord;\nMine horn is exalted in the Lord;\nMy mouth is enlarged over mine enemies;\nBecause I rejoice in Thy salvation.\nThere is none holy as the Lord:\nFor there is none beside Thee:\nNeither is there any rock like our God.\nTalk no more so exceeding proudly;\nLet not arrogancy come out of your mouth;\nFor Jehovah is a God of knowledge,\nAnd by Him actions are weighed....\nThe Lord killeth, and maketh alive:\nHe bringeth down to the grave, and bringeth up.\nThe Lord maketh poor, and maketh rich:\nHe bringeth low, and lifteth up.\nHe raiseth up the poor out of the dust,\nAnd lifteth up the beggar from the dunghill,\nTo set them among princes,\nAnd to make them inherit the throne of glory:\nFor the pillars of the earth are the Lord’s,\nAnd He hath set the world upon them.\nHe will keep the feet of His saints,\nAnd the wicked shall be silent in darkness;\nFor by strength shall no man prevail.\nThe adversaries of the Lord shall be broken to pieces; Out of heaven shall He thunder upon them:\nThe Lord shall judge the ends of the earth;\nAnd He shall give strength unto His king,\nAnd exalt the horn of His anointed.”",
           "targetVerses": []
         },
         {
@@ -10264,18 +10285,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 56,
-        "title": "Chapter 54—Samson"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "Chapter 56—Eli and His Sons"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 1; 2: 1-11."
     },
     {
       "chapterNumber": 58,
-      "chapterTitle": "Eli and His Sons",
+      "chapterTitle": "Chapter 56—Eli and His Sons",
+      "prevChapter": {
+        "number": 57,
+        "title": "Chapter 55—The Child Samuel"
+      },
+      "nextChapter": {
+        "number": 59,
+        "title": "Chapter 57—The Ark Taken by the Philistines"
+      },
       "paragraphs": [
         {
           "pageRef": "575.1",
@@ -10364,18 +10386,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 57,
-        "title": "Chapter 55—The Child Samuel"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "Chapter 57—The Ark Taken by the Philistines"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 2: 12-36."
     },
     {
       "chapterNumber": 59,
-      "chapterTitle": "The Ark Taken by the Philistines",
+      "chapterTitle": "Chapter 57—The Ark Taken by the Philistines",
+      "prevChapter": {
+        "number": 58,
+        "title": "Chapter 56—Eli and His Sons"
+      },
+      "nextChapter": {
+        "number": 60,
+        "title": "Chapter 58—The Schools of the Prophets"
+      },
       "paragraphs": [
         {
           "pageRef": "581.1",
@@ -10575,18 +10598,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 58,
-        "title": "Chapter 56—Eli and His Sons"
-      },
-      "nextChapter": {
-        "number": 60,
-        "title": "Chapter 58—The Schools of the Prophets"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 3 to 7."
     },
     {
       "chapterNumber": 60,
-      "chapterTitle": "The Schools of the Prophets",
+      "chapterTitle": "Chapter 58—The Schools of the Prophets",
+      "prevChapter": {
+        "number": 59,
+        "title": "Chapter 57—The Ark Taken by the Philistines"
+      },
+      "nextChapter": {
+        "number": 61,
+        "title": "Chapter 59—The First King of Israel"
+      },
       "paragraphs": [
         {
           "pageRef": "592.1",
@@ -10743,19 +10767,19 @@
             "1 Corinthians 2:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 59,
-        "title": "Chapter 57—The Ark Taken by the Philistines"
-      },
-      "nextChapter": {
-        "number": 61,
-        "title": "Chapter 59—The First King of Israel"
-      }
+      ]
     },
     {
       "chapterNumber": 61,
-      "chapterTitle": "The First King of Israel",
+      "chapterTitle": "Chapter 59—The First King of Israel",
+      "prevChapter": {
+        "number": 60,
+        "title": "Chapter 58—The Schools of the Prophets"
+      },
+      "nextChapter": {
+        "number": 62,
+        "title": "Chapter 60—The Presumption of Saul"
+      },
       "paragraphs": [
         {
           "pageRef": "603.1",
@@ -10985,18 +11009,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 60,
-        "title": "Chapter 58—The Schools of the Prophets"
-      },
-      "nextChapter": {
-        "number": 62,
-        "title": "Chapter 60—The Presumption of Saul"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 8 to 12."
     },
     {
       "chapterNumber": 62,
-      "chapterTitle": "The Presumption of Saul",
+      "chapterTitle": "Chapter 60—The Presumption of Saul",
+      "prevChapter": {
+        "number": 61,
+        "title": "Chapter 59—The First King of Israel"
+      },
+      "nextChapter": {
+        "number": 63,
+        "title": "Chapter 61—Saul Rejected"
+      },
       "paragraphs": [
         {
           "pageRef": "616.1",
@@ -11153,18 +11178,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 61,
-        "title": "Chapter 59—The First King of Israel"
-      },
-      "nextChapter": {
-        "number": 63,
-        "title": "Chapter 61—Saul Rejected"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 13; 14."
     },
     {
       "chapterNumber": 63,
-      "chapterTitle": "Saul Rejected",
+      "chapterTitle": "Chapter 61—Saul Rejected",
+      "prevChapter": {
+        "number": 62,
+        "title": "Chapter 60—The Presumption of Saul"
+      },
+      "nextChapter": {
+        "number": 64,
+        "title": "Chapter 62—The Anointing of David"
+      },
       "paragraphs": [
         {
           "pageRef": "627.1",
@@ -11349,18 +11375,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 62,
-        "title": "Chapter 60—The Presumption of Saul"
-      },
-      "nextChapter": {
-        "number": 64,
-        "title": "Chapter 62—The Anointing of David"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 15."
     },
     {
       "chapterNumber": 64,
-      "chapterTitle": "The Anointing of David",
+      "chapterTitle": "Chapter 62—The Anointing of David",
+      "prevChapter": {
+        "number": 63,
+        "title": "Chapter 61—Saul Rejected"
+      },
+      "nextChapter": {
+        "number": 65,
+        "title": "Chapter 63—David and Goliath"
+      },
       "paragraphs": [
         {
           "pageRef": "637.1",
@@ -11408,18 +11435,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 63,
-        "title": "Chapter 61—Saul Rejected"
-      },
-      "nextChapter": {
-        "number": 65,
-        "title": "Chapter 63—David and Goliath"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 16: 1-13."
     },
     {
       "chapterNumber": 65,
-      "chapterTitle": "David and Goliath",
+      "chapterTitle": "Chapter 63—David and Goliath",
+      "prevChapter": {
+        "number": 64,
+        "title": "Chapter 62—The Anointing of David"
+      },
+      "nextChapter": {
+        "number": 66,
+        "title": "Chapter 64—David a Fugitive"
+      },
       "paragraphs": [
         {
           "pageRef": "643.1",
@@ -11519,18 +11547,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 64,
-        "title": "Chapter 62—The Anointing of David"
-      },
-      "nextChapter": {
-        "number": 66,
-        "title": "Chapter 64—David a Fugitive"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 16:14-23; 17."
     },
     {
       "chapterNumber": 66,
-      "chapterTitle": "David a Fugitive",
+      "chapterTitle": "Chapter 64—David a Fugitive",
+      "prevChapter": {
+        "number": 65,
+        "title": "Chapter 63—David and Goliath"
+      },
+      "nextChapter": {
+        "number": 67,
+        "title": "Chapter 65—The Magnanimity of David"
+      },
       "paragraphs": [
         {
           "pageRef": "649.1",
@@ -11719,18 +11748,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 65,
-        "title": "Chapter 63—David and Goliath"
-      },
-      "nextChapter": {
-        "number": 67,
-        "title": "Chapter 65—The Magnanimity of David"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 18 to 22."
     },
     {
       "chapterNumber": 67,
-      "chapterTitle": "The Magnanimity of David",
+      "chapterTitle": "Chapter 65—The Magnanimity of David",
+      "prevChapter": {
+        "number": 66,
+        "title": "Chapter 64—David a Fugitive"
+      },
+      "nextChapter": {
+        "number": 68,
+        "title": "Chapter 66—The Death of Saul"
+      },
       "paragraphs": [
         {
           "pageRef": "660.1",
@@ -11749,7 +11779,7 @@
         },
         {
           "pageRef": "660.4",
-          "text": "After the visit of Jonathan, David encouraged his soul with songs of praise, accompanying his voice with his harp as he sang: “In the Lord put I my trust: How say ye to my soul, Flee as a bird to your mountain? For, lo, the wicked bend their bow, They make ready their arrow upon the string, That they may privily shoot at the upright in heart. If the foundations be destroyed, What can the righteous do? The Lord is in His holy temple, The Lord’s throne is in heaven: His eyes behold, His eyelids try, the children of men. The Lord trieth the righteous: But the wicked and him that loveth violence His soul hateth.” Psalm 11:1-5.",
+          "text": "After the visit of Jonathan, David encouraged his soul with songs of praise, accompanying his voice with his harp as he sang: “In the Lord put I my trust:\nHow say ye to my soul,\nFlee as a bird to your mountain?\nFor, lo, the wicked bend their bow,\nThey make ready their arrow upon the string,\nThat they may privily shoot at the upright in heart.\nIf the foundations be destroyed,\nWhat can the righteous do?\nThe Lord is in His holy temple,\nThe Lord’s throne is in heaven:\nHis eyes behold, His eyelids try, the children of men.\nThe Lord trieth the righteous:\nBut the wicked and him that loveth violence His soul\nhateth.” Psalm 11:1-5.",
           "targetVerses": [
             "Psalm 11:1"
           ]
@@ -11818,7 +11848,7 @@
         },
         {
           "pageRef": "664.3",
-          "text": "“My help cometh from the Lord, Which made heaven and earth. He will not suffer thy foot to be moved: He that keepeth thee will not slumber. Behold, He that keepeth Israel Shall neither slumber nor sleep.... The Lord shall preserve thee from all evil: He shall preserve thy soul. The Lord shall preserve thy going out and thy coming in From this time forth, and even forevermore.” Psalm 121:2-8.",
+          "text": "“My help cometh from the Lord,\nWhich made heaven and earth.\nHe will not suffer thy foot to be moved:\nHe that keepeth thee will not slumber.\nBehold, He that keepeth Israel\nShall neither slumber nor sleep....\nThe Lord shall preserve thee from all evil:\nHe shall preserve thy soul.\nThe Lord shall preserve thy going out and thy\ncoming in\nFrom this time forth, and even forevermore.” Psalm 121:2-8.",
           "targetVerses": [
             "Psalm 121:2"
           ]
@@ -11962,18 +11992,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 66,
-        "title": "Chapter 64—David a Fugitive"
-      },
-      "nextChapter": {
-        "number": 68,
-        "title": "Chapter 66—The Death of Saul"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 22:20-23; 23 to 27."
     },
     {
       "chapterNumber": 68,
-      "chapterTitle": "The Death of Saul",
+      "chapterTitle": "Chapter 66—The Death of Saul",
+      "prevChapter": {
+        "number": 67,
+        "title": "Chapter 65—The Magnanimity of David"
+      },
+      "nextChapter": {
+        "number": 69,
+        "title": "Chapter 67—Ancient and Modern Sorcery"
+      },
       "paragraphs": [
         {
           "pageRef": "675.1",
@@ -12081,18 +12112,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 67,
-        "title": "Chapter 65—The Magnanimity of David"
-      },
-      "nextChapter": {
-        "number": 69,
-        "title": "Chapter 67—Ancient and Modern Sorcery"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 28; 31."
     },
     {
       "chapterNumber": 69,
-      "chapterTitle": "Ancient and Modern Sorcery",
+      "chapterTitle": "Chapter 67—Ancient and Modern Sorcery",
+      "prevChapter": {
+        "number": 68,
+        "title": "Chapter 66—The Death of Saul"
+      },
+      "nextChapter": {
+        "number": 70,
+        "title": "Chapter 68—David at Ziklag"
+      },
       "paragraphs": [
         {
           "pageRef": "683.1",
@@ -12227,19 +12259,19 @@
             "Deuteronomy 18:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 68,
-        "title": "Chapter 66—The Death of Saul"
-      },
-      "nextChapter": {
-        "number": 70,
-        "title": "Chapter 68—David at Ziklag"
-      }
+      ]
     },
     {
       "chapterNumber": 70,
-      "chapterTitle": "David at Ziklag",
+      "chapterTitle": "Chapter 68—David at Ziklag",
+      "prevChapter": {
+        "number": 69,
+        "title": "Chapter 67—Ancient and Modern Sorcery"
+      },
+      "nextChapter": {
+        "number": 71,
+        "title": "Chapter 69—David Called to the Throne"
+      },
       "paragraphs": [
         {
           "pageRef": "690.1",
@@ -12369,24 +12401,25 @@
         },
         {
           "pageRef": "696.2",
-          "text": "“Thy glory, O Israel, is slain upon thy high places! How are the mighty fallen! Tell it not in Gath, Publish it not in the streets of Ashkelon; Lest the daughters of the Philistines rejoice, Lest the daughters of the uncircumcised triumph. Ye mountains of Gilboa, Let there be no dew nor rain upon you, neither fields of offerings: For there the shield of the mighty was vilely cast away, The shield of Saul as of one not anointed with oil.... Saul and Jonathan were lovely and pleasant in their lives, And in their death they were not divided; They were swifter than eagles, They were stronger than lions. Ye daughters of Israel, weep over Saul, Who clothed you in scarlet delicately, Who put ornaments of gold upon your apparel. How are the mighty fallen in the midst of the battle! Jonathan is slain upon thy high places. I am distressed for thee, my brother Jonathan: Very pleasant hast thou been unto me: Thy love to me was wonderful, Passing the love of women. How are the mighty fallen, And the weapons of war perished!” 2 Samuel 1:19-27, R.V.",
+          "text": "“Thy glory, O Israel, is slain upon thy high places!\nHow are the mighty fallen!\nTell it not in Gath,\nPublish it not in the streets of Ashkelon;\nLest the daughters of the Philistines rejoice,\nLest the daughters of the uncircumcised triumph.\nYe mountains of Gilboa, Let there be no dew nor rain upon you, neither fields of\nofferings:\nFor there the shield of the mighty was vilely cast away,\nThe shield of Saul as of one not anointed with oil....\nSaul and Jonathan were lovely and pleasant in their lives,\nAnd in their death they were not divided;\nThey were swifter than eagles,\nThey were stronger than lions.\nYe daughters of Israel, weep over Saul,\nWho clothed you in scarlet delicately,\nWho put ornaments of gold upon your apparel.\nHow are the mighty fallen in the midst of the battle!\nJonathan is slain upon thy high places.\nI am distressed for thee, my brother Jonathan:\nVery pleasant hast thou been unto me:\nThy love to me was wonderful,\nPassing the love of women.\nHow are the mighty fallen,\nAnd the weapons of war perished!” 2 Samuel 1:19-27, R.V.",
           "targetVerses": [
             "2 Samuel 1:19"
           ]
         }
       ],
-      "prevChapter": {
-        "number": 69,
-        "title": "Chapter 67—Ancient and Modern Sorcery"
-      },
-      "nextChapter": {
-        "number": 71,
-        "title": "Chapter 69—David Called to the Throne"
-      }
+      "basedOn": "This chapter is based on 1 Samuel 29; 30; 2 Samuel 1."
     },
     {
       "chapterNumber": 71,
-      "chapterTitle": "David Called to the Throne",
+      "chapterTitle": "Chapter 69—David Called to the Throne",
+      "prevChapter": {
+        "number": 70,
+        "title": "Chapter 68—David at Ziklag"
+      },
+      "nextChapter": {
+        "number": 72,
+        "title": "Chapter 70—The Reign of David"
+      },
       "paragraphs": [
         {
           "pageRef": "697.1",
@@ -12440,7 +12473,7 @@
         },
         {
           "pageRef": "700.1",
-          "text": "“Died Abner as a fool dieth? Thy hands were not bound, Nor thy feet put into fetters: As a man falleth before wicked men, So fellest thou.”",
+          "text": "“Died Abner as a fool dieth?\nThy hands were not bound,\nNor thy feet put into fetters:\nAs a man falleth before wicked men,\nSo fellest thou.”",
           "targetVerses": []
         },
         {
@@ -12476,18 +12509,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 70,
-        "title": "Chapter 68—David at Ziklag"
-      },
-      "nextChapter": {
-        "number": 72,
-        "title": "Chapter 70—The Reign of David"
-      }
+      "basedOn": "This chapter is based on 2 Samuel 2 to 5:5."
     },
     {
       "chapterNumber": 72,
-      "chapterTitle": "The Reign of David",
+      "chapterTitle": "Chapter 70—The Reign of David",
+      "prevChapter": {
+        "number": 71,
+        "title": "Chapter 69—David Called to the Throne"
+      },
+      "nextChapter": {
+        "number": 73,
+        "title": "Chapter 71—David’s Sin and Repentance"
+      },
       "paragraphs": [
         {
           "pageRef": "703.1",
@@ -12586,7 +12620,7 @@
         },
         {
           "pageRef": "707.4",
-          "text": "“Lift up your heads, O ye gates; And be ye lift up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“Lift up your heads, O ye gates;\nAnd be ye lift up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -12606,7 +12640,7 @@
         },
         {
           "pageRef": "707.8",
-          "text": "“The Lord strong and mighty, The Lord mighty in battle.”",
+          "text": "“The Lord strong and mighty,\nThe Lord mighty in battle.”",
           "targetVerses": []
         },
         {
@@ -12616,7 +12650,7 @@
         },
         {
           "pageRef": "708.2",
-          "text": "“Lift up your heads, O ye gates; Even lift them up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“Lift up your heads, O ye gates;\nEven lift them up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -12626,7 +12660,7 @@
         },
         {
           "pageRef": "708.4",
-          "text": "“The Lord of hosts, He is the King of glory.” Psalm 24:7-10.",
+          "text": "“The Lord of hosts,\nHe is the King of glory.” Psalm 24:7-10.",
           "targetVerses": [
             "Psalm 24:7"
           ]
@@ -12749,7 +12783,7 @@
         },
         {
           "pageRef": "715.4",
-          "text": "“The Lord liveth; and blessed be my rock; and exalted be the God of my salvation: Even the God that executeth vengeance for me, and subdueth peoples under me. He rescueth me from mine enemies: Yea, Thou liftest me up above them that rise up against me: Thou deliverest me from the violent man. Therefore I will give thanks unto Thee, O Lord, among the nations, And will sing praises unto Thy name. Great deliverance giveth He to His king; And sheweth loving-kindness to His anointed, To David and to his seed, forevermore.” Psalm 18:46-50, R.V.",
+          "text": "“The Lord liveth; and blessed be my rock; and exalted be the\nGod of my salvation:\nEven the God that executeth vengeance for me, and subdueth\npeoples under me. He rescueth me from mine enemies:\nYea, Thou liftest me up above them that rise up against me:\nThou deliverest me from the violent man.\nTherefore I will give thanks unto Thee, O Lord, among the\nnations,\nAnd will sing praises unto Thy name.\nGreat deliverance giveth He to His king;\nAnd sheweth loving-kindness to His anointed,\nTo David and to his seed, forevermore.” Psalm 18:46-50, R.V.",
           "targetVerses": [
             "Psalm 18:46"
           ]
@@ -12761,21 +12795,21 @@
         },
         {
           "pageRef": "716.2",
-          "text": "“There is no king saved by the multitude of a host: A mighty man is not delivered by much strength. A horse is a vain thing for safety: Neither shall he deliver any by his great strength.” Psalm 33:16, 17.",
+          "text": "“There is no king saved by the multitude of a host:\nA mighty man is not delivered by much strength.\nA horse is a vain thing for safety:\nNeither shall he deliver any by his great strength.” Psalm 33:16, 17.",
           "targetVerses": [
             "Psalm 33:16"
           ]
         },
         {
           "pageRef": "716.3",
-          "text": "“Thou art my King, O God: Command deliverances for Jacob. Through Thee will we push down our enemies: Through Thy name will we tread them under that rise up against us. For I will not trust in my bow, Neither shall my sword save me. But Thou hast saved us from our enemies, And hast put them to shame that hated us.” Psalm 44:4-7.",
+          "text": "“Thou art my King, O God:\nCommand deliverances for Jacob.\nThrough Thee will we push down our enemies:\nThrough Thy name will we tread them under that rise up\nagainst us.\nFor I will not trust in my bow,\nNeither shall my sword save me.\nBut Thou hast saved us from our enemies,\nAnd hast put them to shame that hated us.” Psalm 44:4-7.",
           "targetVerses": [
             "Psalm 44:4"
           ]
         },
         {
           "pageRef": "716.4",
-          "text": "“Some trust in chariots, and some in horses: But we will remember the name of Jehovah our God.” Psalm 20:7.",
+          "text": "“Some trust in chariots, and some in horses:\nBut we will remember the name of Jehovah our God.” Psalm 20:7.",
           "targetVerses": [
             "Psalm 20:7"
           ]
@@ -12793,18 +12827,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 71,
-        "title": "Chapter 69—David Called to the Throne"
-      },
-      "nextChapter": {
-        "number": 73,
-        "title": "Chapter 71—David’s Sin and Repentance"
-      }
+      "basedOn": "This chapter is based on 2 Samuel 5:6-25; 6; 7; 9; 10."
     },
     {
       "chapterNumber": 73,
-      "chapterTitle": "David’s Sin and Repentance",
+      "chapterTitle": "Chapter 71—David’s Sin and Repentance",
+      "prevChapter": {
+        "number": 72,
+        "title": "Chapter 70—The Reign of David"
+      },
+      "nextChapter": {
+        "number": 74,
+        "title": "Chapter 72—The Rebellion of Absalom"
+      },
       "paragraphs": [
         {
           "pageRef": "717.1",
@@ -12964,7 +12999,7 @@
         },
         {
           "pageRef": "724.3",
-          "text": "“Blessed is he whose transgression is forgiven, whose sin is covered. Blessed is the man unto whom the Lord imputeth not iniquity, And in whose spirit there is no guile. When I kept silence, my bones waxed old Through my roaring all the day long. For day and night Thy hand was heavy upon me: My moisture was changed as with the drought of summer.” Psalm 32:1-4, R.V.",
+          "text": "“Blessed is he whose transgression is forgiven, whose sin is\ncovered.\nBlessed is the man unto whom the Lord imputeth not iniquity,\nAnd in whose spirit there is no guile.\nWhen I kept silence, my bones waxed old\nThrough my roaring all the day long.\nFor day and night Thy hand was heavy upon me:\nMy moisture was changed as with the drought of summer.” Psalm 32:1-4, R.V.",
           "targetVerses": [
             "Psalm 32:1"
           ]
@@ -12976,7 +13011,7 @@
         },
         {
           "pageRef": "724.5",
-          "text": "“Have mercy upon me, O God, according to Thy loving-kindness: According unto the multitude of Thy tender mercies blot out my transgressions. Wash me throughly from mine iniquity, and cleanse me from my sin. For I acknowledge my transgressions: and my sin is ever before me.... Purge me with hyssop, and I shall be clean: wash me, and I shall be whiter than snow. Make me to hear joy and gladness; That the bones which Thou hast broken may rejoice. Hide Thy face from my sins, And blot out all mine iniquities. Create in me a clean heart, O God; And renew a right spirit within me. Cast me not away from Thy presence; And take not Thy Holy Spirit from me. Restore unto me the joy of Thy salvation; And uphold me with Thy free Spirit. Then will I teach transgressors Thy ways; And sinners shall be converted unto Thee. Deliver me from bloodguiltiness, O God, Thou God of my salvation: And my tongue shall sing aloud of Thy righteousness.” Psalm 51:1-14.",
+          "text": "“Have mercy upon me, O God, according to Thy loving-kindness:\nAccording unto the multitude of Thy tender mercies blot out\nmy transgressions. Wash me throughly from mine iniquity, and cleanse me from\nmy sin.\nFor I acknowledge my transgressions: and my sin is ever before\nme....\nPurge me with hyssop, and I shall be clean: wash me, and I\nshall be whiter than snow.\nMake me to hear joy and gladness;\nThat the bones which Thou hast broken may rejoice.\nHide Thy face from my sins,\nAnd blot out all mine iniquities.\nCreate in me a clean heart, O God;\nAnd renew a right spirit within me.\nCast me not away from Thy presence;\nAnd take not Thy Holy Spirit from me.\nRestore unto me the joy of Thy salvation;\nAnd uphold me with Thy free Spirit.\nThen will I teach transgressors Thy ways;\nAnd sinners shall be converted unto Thee.\nDeliver me from bloodguiltiness, O God, Thou God of my\nsalvation:\nAnd my tongue shall sing aloud of Thy righteousness.” Psalm 51:1-14.",
           "targetVerses": [
             "Psalm 51:1"
           ]
@@ -12993,7 +13028,7 @@
         },
         {
           "pageRef": "725.3",
-          "text": "“For Thou desirest not sacrifice; else would I give it: Thou delightest not in burnt offering. The sacrifices of God are a broken spirit: A broken and a contrite heart, O God, Thou wilt not despise.” Psalm 51:16, 17.",
+          "text": "“For Thou desirest not sacrifice; else would I give it:\nThou delightest not in burnt offering.\nThe sacrifices of God are a broken spirit:\nA broken and a contrite heart, O God, Thou wilt not despise.” Psalm 51:16, 17.",
           "targetVerses": [
             "Psalm 51:16"
           ]
@@ -13005,7 +13040,7 @@
         },
         {
           "pageRef": "726.2",
-          "text": "“I acknowledged my sin unto Thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the Lord; And Thou forgavest the iniquity of my sin.... Thou art my hiding place; Thou shalt preserve me from trouble; Thou shalt compass me about with songs of deliverance.” Psalm 32:5-7.",
+          "text": "“I acknowledged my sin unto Thee, and mine iniquity have I\nnot hid.\nI said, I will confess my transgressions unto the Lord;\nAnd Thou forgavest the iniquity of my sin....\nThou art my hiding place; Thou shalt preserve me from\ntrouble;\nThou shalt compass me about with songs of deliverance.” Psalm 32:5-7.",
           "targetVerses": [
             "Psalm 32:5"
           ]
@@ -13029,18 +13064,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 72,
-        "title": "Chapter 70—The Reign of David"
-      },
-      "nextChapter": {
-        "number": 74,
-        "title": "Chapter 72—The Rebellion of Absalom"
-      }
+      "basedOn": "This chapter is based on 2 Samuel 11; 12."
     },
     {
       "chapterNumber": 74,
-      "chapterTitle": "The Rebellion of Absalom",
+      "chapterTitle": "Chapter 72—The Rebellion of Absalom",
+      "prevChapter": {
+        "number": 73,
+        "title": "Chapter 71—David’s Sin and Repentance"
+      },
+      "nextChapter": {
+        "number": 75,
+        "title": "Chapter 73—The Last Years of David"
+      },
       "paragraphs": [
         {
           "pageRef": "727.1",
@@ -13277,7 +13313,7 @@
         },
         {
           "pageRef": "742.1",
-          "text": "“Lord, how are they increased that trouble me! Many are they that rise up against me. Many there be which say of my soul, There is no help for him in God. But Thou, O Lord, art a shield for me; My glory, and the lifter up of mine head. I cried unto the Lord with my voice, And He heard me out of His holy hill. I laid me down and slept; I awaked; for the Lord sustained me. I will not be afraid of ten thousands of people, That have set themselves against me round about.... Salvation belongeth unto the Lord: Thy blessing is upon Thy people.” Psalm 3:1-8.",
+          "text": "“Lord, how are they increased that trouble me!\nMany are they that rise up against me.\nMany there be which say of my soul,\nThere is no help for him in God.\nBut Thou, O Lord, art a shield for me;\nMy glory, and the lifter up of mine head.\nI cried unto the Lord with my voice,\nAnd He heard me out of His holy hill.\nI laid me down and slept;\nI awaked; for the Lord sustained me.\nI will not be afraid of ten thousands of people,\nThat have set themselves against me round about....\nSalvation belongeth unto the Lord:\nThy blessing is upon Thy people.” Psalm 3:1-8.",
           "targetVerses": [
             "Psalm 3:1"
           ]
@@ -13355,18 +13391,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 73,
-        "title": "Chapter 71—David’s Sin and Repentance"
-      },
-      "nextChapter": {
-        "number": 75,
-        "title": "Chapter 73—The Last Years of David"
-      }
+      "basedOn": "This chapter is based on 2 Samuel 13 to 19."
     },
     {
       "chapterNumber": 75,
-      "chapterTitle": "The Last Years of David",
+      "chapterTitle": "Chapter 73—The Last Years of David",
+      "prevChapter": {
+        "number": 74,
+        "title": "Chapter 72—The Rebellion of Absalom"
+      },
+      "nextChapter": {
+        "number": 76,
+        "title": "Appendix"
+      },
       "paragraphs": [
         {
           "pageRef": "746.1",
@@ -13487,7 +13524,7 @@
         },
         {
           "pageRef": "754.2",
-          "text": "“David the son of Jesse saith, And the man who was raised on high saith, The anointed of the God of Jacob, And the sweet psalmist of Israel: The Spirit of Jehovah spake by me: ... One that ruleth over men righteously, That ruleth in the fear of God, He shall be as the light of the morning, when the sun riseth, A morning without clouds; When the tender grass springeth out of the earth, Through clear shining after rain. Verily my house is not so with God; Yet He hath made me an everlasting covenant, Ordered in all things, and sure: For it is all my salvation, and all my desire.” 2 Samuel 23:1-5, R.V.",
+          "text": "“David the son of Jesse saith,\nAnd the man who was raised on high saith,\nThe anointed of the God of Jacob,\nAnd the sweet psalmist of Israel:\nThe Spirit of Jehovah spake by me: ...\nOne that ruleth over men righteously,\nThat ruleth in the fear of God,\nHe shall be as the light of the morning, when the sun riseth,\nA morning without clouds;\nWhen the tender grass springeth out of the earth,\nThrough clear shining after rain.\nVerily my house is not so with God;\nYet He hath made me an everlasting covenant,\nOrdered in all things, and sure:\nFor it is all my salvation, and all my desire.” 2 Samuel 23:1-5, R.V.",
           "targetVerses": [
             "2 Samuel 23:1"
           ]
@@ -13534,14 +13571,14 @@
         },
         {
           "pageRef": "755.2",
-          "text": "“His seed also will I make to endure forever, And his throne as the days of heaven.” Psalm 89:29.",
+          "text": "“His seed also will I make to endure forever,\nAnd his throne as the days of heaven.” Psalm 89:29.",
           "targetVerses": [
             "Psalm 89:29"
           ]
         },
         {
           "pageRef": "755.3",
-          "text": "“He shall judge the poor of the people, He shall save the children of the needy, And shall break in pieces the oppressor. They shall fear thee while the sun endureth, And so long as the moon, throughout all generations.... In his days shall the righteous flourish; And abundance of peace, till the moon be no more. He shall have dominion also from sea to sea, And from the river unto the ends of the earth.” “His name shall endure forever: His name shall be continued as long as the sun: And men shall be blessed in him: All nations shall call him blessed.” Psalm 72:4-8, R.V., 17.",
+          "text": "“He shall judge the poor of the people,\nHe shall save the children of the needy,\nAnd shall break in pieces the oppressor.\nThey shall fear thee while the sun endureth,\nAnd so long as the moon, throughout all generations....\nIn his days shall the righteous flourish;\nAnd abundance of peace, till the moon be no more.\nHe shall have dominion also from sea to sea,\nAnd from the river unto the ends of the earth.”\n“His name shall endure forever:\nHis name shall be continued as long as the sun:\nAnd men shall be blessed in him:\nAll nations shall call him blessed.” Psalm 72:4-8, R.V., 17.",
           "targetVerses": [
             "Psalm 72:4"
           ]
@@ -13555,18 +13592,15 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 74,
-        "title": "Chapter 72—The Rebellion of Absalom"
-      },
-      "nextChapter": {
-        "number": 76,
-        "title": "Appendix"
-      }
+      "basedOn": "This chapter is based on 2 Samuel 24; 1 Kings 1; 1 Chronicles 21; 28; 29."
     },
     {
       "chapterNumber": 76,
       "chapterTitle": "Appendix",
+      "prevChapter": {
+        "number": 75,
+        "title": "Chapter 73—The Last Years of David"
+      },
       "paragraphs": [
         {
           "pageRef": "757.1",
@@ -13814,11 +13848,7 @@
             "1 Samuel 10:2"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 75,
-        "title": "Chapter 73—The Last Years of David"
-      }
+      ]
     }
   ]
 }

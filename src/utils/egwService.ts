@@ -461,11 +461,13 @@ export async function getEgwChapterAsync(
     bookAbbrev: bookData.abbrev || bookAbbrev,
     chapterNumber: chapter.chapterNumber,
     chapterTitle: chapter.chapterTitle,
+    ...(chapter.basedOn ? { basedOn: chapter.basedOn } : {}),
     prevChapter: chapter.prevChapter,
     nextChapter: chapter.nextChapter,
     paragraphs: chapter.paragraphs.map((p: any) => ({
       pageRef: p.pageRef,
       text: p.text,
+      ...(p.subHeading ? { subHeading: p.subHeading } : {}),
     })),
   };
 }

@@ -15,6 +15,41 @@ import egwBookMetaRaw from '../utils/egwBookMeta.json';
 
 import { renderFormattedText } from '../utils/clipboard';
 
+const SCRIPTURE_REF_REGEX = /\b((?:[1-3]\s+)?(?:Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|Samuel|Kings|Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Solomon|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|Corinthians|Galatians|Ephesians|Philippians|Colossians|Thessalonians|Timothy|Titus|Philemon|Hebrews|James|Peter|Jude|Revelation)\s+\d+(?::\d+(?:[-–]\d+)?(?:\s*,\s*\d+(?:[-–]\d+)?)*)?)/gi;
+
+function renderEgwTextWithScriptures(text: string, highlightQuery?: string): React.ReactNode {
+  const parts: React.ReactNode[] = [];
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+  SCRIPTURE_REF_REGEX.lastIndex = 0;
+
+  while ((match = SCRIPTURE_REF_REGEX.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      parts.push(
+        <React.Fragment key={`t-${lastIndex}`}>
+          {renderFormattedText(text.slice(lastIndex, match.index), highlightQuery)}
+        </React.Fragment>
+      );
+    }
+    parts.push(
+      <span key={`s-${match.index}`} className="text-yellow-400">
+        {match[0]}
+      </span>
+    );
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(
+      <React.Fragment key={`t-${lastIndex}`}>
+        {renderFormattedText(text.slice(lastIndex), highlightQuery)}
+      </React.Fragment>
+    );
+  }
+
+  return parts.length > 0 ? parts : renderFormattedText(text, highlightQuery);
+}
+
 interface EgwBookReaderViewProps {
   bookAbbrev: string;
   initialChapterNumber?: number;
@@ -51,12 +86,21 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     let active = true;
     loadEgwBook(bookAbbrev).then((book) => {
       if (active && book && Array.isArray(book.chapters)) {
-        setChapters(
-          book.chapters.map((c: { chapterNumber?: number; number?: number; chapterTitle?: string; title?: string }, idx: number) => ({
-            number: c.chapterNumber ?? c.number ?? idx + 1,
-            title: c.chapterTitle ?? c.title ?? `Chapter ${idx + 1}`,
-          }))
-        );
+        const mapped: Array<{ number: number; title: string; hasParas: boolean }> = book.chapters.map((c: { chapterNumber?: number; number?: number; chapterTitle?: string; title?: string; paragraphs?: unknown[] }, idx: number) => ({
+          number: c.chapterNumber ?? c.number ?? idx + 1,
+          title: c.chapterTitle ?? c.title ?? `Chapter ${idx + 1}`,
+          hasParas: Array.isArray(c.paragraphs) ? c.paragraphs.length > 0 : true,
+        }));
+        setChapters(mapped.map(({ number, title }) => ({ number, title })));
+
+        if (!initialPageRef && initialChapterNumber === 1) {
+          const ch1 =
+            mapped.find((c) => /^chapter\s+1\b/i.test(c.title)) ||
+            mapped.find((c) => c.hasParas && !/^(preface|foreword|introduction)/i.test(c.title));
+          if (ch1 && ch1.number !== 1) {
+            setCurrentChapterNum(ch1.number);
+          }
+        }
       }
     });
     return () => {
@@ -184,21 +228,43 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
           </button>
         </div>
 
-        {/* Book & Chapter Lookup */}
-        <div className="relative" ref={pickerRef}>
-          <button
-            onClick={() => {
-              setIsChapterPickerOpen((prev) => !prev);
-              setChapterSearch('');
-            }}
-            className="flex items-center space-x-1.5 text-xs font-mono font-bold text-yellow-400 bg-amber-950/40 hover:bg-amber-950/70 px-3 py-1 rounded-full border border-yellow-600/50 transition cursor-pointer"
-            title="Jump to chapter"
-          >
-            <span>
-              {bookAbbrev.toUpperCase()} • Ch. {currentChapterNum}
-            </span>
-            <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isChapterPickerOpen ? 'rotate-180' : ''}`} />
-          </button>
+        {/* Book & Chapter Lookup with Prev/Next */}
+        {(() => {
+          const idx = chapters.findIndex((c) => c.number === currentChapterNum);
+          const prevCh = idx > 0 ? chapters[idx - 1] : undefined;
+          const nextCh = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : undefined;
+          return (
+            <div className="flex items-center gap-1.5" ref={pickerRef}>
+              <button
+                disabled={!prevCh}
+                onClick={() => {
+                  if (prevCh) {
+                    setScrollTarget('top');
+                    setCurrentChapterNum(prevCh.number);
+                    setActivePageRef(undefined);
+                    setIsChapterPickerOpen(false);
+                  }
+                }}
+                className="p-1 rounded-full text-yellow-400 hover:bg-amber-950/60 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-not-allowed"
+                title={prevCh ? `Previous: ${prevCh.title}` : 'First chapter'}
+              >
+                <ChevronLeft className="w-4 h-4" strokeWidth={2.5} />
+              </button>
+
+              <div className="relative">
+                <button
+                  onClick={() => {
+                    setIsChapterPickerOpen((prev) => !prev);
+                    setChapterSearch('');
+                  }}
+                  className="flex items-center space-x-1.5 text-xs font-mono font-bold text-yellow-400 bg-amber-950/40 hover:bg-amber-950/70 px-3 py-1 rounded-full border border-yellow-600/50 transition cursor-pointer"
+                  title="Jump to chapter"
+                >
+                  <span>
+                    {bookAbbrev.toUpperCase()} • Ch. {currentChapterNum}
+                  </span>
+                  <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isChapterPickerOpen ? 'rotate-180' : ''}`} />
+                </button>
 
           {isChapterPickerOpen && (
             <div className="absolute right-0 mt-2 w-80 sm:w-96 bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl z-50 overflow-hidden">
@@ -259,7 +325,26 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               </div>
             </div>
           )}
-        </div>
+              </div>
+
+              <button
+                disabled={!nextCh}
+                onClick={() => {
+                  if (nextCh) {
+                    setScrollTarget('top');
+                    setCurrentChapterNum(nextCh.number);
+                    setActivePageRef(undefined);
+                    setIsChapterPickerOpen(false);
+                  }
+                }}
+                className="p-1 rounded-full text-yellow-400 hover:bg-amber-950/60 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-not-allowed"
+                title={nextCh ? `Next: ${nextCh.title}` : 'Last chapter'}
+              >
+                <ChevronRight className="w-4 h-4" strokeWidth={2.5} />
+              </button>
+            </div>
+          );
+        })()}
       </div>
 
       {/* Main Chapter Content Card */}
@@ -276,11 +361,18 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               <BookOpen className="w-4 h-4" />
               <span>{chapterData.bookTitle}</span>
               {meta?.year && <span className="text-slate-400">• {meta.year}</span>}
-              <span className="text-slate-400">• Chapter {chapterData.chapterNumber}</span>
+              {!/^chapter\s+\d+/i.test(chapterData.chapterTitle) && (
+                <span className="text-slate-400">• Chapter {chapterData.chapterNumber}</span>
+              )}
             </div>
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-slate-100 tracking-tight leading-tight">
               {chapterData.chapterTitle}
             </h1>
+            {chapterData.basedOn && (
+              <p className="mt-2.5 text-sm italic text-amber-200/80 font-serif">
+                {renderEgwTextWithScriptures(chapterData.basedOn)}
+              </p>
+            )}
           </div>
 
           {/* Paragraphs Stream */}
@@ -289,53 +381,66 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               const isQuotedParagraph = activePageRef && p.pageRef === activePageRef;
 
               return (
-                <div
-                  key={idx}
-                  id={`egw-reader-p-${p.pageRef}`}
-                  className={`p-4 sm:p-5 rounded-2xl transition relative group ${
-                    isQuotedParagraph
-                      ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-lg text-amber-50'
-                      : 'hover:bg-slate-900/60'
-                  }`}
-                >
-                  <p className="indent-6 sm:indent-10 text-justify">
-                    {renderFormattedText(p.text, highlightQuery)}
-                    <span className="ml-2.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
-                      {chapterData.bookAbbrev} {p.pageRef}
-                    </span>
-                  </p>
-
-                  {isQuotedParagraph && (
-                    <div className="flex items-center gap-1.5 mt-2.5 text-xs font-sans font-bold text-amber-400 uppercase tracking-wider select-none">
-                      <Bookmark className="w-3.5 h-3.5" />
-                      <span>Referenced Passage</span>
-                    </div>
+                <div key={idx}>
+                  {p.subHeading && (
+                    <h2 className="text-lg sm:text-xl font-serif font-semibold text-amber-300/90 mt-8 mb-3 pt-4 border-t border-slate-800/80 tracking-tight">
+                      {p.subHeading}
+                    </h2>
                   )}
+                  <div
+                    id={`egw-reader-p-${p.pageRef}`}
+                    className={`p-4 sm:p-5 rounded-2xl transition relative group ${
+                      isQuotedParagraph
+                        ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-lg text-amber-50'
+                        : 'hover:bg-slate-900/60'
+                    }`}
+                  >
+                    <p className="indent-6 sm:indent-10 text-justify whitespace-pre-line">
+                      {renderEgwTextWithScriptures(p.text, highlightQuery)}
+                      {p.pageRef && (
+                        <span className="ml-2.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
+                          {chapterData.bookAbbrev} {p.pageRef}
+                        </span>
+                      )}
+                    </p>
+
+                    {isQuotedParagraph && (
+                      <div className="flex items-center gap-1.5 mt-2.5 text-xs font-sans font-bold text-amber-400 uppercase tracking-wider select-none">
+                        <Bookmark className="w-3.5 h-3.5" />
+                        <span>Referenced Passage</span>
+                      </div>
+                    )}
+                  </div>
                 </div>
               );
             })}
           </div>
 
           {/* Bottom Chapter Pagination Controls */}
+          {(() => {
+            const idx = chapters.findIndex((c) => c.number === chapterData.chapterNumber);
+            const resolvedPrev = idx > 0 ? chapters[idx - 1] : chapterData.prevChapter;
+            const resolvedNext = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : chapterData.nextChapter;
+            return (
           <div className="flex items-center justify-between border-t border-slate-800 pt-8 mt-10">
             <button
-              disabled={!chapterData.prevChapter}
+              disabled={!resolvedPrev}
               onClick={() => {
-                if (chapterData.prevChapter) {
+                if (resolvedPrev) {
                   setScrollTarget('top');
-                  setCurrentChapterNum(chapterData.prevChapter.number);
+                  setCurrentChapterNum(resolvedPrev.number);
                   setActivePageRef(undefined);
                 }
               }}
               className={`flex items-center space-x-2 px-4 py-2.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-medium transition ${
-                chapterData.prevChapter
+                resolvedPrev
                   ? 'text-slate-200 hover:bg-slate-800 hover:border-slate-700 cursor-pointer'
                   : 'text-slate-600 opacity-40 cursor-not-allowed'
               }`}
             >
               <ChevronLeft className="w-4 h-4" />
               <span className="hidden sm:inline">
-                {chapterData.prevChapter ? chapterData.prevChapter.title : 'First Chapter'}
+                {resolvedPrev ? resolvedPrev.title : 'First Chapter'}
               </span>
               <span className="sm:hidden">Prev Chapter</span>
             </button>
@@ -345,27 +450,29 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
             </span>
 
             <button
-              disabled={!chapterData.nextChapter}
+              disabled={!resolvedNext}
               onClick={() => {
-                if (chapterData.nextChapter) {
+                if (resolvedNext) {
                   setScrollTarget('top');
-                  setCurrentChapterNum(chapterData.nextChapter.number);
+                  setCurrentChapterNum(resolvedNext.number);
                   setActivePageRef(undefined);
                 }
               }}
               className={`flex items-center space-x-2 px-4 py-2.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-medium transition ${
-                chapterData.nextChapter
+                resolvedNext
                   ? 'text-slate-200 hover:bg-slate-800 hover:border-slate-700 cursor-pointer'
                   : 'text-slate-600 opacity-40 cursor-not-allowed'
               }`}
             >
               <span className="hidden sm:inline">
-                {chapterData.nextChapter ? chapterData.nextChapter.title : 'End of Book'}
+                {resolvedNext ? resolvedNext.title : 'End of Book'}
               </span>
               <span className="sm:hidden">Next Chapter</span>
               <ChevronRight className="w-4 h-4" />
             </button>
           </div>
+            );
+          })()}
         </article>
       ) : (
         <div className="py-20 text-center space-y-4">

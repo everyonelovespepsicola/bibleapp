@@ -13,6 +13,7 @@ export interface EgwComment {
 export interface EgwParagraph {
   pageRef: string;          // e.g. "19.1", "19.2"
   text: string;
+  subHeading?: string;
 }
 
 export interface EgwChapterData {
@@ -20,6 +21,7 @@ export interface EgwChapterData {
   bookAbbrev: string;       // e.g. "DA"
   chapterNumber: number;    // e.g. 1
   chapterTitle: string;     // e.g. "God With Us"
+  basedOn?: string;         // e.g. "This chapter is based on Luke 2:1-20."
   paragraphs: EgwParagraph[];
   prevChapter?: { number: number; title: string };
   nextChapter?: { number: number; title: string };

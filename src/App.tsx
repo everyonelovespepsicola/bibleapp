@@ -1155,6 +1155,41 @@ export function App() {
             </button>
           )}
         </div>
+        <button
+          onClick={async () => {
+            try {
+              localStorage.clear();
+              sessionStorage.clear();
+              if ('caches' in window) {
+                const keys = await caches.keys();
+                await Promise.all(keys.map((k) => caches.delete(k)));
+              }
+              if ('indexedDB' in window && typeof indexedDB.databases === 'function') {
+                const dbs = await indexedDB.databases();
+                await Promise.all(
+                  dbs
+                    .map((db) => db.name)
+                    .filter((name): name is string => Boolean(name))
+                    .map(
+                      (name) =>
+                        new Promise<void>((resolve) => {
+                          const req = indexedDB.deleteDatabase(name);
+                          req.onsuccess = () => resolve();
+                          req.onerror = () => resolve();
+                          req.onblocked = () => resolve();
+                        })
+                    )
+                );
+              }
+            } finally {
+              window.location.reload();
+            }
+          }}
+          className="fixed top-2 right-2 z-50 px-2.5 py-1 rounded-lg bg-rose-950/90 hover:bg-rose-900 border border-rose-500/40 text-rose-200 text-[11px] font-semibold tracking-wide shadow-lg cursor-pointer transition"
+          title="Clear all caches (localStorage, sessionStorage, Cache Storage, IndexedDB) and reload"
+        >
+          Debug: Clear Cache
+        </button>
       </header>
 
       {/* Main Content Area (Unified 1 / 2 / 3-Way Split Screen) */}

@@ -6,42 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Testimonies for the Church Volume One",
-      "paragraphs": [
-        {
-          "pageRef": "ii.1",
-          "text": "The many printing impressions necessary to meet the continual and ever-widening distribution of the Testimonies for the Church have worn out the printing plates. To meet the demand for these volumes so vital to the welfare of the church, it has been necessary to reset the type. This and succeeding printings will be made from the new plates.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.2",
-          "text": "The paging of this, the fourth edition, conforms to that of the preceding edition in use for so many years. The reader will welcome the scripture index and the enlarged General Index which appear in each volume. These have been expanded to harmonize with the general Index to the Writings of Mrs. Ellen G. White.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.3",
-          "text": "Many years have passed since these messages were penned. As a knowledge of the circumstances and issues often aid to a better understanding of the messages to the church, the reader will find in each volume a brief statement of the background of the times spanned by the volume. A few appendix notes will also be of service to the reader who may be unfamiliar with the circumstances which called for counsel from the Lord. These statements were prepared by the Trustees of the Ellen G. White publications.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.4",
-          "text": "The messages in this new reset edition are reproduced without change or editing, except for such slight adjustments as were necessary to make the new printing conform to current forms of spelling, grammar, and punctuation. There have been no additions or deletions.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "ii.5",
-          "text": "That the testimony counsels which have blessed, guided, and guarded the church may continue in this God-appointed service in this new edition is the sincere wish of the publishers and—",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface to Fourth Edition",
       "nextChapter": {
         "number": 2,
         "title": "The Background Of Volume One"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "The Background Of Volume One",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface to Fourth Edition"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Biographical Sketch"
+      },
       "paragraphs": [
         {
           "pageRef": "5.1",
@@ -112,20 +94,22 @@
           "pageRef": "8.2",
           "text": "Besides the specific issues that were closely tied into the movements of the time, there was much counsel and admonition of a general nature on church discipline and preparation for translation. This was an important period in the development of the remnant church, and the Testimony counsels exerted a large molding influence.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "The Trustees of the",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Ellen G. White Publications.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Testimonies for the Church Volume One"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Biographical Sketch"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Biographical Sketch",
+      "chapterTitle": "Chapter 1—My Childhood",
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -207,19 +191,11 @@
           "text": "My ambition to become a scholar had been very great, and when I pondered over my disappointed hopes, and the thought that I was to be an invalid for life, I was unreconciled to my lot and at times murmured against the providence of God in thus afflicting me. Had I opened my mind to my mother, she might have instructed, soothed, and encouraged me; but I concealed my troubled feelings from my family and friends, fearing that they could not understand me. The happy confidence in my Saviour’s love that I had enjoyed during my illness was gone. My prospect of worldly enjoyment was blighted, and heaven seemed closed against me.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "The Background Of Volume One"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 2—My Conversion"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "My Conversion",
+      "chapterTitle": "Chapter 2—My Conversion",
       "paragraphs": [
         {
           "pageRef": "14.1",
@@ -351,19 +327,11 @@
           "text": "This circumstance caused me no little perplexity and trial as I remembered the apostle’s words: “In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array; but (which becometh women professing godliness) with good works.” The teaching of this scripture seemed to be openly disregarded by those whom I looked upon as devoted Christians, and who were much older in experience than myself. If it was indeed as sinful as I supposed, to imitate the extravagant dress of worldlings, surely these Christians would understand it and would conform to the Bible standard. Yet for myself I determined to follow my convictions of duty. I could but feel that it was contrary to the spirit of the gospel to devote God-given time and means to the decoration of our persons—that humility and self-denial would be more befitting those whose sins had cost the infinite sacrifice of the Son of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Biographical Sketch"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 3—Feelings of Despair"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Feelings of Despair",
+      "chapterTitle": "Chapter 3—Feelings of Despair",
       "paragraphs": [
         {
           "pageRef": "21.1",
@@ -605,19 +573,11 @@
           "text": "As often as I recall the experience of my early life, my brother, the confidant of my hopes and fears, the earnest sympathizer with me in my Christian experience, comes to my mind with a flood of tender memories. He was one of those to whom sin presents but few temptations. Naturally devotional, he never sought the society of the young and gay, but chose rather the company of Christians whose conversation would instruct him in the way of life. His manner was serious beyond his years; he was gentle and peaceful, and his mind was almost constantly filled with religious thoughts. His life was pointed to, by those who knew him, as a pattern to the youth, a living example of the grace and beauty of true Christianity.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 2—My Conversion"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 4—Leaving the Methodist Church"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Leaving the Methodist Church",
+      "chapterTitle": "Chapter 4—Leaving the Methodist Church",
       "paragraphs": [
         {
           "pageRef": "35.1",
@@ -769,19 +729,11 @@
           "text": "At this time the words of the prophet were exceedingly precious: “Your brethren that hated you, that cast you out for My name’s sake, said, Let the Lord be glorified: but He shall appear to your joy, and they shall be ashamed.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 3—Feelings of Despair"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 5—Opposition of Formal Brethren"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Opposition of Formal Brethren",
+      "chapterTitle": "Chapter 5—Opposition of Formal Brethren",
       "paragraphs": [
         {
           "pageRef": "44.1",
@@ -848,19 +800,11 @@
           "text": "Cold formality began to melt before the mighty influence of the Most High. All who had opposed me confessed that they had grieved the Holy Spirit by so doing, and they united in sympathy with me and in love for the Saviour. My heart was glad that divine mercy had smoothed the path for my feet to tread, and rewarded my faith and trust so bounteously. Unity and peace now dwelt among our people who were looking for the coming of the Lord.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 4—Leaving the Methodist Church"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 6—Advent Experience"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Advent Experience",
+      "chapterTitle": "Chapter 6—Advent Experience",
       "paragraphs": [
         {
           "pageRef": "48.2",
@@ -1057,19 +1001,11 @@
             "Daniel 8:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 5—Opposition of Formal Brethren"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 7—My First Vision"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "My First Vision",
+      "chapterTitle": "Chapter 7—My First Vision",
       "paragraphs": [
         {
           "pageRef": "58.4",
@@ -1111,19 +1047,11 @@
           "text": "We all went under the tree, and sat down to look at the glory of the place, when Brethren Fitch and Stockman, who had preached the gospel of the kingdom, and whom God had laid in the grave to save them, came up to us, and asked us what we had passed through while they were sleeping. We tried to call up our greatest trials, but they looked so small compared with the far more exceeding and eternal weight of glory that surrounded us, that we could not speak them out, and we all cried out, “Alleluia! Heaven is cheap enough,” and we touched our golden harps and made heaven’s arches ring.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 6—Advent Experience"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 8—Call to Travel"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Call to Travel",
+      "chapterTitle": "Chapter 8—Call to Travel",
       "paragraphs": [
         {
           "pageRef": "62.1",
@@ -1215,20 +1143,19 @@
           "text": "One of these fanatical persons labored with some success to turn my friends and even my relatives against me. Because I had faithfully related that which was shown me respecting his unchristian course, he circulated falsehoods to destroy my influence and to justify himself. My lot seemed hard. Discouragements pressed heavily upon me; and the condition of God’s people so filled me with anguish that for two weeks I was prostrated with sickness. My friends thought I could not live; but brethren and sisters who sympathized with me in this affliction met to pray for me. I soon realized that earnest, effectual prayer was offered in my behalf. Prayer prevailed. The power of the strong foe was broken, and I was released, and immediately taken off in vision. In this view I saw that if I felt a human influence affecting my testimony, no matter where I might be, I had only to cry to God, and an angel would be sent to my rescue. I already had one guardian angel attending me continually, but when necessary, the Lord would send another to raise me above the power of every earthly influence.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 7—My First Vision"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 9—Vision of the New Earth"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Vision of the New Earth",
+      "chapterTitle": "Chapter 9—Vision of the New Earth",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "[This vision describes events to take place at the close of the one thousand years after Christ’s second advent. Revelation 20; 21; 22; Zechariah 14:4.]",
+          "targetVerses": [
+            "Zechariah 14:4"
+          ]
+        },
         {
           "pageRef": "67.2",
           "text": "With Jesus at our head, we all descended from the city down to this earth, on a great and mighty mountain, which could not bear Jesus up, and it parted asunder, and there was a mighty plain. Then we looked up and saw the great city, with twelve foundations, and twelve gates, three on each side, and an angel at each gate. We all cried out: “The city, the great city, it’s coming, it’s coming down from God out of heaven,” and it came and settled on the place where we stood. Then we began to look at the glorious things outside of the city. There I saw most beautiful houses, that had the appearance of silver, supported by four pillars set with pearls, most glorious to behold, which were to be inhabited by the saints, and in which was a golden shelf. I saw many of the saints go into the houses, take off their glittering crowns and lay them on the shelf, then go out into the field by the houses to do something with the earth; not as we have to do with the earth here; no, no. A glorious light shone all about their heads, and they were continually offering praise to God.",
@@ -1261,37 +1188,29 @@
         },
         {
           "pageRef": "70.2",
-          "text": "We have heard from the bright, the holy land; We have heard, and our hearts are glad; For we were a lonely pilgrim band, And weary, and worn, and sad. They tell us the saints have a dwelling there— No longer are homeless ones; And we know that the goodly land is fair, Where life’s pure river runs.",
+          "text": "We have heard from the bright, the holy land; \nWe have heard, and our hearts are glad; \nFor we were a lonely pilgrim band, \nAnd weary, and worn, and sad. \nThey tell us the saints have a dwelling there—\nNo longer are homeless ones; \nAnd we know that the goodly land is fair, \nWhere life’s pure river runs.",
           "targetVerses": []
         },
         {
           "pageRef": "70.3",
-          "text": "They say green fields are waving there, That never a blight shall know; And the deserts wild are blooming fair, And the roses of Sharon grow. There are lovely birds in the bowers green, Their songs are blithe and sweet; And their warblings, gushing ever new, The angels’ harpings greet.",
+          "text": "They say green fields are waving there, \nThat never a blight shall know; \nAnd the deserts wild are blooming fair, \nAnd the roses of Sharon grow. \nThere are lovely birds in the bowers green, \nTheir songs are blithe and sweet; \nAnd their warblings, gushing ever new, \nThe angels’ harpings greet.",
           "targetVerses": []
         },
         {
           "pageRef": "70.4",
-          "text": "We have heard of the palms, the robes, the crowns, And the silvery band in white; Of the city fair, with pearly gates, All radiant with light. We have heard of the angels there, and saints, With their harps of gold, how they sing; Of the mount, with the fruitful tree of life, Of the leaves that healing bring.",
+          "text": "We have heard of the palms, the robes, the crowns, \nAnd the silvery band in white; \nOf the city fair, with pearly gates, \nAll radiant with light. \nWe have heard of the angels there, and saints, \nWith their harps of gold, how they sing; \nOf the mount, with the fruitful tree of life, \nOf the leaves that healing bring.",
           "targetVerses": []
         },
         {
           "pageRef": "70.5",
-          "text": "The King of that country, He is fair, He’s the joy and light of the place; In His beauty we shall behold Him there, And bask in His smiling face. We’ll be there, we’ll be there in a little while, We’ll join the pure and the blest; We’ll have the palm, the robe, the crown, And forever be at rest.",
+          "text": "The King of that country, He is fair, \nHe’s the joy and light of the place; \nIn His beauty we shall behold Him there, \nAnd bask in His smiling face. We’ll be there, we’ll be there in a little while, \nWe’ll join the pure and the blest; \nWe’ll have the palm, the robe, the crown, \nAnd forever be at rest.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 8—Call to Travel"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 10—Withholding Reproof"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Withholding Reproof",
+      "chapterTitle": "Chapter 10—Withholding Reproof",
       "paragraphs": [
         {
           "pageRef": "71.1",
@@ -1343,19 +1262,11 @@
           "text": "Presently an angel bade me rise, and the sight that met my eyes can hardly be described. Before me was a company whose hair and garments were torn, and whose countenances were the very picture of despair and horror. They came close to me, and rubbed their garments upon mine. As I looked at my garments, I saw that they were stained with blood. Again I fell like one dead at the feet of my accompanying angel. I could not plead one excuse, and longed to be away from that holy place. The angel raised me to my feet, and said: “This is not your case now, but this scene has passed before you to let you know what your situation must be if you neglect to declare to others what the Lord has revealed to you. But if you are faithful to the end, you shall eat of the tree of life, and shall drink of the river of the water of life. You will have to suffer much, but the grace of God is sufficient.” I then felt willing to do all that the Lord might require me to do, that I might have His approbation, and not feel His dreadful frown.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 9—Vision of the New Earth"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 11—Marriage and Subsequent Labors"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Marriage and Subsequent Labors",
+      "chapterTitle": "Chapter 11—Marriage and Subsequent Labors",
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -1511,19 +1422,11 @@
           "text": "We returned to Middletown, where we had left our child during our western journey. And now a painful duty presented itself. For the good of souls we felt that we must sacrifice the company of our little Henry, that we might give ourselves unreservedly to the work. My health was poor, and he would necessarily occupy a great share of my time. It was a severe trial, yet I dared not let the child stand in the way of my duty. I believed that the Lord had spared him to us when he was very sick, and that if I should let him hinder me from doing my duty, God would remove him from me. Alone before the Lord, with most painful feelings and many tears, I made the sacrifice, and gave up my only child, then one year old, for another to exercise a mother’s feelings toward him, and to act a mother’s part. We left him in Brother Howland’s family, in whom we had the utmost confidence. They were willing to bear burdens to leave us as free as possible to labor in the cause of God. We knew that they could take better care of Henry than we could while journeying, and that it was for his good to have a steady home and good discipline. It was hard parting with my child. His sad little face, as I left him, was before me night and day; yet in the strength of the Lord I put him out of my mind, and sought to do others good. Brother Howland’s family had the whole charge of Henry for five years.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 10—Withholding Reproof"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 12—Publishing and Traveling"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Publishing and Traveling",
+      "chapterTitle": "Chapter 12—Publishing and Traveling",
       "paragraphs": [
         {
           "pageRef": "87.1",
@@ -1655,19 +1558,11 @@
           "text": "The darkest clouds seemed to shut down over us. Wicked men professing godliness, under the command of Satan were hurried on to forge falsehoods, and to bring the strength of their forces against us. If the cause of God had been ours alone, we might have trembled; but it was in the hands of Him who could say: “No one is able to pluck it out of My hands.” We knew that Jesus lived and reigned. We could say before the Lord: The cause is Thine, and Thou knowest that it has not been our own choice, but by Thy command, that we have acted the part we have in it.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 11—Marriage and Subsequent Labors"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 13—Removal to Michigan"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Removal to Michigan",
+      "chapterTitle": "Chapter 13—Removal to Michigan",
       "paragraphs": [
         {
           "pageRef": "97.2",
@@ -1789,19 +1684,11 @@
           "text": "The later history of my life would involve the history of the various enterprises which have arisen among us, and with which my lifework has been closely intermingled. For the upbuilding of these institutions, my husband and myself labored with pen and voice. To notice, even briefly, the experience of these active and busy years, would far exceed the limits of this sketch. Satan’s efforts to hinder the work and to destroy the workmen have not ceased; but God has had a care for His servants and for His work.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 12—Publishing and Traveling"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 14—The Death of My Husband"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "The Death of My Husband",
+      "chapterTitle": "Chapter 14—The Death of My Husband",
       "paragraphs": [
         {
           "pageRef": "105.3",
@@ -1903,19 +1790,11 @@
           "text": "I take up my lifework alone, in full confidence that my Redeemer will be with me. We have only a little while to wage the warfare; then Christ will come, and this scene of conflict will close. Then our last efforts will have been made to work with Christ, and advance His kingdom. Some who have stood in the forefront of the battle, zealously resisting incoming evil, fall at the post of duty; the living gaze sorrowfully at the fallen heroes, but there is no time to cease work. They must close up the ranks; seize the banner from the hand palsied by death, and with renewed energy vindicate the truth and the honor of Christ. As never before, resistance must be made against sin—against the powers of darkness. The time demands energetic and determined activity on the part of those who believe present truth. If the time seems long to wait for our Deliverer to come; if, bowed by affliction and worn with toil, we feel impatient to receive an honorable release from the warfare, let us remember—and let the remembrance check every murmur—that we are left on earth to encounter storms and conflicts, to perfect Christian character, to become better acquainted with God our Father, and Christ our Elder Brother, and to do work for the Master in winning many souls to Christ. “They that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 13—Removal to Michigan"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Number One—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Number One—Testimony for the Church",
+      "chapterTitle": "Chapter 15—Thy Brother’s Keeper",
       "paragraphs": [
         {
           "pageRef": "113.1",
@@ -1952,38 +1831,22 @@
           "text": "I saw that the church has nearly lost the spirit of self-denial and sacrifice; they make self and self-interest first, and then they do for the cause what they think they can as well as not. Such a sacrifice, I saw, is lame, and not accepted of God. All should be interested to do their utmost to advance the cause. I saw that those who have no property, but have strength of body, are accountable to God for their strength. They should be diligent in business and fervent in spirit; they should not leave those that have possessions to do all the sacrificing. I saw that they can sacrifice, and that it is their duty to do so, as well as those who have property. But often those that have no possessions do not realize that they can deny themselves in many ways, can lay out less upon their bodies, and to gratify their tastes and appetites, and find much to spare for the cause, and thus lay up a treasure in heaven. I saw that there is loveliness and beauty in the truth; but take away the power of God, and it is powerless.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 14—The Death of My Husband"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 16—Time to Begin the Sabbath"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Time to Begin the Sabbath",
+      "chapterTitle": "Chapter 16—Time to Begin the Sabbath",
       "paragraphs": [
         {
           "pageRef": "116.1",
           "text": "I saw that it is even so: “From even unto even, shall ye celebrate your Sabbath.” Said the angel: “Take the word of God, read it, understand, and ye cannot err. Read carefully, and ye shall there find what even is, and when it is.” I asked the angel if the frown of God had been upon His people for commencing the Sabbath as they had. I was directed back to the first rise of the Sabbath, and followed the people of God up to this time, but did not see that the Lord was displeased, or frowned upon them. I inquired why it had been thus, that at this late day we must change the time of commencing the Sabbath. Said the angel: “Ye shall understand, but not yet, not yet.” Said the angel: “If light come, and that light is set aside or rejected, then comes condemnation and the frown of God; but before the light comes, there is no sin, for there is no light for them to reject.” I saw that it was in the minds of some that the Lord had shown that the Sabbath commenced at six o’clock, when I had only seen that it commenced at “even,” and it was inferred that even was at six. I saw that the servants of God must draw together, press together.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Number One—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 17—Opposers of the Truth"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Opposers of the Truth",
+      "chapterTitle": "Chapter 17—Opposers of the Truth",
       "paragraphs": [
         {
           "pageRef": "116.2",
@@ -2005,19 +1868,11 @@
           "text": "I was shown some coming from the East to the West. I saw that it should not be the object of those who leave the East for the West to get rich, but to win souls to the truth. Said the angel: “Let your works show that it is not for honor, or to lay up a treasure on earth, that ye have moved West, but to hold up and exalt the standard of truth.” I saw that those who move West should be like men waiting for their Lord. Said the angel: “Be a living example to those in the West. Let your works show that you are God’s peculiar people, and that you have a peculiar work, to give the last message of mercy to the world. Let your works show to those around you that this world is not your home.” I saw that those who have entangled themselves should break the snare of the enemy and go free. Lay not up treasures upon earth, but show by your lives that you are laying up treasure in heaven. If God has called you West, He has a work, an exalted work, for you to do. Let your faith and experience help those who have not a living experience. Let not the attraction be to this poor, dark speck of a world, but let it be upward to God, glory, and heaven. Let not the care and perplexity of farms here engross your mind, but you can safely be wrapped up in contemplating Abraham’s farm. We are heirs to that immortal inheritance. Wean your affections from earth, and dwell upon heavenly things.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 16—Time to Begin the Sabbath"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 18—Parental Responsibility"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Parental Responsibility",
+      "chapterTitle": "Chapter 18—Parental Responsibility",
       "paragraphs": [
         {
           "pageRef": "118.2",
@@ -2044,19 +1899,11 @@
           "text": "Some have taken an injudicious course; when they have talked their faith to unbelievers, and the proof has been asked for, they have read a vision, instead of going to the Bible for proof. I saw that this course was inconsistent, and prejudiced unbelievers against the truth. The visions can have no weight with those who have never seen them and know nothing of their spirit. They should not be referred to in such cases.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 17—Opposers of the Truth"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 19—Faith in God"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Faith in God",
+      "chapterTitle": "Chapter 19—Faith in God",
       "paragraphs": [
         {
           "pageRef": "120.1",
@@ -2083,19 +1930,11 @@
           "text": "It was represented to me like children asking a blessing of their earthly parents who love them. They ask something that the parent knows will hurt them; the parent gives them the things that will be good and healthful for them, in the place of that which they desired. I saw that every prayer which is sent up in faith from an honest heart will be heard of God and answered, and the one that sent up the petition will have the blessing when he needs it most, and it will often exceed his expectations. Not a prayer of a true saint is lost if sent up in faith from an honest heart.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 18—Parental Responsibility"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 20—The “Messenger” Party"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "The “Messenger” Party",
+      "chapterTitle": "Chapter 20—The “Messenger” Party",
       "paragraphs": [
         {
           "pageRef": "122.1",
@@ -2112,19 +1951,11 @@
           "text": "I saw that the people of God must arouse and put on the armor. Christ is coming, and the great work of the last message of mercy is of too much importance for us to leave it and come down to answer such falsehoods, misrepresentations, and slanders as the Messenger party have fed upon and have scattered abroad. Truth, present truth, we must dwell upon it. We are doing a great work, and cannot come down. Satan is in all this, to divert our minds from the present truth and the coming of Christ. Said the angel: “Jesus knows it all.” In a little from this their day is coming. All will be judged according to the deeds done in the body. The lying tongue will be stopped. The sinners in Zion will be afraid, and fearfulness will surprise the hypocrites.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 19—Faith in God"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 21—Prepare to Meet the Lord"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Prepare to Meet the Lord",
+      "chapterTitle": "Chapter 21—Prepare to Meet the Lord",
       "paragraphs": [
         {
           "pageRef": "123.2",
@@ -2171,19 +2002,11 @@
           "text": "I saw that some hardly know as yet what self-denial or sacrifice is, or what it is to suffer for the truth’s sake. But none will enter heaven without making a sacrifice. A spirit of self-denial and sacrifice should be cherished. Some have not sacrificed themselves, their own bodies, on the altar of God. They indulge in hasty, fitful temper, gratify their appetites, and attend to their own self-interest, regardless of the cause of God. Those who are willing to make any sacrifice for eternal life, will have it; and it will be worth suffering for, worth crucifying self for, and sacrificing every idol for. The far more exceeding and eternal weight of glory swallows up everything and eclipses every earthly pleasure.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 20—The “Messenger” Party"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Number Two—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Number Two—Testimony for the Church",
+      "chapterTitle": "Chapter 22—The Two Ways",
       "paragraphs": [
         {
           "pageRef": "127.1",
@@ -2230,19 +2053,11 @@
           "text": "Some of the servants of God have given up their lives to spend and be spent for the cause of God, until their constitutions are broken down, and they are almost worn out with mental labor, incessant care, toil, and privations. Others have not had and would not take the burden upon them. Yet just such ones think they have a hard time, because they have never experienced hardships. They never have been baptized into the suffering part, and never will be as long as they manifest so much weakness and so little fortitude, and love their ease so well. From what God has shown me, there needs to be a scourging among the ministers, that the slothful, dilatory, and self-caring ones may be scourged out, and there remain a pure, faithful, and self-sacrificing company who will not study their ease, but will minister faithfully in word and doctrine, willing to suffer and endure all things for Christ’s sake, and to save those for whom He died. Let these servants feel the woe upon them if they preach not the gospel, and it will be enough; but all do not feel this.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 21—Prepare to Meet the Lord"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 23—Conformity to the World"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Conformity to the World",
+      "chapterTitle": "Chapter 23—Conformity to the World",
       "paragraphs": [
         {
           "pageRef": "131.1",
@@ -2319,19 +2134,11 @@
           "text": "I saw that the ax must be laid at the root of the tree. Such pride should not be suffered in the church. It is these things that separate God from His people, that shut the ark away from them. Israel have been asleep to the pride, and fashion, and conformity to the world, in the very midst of them. They advance every month in pride, covetousness, selfishness, and love of the world. When their hearts are affected by the truth, it will cause a death to the world, and they will lay aside the ribbons, laces, and collars; and, if they are dead, the laugh, the jeer, and scorn of unbelievers will not move them. They will feel an anxious desire to be separate from the world, like their Master. They will not imitate its pride, fashions, or customs. The noble object will be ever before them, to glorify God and gain the immortal inheritance. This prospect will swallow up all beside of an earthly nature. God will have a people separate and distinct from the world. And as soon as any have a desire to imitate the fashions of the world, that they do not immediately subdue, just so soon God ceases to acknowledge them as His children. They are the children of the world and of darkness. They lust for the leeks and onions of Egypt, that is, desire to be as much like the world as possible; by so doing, those that profess to have put on Christ virtually put Him off, and show that they are strangers to grace and strangers to the meek and lowly Jesus. If they had acquainted themselves with Him, they would walk worthy of Him.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Number Two—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 24—Wives of Ministers"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Wives of Ministers",
+      "chapterTitle": "Chapter 24—Wives of Ministers",
       "paragraphs": [
         {
           "pageRef": "137.1",
@@ -2363,20 +2170,17 @@
           "text": "I saw that the Israel of God must arise and renew their strength in God by renewing and keeping their covenant with Him. Covetousness, selfishness, love of money, and love of the world, are all through the ranks of Sabbathkeepers. These evils are destroying the spirit of sacrifice among God’s people. Those that have this covetousness in their hearts are not aware of it. It has gained upon them imperceptibly, and unless it is rooted out, their destruction will be as sure as was Achan’s. Many have taken the sacrifice from God’s altar. They love the world, love its gain and increase, and, unless there is an entire change in them, they will perish with the world. God has lent them means; it is not their own, but God has made them His stewards. And because of this, they call it their own and hoard it up. But, oh, how quick, when the prospering hand of God is removed from them, it is all snatched away in a moment! There must be a sacrificing for God, a denying of self for the truth’s sake. Oh, how weak and frail is man! How puny his arm! I saw that soon the loftiness of man is to be brought down, and the pride of man humbled. Kings and nobles, rich and poor, alike shall bow, and the withering plagues of God shall fall upon them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 23—Conformity to the World"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Number Three—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Number Three—Testimony for the Church",
+      "chapterTitle": "Chapter 25—Be Zealous and Repent",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters,",
+          "targetVerses": []
+        },
         {
           "pageRef": "141.1",
           "text": "The Lord has shown me in vision some things concerning the church in its present lukewarm state, which I will relate to you. The church was presented before me in vision. Said the angel to the church: “Jesus speaks to thee, ‘Be zealous and repent.’” This work, I saw, should be taken hold of in earnest. There is something to repent of. Worldly-mindedness, selfishness, and covetousness have been eating out the spirituality and life of God’s people.",
@@ -2477,20 +2281,17 @@
           "text": "I have been shown the order, the perfect order, of heaven, and have been enraptured as I listened to the perfect music there. After coming out of vision, the singing here has sounded very harsh and discordant. I have seen companies of angels, who stood in a hollow square, everyone having a harp of gold. At the end of the harp was an instrument to turn to set the harp or change the tunes. Their fingers did not sweep over the strings carelessly, but they touched different strings to produce different sounds. There is one angel who always leads, who first touches the harp and strikes the note, then all join in the rich, perfect music of heaven. It cannot be described. It is melody, heavenly, divine, while from every countenance beams the image of Jesus, shining with glory unspeakable.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 24—Wives of Ministers"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 26—The East and the West"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "The East and the West",
+      "chapterTitle": "Chapter 26—The East and the West",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren,",
+          "targetVerses": []
+        },
         {
           "pageRef": "146.3",
           "text": "The Lord has shown me in vision some things in regard to the East and the West which I feel it my duty to set before you. I saw that God has been opening the way for the spread of present truth in the West. It requires much more power to move the people in the East than in the West, and at present but very little can be accomplished in the East. Special efforts should be made at the present time where most good will result.",
@@ -2616,19 +2417,11 @@
           "text": "I saw that those who profess to be looking for the coming of the Lord should not have a close, penurious spirit. Some of those who have been called to talk the truth, and to watch for souls as they that must give an account, have wasted much precious time for the sake of saving a little, when their time was worth a great deal more than that which they gained. This displeases God. It is right that economy should be used, but it has by some been stretched into meanness with no other object than to add to their treasures, which will shortly eat their flesh like fire, unless they as faithful stewards make a right disposal of their Lord’s goods.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Number Three—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Number Four—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Number Four—Testimony for the Church",
+      "chapterTitle": "Chapter 27—Young Sabbathkeepers",
       "paragraphs": [
         {
           "pageRef": "154.1",
@@ -2790,19 +2583,11 @@
           "text": "The hope of eternal life is not to be received upon slight grounds. It is a subject to be settled between God and your own soul—settled for eternity. A supposed hope, and nothing more, will prove your ruin. Since you are to stand or fall by the word of God, it is to that word you must look for testimony in your case. There you can see what is required of you to become a Christian. Do not lay off your armor, or leave the battlefield until you have obtained the victory, and triumph in your Redeemer.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 26—The East and the West"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 28—Church Trials"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Church Trials",
+      "chapterTitle": "Chapter 28—Church Trials",
       "paragraphs": [
         {
           "pageRef": "164.1",
@@ -2869,23 +2654,20 @@
           "text": "The people of God in New York must steadily rise, and come out of darkness, and let their light shine. They are standing right in the way of the work of God. They must let the message of the third angel do its work upon their hearts. Brethren, God is dishonored by your long, faithless prayers. Look away from the unworthiness of self, and exalt Jesus. Talk of faith, of light, and of heaven, and you will have faith, light, and love, and peace and joy in the Holy Ghost.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Number Four—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 29—“Take Heed”"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "“Take Heed”",
+      "chapterTitle": "Chapter 29—“Take Heed”",
       "paragraphs": [
         {
           "pageRef": "168.1",
           "text": "The following was addressed to two brethren at ——; but being applicable to many, it is here given for the benefit of the church:",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Dear Brethren,",
           "targetVerses": []
         },
         {
@@ -2928,19 +2710,11 @@
           "text": "Said the angel: “Jesus left a bright track for you to follow. Tread closely in His footsteps. Share His life of self-denial, His self-sacrificing life, and inherit with Him the crown of glory.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 28—Church Trials"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 30—The Rich Young Man"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Rich Young Man",
+      "chapterTitle": "Chapter 30—The Rich Young Man",
       "paragraphs": [
         {
           "pageRef": "170.4",
@@ -3056,19 +2830,11 @@
           "text": "The young do not take the burden of the cause of God, or feel any responsibility in regard to it. Is it because God has excused them? Oh, no; they excuse themselves! They are eased, and others are burdened. They do not realize that they are not their own. Their strength, their time, is not their own. They are bought with a price. A dear sacrifice was made for them, and unless they possess the spirit of self-denial and sacrifice, they can never possess the immortal inheritance.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 29—“Take Heed”"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 31—The Privilege and Duty of the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "The Privilege and Duty of the Church",
+      "chapterTitle": "Chapter 31—The Privilege and Duty of the Church",
       "paragraphs": [
         {
           "pageRef": "178.2",
@@ -3095,25 +2861,31 @@
           "text": "It is not the plan of God to have some eased and others burdened. Some feel the weight and responsibility of the cause, and the necessity of their acting that they may gather with Christ and not scatter abroad. Others go on free from any responsibility, acting as though they had no influence. Such scatter abroad. God is not partial. All who are made partakers of His salvation here, and who hope to share the glories of the kingdom hereafter, must gather with Christ. Each must feel that he is responsible for his own case, and for the influence he exerts over others. If these maintain their Christian walk, Jesus will be in them the hope of glory, and they will love to speak forth His praise that they may be refreshed. The cause of their Master will be near and dear to them. It will be their study to advance His cause and to honor it by holy living. Said the angel: “Every talent God will require with usury.” Every Christian must go on from strength to strength, and employ all his powers in the cause of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 30—The Rich Young Man"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 32—The Shaking"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "The Shaking",
+      "chapterTitle": "Chapter 32—The Shaking",
       "paragraphs": [
         {
           "pageRef": "179.3",
           "text": "November 20, 1857, I was shown the people of God, and saw them mightily shaken. Some, with strong faith and agonizing cries, were pleading with God. Their countenances were pale, and marked with deep anxiety, expressive of their internal struggle. Firmness and great earnestness were expressed in their countenances, while large drops of perspiration fell from their foreheads. Now and then their faces would light up with the marks of God’s approbation, and again the same solemn, earnest, anxious look would settle upon them. [“Blow the trumpet in Zion, sanctify a fast, call a solemn assembly: gather the people, sanctify the congregation, assemble the elders.... Let the priests, the ministers of the Lord, weep between the porch and the altar, and let them say, Spare Thy people, O Lord, and give not Thine heritage to reproach, that the heathen should rule over them: wherefore should they say among the people, Where is their God?” Joel 2:15-17.",
           "targetVerses": [
             "Joel 2:15"
+          ]
+        },
+        {
+          "pageRef": "",
+          "text": "“Submit yourselves therefore to God. Resist the devil, and he will flee from you. Draw nigh to God, and he will draw nigh to you. Cleanse your hands, ye sinners; and purify your hearts, ye double-minded. Be afflicted, and mourn, and weep: let your laughter be turned to mourning, and your joy to heaviness. Humble yourselves in the sight of the Lord, and he shall lift you up.” James 4:7-10.",
+          "targetVerses": [
+            "James 4:7"
+          ]
+        },
+        {
+          "pageRef": "",
+          "text": "“Gather yourselves together, yea, gather together, O nation not desired; before the decree bring forth, before the day pass as the chaff, before the fierce anger of the Lord come upon you, before the day of the Lord’s anger come upon you. Seek ye the Lord, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: It may be ye shall be hid in the day of the Lord’s anger.” Zephaniah 2:1-3.]",
+          "targetVerses": [
+            "Zephaniah 2:1"
           ]
         },
         {
@@ -3176,20 +2948,17 @@
             "Revelation 16:17"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 31—The Privilege and Duty of the Church"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Number Five—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "Number Five—Testimony for the Church",
+      "chapterTitle": "Chapter 33—The Laodicean Church",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters,",
+          "targetVerses": []
+        },
         {
           "pageRef": "185.1",
           "text": "The Lord has again visited me in much mercy. I have been greatly afflicted for a few months past. Disease has pressed heavily upon me. For years I have been afflicted with dropsy and disease of the heart, which has had a tendency to depress my spirits and destroy my faith and courage. The message to the Laodiceans has not accomplished that zealous repentance among God’s people which I expected to see, and my perplexity of mind has been great. Disease seemed to make continual progress upon me, and I thought that I must lie down in the grave. I had no desire to live, therefore I could not take hold of faith and pray for my recovery. Often when I retired to rest at night I realized that I was in danger of losing my breath before morning. In this state I fainted at midnight. Brethren Andrews and Loughborough were sent for, and earnest petitions were offered to God in my behalf. The depression, the heavy weight, was lifted from my aching heart, and I was taken off in vision, and shown the things which I now present before you.",
@@ -3293,19 +3062,11 @@
           "text": "The True Witness declares: “I know thy works.” The selfish, covetous heart will be tested. Some are not willing to devote to God a very small portion of the increase of their earthly treasure. They would start back with horror if you should speak of the principal. What have they sacrificed for God? Nothing. They profess to believe that Jesus is coming; but their works deny their faith. Every person will live out all the faith he has. Falsehearted professor, Jesus knows thy works. He hates your stinted offerings, your lame sacrifices.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 32—The Shaking"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 34—Houses of Worship"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "Houses of Worship",
+      "chapterTitle": "Chapter 34—Houses of Worship",
       "paragraphs": [
         {
           "pageRef": "196.1",
@@ -3322,19 +3083,11 @@
           "text": "I saw that God could carry on His work without any of man’s help; but this is not His plan. The present world is designed as a scene of probation for man. He is here to form a character which will pass with him into the eternal world. Good and evil are placed before him, and his future state depends upon the choice he makes. Christ came to change the current of his thoughts and affections. His heart must be removed from his earthly treasure, and placed upon the heavenly. By his self-denial, God can be glorified. The great sacrifice has been made for man, and now he will be tested and proved to see if he will follow the example of Jesus, and make a sacrifice for his fellow man. Satan and his angels are combined against the people of God; but Jesus is seeking to purify them unto Himself. He requires them to advance His work. God has deposited with His people in this world enough to carry forward His work without embarrassment, and it is His plan that the means which He has entrusted to them be used judiciously. “Sell that ye have, and give alms,” is a part of God’s sacred word. The servants of God must arise, cry aloud, and spare not, “show My people their transgression, and the house of Jacob their sins.” The work of God is to become more extensive, and if His people follow His counsel, there will not be much means in their possession to be consumed in the final conflagration. All will have laid up their treasure where moth and rust cannot corrupt; and the heart will not have a cord to bind it to earth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Number Five—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 35—Lessons from the Parables"
-      }
+      ]
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "Lessons from the Parables",
+      "chapterTitle": "Chapter 35—Lessons from the Parables",
       "paragraphs": [
         {
           "pageRef": "197.1",
@@ -3361,19 +3114,11 @@
           "text": "I was shown the awful fact that Satan and his angels have had more to do with the management of the property of God’s professed people than the Lord has. Stewards of the last days are unwise. They suffer Satan to control their business matters, and get into his ranks what belongs to, and should be in, the cause of God. God takes notice of you, unfaithful stewards; He will call you to account. I saw that the stewards of God can by faithful, judicious management keep their business in this world square, exact, and straight. And it is especially the privilege and duty of the aged, the feeble, and those who have no children, to place their means where it can be used in the cause of God if they should be suddenly taken away. But I saw that Satan and his angels exult over their success in this matter. And those who should be wise heirs of salvation almost willingly let their Lord’s money slip out of their hands into the enemy’s ranks. In this way they strengthen Satan’s kingdom, and seem to feel very easy about it!",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 34—Houses of Worship"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 36—Surety for Unbelievers"
-      }
+      ]
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "Surety for Unbelievers",
+      "chapterTitle": "Chapter 36—Surety for Unbelievers",
       "paragraphs": [
         {
           "pageRef": "200.1",
@@ -3388,19 +3133,11 @@
           "text": "Some have no tact at wise management of worldly matters. They lack the necessary qualifications, and Satan takes advantage of them. When this is the case, such should not remain in ignorance of their task. They should be humble enough to counsel with their brethren, in whose judgment they can have confidence, before they carry out plans. I was directed to this text: “Bear ye one another’s burdens.” Some are not humble enough to let those who have judgment calculate for them until they have followed their own plans, and have involved themselves in difficulties. Then they see the necessity of having the counsel and judgment of their brethren; but how much heavier the burden then than at first. Brethren should not go to law if it can be possibly avoided; for they thus give the enemy great advantage to entangle and perplex them. It would be better to make a settlement at some loss.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 35—Lessons from the Parables"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Chapter 37—Oath Taking"
-      }
+      ]
     },
     {
       "chapterNumber": 39,
-      "chapterTitle": "Oath Taking",
+      "chapterTitle": "Chapter 37—Oath Taking",
       "paragraphs": [
         {
           "pageRef": "201.1",
@@ -3441,20 +3178,17 @@
           "text": "Some, I saw, have a prejudice against our rulers and laws; but if it were not for law, this world would be in an awful condition. God restrains our rulers; for the hearts of all are in His hands. Bounds are set, beyond which they cannot go. Many of the rulers are those whom Satan controls; but I saw that God has His agents, even among the rulers. And some of them will yet be converted to the truth. They are now acting the part that God would have them. When Satan works through his agents, propositions are made, that, if carried out, would impede the work of God and produce great evil. The good angels move upon these agents of God to oppose such propositions with strong reasons, which Satan’s agents cannot resist. A few of God’s agents will have power to bear down a great mass of evil. Thus the work will go on until the third message has done its work, and at the loud cry of the third angel, these agents will have an opportunity to receive the truth, and some of them will be converted, and endure with the saints through the time of trouble. When Jesus leaves the most holy, His restraining Spirit is withdrawn from rulers and people. They are left to the control of evil angels. Then such laws will be made by the counsel and direction of Satan, that unless time should be very short, no flesh could be saved.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 36—Surety for Unbelievers"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "Chapter 38—Errors in Diet"
-      }
+      ]
     },
     {
       "chapterNumber": 40,
-      "chapterTitle": "Errors in Diet",
+      "chapterTitle": "Chapter 38—Errors in Diet",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother and Sister A,",
+          "targetVerses": []
+        },
         {
           "pageRef": "204.1",
           "text": "The Lord has seen fit in His goodness to give me a vision at this place; and among the different things shown were some relating to you. I saw that all was not right with you. The enemy has been seeking your destruction, and endeavoring to influence others through you. I saw that you both take an exalted position that God has never assigned you, and that you both consider yourselves far in advance of the people of God. I saw you looking to Battle Creek with jealousy and suspicion. You would place your hands in there, and mold their acts and doings to what you consider would be right. You are noticing little things that you do not understand, that you have not the least to do with, and that in no way concern you. God has committed His work at B.C. to chosen servants. He has laid the burden of the work upon them. Angels of God are commissioned to have oversight of the work; and if it does not move right, those who are at the head of the work will be corrected, and things will move in God’s order without interference of this or that individual.",
@@ -3519,21 +3253,23 @@
           "pageRef": "209.3",
           "text": "Mannsville, New York,",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "October 21, 1858.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 39,
-        "title": "Chapter 37—Oath Taking"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "Number Six—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 41,
-      "chapterTitle": "Number Six—Testimony for the Church",
+      "chapterTitle": "Chapter 39—Slackness Reproved",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters,",
+          "targetVerses": []
+        },
         {
           "pageRef": "210.1",
           "text": "The Lord has again visited me in mercy, in a time of bereavement and great affliction. December 23, 1860, I was taken off in vision, and was shown the wrongs of individuals which have affected the cause. I dare not withhold the testimony from the church to spare the feelings of individuals.",
@@ -3614,19 +3350,11 @@
           "text": "I have been shown that the Lord is reviving the living, pointed testimony, which will develop character and purify the church. But while we are commanded to separate from the world, it is not necessary that we become coarse and rough, and descend to common expressions, and make our remarks as rude as possible. The truth is designed to elevate the receiver, to refine his taste and sanctify his judgment. There should be a continual effort to imitate the society we expect soon to join; namely, angels of God who have never fallen by sin. The character should be holy, the manners comely, the words without guile, and thus should we follow on step by step until we are fitted for translation.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 40,
-        "title": "Chapter 38—Errors in Diet"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "Chapter 40—Duty to Children"
-      }
+      ]
     },
     {
       "chapterNumber": 42,
-      "chapterTitle": "Duty to Children",
+      "chapterTitle": "Chapter 40—Duty to Children",
       "paragraphs": [
         {
           "pageRef": "216.2",
@@ -3668,19 +3396,11 @@
           "text": "Children who are thus brought up undisciplined, have everything to learn when they profess to be Christ’s followers. Their whole religious experience is affected by their bringing up in childhood. The same self-will often appears; there is the same lack of self-denial, the same impatience under reproof, the same love of self and unwillingness to seek counsel of others, or to be influenced by others’ judgment, the same indolence, shunning of burdens, lack of bearing responsibilities. All this is seen in their relation to the church. It is possible for such to overcome; but how hard the battle! how severe the conflict! How hard to pass through the course of thorough discipline which is necessary for them to reach the elevation of Christian character! Yet if they overcome at last, they will be permitted to see, before they are translated, how near the precipice of eternal destruction they came, because of the lack of right training in youth, the failure to learn submission in childhood.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 41,
-        "title": "Number Six—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "Chapter 41—Systematic Benevolence"
-      }
+      ]
     },
     {
       "chapterNumber": 43,
-      "chapterTitle": "Systematic Benevolence",
+      "chapterTitle": "Chapter 41—Systematic Benevolence",
       "paragraphs": [
         {
           "pageRef": "220.1",
@@ -3724,19 +3444,11 @@
           "text": "“Will a man rob God? Yet ye have robbed Me. But ye say, Wherein have we robbed Thee? In tithes and offerings. Ye are cursed with a curse: for ye have robbed Me, even this whole nation. Bring ye all the tithes into the storehouse, that there may be meat in Mine house, and prove Me now herewith, saith the Lord of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that there shall not be room enough to receive it. And I will rebuke the devourer for your sakes, and he shall not destroy the fruits of your ground; neither shall your vine cast her fruit before the time in the field, saith the Lord of hosts.” I saw that this scripture has been misapplied to speaking and praying in meeting. The prophecy has a special application to the last days, and teaches God’s people their duty to bring a proportion of their substance as a freewill offering to the Lord.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 42,
-        "title": "Chapter 40—Duty to Children"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "Chapter 42—Our Denominational Name"
-      }
+      ]
     },
     {
       "chapterNumber": 44,
-      "chapterTitle": "Our Denominational Name",
+      "chapterTitle": "Chapter 42—Our Denominational Name",
       "paragraphs": [
         {
           "pageRef": "223.1",
@@ -3763,19 +3475,11 @@
           "text": "I was shown that almost every fanatic who has arisen, who wishes to hide his sentiments that he may lead away others, claims to belong to the church of God. Such a name would at once excite suspicion; for it is employed to conceal the most absurd errors. This name is too indefinite for the remnant people of God. It would lead to the supposition that we had a faith which we wished to cover up.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 43,
-        "title": "Chapter 41—Systematic Benevolence"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Poor"
-      }
+      ]
     },
     {
       "chapterNumber": 45,
-      "chapterTitle": "The Poor",
+      "chapterTitle": "Chapter 43—The Poor",
       "paragraphs": [
         {
           "pageRef": "224.3",
@@ -3787,19 +3491,11 @@
           "text": "Many lack wise management and economy. They do not weigh matters well, and move cautiously. Such should not trust to their own poor judgment, but should counsel with their brethren who have experience. But those who lack economy and good judgment are often unwilling to seek counsel. They generally think that they understand how to conduct their temporal business, and are unwilling to follow advice. They make bad moves, and suffer in consequence. Their brethren are grieved to see them suffer, and they help them out of difficulty. Their unwise management affects the church. It takes means from the treasury of God which should have been used to advance the cause of present truth. If these poor brethren take a humble course and are willing to be advised and counseled by their brethren, and are then brought into straitened places, the brethren should feel it a duty to cheerfully help them out of difficulty. But if they choose their own course, and rely upon their own judgment, they should be left to feel the full consequences of their unwise course, and learn by dear experience that “in multitude of counselors there is safety.” God’s people should be subject one to another. They should counsel with one another, that the lack of one may be supplied by the sufficiency of another. I saw that the stewards of the Lord have no duty to help those persons who persist in using tobacco, tea, and coffee.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 44,
-        "title": "Chapter 42—Our Denominational Name"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "Chapter 44—Speculations"
-      }
+      ]
     },
     {
       "chapterNumber": 46,
-      "chapterTitle": "Speculations",
+      "chapterTitle": "Chapter 44—Speculations",
       "paragraphs": [
         {
           "pageRef": "225.1",
@@ -3816,19 +3512,11 @@
           "text": "The desire that some of our brethren possess to earn means fast, leads them to engage in a new enterprise and invest means, but often their expectations of making money are not realized. They sink that which they could have spent in God’s cause. There is an infatuation in these new enterprises. And notwithstanding these things have been acted over so many times, and they have before them the example of others who have made investments and have met with an utter failure, yet many are slow to learn. Satan allures them on, and makes them drunk with anticipated gains. When their hopes are blasted, they suffer many discouragements in consequence of their unwise adventures. If means is lost, the person looks upon it as a misfortune to himself—as his loss. But he must remember that it is the means of another which he is handling, that he is only a steward, and God is displeased with the unwise management of that means which could have been used to advance the cause of present truth. At the reckoning day the unfaithful steward must give an account of his stewardship.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Poor"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "Chapter 45—A Dishonest Steward"
-      }
+      ]
     },
     {
       "chapterNumber": 47,
-      "chapterTitle": "A Dishonest Steward",
+      "chapterTitle": "Chapter 45—A Dishonest Steward",
       "paragraphs": [
         {
           "pageRef": "227.1",
@@ -3855,19 +3543,11 @@
           "text": "When he first goes to a place, his prayers and exhortations have effect, and brethren receive the idea that he is a perfect Christian. He is favored because he is considered a minister. But as they become acquainted, how they are disappointed to witness his selfishness, fretfulness, harshness, and oddities. Almost every day some peculiar notion is seen. His mind is almost constantly occupied in fixing up something for his own advantage. Then he will dispose of it to someone to good advantage to himself, and fix again. His fixing and planning have had a withering, blighting influence upon the cause of God. His course is calculated to tear to pieces, and it has wounded almost everywhere. What an example to the flock! He has been very selfish in his deal, and has taken advantage of those with whom he has dealt. God’s frown is upon him. A good tree is known by its fruits.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 46,
-        "title": "Chapter 44—Speculations"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "Chapter 46—Fanaticism in Wisconsin"
-      }
+      ]
     },
     {
       "chapterNumber": 48,
-      "chapterTitle": "Fanaticism in Wisconsin",
+      "chapterTitle": "Chapter 46—Fanaticism in Wisconsin",
       "paragraphs": [
         {
           "pageRef": "228.3",
@@ -3919,19 +3599,11 @@
           "text": "I was pointed back, and saw that God had not blessed his labors for some time past. The Lord’s hand has not been with him to build up the church, and convert souls to the truth. His heart is not right with God. He has not possessed the spirit of the third angel’s message. He shut himself away from union and sympathy with God’s people before this delusion arose, and this is one reason why he was left in such darkness. God does not leave His faithful, consecrated servants in darkness as to the character of such a fanatical spirit, to raise no cry to warn the people. When the servants of God brought the light, and raised their voices against this delusion, he knew not the voice of the True Shepherd speaking through them; his jealousy and stubbornness led him to regard it as the voice of a stranger. Shepherds of the flock, above all others, should understand the voice of the Chief Shepherd. God wants His people to be a holy and powerful people. When the spirit of holiness and perfect love abounds in the heart, working in those who profess the name of Christ, it will be like a refining fire, consuming the dross and scattering the darkness. Whatever is of the spirit of Satan takes the attitude of defense, and quickly works out its own destruction. But truth will triumph.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 47,
-        "title": "Chapter 45—A Dishonest Steward"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "Chapter 47—Concealing Reproofs"
-      }
+      ]
     },
     {
       "chapterNumber": 49,
-      "chapterTitle": "Concealing Reproofs",
+      "chapterTitle": "Chapter 47—Concealing Reproofs",
       "paragraphs": [
         {
           "pageRef": "233.1",
@@ -3953,19 +3625,11 @@
           "text": "My labor has been most discouraging, as I have seen that what God designed has not been accomplished. Often I have inquired in distress: Of what account is all my labor? These brethren took this position: We believe the visions, but Sister White, in writing them, put in her own words, and we will believe that portion which we think is of God, and will not heed the other. This course they have pursued, and have not corrected their lives. They have professed to believe the visions, but have acted contrary to them. Their example and influence have raised doubts in the minds of others. It would have been better for the cause of present truth had they both opposed the gifts. Then the people would not have been deceived, and would not have stumbled over these blind teachers. We have hoped and prayed that they might get right, and exert a good influence upon the flock; but hope has died, and we cannot, dare not, hold our peace longer. We have wronged the church of God, in that we have not spoken out before.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 48,
-        "title": "Chapter 46—Fanaticism in Wisconsin"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "Chapter 48—The Cause in Ohio"
-      }
+      ]
     },
     {
       "chapterNumber": 50,
-      "chapterTitle": "The Cause in Ohio",
+      "chapterTitle": "Chapter 48—The Cause in Ohio",
       "paragraphs": [
         {
           "pageRef": "234.2",
@@ -4027,20 +3691,17 @@
           "text": "Those experienced laborers who toiled under the burden when it was heavy and there were few to help bear it, God regards. Be careful how you reproach them, or murmur against them; for it will surely stand to your account, and the prospering hand of God will not be with you. Some brethren who have the least experience, who have felt no burden, and have done little or nothing to advance the cause of present truth, and who have no knowledge of matters at Battle Creek, are the first to find fault with the management of the work there. And those who do not observe order in their temporal concerns, and command their households after them, are the ones who oppose system, which will ensure order in the church of God. They exhibit no nice taste in worldly matters, and are opposed to anything of the kind in the church. Such persons should have no voice in matters of the church. Their influence should not have the least weight upon others.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 49,
-        "title": "Chapter 47—Concealing Reproofs"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "Chapter 49—Entire Consecration"
-      }
+      ]
     },
     {
       "chapterNumber": 51,
-      "chapterTitle": "Entire Consecration",
+      "chapterTitle": "Chapter 49—Entire Consecration",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother and Sister K,",
+          "targetVerses": []
+        },
         {
           "pageRef": "240.1",
           "text": "In my last vision I was shown some things in regard to your family. The Lord has thoughts of mercy concerning you and will not forsake you unless you forsake Him. L and M are in a lukewarm condition. They must arouse and make efforts for salvation, or they will fail of everlasting life. They must feel an individual responsibility and have an experience for themselves. They need a work wrought in their hearts by the Holy Spirit of God, which will lead them to love and choose the society of God’s people above any other, and to be separate from those who have no love for spiritual things. Jesus demands a whole sacrifice, an entire consecration. L and M, you have not realized that God requires your undivided affections. You have made a holy profession, yet have sunk down to the dead level of ordinary professors. You love the society of the young who have no regard for the sacred truths which you profess. You have appeared like your associates, and have been contented with as much religion as would render you agreeable to all, without incurring the censure of any.",
@@ -4086,19 +3747,11 @@
           "text": "Dear brother and sister, watch your children with jealous care. The spirit and influence of the world are destroying all desire in them to be true Christians. Let your influence be to draw them from young companions who have no interest in divine things. They must make a sacrifice if they win heaven at last.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 50,
-        "title": "Chapter 48—The Cause in Ohio"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Chapter 50—Personal Experience"
-      }
+      ]
     },
     {
       "chapterNumber": 52,
-      "chapterTitle": "Personal Experience",
+      "chapterTitle": "Chapter 50—Personal Experience",
       "paragraphs": [
         {
           "pageRef": "244.1",
@@ -4180,19 +3833,11 @@
           "text": "Unless persons embrace the message aright, and their hearts are prepared to receive it, they would better let it entirely alone. I was shown that the church in —— have an experience to obtain; but it will be much harder for them to obtain it now than if the pointed testimony had been given them at the very commencement, when they first discovered that they were in error. Then the thorns could have been more easily rooted out. Yet I saw that there were men of moral worth in ——, some who will yet be tested upon present truth. If the church will arise and be converted, the Lord will return unto them and give them His Spirit. Then their influence will tell for the truth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 51,
-        "title": "Chapter 49—Entire Consecration"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "Chapter 51—The Cause in the West"
-      }
+      ]
     },
     {
       "chapterNumber": 53,
-      "chapterTitle": "The Cause in the West",
+      "chapterTitle": "Chapter 51—The Cause in the West",
       "paragraphs": [
         {
           "pageRef": "250.1",
@@ -4214,19 +3859,11 @@
           "text": "Their influence East has been decidedly against the spirit of the truth and those who have devoted their lives to labor for its advancement. There is a class East who profess to believe the truth, but who cherish secret feelings of dissatisfaction against those who bear the burden in this work. The true sentiments of such do not appear until some influence opposed to the work of God arises, and then they manifest their true character. Such readily receive, cherish, and circulate reports which have no foundation in truth, to destroy the influence of those who are engaged in this work. All who wish to draw off from the body will have opportunity. Something will arise to test everyone. The great sifting time is just before us. The jealous and the faultfinding, who are watching for evil, will be shaken out. They hate reproof and despise correction. Those who love the spirit of the third angel’s message can have no union with the spirit of R and his wife.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Chapter 50—Personal Experience"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "Chapter 52—A Question Answered"
-      }
+      ]
     },
     {
       "chapterNumber": 54,
-      "chapterTitle": "A Question Answered",
+      "chapterTitle": "Chapter 52—A Question Answered",
       "paragraphs": [
         {
           "pageRef": "251.2",
@@ -4238,19 +3875,11 @@
           "text": "I hope I am not getting proud. My manner of dress is the same as it has been for several years. I am opposed to hoops and to wearing unnecessary bows and ribbons. I have worn one velvet bonnet two years without change of strings except to cleanse them with soap and water. I put the same velvet upon a new frame and am wearing it again this winter. I believe Sabbathkeepers should dress plainly and study economy in dress. Those who wish to talk will talk though we give them no occasion. I do not expect to suit every taste in regard to dress, but I believe it to be my duty to wear durable clothing, to dress neatly and orderly, and suit my own taste if it does not disagree with the word of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 53,
-        "title": "Chapter 51—The Cause in the West"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Number Seven—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 55,
-      "chapterTitle": "Number Seven—Testimony for the Church",
+      "chapterTitle": "Chapter 53—The North and the South",
       "paragraphs": [
         {
           "pageRef": "253.1",
@@ -4311,19 +3940,11 @@
           "text": "Said the angel: “Hear, O heavens, the cry of the oppressed, and reward the oppressors double according to their deeds.” This nation will yet be humbled into the dust. England is studying whether it is best to take advantage of the present weak condition of our nation, and venture to make war upon her. She is weighing the matter, and trying to sound other nations. She fears, if she should commence war abroad, that she would be weak at home, and that other nations would take advantage of her weakness. Other nations are making quiet yet active preparations for war, and are hoping that England will make war with our nation, for then they would improve the opportunity to be revenged on her for the advantage she has taken of them in the past and the injustice done them. A portion of the queen’s subjects are waiting a favorable opportunity to break their yoke; but if England thinks it will pay, she will not hesitate a moment to improve her opportunities to exercise her power and humble our nation. When England does declare war, all nations will have an interest of their own to serve, and there will be general war, general confusion. England is acquainted with the diversity of feeling among those who are seeking to quell the rebellion. She well knows the perplexed condition of our Government; she has looked with astonishment at the prosecution of this war—the slow, inefficient moves, the inactivity of our armies, and the ruinous expenses of our nation. The weakness of our Government is fully open before other nations, and they now conclude that it is because it was not a monarchial government, and they admire their own government, and look down, some with pity, others with contempt, upon our nation, which they have regarded as the most powerful upon the globe. Had our nation remained united it would have had strength, but divided it must fall.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 54,
-        "title": "Chapter 52—A Question Answered"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "Chapter 54—Great Distress Coming"
-      }
+      ]
     },
     {
       "chapterNumber": 56,
-      "chapterTitle": "Great Distress Coming",
+      "chapterTitle": "Chapter 54—Great Distress Coming",
       "paragraphs": [
         {
           "pageRef": "260.1",
@@ -4365,19 +3986,11 @@
           "text": "What shall I say to arouse the remnant people of God? I was shown that dreadful scenes are before us; Satan and his angels are bringing all their powers to bear upon God’s people. He knows that if they sleep a little longer he is sure of them, for their destruction is certain. I warn all who profess the name of Christ to closely examine themselves and make full and thorough confession of all their wrongs, that they may go beforehand to judgment, and that the recording angel may write pardon opposite their names. My brother, my sister, if these precious moments of mercy are not improved, you will be left without excuse. If you make no special effort to arouse, if you will not manifest zeal in repenting, these golden moments will soon pass, and you will be weighed in the balance and found wanting. Then your agonizing cries will be of no avail. Then will apply the words of the Lord: “Because I have called, and ye refused; I have stretched out My hand, and no man regarded; but ye have set at nought all My counsel, and would none of My reproof: I also will laugh at your calamity; I will mock when your fear cometh; when your fear cometh as desolation, and your destruction cometh as a whirlwind; when distress and anguish cometh upon you. Then shall they call upon Me, but I will not answer; they shall seek Me early, but they shall not find Me: for that they hated knowledge, and did not choose the fear of the Lord: they would none of My counsel: they despised all My reproof. Therefore shall they eat of the fruit of their own way, and be filled with their own devices. For the turning away of the simple shall slay them, and the prosperity of fools shall destroy them. But whoso hearkeneth unto Me shall dwell safely, and shall be quiet from fear of evil.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Number Seven—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "Chapter 55—Slavery and the War"
-      }
+      ]
     },
     {
       "chapterNumber": 57,
-      "chapterTitle": "Slavery and the War",
+      "chapterTitle": "Chapter 55—Slavery and the War",
       "paragraphs": [
         {
           "pageRef": "264.1",
@@ -4444,19 +4057,11 @@
           "text": "My attention was then called from the scene. There seemed to be a little time of peace. Once more the inhabitants of the earth were presented before me; and again everything was in the utmost confusion. Strife, war, and bloodshed, with famine and pestilence, raged everywhere. Other nations were engaged in this war and confusion. War caused famine. Want and bloodshed caused pestilence. And then men’s hearts failed them for fear, “and for looking after those things which are coming on the earth.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 56,
-        "title": "Chapter 54—Great Distress Coming"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "Chapter 56—Perilous Times"
-      }
+      ]
     },
     {
       "chapterNumber": 58,
-      "chapterTitle": "Perilous Times",
+      "chapterTitle": "Chapter 56—Perilous Times",
       "paragraphs": [
         {
           "pageRef": "268.3",
@@ -4480,22 +4085,14 @@
         },
         {
           "pageRef": "270.2",
-          "text": "War lifts his helmet to his brow; O God, protect Thy people now.",
+          "text": "War lifts his helmet to his brow; \nO God, protect Thy people now.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 57,
-        "title": "Chapter 55—Slavery and the War"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "Chapter 57—Organization"
-      }
+      ]
     },
     {
       "chapterNumber": 59,
-      "chapterTitle": "Organization",
+      "chapterTitle": "Chapter 57—Organization",
       "paragraphs": [
         {
           "pageRef": "270.3",
@@ -4517,19 +4114,11 @@
           "text": "Thus the influence of some of the ministers was against organization, while they professed to be in favor of it. They were afraid of losing their influence. But someone must move out and bear responsibility, and venture his influence; and as the one who has done this has become inured to censure and blame, he is suffered to bear it. His fellow laborers, who should stand by his side and take their share of the burden, are looking on to see how he succeeds in fighting the battle alone. But God marks his distress, his anguish, his tears, his discouragement and despair, while his mind is taxed almost beyond endurance; and when ready to sink, God lifts him up and points him to the rest for the weary, the reward for the faithful; and again he puts his shoulder under the heavy burden. I saw that all will be rewarded as their works shall be. Those who shun responsibility will meet with loss in the end. The time for ministers to stand together is when the battle goes hard.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 58,
-        "title": "Chapter 56—Perilous Times"
-      },
-      "nextChapter": {
-        "number": 60,
-        "title": "Chapter 58—Duty to the Poor"
-      }
+      ]
     },
     {
       "chapterNumber": 60,
-      "chapterTitle": "Duty to the Poor",
+      "chapterTitle": "Chapter 58—Duty to the Poor",
       "paragraphs": [
         {
           "pageRef": "272.1",
@@ -4561,19 +4150,11 @@
           "text": "The more able should ever act a noble, generous part in their deal with their poorer brethren, and should also give them good advice, and then leave them to fight life’s battles through. But I was shown that a most solemn duty rests upon the church to have an especial care for the destitute widows, orphans, and invalids.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 59,
-        "title": "Chapter 57—Organization"
-      },
-      "nextChapter": {
-        "number": 61,
-        "title": "Chapter 59—Power of Example"
-      }
+      ]
     },
     {
       "chapterNumber": 61,
-      "chapterTitle": "Power of Example",
+      "chapterTitle": "Chapter 59—Power of Example",
       "paragraphs": [
         {
           "pageRef": "274.3",
@@ -4850,19 +4431,11 @@
             "Titus 2:13"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 60,
-        "title": "Chapter 58—Duty to the Poor"
-      },
-      "nextChapter": {
-        "number": 62,
-        "title": "Chapter 60—Consecration"
-      }
+      ]
     },
     {
       "chapterNumber": 62,
-      "chapterTitle": "Consecration",
+      "chapterTitle": "Chapter 60—Consecration",
       "paragraphs": [
         {
           "pageRef": "287.2",
@@ -4893,19 +4466,11 @@
             "Matthew 22:37"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 61,
-        "title": "Chapter 59—Power of Example"
-      },
-      "nextChapter": {
-        "number": 63,
-        "title": "Chapter 61—Philosophy and Vain Deceit"
-      }
+      ]
     },
     {
       "chapterNumber": 63,
-      "chapterTitle": "Philosophy and Vain Deceit",
+      "chapterTitle": "Chapter 61—Philosophy and Vain Deceit",
       "paragraphs": [
         {
           "pageRef": "290.1",
@@ -5055,19 +4620,11 @@
           "text": "Some will be tempted to receive these wonders as from God. The sick will be healed before us. Miracles will be performed in our sight. Are we prepared for the trial which awaits us when the lying wonders of Satan shall be more fully exhibited? Will not many souls be ensnared and taken? By departing from the plain precepts and commandments of God, and giving heed to fables, the minds of many are preparing to receive these lying wonders. We must all now seek to arm ourselves for the contest in which we must soon engage. Faith in God’s word, prayerfully studied and practically applied, will be our shield from Satan’s power and will bring us off conquerors through the blood of Christ.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 62,
-        "title": "Chapter 60—Consecration"
-      },
-      "nextChapter": {
-        "number": 64,
-        "title": "Number Eight—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 64,
-      "chapterTitle": "Number Eight—Testimony for the Church",
+      "chapterTitle": "Chapter 62—Family Religion",
       "paragraphs": [
         {
           "pageRef": "303.1",
@@ -5143,20 +4700,17 @@
           "text": "Without faith it is impossible to please God. We can have the salvation of God in our families, but we must believe for it, live for it, and have a continual, abiding faith and trust in God. We must subdue a hasty temper and control our words, and in this we shall gain great victories. Unless we control our words and temper, we are slaves to Satan. We are in subjection to him. He leads us captive. All jangling and unpleasant, impatient, fretful words are an offering presented to his Satanic majesty. And it is a costly offering, more costly than any sacrifice we can make for God, for it destroys the peace and happiness of whole families, destroys health, and is eventually the cause of forfeiting an eternal life of happiness. The restraint which God’s word imposes upon us is for our own interest. It increases the happiness of our families and of all around us. It refines our taste, sanctifies our judgment, and brings peace of mind, and, in the end, everlasting life. Under this holy restraint we shall increase in grace and humility, and it will become easy to speak right. The natural, passionate temper will be held in subjection. An indwelling Saviour will strengthen us every hour. Ministering angels will linger in our dwellings and with joy carry heavenward the tidings of our advance in the divine life, and the recording angel will make a cheerful, happy record.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 63,
-        "title": "Chapter 61—Philosophy and Vain Deceit"
-      },
-      "nextChapter": {
-        "number": 65,
-        "title": "Chapter 63—Jealousy and Faultfinding"
-      }
+      ]
     },
     {
       "chapterNumber": 65,
-      "chapterTitle": "Jealousy and Faultfinding",
+      "chapterTitle": "Chapter 63—Jealousy and Faultfinding",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Brother G,",
+          "targetVerses": []
+        },
         {
           "pageRef": "311.1",
           "text": "At —— you asked me some questions of which I have been thinking much. From my conversation with you, I am convinced that you do not realize the part you have acted and the wound you have brought upon the cause of God. That which had been shown me in regard to you, came vividly before me, and I have compared that which has been recently shown me with the testimony published in regard to you in Testimony No. 6, and I cannot see the least apology for your course. Before you were a partaker in, and lent your influence to, the late fanaticism in Wisconsin, you were not right in the sight of God.",
@@ -5279,19 +4833,11 @@
           "text": "The fanaticism into which you have fallen should lead you and others to investigate before deciding in regard to this appearance of consecration. Appearance is not positive evidence of Christian character. You and others are afraid of receiving a little more censure than is due you, and you look with earnestness upon a seeming error or wrong in others, or a neglect from them, and feel injured. You are too exacting. You have been wrong and have deceived yourself. If others have misjudged you in some things, it is no more than might be expected, considering the circumstances. You should, with the deepest sorrow and humility, mourn your sad departure from the right, which has given occasion for a variety of feelings and views and expressions in regard to you; and if in every particular you do not consider them correct, you must let them pass, and lay not censure upon others. You must confess your faults without censuring any other one, and cease complaining that your brethren have neglected you. They have given you more attention than you deserved, considering the position you have for years occupied. If you could see these things as God regards them, you would ever despise the complaints you make, and would humble yourself under the hand of God. “Behold, to obey is better than sacrifice, and to hearken than the fat of rams. For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 64,
-        "title": "Number Eight—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 66,
-        "title": "Chapter 64—Unity of Faith"
-      }
+      ]
     },
     {
       "chapterNumber": 66,
-      "chapterTitle": "Unity of Faith",
+      "chapterTitle": "Chapter 64—Unity of Faith",
       "paragraphs": [
         {
           "pageRef": "323.1",
@@ -5334,19 +4880,11 @@
             "Proverbs 3:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 65,
-        "title": "Chapter 63—Jealousy and Faultfinding"
-      },
-      "nextChapter": {
-        "number": 67,
-        "title": "Chapter 65—Northern Wisconsin"
-      }
+      ]
     },
     {
       "chapterNumber": 67,
-      "chapterTitle": "Northern Wisconsin",
+      "chapterTitle": "Chapter 65—Northern Wisconsin",
       "paragraphs": [
         {
           "pageRef": "326.1",
@@ -5589,19 +5127,11 @@
           "text": "The Christian life is constantly an onward march. Jesus sits as a refiner and purifier of His people; and when His image is perfectly reflected in them, they are perfect and holy, and prepared for translation. A great work is required of the Christian. We are exhorted to cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God. Here we see where the great labor rests. There is a constant work for the Christian. Every branch in the parent vine must derive life and strength from that vine, in order to yield fruit.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 66,
-        "title": "Chapter 64—Unity of Faith"
-      },
-      "nextChapter": {
-        "number": 68,
-        "title": "Chapter 66—The Power of Satan"
-      }
+      ]
     },
     {
       "chapterNumber": 68,
-      "chapterTitle": "The Power of Satan",
+      "chapterTitle": "Chapter 66—The Power of Satan",
       "paragraphs": [
         {
           "pageRef": "341.1",
@@ -5686,19 +5216,11 @@
           "text": "Then our past life was presented before me, and I was shown that Satan had sought in various ways to destroy our usefulness; that many times he had laid his plans to remove us from the work of God; he had come in different ways, and through different agencies, to accomplish his purposes; but through the ministration of holy angels he had been defeated. I saw that in our journeying from place to place, he had frequently placed his evil angels in our path to cause accidents which would destroy our lives; but holy angels were sent upon the ground to deliver. Several accidents have placed my husband and myself in great peril, and our preservation has been wonderful. I saw that we had been the special objects of Satan’s attacks, because of our interest in and connection with the work of God. As I saw the great care which God has every moment for those who love and fear Him, I was inspired with confidence and trust in God, and felt reproved for my lack of faith.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 67,
-        "title": "Chapter 65—Northern Wisconsin"
-      },
-      "nextChapter": {
-        "number": 69,
-        "title": "Chapter 67—The Two Crowns"
-      }
+      ]
     },
     {
       "chapterNumber": 69,
-      "chapterTitle": "The Two Crowns",
+      "chapterTitle": "Chapter 67—The Two Crowns",
       "paragraphs": [
         {
           "pageRef": "347.1",
@@ -5777,19 +5299,11 @@
           "text": "The black balls which were thrown after the saints were the reproachful falsehoods put in circulation concerning God’s people by those who love and make a lie. We should take the greatest care to live a blameless life, and abstain from all appearance of evil, and then it is our duty to move boldly forward, and pay no regard to the reproachful falsehoods of the wicked. While the eyes of the righteous are fixed upon the heavenly priceless treasure, they will become more and more like Christ, and thus they will be transformed and fitted for translation.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 68,
-        "title": "Chapter 66—The Power of Satan"
-      },
-      "nextChapter": {
-        "number": 70,
-        "title": "Chapter 68—The Future"
-      }
+      ]
     },
     {
       "chapterNumber": 70,
-      "chapterTitle": "The Future",
+      "chapterTitle": "Chapter 68—The Future",
       "paragraphs": [
         {
           "pageRef": "353.3",
@@ -5806,19 +5320,11 @@
           "text": "The foundations of the earth shake; buildings totter and fall with a terrible crash. The sea boils like a pot, and the whole earth is in terrible commotion. The captivity of the righteous is turned, and with sweet and solemn whisperings they say to one another: “We are delivered. It is the voice of God.” With solemn awe they listen to the words of the voice. The wicked hear, but understand not the words of the voice of God. They fear and tremble, while the saints rejoice. Satan and his angels, and wicked men, who had been exulting that the people of God were in their power, that they might destroy them from off the earth, witness the glory conferred upon those who have honored the holy law of God. They behold the faces of the righteous lighted up and reflecting the image of Jesus. Those who were so eager to destroy the saints cannot endure the glory resting upon the delivered ones, and they fall like dead men to the earth. Satan and evil angels flee from the presence of the saints glorified. Their power to annoy them is gone forever.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 69,
-        "title": "Chapter 67—The Two Crowns"
-      },
-      "nextChapter": {
-        "number": 71,
-        "title": "Number Nine—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 71,
-      "chapterTitle": "Number Nine—Testimony for the Church",
+      "chapterTitle": "Chapter 69—The Rebellion",
       "paragraphs": [
         {
           "pageRef": "355.1",
@@ -6003,19 +5509,11 @@
             "Deuteronomy 32:35"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 70,
-        "title": "Chapter 68—The Future"
-      },
-      "nextChapter": {
-        "number": 72,
-        "title": "Chapter 70—Dangers and Duty of Ministers"
-      }
+      ]
     },
     {
       "chapterNumber": 72,
-      "chapterTitle": "Dangers and Duty of Ministers",
+      "chapterTitle": "Chapter 70—Dangers and Duty of Ministers",
       "paragraphs": [
         {
           "pageRef": "368.2",
@@ -6157,19 +5655,11 @@
           "text": "Ministers should follow up their public labors by private efforts, laboring personally for souls whenever there is an opportunity, conversing around the fireside, and entreating souls to seek for those things which make for their peace. Our work here is soon to close, and every man will receive his reward according to his own labor. I was shown the saints’ reward, the immortal inheritance, and saw that those who had endured the most for the truth’s sake will not think they have had a hard time, but will count heaven cheap enough.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 71,
-        "title": "Number Nine—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 73,
-        "title": "Chapter 71—Wrong Use of the Visions"
-      }
+      ]
     },
     {
       "chapterNumber": 73,
-      "chapterTitle": "Wrong Use of the Visions",
+      "chapterTitle": "Chapter 71—Wrong Use of the Visions",
       "paragraphs": [
         {
           "pageRef": "382.1",
@@ -6186,19 +5676,11 @@
           "text": "Ministers of present truth, while they bear a pointed testimony, reproving individual wrongs and seeking to tear away the idols from the camp of Israel, should manifest forbearance. They should preach the truth in its solemnity and importance, and if this finds its way to the heart it will accomplish that for the receiver which nothing else can. But if the truth spoken in the demonstration of the Spirit does not cut away the idols, it will be of no avail to denounce and bear down upon the individual. It may appear that some are joined to their idols, yet I saw that we should be very reluctant to give up the poor, deceived ones. We should ever bear in mind that we are all erring mortals, and that Christ exercises much pity for our weakness, and loves us although we err. If God should deal with us as we often deal with one another, we should be consumed. While ministers preach the plain, cutting truth, they must let the truth do the cutting and hewing, not do it themselves. They should lay the ax, the truths of God’s word, at the root of the tree, and something will be accomplished. Pour out the testimony just as straight as it is found in the word of God, with a heart full of the warming, quickening influence of His Spirit, all in tenderness, yearning for souls, and the work among God’s people will be effectual. The reason why there is so little of the Spirit of God manifested is that ministers learn to do without it. They lack the grace of God, lack forbearance and patience, lack a spirit of consecration and sacrifice; and this is the only reason why some are doubting the evidences of God’s word. The trouble is not at all in the word of God, but in themselves. They lack the grace of God, lack devotion, personal piety, and holiness. This leads them to be unstable, and throws them often on Satan’s battlefield. I saw that however strongly men may have advocated the truth, however pious they may appear to be, when they begin to talk unbelief in regard to some scriptures, claiming that they cause them to doubt the inspiration of the Bible, we should be afraid of them, for God is at a great distance from them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 72,
-        "title": "Chapter 70—Dangers and Duty of Ministers"
-      },
-      "nextChapter": {
-        "number": 74,
-        "title": "Chapter 72—Parents and Children"
-      }
+      ]
     },
     {
       "chapterNumber": 74,
-      "chapterTitle": "Parents and Children",
+      "chapterTitle": "Chapter 72—Parents and Children",
       "paragraphs": [
         {
           "pageRef": "384.1",
@@ -6250,38 +5732,22 @@
           "text": "Angels of God are watching the children with the deepest interest to see what characters they develop. If Christ dealt with us as we often deal with one another and with our children, we would stumble and fall through utter discouragement. I saw that Jesus knows our infirmities, and has Himself shared our experience in all things but in sin; therefore He has prepared for us a path suited to our strength and capacity, and, like Jacob, has marched softly and in evenness with the children as they were able to endure, that He might entertain us by the comfort of His company, and be to us a perpetual guide. He does not despise, neglect, or leave behind the children of the flock. He has not bidden us move forward and leave them. He has not traveled so hastily as to leave us with our children behind. Oh, no; but He has evened the path to life, even for children. And parents are required in His name to lead them along the narrow way. God has appointed us a path suited to the strength and capacity of children.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 73,
-        "title": "Chapter 71—Wrong Use of the Visions"
-      },
-      "nextChapter": {
-        "number": 75,
-        "title": "Chapter 73—Labor in the East"
-      }
+      ]
     },
     {
       "chapterNumber": 75,
-      "chapterTitle": "Labor in the East",
+      "chapterTitle": "Chapter 73—Labor in the East",
       "paragraphs": [
         {
           "pageRef": "389.1",
           "text": "I have been shown that the time has come for more effective labor in the East. The necessity of organization and order is at last felt there. Ministers will not now be obliged to labor under such discouragements as before. The angel of mercy is hovering over the East. Said the angel: “Strengthen the things that remain. Proclaim the message to those who have not heard it.” There are some in the East who will be in danger of going to extremes when the Lord shall revive His work among them. They should remember that the Lord removed His work from them to the West to humble them, and to subdue an independent, rebellious spirit in them, and lead them to better prize the efforts of His faithful servants.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 74,
-        "title": "Chapter 72—Parents and Children"
-      },
-      "nextChapter": {
-        "number": 76,
-        "title": "Number Ten—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 76,
-      "chapterTitle": "Number Ten—Testimony for the Church",
+      "chapterTitle": "Chapter 74—Dangers of the Young",
       "paragraphs": [
         {
           "pageRef": "390.1",
@@ -6458,19 +5924,11 @@
           "text": "In these days, persecution and reproach for Christ’s sake are scarcely known. Very little self-denial and sacrifice is necessary in order to put on a form of godliness and have the name upon the church book; but to live in such a manner that our ways will be pleasing to God, and our names registered in the book of life, will require watchfulness and prayer, self-denial and sacrifice on our part. Professed Christians are no example for the youth, only as far as they follow Christ. Right actions are unmistakable fruits of true godliness. The Judge of all the earth will give everyone according to his works. Children who follow Christ have a warfare before them; they have a daily cross to bear in coming out from the world and being separate, and imitating the life of Christ.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 75,
-        "title": "Chapter 73—Labor in the East"
-      },
-      "nextChapter": {
-        "number": 77,
-        "title": "Chapter 75—Walk in the Light"
-      }
+      ]
     },
     {
       "chapterNumber": 77,
-      "chapterTitle": "Walk in the Light",
+      "chapterTitle": "Chapter 75—Walk in the Light",
       "paragraphs": [
         {
           "pageRef": "405.2",
@@ -6507,19 +5965,11 @@
           "text": "The life and spirit of Christ is the only standard of excellence and perfection, and our only safe course is to follow His example. If we do this He will guide us by His counsel and afterward receive us to glory. We must strive diligently and be willing to suffer much in order to walk in the footsteps of our Redeemer. God is willing to work for us, to give us of His free Spirit, if we will strive for it, live for it, believe for it; and then we can walk in the light as He is in the light. We can feast upon His love and drink in of His rich fullness.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 76,
-        "title": "Number Ten—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 78,
-        "title": "Chapter 76—The Cause in the East"
-      }
+      ]
     },
     {
       "chapterNumber": 78,
-      "chapterTitle": "The Cause in the East",
+      "chapterTitle": "Chapter 76—The Cause in the East",
       "paragraphs": [
         {
           "pageRef": "409.1",
@@ -6681,19 +6131,11 @@
           "text": "With the so-called dress reform there goes a spirit of levity and boldness just in keeping with the dress. Modesty and reserve seem to depart from many as they adopt that style of dress. I was shown that God would have us take a course consistent and explainable. Let the sisters adopt the American costume and they would destroy their own influence and that of their husbands. They would become a byword and a derision. Our Saviour says: “Ye are the light of the world.” “Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.” There is a great work for us to do in the world, and God would not have us take a course to lessen or destroy our influence with the world.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 77,
-        "title": "Chapter 75—Walk in the Light"
-      },
-      "nextChapter": {
-        "number": 79,
-        "title": "Chapter 77—The Prayer of David"
-      }
+      ]
     },
     {
       "chapterNumber": 79,
-      "chapterTitle": "The Prayer of David",
+      "chapterTitle": "Chapter 77—The Prayer of David",
       "paragraphs": [
         {
           "pageRef": "422.2",
@@ -6717,19 +6159,11 @@
           "text": "It is frequently the case that aged persons are unwilling to realize and acknowledge that their mental strength is failing. They shorten their days by taking care which belongs to their children. Satan often plays upon their imagination and leads them to feel a continual anxiety in regard to their money. It is their idol, and they hoard it with miserly care. They will sometimes deprive themselves of many of the comforts of life, and labor beyond their strength, rather than use the means which they have. In this way they place themselves in continual want, through fear that sometime in the future they shall want. All these fears originate with Satan. He excites the organs which lead to slavish fears and jealousies which corrupt nobleness of soul and destroy elevated thoughts and feelings. Such persons are insane upon the subject of money. If they would take the position which God would have them, their last days might be their best and happiest. Those who have children in whose honesty and judicious management they have reason to confide, should let their children make them happy. Unless they do this, Satan will take advantage of their lack of mental strength and will manage for them. They should lay aside anxiety and burdens, and occupy their time as happily as they can, and be ripening up for heaven.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 78,
-        "title": "Chapter 76—The Cause in the East"
-      },
-      "nextChapter": {
-        "number": 80,
-        "title": "Chapter 78—Extremes in Dress"
-      }
+      ]
     },
     {
       "chapterNumber": 80,
-      "chapterTitle": "Extremes in Dress",
+      "chapterTitle": "Chapter 78—Extremes in Dress",
       "paragraphs": [
         {
           "pageRef": "424.1",
@@ -6756,20 +6190,17 @@
           "text": "“There is a medium position in these things. Oh, that we all might wisely find that position and keep it. In this solemn time let us all search our own hearts, repent of our sins, and humble ourselves before God. The work is between God and our own souls. It is an individual work, and all will have enough to do without criticizing the dress, actions, and motives of their brethren and sisters. ‘Seek ye the Lord, all ye meek of the earth, which have wrought His judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the Lord’s anger.’ Here is our work. It is not sinners who are here addressed, but all the meek of the earth, who have wrought His judgments or kept His commandments. There is work for everyone, and if all will obey, we shall see sweet union in the ranks of Sabbathkeepers.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 79,
-        "title": "Chapter 77—The Prayer of David"
-      },
-      "nextChapter": {
-        "number": 81,
-        "title": "Chapter 79—Communications to Elder Hull"
-      }
+      ]
     },
     {
       "chapterNumber": 81,
-      "chapterTitle": "Communications to Elder Hull",
+      "chapterTitle": "Chapter 79—Communications to Elder Hull",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "[The General Conference Committee would here express their approval of the publication of this Testimony. Especially do we recommend the publication of the letters addressed to Elder Hull and given to him at the time of their dates. We call the particular attention of the reader to the declaration on page 442. It is there stated that Elder Hull needed to be led as a blind man who depends on another for sight. At the General Conference in Battle Creek, May, 1863, Elder Hull acknowledged the justness of the statement, but has since protested against it. The Committee now maintain that his course in the short space of the past four months, in abandoning every point of religious faith dear to us as a people, is a most palpable demonstration of the correctness of the above statement that he should follow the counsel of his brethren. Gen. Conf. Com.]",
+          "targetVerses": []
+        },
         {
           "pageRef": "426.1",
           "text": "November 5, 1862, I was shown the condition of Brother Hull. He was in an alarming state. His lack of consecration and vital piety left him subject to Satan’s suggestions. He has relied upon his own strength instead of the strong arm of the Lord, and that mighty arm has been partially removed.",
@@ -6895,19 +6326,11 @@
           "text": "When among the sisters, be reserved. No matter if they think you lack courtesy. If sisters, married or unmarried, show any familiarity, repulse them. Be abrupt and decided, that they may ever understand that you give no countenance to such weakness. When before the young, and at all times, be grave, be solemn. I saw that if Brother Loughborough and yourself make God your strength, a work will be accomplished by you for His poor people, for two can be a host. Come close to each other, pray together and separately, be free with each other. Brother Hull should confide in Brother Loughborough’s judgment, and listen to his counsel and advice.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 80,
-        "title": "Chapter 78—Extremes in Dress"
-      },
-      "nextChapter": {
-        "number": 82,
-        "title": "Chapter 80—Unconsecrated Ministers"
-      }
+      ]
     },
     {
       "chapterNumber": 82,
-      "chapterTitle": "Unconsecrated Ministers",
+      "chapterTitle": "Chapter 80—Unconsecrated Ministers",
       "paragraphs": [
         {
           "pageRef": "438.1",
@@ -7032,19 +6455,11 @@
           "text": "Brethren in Vermont have overlooked the moral worth of men like the Brethren Bourdeau, Pierce, and Stone, who have a depth of experience and whose influence has been such as to gain the confidence of the community. Their industrious and consistent lives have made them daily, living preachers, and their labors have removed a great amount of prejudice and have gathered and built up. Yet brethren have not appreciated the labor of these men, while they have been pleased with that of some who will not bear to be tested and proved, and who can show but little fruit of their labor.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 81,
-        "title": "Chapter 79—Communications to Elder Hull"
-      },
-      "nextChapter": {
-        "number": 83,
-        "title": "Chapter 81—The Minister’s Wife"
-      }
+      ]
     },
     {
       "chapterNumber": 83,
-      "chapterTitle": "The Minister’s Wife",
+      "chapterTitle": "Chapter 81—The Minister’s Wife",
       "paragraphs": [
         {
           "pageRef": "449.2",
@@ -7101,19 +6516,11 @@
           "text": "I saw that it is no light thing to be a Christian. It is a small matter to profess the Christian name; but it is a great and sacred thing to live a Christian life. There is but a little time now to secure the immortal crown, to have a record of good acts and fulfilled duties recorded in heaven. Every tree is judged by its fruit. Everyone will be judged according to his deeds, not his profession or his faith. The question will never be asked, How much did he profess? but, What fruit did he bear? If the tree is corrupt, the fruit is evil. If the tree is good, it cannot produce evil fruit.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 82,
-        "title": "Chapter 80—Unconsecrated Ministers"
-      },
-      "nextChapter": {
-        "number": 84,
-        "title": "Chapter 82—Patent Rights"
-      }
+      ]
     },
     {
       "chapterNumber": 84,
-      "chapterTitle": "Patent Rights",
+      "chapterTitle": "Chapter 82—Patent Rights",
       "paragraphs": [
         {
           "pageRef": "455.1",
@@ -7130,20 +6537,17 @@
           "text": "Brethren would better be contented with a small income, and handle that little prudently, rather than run risks to better their condition, and suffer continual losses thereby. Some Sabbathkeepers who have engaged in the sale of patent rights, have traveled among their brethren to save expense, and have induced them to invest their means in patent rights. Such will not be clear before God until they have made up the loss which these brethren have sustained.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 83,
-        "title": "Chapter 81—The Minister’s Wife"
-      },
-      "nextChapter": {
-        "number": 85,
-        "title": "Number Eleven—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 85,
-      "chapterTitle": "Number Eleven—Testimony for the Church",
+      "chapterTitle": "Chapter 83—Reform in Dress",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brethren and Sisters:",
+          "targetVerses": []
+        },
         {
           "pageRef": "456.1",
           "text": "My apology for calling your attention again to the subject of dress is that some do not seem to understand what I have before written; and an effort is made, perhaps by those who do not wish to believe what I have written, to make confusion in our churches upon this important subject. Many letters have been written to me, stating difficulties, which I have not had time to answer; and now, to answer the many inquiries, I give the following statements, which it is hoped will forever put the subject at rest, so far as my testimonies are concerned.",
@@ -7310,19 +6714,11 @@
           "text": "As to the matter of wearing hoops, the reform in dress is entirely in advance of them. It cannot use them. And it is altogether too late to talk about wearing hoops, large or small. My position upon that question is precisely what it ever has been, and I hope not to be held responsible for what others may say on this subject, or for the course pursued by those who put on hoops. I protest against the perversion of my private conversations on this subject, and ask that what I have written and published be regarded as my settled position.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 84,
-        "title": "Chapter 82—Patent Rights"
-      },
-      "nextChapter": {
-        "number": 86,
-        "title": "Chapter 84—Our Ministers"
-      }
+      ]
     },
     {
       "chapterNumber": 86,
-      "chapterTitle": "Our Ministers",
+      "chapterTitle": "Chapter 84—Our Ministers",
       "paragraphs": [
         {
           "pageRef": "466.1",
@@ -7514,19 +6910,11 @@
           "text": "The young can exert a powerful influence if they will give up their pride and selfishness, and devote themselves to God; but as a general thing they will not bear burdens for others. They have to be carried themselves. The time has come when God requires a change in this respect. He calls upon young and old to be zealous and repent. If they continue in their state of lukewarmness, He will spew them out of His mouth. Says the True Witness: “I know thy works.” Young man, young woman, your works are known, whether they be good or whether they be evil. Are you rich in good works? Jesus comes to you as a counselor: “I counsel thee to buy of Me gold tried in the fire, that thou mayest be rich; and white raiment, that thou mayest be clothed, and that the shame of thy nakedness do not appear; and anoint thine eyes with eyesalve, that thou mayest see.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 85,
-        "title": "Number Eleven—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 87,
-        "title": "Chapter 85—The Health Reform"
-      }
+      ]
     },
     {
       "chapterNumber": 87,
-      "chapterTitle": "The Health Reform",
+      "chapterTitle": "Chapter 85—The Health Reform",
       "paragraphs": [
         {
           "pageRef": "485.2",
@@ -7638,19 +7026,11 @@
           "text": "Those to whom God has entrusted means should provide a fund to be used for the benefit of the worthy poor who are sick and not able to defray the expenses of receiving treatment at the institution. There are some precious, worthy poor whose influence has been a benefit to the cause of God. A fund should be raised to be used for the express purpose of treating such of the poor as the church where they reside shall decide are worthy to be benefited. Unless those who have an abundance give for this object, without calling for returns, the poor will be unable to avail themselves of the benefits derived from the treatment of disease at such an institution, where so much means is required for labor bestowed. Such an institution should not in its infancy, while struggling to live, become embarrassed by a constant expenditure of means without realizing any returns.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 86,
-        "title": "Chapter 84—Our Ministers"
-      },
-      "nextChapter": {
-        "number": 88,
-        "title": "Number Twelve—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 88,
-      "chapterTitle": "Number Twelve—Testimony for the Church",
+      "chapterTitle": "Chapter 86—Address to the Young",
       "paragraphs": [
         {
           "pageRef": "496.1",
@@ -7827,19 +7207,11 @@
           "text": "Young men and young women, I saw that God has a work for you to do; take up your cross and follow Christ, or you are unworthy of Him. While you remain in listless indifference, how can you tell what is the will of God concerning you? and how do you expect to be saved, unless as faithful servants you do your Lord’s will? Those who possess eternal life will all have done well. The King of glory will exalt them to His right hand while He says to them: “Well done, good and faithful servants.” How can you tell how many souls you might save from ruin if, instead of studying your own pleasure, you were seeking what work you could do in the vineyard of your Master? How many souls have these gatherings for conversation and the practice of music been the means of saving? If you cannot point to one soul thus saved, turn, oh, turn to a new course of action. Begin to pray for souls; come near to Christ, close to His bleeding side. Let a meek and quiet spirit adorn your lives, and let your earnest, broken, humble petitions ascend to Him for wisdom that you may have success in saving not only your own soul, but the souls of others. Pray more than you sing. Do you not stand in greater need of prayer than of singing? Young men and women, God calls upon you to work, work for Him. Make an entire change in your course of action. You can do work that those who minister in word and doctrine cannot do. You can reach a class whom the minister cannot affect.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 87,
-        "title": "Chapter 85—The Health Reform"
-      },
-      "nextChapter": {
-        "number": 89,
-        "title": "Chapter 87—Recreation for Christians"
-      }
+      ]
     },
     {
       "chapterNumber": 89,
-      "chapterTitle": "Recreation for Christians",
+      "chapterTitle": "Chapter 87—Recreation for Christians",
       "paragraphs": [
         {
           "pageRef": "514.1",
@@ -7926,19 +7298,11 @@
           "text": "Since writing the above, I learn that most of Thoughts on the Revelation, was written in the night, after the author’s day’s work was done. This was the course which my husband pursued; I protest against such suicide. The brethren whom I have mentioned, who are so closely confined in the office, would be serving the cause of God by attending meetings and taking periods of recreation. They would be preserving physical health and mental strength in the best condition to devote to the work. They should not be left to feel crippled because they are not earning wages. Their wages should go on and they be free. They are doing a great work.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 88,
-        "title": "Number Twelve—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 90,
-        "title": "Chapter 88—The Reform Dress"
-      }
+      ]
     },
     {
       "chapterNumber": 90,
-      "chapterTitle": "The Reform Dress",
+      "chapterTitle": "Chapter 88—The Reform Dress",
       "paragraphs": [
         {
           "pageRef": "521.1",
@@ -8000,19 +7364,11 @@
             "Galatians 6:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 89,
-        "title": "Chapter 87—Recreation for Christians"
-      },
-      "nextChapter": {
-        "number": 91,
-        "title": "Chapter 89—Surmisings About Battle Creek"
-      }
+      ]
     },
     {
       "chapterNumber": 91,
-      "chapterTitle": "Surmisings About Battle Creek",
+      "chapterTitle": "Chapter 89—Surmisings About Battle Creek",
       "paragraphs": [
         {
           "pageRef": "526.1",
@@ -8034,19 +7390,11 @@
           "text": "It is easier for many to question and find fault in regard to matters at Battle Creek than to tell what should be done. Some would even venture to take this responsibility, but they would soon find themselves deficient in experience and would run the work into the ground. If these talkers and faultfinders would themselves become burden bearers and pray for the laborers, they would be blessed themselves and would bless others with their godly example, with their holy influence and lives. It is easier for many to talk than to pray; such lack spirituality and holiness, and their influence is an injury to the cause of God. Instead of feeling that the work at Battle Creek is their work, and that they have an interest in its prosperity, they stand aside more as spectators, to question and find fault. Those who do this are the very ones who lack experience in this work and who have suffered but little for the truth’s sake.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 90,
-        "title": "Chapter 88—The Reform Dress"
-      },
-      "nextChapter": {
-        "number": 92,
-        "title": "Chapter 90—Shifting Responsibilities"
-      }
+      ]
     },
     {
       "chapterNumber": 92,
-      "chapterTitle": "Shifting Responsibilities",
+      "chapterTitle": "Chapter 90—Shifting Responsibilities",
       "paragraphs": [
         {
           "pageRef": "528.1",
@@ -8088,19 +7436,11 @@
           "text": "It is worldly lust that is destroying true godliness. Love of the world and the things that are in the world is separating from the Father. The passion for earthly gain is increasing among those who profess to be looking for the soon appearing of our Saviour. The lust of the flesh, the lust of the eye, and the pride of life control even professed Christians. They are seeking for the things of the world with avaricious lust, and many will sell eternal life for unholy gain.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 91,
-        "title": "Chapter 89—Surmisings About Battle Creek"
-      },
-      "nextChapter": {
-        "number": 93,
-        "title": "Chapter 91—Proper Observance of the Sabbath"
-      }
+      ]
     },
     {
       "chapterNumber": 93,
-      "chapterTitle": "Proper Observance of the Sabbath",
+      "chapterTitle": "Chapter 91—Proper Observance of the Sabbath",
       "paragraphs": [
         {
           "pageRef": "531.2",
@@ -8117,19 +7457,11 @@
           "text": "The Sabbath was made for the benefit of man; and to knowingly transgress the holy commandment forbidding labor upon the seventh day is a crime in the sight of heaven which was of such magnitude under the Mosaic law as to require the death of the offender. But this was not all that the offender was to suffer, for God would not take a transgressor of His law to heaven. He must suffer the second death, which is the full and final penalty for the transgressor of the law of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 92,
-        "title": "Chapter 90—Shifting Responsibilities"
-      },
-      "nextChapter": {
-        "number": 94,
-        "title": "Chapter 92—Political Sentiments"
-      }
+      ]
     },
     {
       "chapterNumber": 94,
-      "chapterTitle": "Political Sentiments",
+      "chapterTitle": "Chapter 92—Political Sentiments",
       "paragraphs": [
         {
           "pageRef": "533.2",
@@ -8146,19 +7478,11 @@
           "text": "Their principles and positions in political matters are a great hindrance to their spiritual advancement. These are a constant snare to them and a reproach to our faith, and those who retain these principles will eventually be brought just where the enemy would be glad to have them, where they will be finally separated from Sabbathkeeping Christians. These brethren cannot receive the approval of God while they lack sympathy for the oppressed colored race and are at variance with the pure, republican principles of our Government. God has no more sympathy with rebellion upon earth than with the rebellion in heaven, when the great rebel questioned the foundation of God’s government and was thrust out with all who sympathized with him in his rebellion.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 93,
-        "title": "Chapter 91—Proper Observance of the Sabbath"
-      },
-      "nextChapter": {
-        "number": 95,
-        "title": "Chapter 93—Usury"
-      }
+      ]
     },
     {
       "chapterNumber": 95,
-      "chapterTitle": "Usury",
+      "chapterTitle": "Chapter 93—Usury",
       "paragraphs": [
         {
           "pageRef": "534.2",
@@ -8175,19 +7499,11 @@
           "text": "A few years ago some of the poorer brethren were in danger of losing their souls through wrong impressions. Everywhere Satan was tempting them in regard to the wealthy. These poor brethren were constantly expecting to be favored, when it was their duty to rely upon their own energies; and had they been favored, it would have been the worst thing that could have been done for them. All through the ranks of Sabbathkeepers, Satan was seeking to overthrow the poorer class by his temptations. Some who have lacked judgment and wisdom have taken their own course, being unwilling to ask advice or to follow it. Such have had to suffer as the result of their miserable calculation, and yet these same ones would feel that they should be favored by their brethren who have property. These things needed to be corrected. The first-mentioned class did not realize the responsibilities resting upon the wealthy, nor the perplexity and cares they were compelled to have because of their means. All they could see was that these had means to use, while they themselves were cramped for the same. But as a general thing the wealthy have regarded all the poor in the same light, when there is a class of poor who are doing the best in their power to glorify God, to do good, to live for the truth. These persons are of solid worth. Their judgment is good, their spirit precious in the sight of God; and the amount of good which they accomplish in their unpretending way is tenfold greater than that accomplished by the wealthy, although the latter may give large sums on certain occasions. The rich fail to see and realize the necessity of doing good, of being rich in good works, ready to distribute, willing to communicate.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 94,
-        "title": "Chapter 92—Political Sentiments"
-      },
-      "nextChapter": {
-        "number": 96,
-        "title": "Chapter 94—Deceitfulness of Riches"
-      }
+      ]
     },
     {
       "chapterNumber": 96,
-      "chapterTitle": "Deceitfulness of Riches",
+      "chapterTitle": "Chapter 94—Deceitfulness of Riches",
       "paragraphs": [
         {
           "pageRef": "536.1",
@@ -8259,20 +7575,17 @@
           "text": "The apostle Paul shows the only true use for riches, and bids Timothy charge the rich to do good, that they be rich in good works, ready to distribute, willing to communicate; for in so doing they are laying up in store for themselves a good foundation against the time to come,—referring to the close of time,—that they may lay hold on eternal life. The teachings of Paul harmonize perfectly with the words of Christ: “Make to yourselves friends of the mammon of unrighteousness; that, when ye fail, they may receive you into everlasting habitations.” Godliness with contentment is great gain. Here is the true secret of happiness, and real prosperity of soul and body.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 95,
-        "title": "Chapter 93—Usury"
-      },
-      "nextChapter": {
-        "number": 97,
-        "title": "Chapter 95—Obedience to the Truth"
-      }
+      ]
     },
     {
       "chapterNumber": 97,
-      "chapterTitle": "Obedience to the Truth",
+      "chapterTitle": "Chapter 95—Obedience to the Truth",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother D,",
+          "targetVerses": []
+        },
         {
           "pageRef": "543.1",
           "text": "I recollect your countenance among several others that were shown me in vision in Rochester, New York, December 25, 1865. I was shown that you were upon the background. Your judgment is convinced that we have the truth, but you have not as yet experienced its sanctifying influence. You have not followed closely the footsteps of our Redeemer, therefore you are unprepared to walk even as He walked. As you listen to the words of truth, your judgment says that it is correct, it cannot be gainsaid; but immediately the unsanctified heart says: “These are hard sayings, who can hear them? you would better give up your efforts to keep pace with the people of God, for new and strange and trying things will be continually arising; you will have to stop sometime, and you may just as well stop now, and better than to go further.”",
@@ -8343,19 +7656,11 @@
           "text": "Those who make a change and leave off these unnatural stimulants will for a time feel their loss and suffer considerably without them, as does the drunkard who is wedded to his liquor. Take away intoxicating drinks and he suffers terribly. But if he persists he will soon overcome the dreadful lack. Nature will come to his aid and remain at her post until he again substitutes the false prop in her place. Some have so benumbed the fine sensibilities of Nature that it may require a little time for her to recover from the abuse she has been made to suffer through the sinful habits of man, the indulgence of an acquired, depraved appetite, which has depressed and weakened her powers. Give Nature a chance, and she will rally and again perform her part nobly and well. The use of unnatural stimulants is destructive to health and has a benumbing influence upon the brain, making it impossible to appreciate eternal things. Those who cherish these idols cannot rightly value the salvation which Christ has wrought out for them by a life of self-denial, continual suffering and reproach, and by finally yielding His own sinless life to save perishing man from death.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 96,
-        "title": "Chapter 94—Deceitfulness of Riches"
-      },
-      "nextChapter": {
-        "number": 98,
-        "title": "Chapter 96—Life Insurance"
-      }
+      ]
     },
     {
       "chapterNumber": 98,
-      "chapterTitle": "Life Insurance",
+      "chapterTitle": "Chapter 96—Life Insurance",
       "paragraphs": [
         {
           "pageRef": "549.2",
@@ -8377,19 +7682,11 @@
           "text": "Satan is constantly presenting inducements to God’s chosen people to attract their minds from the solemn work of preparation for the scenes just in the future. He is in every sense of the word a deceiver, a skillful charmer. He clothes his plans and snares with coverings of light borrowed from heaven. He tempted Eve to eat of the forbidden fruit by making her believe that she would be greatly advantaged thereby. Satan leads his agents to introduce various inventions and patent rights and other enterprises, that Sabbathkeeping Adventists who are in haste to be rich may fall into temptation, become ensnared, and pierce themselves through with many sorrows. He is wide awake, busily engaged in leading the world captive, and through the agency of worldlings he keeps up a continual pleasing excitement to draw the unwary who profess to believe the truth to unite with worldlings. The lust of the eye, the desire for excitement and pleasing entertainment, is a temptation and snare to God’s people. Satan has many finely woven, dangerous nets which are made to appear innocent, but with which he is skillfully preparing to infatuate God’s people. There are pleasing shows, entertainments, phrenological lectures, and an endless variety of enterprises constantly arising calculated to lead the people of God to love the world and the things that are in the world. Through this union with the world, faith becomes weakened, and means which should be invested in the cause of present truth are transferred to the enemy’s ranks. Through these different channels Satan is skillfully draining the purses of God’s people, and for it the displeasure of the Lord is upon them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 97,
-        "title": "Chapter 95—Obedience to the Truth"
-      },
-      "nextChapter": {
-        "number": 99,
-        "title": "Chapter 97—Circulate the Publications"
-      }
+      ]
     },
     {
       "chapterNumber": 99,
-      "chapterTitle": "Circulate the Publications",
+      "chapterTitle": "Chapter 97—Circulate the Publications",
       "paragraphs": [
         {
           "pageRef": "551.1",
@@ -8401,19 +7698,11 @@
           "text": "These small tracts of four, eight, or sixteen pages can be furnished for a trifle from a fund raised by the donations of those who have the cause at heart. When you write to a friend you can enclose one or more without increasing postage. When you meet persons in the cars, on the boat, or in the stage who seem to have an ear to hear, you can hand them a tract. These tracts should not at present be scattered promiscuously like the autumn leaves, but should be judiciously and freely handed to those who would be likely to prize them. Thus our publications and the Publishing Association will be advertised in a manner that will result in much good.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 98,
-        "title": "Chapter 96—Life Insurance"
-      },
-      "nextChapter": {
-        "number": 100,
-        "title": "Chapter 98—The “Health Reformer”"
-      }
+      ]
     },
     {
       "chapterNumber": 100,
-      "chapterTitle": "The “Health Reformer”",
+      "chapterTitle": "Chapter 98—The “Health Reformer”",
       "paragraphs": [
         {
           "pageRef": "552.2",
@@ -8425,19 +7714,11 @@
           "text": "In the establishment of the Health Institute it was the design of God not only that knowledge might be imparted to the comparatively few who should visit it, but that the many might be instructed as to home treatment. The Health Reformer is the medium through which rays of light are to shine upon the people. It should be the very best health journal in our country. It must be adapted to the wants of the common people, ready to answer all proper questions and fully explain the first principles of the laws of life and how to obey them and preserve health. The great object to be kept in view by the publication of such a journal should be the good of the suffering people of God. The common people, especially those too poor to attend the Institute, must be reached and instructed by the Health Reformer.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 99,
-        "title": "Chapter 97—Circulate the Publications"
-      },
-      "nextChapter": {
-        "number": 101,
-        "title": "Chapter 99—The Health Institute"
-      }
+      ]
     },
     {
       "chapterNumber": 101,
-      "chapterTitle": "The Health Institute",
+      "chapterTitle": "Chapter 99—The Health Institute",
       "paragraphs": [
         {
           "pageRef": "553.1",
@@ -8559,20 +7840,17 @@
           "text": "This was a great trial to me, as I knew I could not write out all I had seen, for I was then speaking to the people six or eight times a week, visiting from house to house, and writing hundreds of pages of personal testimonies and private letters. This amount of labor, with unnecessary burdens and trials thrown upon me, unfitted me for labor of any kind. My health was poor, and my mental sufferings were beyond description. Under these circumstances I yielded my judgment to that of others and wrote what appeared in No. 11 in regard to the Health Institute, being unable then to give all I had seen. In this I did wrong. I must be allowed to know my own duty better than others can know it for me, especially concerning matters which God has revealed to me. I shall be blamed by some for speaking as I now speak. Others will blame me for not speaking before. The disposition manifested to crowd the matter of the Institute so fast has been one of the heaviest trials I have ever borne. If all who have used my testimony to move the brethren had been equally moved by it themselves, I should be better satisfied. Should I delay longer to speak my views and feelings, I should be blamed the more both by those who think I should have spoken sooner and by those also who may think I should not give any cautions. For the good of those at the head of the work, for the good of the cause and the brethren, and to save myself great trials, I have freely spoken.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 100,
-        "title": "Chapter 98—The “Health Reformer”"
-      },
-      "nextChapter": {
-        "number": 102,
-        "title": "Chapter 100—Health and Religion"
-      }
+      ]
     },
     {
       "chapterNumber": 102,
-      "chapterTitle": "Health and Religion",
+      "chapterTitle": "Chapter 100—Health and Religion",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "[This and the following article are extracts from letters which I addressed to those at the head of the Health Institute, the first one, the first of May, 1867, and the second, in June following. E. G. W.]",
+          "targetVerses": []
+        },
         {
           "pageRef": "564.1",
           "text": "God would have a health institution established which will in its influence be closely connected with the closing work for mortals fitting for immortality, one that will have no tendency to weaken the religious principles of old or young and which will not improve the health of the body to the detriment of spiritual growth. The great object of this institution should be to improve the health of the body, that the afflicted may more highly appreciate eternal things. If this object is not continually set before the mind and efforts are not made to this end, it will prove a curse instead of a blessing, spirituality will be regarded as a secondary thing, and the health of the body and diversion will be made primary.",
@@ -8608,20 +7886,17 @@
           "text": "The simplicity of the gospel is fast disappearing from professed Sabbathkeepers. I inquire a hundred times a day, How can God prosper us? There is but little praying. In fact, prayer is almost obsolete. Few are willing to bear the cross of Christ, who bore the shameful cross for us. I cannot feel that things are moving at the Institute as God would have them move. I fear that He will turn His face from it. I was shown that physicians and helpers should be of the highest order, those who have an experimental knowledge of the truth, who will command respect, and whose word can be relied on. They should be persons who have not a diseased imagination, persons who have perfect self-control, who are not fitful or changeable, who are free from jealousy and evil surmising, persons who have a power of will that will not yield to slight indispositions, who are unprejudiced, who will think no evil, who think and move calmly, considerately, having the glory of God and the good of others ever before them. Never should one be exalted to a responsible position merely because he desires it. Those only should be chosen who are qualified for the position. Those who are to bear responsibilities should first be proved and give evidence that they are free from jealousy, that they will not take a dislike to this or that one, while they have a few favored friends and take no notice of others. God grant that all may move just right in that institution.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 101,
-        "title": "Chapter 99—The Health Institute"
-      },
-      "nextChapter": {
-        "number": 103,
-        "title": "Chapter 101—Work and Amusements"
-      }
+      ]
     },
     {
       "chapterNumber": 103,
-      "chapterTitle": "Work and Amusements",
+      "chapterTitle": "Chapter 101—Work and Amusements",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother F,",
+          "targetVerses": []
+        },
         {
           "pageRef": "567.1",
           "text": "My mind has been considerably exercised upon one or two points. When I get where I am writing letters to you night after night in my sleep, I then think it time to carry out my convictions of duty. When I was shown that Dr. E erred in some things in regard to the instructions he gave his patients, I saw that you had received the same ideas in many things and that the time would come when you would see correctly in regard to the matter. These are concerning work and amusements. I was shown that it would prove more beneficial to most patients to allow light work, and even to urge it upon them, than to urge them to remain inactive and idle. If the power of the will be kept active to arouse the dormant faculties, it will be the greatest help to recover health. Remove all labor from those who have been overtaxed all their lives and in nine cases out of ten the change will be an injury. This has proved true in the case of my husband. I was shown that physical, outdoor exercise is far preferable to indoor; but if this cannot be secured, light indoor employment would occupy and divert the mind, and prevent it from dwelling upon symptoms and little ailments, and would also prevent homesickness.",
@@ -8636,16 +7911,13 @@
           "pageRef": "568.2",
           "text": "I understand from a recent Rochester paper that card playing is no longer practiced as an amusement at the institution in ——.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "E.G.W., note to first edition.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 102,
-        "title": "Chapter 100—Health and Religion"
-      },
-      "nextChapter": {
-        "number": 104,
-        "title": "Number Thirteen—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 104,
@@ -8654,7 +7926,8 @@
         {
           "pageRef": "569.1",
           "text": "Again I feel it my duty to speak to the Lord’s people in great plainness. It is humiliating to me to point out the errors and rebellion of those who have long been acquainted with us and our work. I do it to correct wrong statements that have gone abroad concerning my husband and myself calculated to injure the cause, and as a warning to others. If we only were to suffer, I would be silent; but when the cause is in danger of reproach and suffering, I must speak, however humiliating. Proud hypocrites will triumph over our brethren because they are humble enough to confess their sins. God loves His people who keep His commandments, and reproves them, not because they are the worst, but because they are the best people in the world. “As many as I love,” says Jesus, “I rebuke and chasten.”",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Introduction"
         },
         {
           "pageRef": "569.2",
@@ -8666,20 +7939,17 @@
           "text": "May the blessing of God attend this little work.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 103,
-        "title": "Chapter 101—Work and Amusements"
-      },
-      "nextChapter": {
-        "number": 105,
-        "title": "Chapter 102—Sketch of Experience"
-      }
+      ]
     },
     {
       "chapterNumber": 105,
-      "chapterTitle": "Sketch of Experience",
+      "chapterTitle": "Chapter 102—Sketch of Experience",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "From December 19, 1866 to April 25, 1867",
+          "targetVerses": []
+        },
         {
           "pageRef": "570.2",
           "text": "Having become fully satisfied that my husband would not recover from his protracted sickness while remaining inactive, and that the time had fully come for me to go forth and bear my testimony to the people, I decided, contrary to the judgment and advice of the church at Battle Creek, of which we were members at that time, to venture a tour in northern Michigan, with my husband in his extremely feeble condition, in the severest cold of winter. It required no small degree of moral courage and faith in God to bring my mind to the decision to risk so much, especially as I stood alone, with the influence of the church, including those at the head of the work at Battle Creek, against me.",
@@ -8840,19 +8110,11 @@
           "text": "After we returned from Monterey, I felt it my duty to call another meeting, as my brethren made no effort to relieve my feelings. I decided to move forward in the strength of God and again express my feelings and free myself from the suspicions and reports circulated to our injury. I bore my testimony and related things which had been shown me in the past history of some present, warning them of their dangers and reproving their wrong course of action. I stated that I had been placed in most disagreeable positions. When families and individuals were brought before me in vision, it was frequently the case that what was shown me in relation to them was of a private nature, reproving secret sins. I have labored with some for months in regard to wrongs of which others knew nothing. As my brethren see these persons sad, and hear them express doubts in regard to their acceptance with God, also feelings of despondency, they have cast censure upon me, as though I were to blame for their being in trial. Those who thus censured me were entirely ignorant of what they were talking about. I protested against persons’ sitting as inquisitors upon my course of action. It has been the disagreeable work assigned me to reprove private sins. Were I, in order to prevent suspicions and jealousy, to give a full explanation of my course, and make public that which should be kept private, I should sin against God and wrong the individuals. I have to keep private reproofs of private wrongs to myself, locked in my own breast. Let others judge as they may, I will never betray the confidence reposed in me by the erring and repentant, or reveal to others that which should only be brought before the ones that are guilty. I told those assembled that they must take their hands off and leave me free to act in the fear of God. I left the meeting relieved of a heavy burden.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 104,
-        "title": "Number Thirteen—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 106,
-        "title": "Chapter 103—Laborers in the Office"
-      }
+      ]
     },
     {
       "chapterNumber": 106,
-      "chapterTitle": "Laborers in the Office",
+      "chapterTitle": "Chapter 103—Laborers in the Office",
       "paragraphs": [
         {
           "pageRef": "585.1",
@@ -8954,20 +8216,17 @@
           "text": "May God bless this to all concerned.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 105,
-        "title": "Chapter 102—Sketch of Experience"
-      },
-      "nextChapter": {
-        "number": 107,
-        "title": "Chapter 104—Conflicts and Victory"
-      }
+      ]
     },
     {
       "chapterNumber": 107,
-      "chapterTitle": "Conflicts and Victory",
+      "chapterTitle": "Chapter 104—Conflicts and Victory",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Experiences from April 26, 1867 to October 20, 1867",
+          "targetVerses": []
+        },
         {
           "pageRef": "592.4",
           "text": "We returned north, and on our way held a good meeting at West Windsor, and after reaching home held meetings at Fairplains and Orleans, and also gave some attention to the matter of building, planted our garden, and set out grapes, blackberries, raspberries, and strawberries. Then in company with a good delegation we returned to the General Conference at Battle Creek.",
@@ -9044,6 +8303,21 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "“John Matteson.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Oakland, Wisconsin,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "July 15, 1867.”",
+          "targetVerses": []
+        },
+        {
           "pageRef": "599.1",
           "text": "This dream gave me some encouragement. I had confidence in Brother Matteson. Before I saw him with my natural eyes, his case was shown me in vision, in contrast with that of F of Wisconsin. The latter was utterly unworthy to bear the name of Christian, much more to be a messenger; but Brother Matteson was shown me as one who possessed humility, and who, if he maintained his consecration, would be qualified to point souls to the Lamb of God. Brother Matteson had no knowledge of my trials of mind. Not a line had ever passed between us, and the dream coming when and from whom it did, looked to me like the hand of God reached forth to help me.",
           "targetVerses": []
@@ -9094,6 +8368,11 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "“J. N. Loughborough.”",
+          "targetVerses": []
+        },
+        {
           "pageRef": "602.1",
           "text": "Before we left Monterey, Brother Loughborough handed me the following account of another dream which he had about the time of the death of his wife. This was also a matter of encouragement to me.",
           "targetVerses": []
@@ -9128,6 +8407,21 @@
         {
           "pageRef": "604.1",
           "text": "“The Lord grant that I may drink largely of that water, for I believe that it is none other than that of which Christ spoke, which will ‘spring up unto everlasting life.’",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“J.N. Loughborough.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Monterey, Michigan,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "September 8, 1867.”",
           "targetVerses": []
         },
         {
@@ -9205,19 +8499,11 @@
           "text": "A blessing or a curse is now before the people of God—a blessing if they come out from the world and are separate, and walk in the path of humble obedience; and a curse if they unite with the idolatrous, who trample upon the high claims of heaven. The sins and iniquities of rebellious Israel are recorded and the picture presented before us as a warning that if we imitate their example of transgression and depart from God we shall fall as surely as did they. “Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 106,
-        "title": "Chapter 103—Laborers in the Office"
-      },
-      "nextChapter": {
-        "number": 108,
-        "title": "Chapter 105—Response From Battle Creek Church"
-      }
+      ]
     },
     {
       "chapterNumber": 108,
-      "chapterTitle": "Response From Battle Creek Church",
+      "chapterTitle": "Chapter 105—Response From Battle Creek Church",
       "paragraphs": [
         {
           "pageRef": "609.3",
@@ -9265,23 +8551,65 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "J.N. Andrews,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "J.N. Loughborough,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Joseph Bates,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "D.T. Bourdeau,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "A.S. Hutchins,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "John Byington,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Committee.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "612.2",
           "text": "At a meeting of the church, Monday evening, October 21, the foregoing report was unanimously adopted.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Uriah Smith,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "G.W. Amadon,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Elders.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 107,
-        "title": "Chapter 104—Conflicts and Victory"
-      },
-      "nextChapter": {
-        "number": 109,
-        "title": "Chapter 106—Cutting and Slashing"
-      }
+      ]
     },
     {
       "chapterNumber": 109,
-      "chapterTitle": "Cutting and Slashing",
+      "chapterTitle": "Chapter 106—Cutting and Slashing",
       "paragraphs": [
         {
           "pageRef": "612.3",
@@ -9383,20 +8711,17 @@
           "text": "I did see, December 25, 1865, as I have many times before seen, that Elder F had often erred and had done much harm by a rash, unfeeling course toward those whom he supposed to be in fault. I had often seen that his work was in new fields, and that when he should bring out a company upon the present truth he should leave the work of disciplining them to others, as his style of dealing, arising from his rash spirit, his lack of patience and of judgment, disqualified him for this work. I will here give the testimony which I had for Brother F, written December 26, 1865, to show what I did see in his case and because of the general application of much of the testimony and also because he has made no response whatever, only in stating to others that the Lord in that view reproved my husband for cutting and slashing. I would here state that another object in giving the following testimony is that our brethren may more fully understand that Brother F’s work is in new fields, and that they may not place temptations in his way to leave his work, by urging him to labor here and there among the churches, or to settle here or there.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 108,
-        "title": "Chapter 105—Response From Battle Creek Church"
-      },
-      "nextChapter": {
-        "number": 110,
-        "title": "Chapter 107—Danger of Self-Confidence"
-      }
+      ]
     },
     {
       "chapterNumber": 110,
-      "chapterTitle": "Danger of Self-Confidence",
+      "chapterTitle": "Chapter 107—Danger of Self-Confidence",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Brother F,",
+          "targetVerses": []
+        },
         {
           "pageRef": "621.1",
           "text": "December 25, 1865, I was shown that a good work had commenced in Maine. Especially was the field of labor shown me where a company have been raised up as fruits of the labors of Brother Andrews and yourself, where they have manifested their interest and love for the truth by erecting a house of worship. There is yet a great work to be done for this company. Quite a number have been converted to the theory of the truth; some have decided from the weight of evidence; they see a beauty in the connected chain of truth, all uniting in a harmonious, perfect whole; they love the principles of the truth, yet they have not realized its sanctifying influence. These souls are exposed to the perils of the last days. Satan has prepared his deceptions and snares for the inexperienced. He is working through his agents, even ministers who despise the truth and trample upon the law of God themselves and teach all who will listen to them to do the same.",
@@ -9477,19 +8802,11 @@
           "text": "God will bless and sustain Brother F if he moves forward in humility, leaning upon the judgment of experienced fellow laborers.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 109,
-        "title": "Chapter 106—Cutting and Slashing"
-      },
-      "nextChapter": {
-        "number": 111,
-        "title": "Chapter 108—Be Not Deceived"
-      }
+      ]
     },
     {
       "chapterNumber": 111,
-      "chapterTitle": "Be Not Deceived",
+      "chapterTitle": "Chapter 108—Be Not Deceived",
       "paragraphs": [
         {
           "pageRef": "628.2",
@@ -9506,19 +8823,11 @@
           "text": "But, thank God, he did not stop us nor fully crush us. Thank God that we still live and that He has returned graciously to bless His erring, but now repenting, confessing people. Brethren, let us love them the more and pray for them the more now that God manifests His great love to them.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 110,
-        "title": "Chapter 107—Danger of Self-Confidence"
-      },
-      "nextChapter": {
-        "number": 112,
-        "title": "Number Fourteen—Testimony for the Church"
-      }
+      ]
     },
     {
       "chapterNumber": 112,
-      "chapterTitle": "Number Fourteen—Testimony for the Church",
+      "chapterTitle": "Chapter 109—Publishing Personal Testimonies",
       "paragraphs": [
         {
           "pageRef": "630.1",
@@ -9565,19 +8874,11 @@
           "text": "In this testimony I speak freely of the case of Sister Hannah More, not from a willingness to grieve the Battle Creek church, but from a sense of duty. I love that church notwithstanding their faults. I know of no church that in acts of benevolence and general duty do so well. I present the frightful facts in this case to arouse our people everywhere to a sense of their duty. Not one in twenty of those who have a good standing with Seventh-day Adventists is living out the self-sacrificing principles of the word of God. But let not their enemies, who are destitute of the first principles of the doctrine of Christ, take advantage of the fact that they are reproved. This is evidence that they are the children of the Lord. Those who are without chastisement, says the apostle, are bastards and not sons. Then let not these illegitimate children boast over the lawful sons and daughters of the Almighty.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 111,
-        "title": "Chapter 108—Be Not Deceived"
-      },
-      "nextChapter": {
-        "number": 113,
-        "title": "Chapter 110—The Health Institute"
-      }
+      ]
     },
     {
       "chapterNumber": 113,
-      "chapterTitle": "The Health Institute",
+      "chapterTitle": "Chapter 110—The Health Institute",
       "paragraphs": [
         {
           "pageRef": "633.1",
@@ -9691,20 +8992,17 @@
           "text": "To the afflicted among our people I wish to say, Be not discouraged. God has not forsaken His people and His cause. Make known your state of health and your ability to meet the expenses of a stay at the Institute to the physicians, addressing Health Institute, Battle Creek, Michigan. Are you diseased, running down, feeble, then do not delay till your case is hopeless. Write immediately. But I must say again to the poor: At present but little can be done to help you, on account of capital already raised being invested in material and buildings. Do all you possibly can for yourselves, and others will help you some.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 112,
-        "title": "Number Fourteen—Testimony for the Church"
-      },
-      "nextChapter": {
-        "number": 114,
-        "title": "Chapter 111—Sketch of Experience"
-      }
+      ]
     },
     {
       "chapterNumber": 114,
-      "chapterTitle": "Sketch of Experience",
+      "chapterTitle": "Chapter 111—Sketch of Experience",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "From October 21, 1867 to December 22, 1867",
+          "targetVerses": []
+        },
         {
           "pageRef": "643.3",
           "text": "Our labor with the Battle Creek church had just closed, and, notwithstanding we were much worn, we had been so refreshed in spirit as we witnessed the good result that we cheerfully joined Brother J. N. Andrews in the long journey to Maine. On the way we held a meeting at Roosevelt, New York. Testimony No. 13 was doing its work, and those brethren who had taken part in the general disaffection were beginning to see things in their true light. This meeting was one of hard labor, in which pointed testimonies were given. Confessions were made, followed by a general turning to the Lord on the part of backsliders and sinners.",
@@ -9720,19 +9018,11 @@
           "text": "It may be enough to say at this time that in consequence of this spirit of rebellion, faultfinding, and, with some, a sort of babyish jealousy, murmuring, and complaining, our work in Maine, which might have been done in two weeks, required seven weeks of the most trying, laborious, and disagreeable toil. Five weeks were lost, yes, worse than lost, to the cause in Maine; and our people in other portions of New England, New York, and Ohio were deprived of five general meetings in consequence of our being held in Maine. But as we left that state we were comforted with the fact that all had confessed their rebellion, and that a few had been led to seek the Lord and embrace the truth. The following, relative to ministers, order, and organization, has a special application to the condition of things in Maine.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 113,
-        "title": "Chapter 110—The Health Institute"
-      },
-      "nextChapter": {
-        "number": 115,
-        "title": "Chapter 112—Ministers, Order, and Organization"
-      }
+      ]
     },
     {
       "chapterNumber": 115,
-      "chapterTitle": "Ministers, Order, and Organization",
+      "chapterTitle": "Chapter 112—Ministers, Order, and Organization",
       "paragraphs": [
         {
           "pageRef": "645.1",
@@ -9824,23 +9114,25 @@
           "text": "“But with many of them God was not well pleased: for they were overthrown in the wilderness. Now these things were our examples, to the intent we should not lust after evil things, as they also lusted. Neither be ye idolaters, as were some of them; as it is written, The people sat down to eat and drink, and rose up to play. Neither let us commit fornication, as some of them committed, and fell in one day three and twenty thousand. Neither let us tempt Christ, as some of them also tempted, and were destroyed of serpents. Neither murmur ye, as some of them also murmured, and were destroyed of the destroyer. Now all these things happened unto them for ensamples: and they are written for our admonition, upon whom the ends of the world are come. Wherefore let him that thinketh he standeth take heed lest he fall.” Has God changed from a God of order? No; He is the same in the present dispensation as in the former. Paul says: “God is not the author of confusion, but of peace.” He is as particular now as then. And He designs that we should learn lessons of order and organization from the perfect order instituted in the days of Moses for the benefit of the children of Israel.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 114,
-        "title": "Chapter 111—Sketch of Experience"
-      },
-      "nextChapter": {
-        "number": 116,
-        "title": "Chapter 113—Further Labors"
-      }
+      ]
     },
     {
       "chapterNumber": 116,
-      "chapterTitle": "Further Labors",
+      "chapterTitle": "Chapter 113—Further Labors",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Experiences from December 23, 1867 to February 1, 1868",
+          "targetVerses": []
+        },
         {
           "pageRef": "653.1",
           "text": "I will now resume the sketch of incidents, and perhaps I cannot better give an idea of our labors up to the time of the Vermont meeting than by copying a letter which I wrote to our son at Battle Creek, December 27, 1867:",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“My dear son Edson,",
           "targetVerses": []
         },
         {
@@ -9993,19 +9285,11 @@
           "text": "My husband had taken hold of the book matter at Battle Creek, and a noble example had been set by that church. At the meeting at Fairplains he presented the matter of placing in the hands of all who were not able to purchase, such works as Spiritual Gifts, Appeal to Mothers, How to Live, Appeal to Youth, Sabbath Readings, and the charts, with Key of Explanation. The plan met with general approval. But of this important work I will speak in another place.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 115,
-        "title": "Chapter 112—Ministers, Order, and Organization"
-      },
-      "nextChapter": {
-        "number": 117,
-        "title": "Chapter 114—The Case of Hannah More"
-      }
+      ]
     },
     {
       "chapterNumber": 117,
-      "chapterTitle": "The Case of Hannah More",
+      "chapterTitle": "Chapter 114—The Case of Hannah More",
       "paragraphs": [
         {
           "pageRef": "666.3",
@@ -10030,6 +9314,11 @@
         {
           "pageRef": "668.1",
           "text": "“I shall need ten dollars at least to get to Greenville. That, with the little I have earned, might be sufficient. But now I will wait for you to write me, and do what you think best about forwarding me the money. In the spring I would have enough to go, myself, and think I should like to do so. May the Lord guide and bless us in our every undertaking, is the ardent desire of my heart. And may I fill that very position my God allots for me in his moral vineyard, performing with alacrity every duty, however onerous it may seem, according to his good pleasure, is my sincere desire and heartfelt prayer.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Hannah More.”",
           "targetVerses": []
         },
         {
@@ -10068,6 +9357,16 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "“Leland, Leelenaw County, Michigan,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "February 20, 1868.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "671.2",
           "text": "“My dear Brother White: Yours of February 3 is received. It found me in poor health, not being accustomed to these cold northern winters, with the snow three or four feet deep on a level. Our mails are brought on snowshoes.",
           "targetVerses": []
@@ -10099,12 +9398,12 @@
         },
         {
           "pageRef": "673.2",
-          "text": "“Thus you see I am still a spared monument of God’s mercy and faithfulness in afflicting His children. He doth not willingly afflict nor grieve the children of men; but sometimes trials are needed as a discipline, to wean us from earth— And bid us seek substantial blissBeyond a fleeting world like this.",
+          "text": "“Thus you see I am still a spared monument of God’s mercy and faithfulness in afflicting His children. He doth not willingly afflict nor grieve the children of men; but sometimes trials are needed as a discipline, to wean us from earth— And bid us seek substantial bliss\nBeyond a fleeting world like this.",
           "targetVerses": []
         },
         {
           "pageRef": "673.3",
-          "text": "“Now I can say with the poet: Lord, it belongs not to my care, Whether I die or live. If life be long, I will be glad That I may long obey;If short, yet why should I be sad? This world must pass away. Christ leads me through no darker rooms,Than He went through before. Whoe’er into His kingdom comes, Must enter by His door. Come, Lord, when grace has made me meet Thy blessed face to see; For, if Thy work on earth be sweet, What must Thy glory be? I’ll gladly end my sad complaints, And weary, sinful days, To join with the triumphant saints That sing Jehovah’s praise. My knowledge of that state is small, My eye of faith is dim; But ‘tis enough that Christ knows all, And I shall be with Him. Baxter.",
+          "text": "“Now I can say with the poet: Lord, it belongs not to my care, \nWhether I die or live. \nIf life be long, I will be glad \nThat I may long obey;\nIf short, yet why should I be sad? \nThis world must pass away. \nChrist leads me through no darker rooms,\nThan He went through before. \nWhoe’er into His kingdom comes, &nbsp;\nMust enter by His door.\nCome, Lord, when grace has made me meet \nThy blessed face to see; \nFor, if Thy work on earth be sweet, \nWhat must Thy glory be? \nI’ll gladly end my sad complaints, \nAnd weary, sinful days, \nTo join with the triumphant saints \nThat sing Jehovah’s praise. \nMy knowledge of that state is small, \nMy eye of faith is dim; \nBut ‘tis enough that Christ knows all, \nAnd I shall be with Him. Baxter.",
           "targetVerses": []
         },
         {
@@ -10113,8 +9412,23 @@
           "targetVerses": []
         },
         {
+          "pageRef": "",
+          "text": "“Yours in hope of eternal life,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "“Hannah More.",
+          "targetVerses": []
+        },
+        {
           "pageRef": "674.2",
           "text": "“If you know of any way by which I can reach you sooner, please inform me.",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "H. M.”",
           "targetVerses": []
         },
         {
@@ -10194,19 +9508,11 @@
           "text": "These things do not belong alone to Battle Creek. I am grieved at the selfishness among professed Sabbathkeepers everywhere. Christ has gone to prepare eternal mansions for us, and shall we refuse Him a home for only a few days, in the person of His saints who are cast out? He left His home in glory, His majesty and high command, to save lost man. He became poor that we through His poverty might become rich. He submitted to insult, that man might be exalted, and provided a home that would be matchless for loveliness, and enduring as the throne of God. Those who finally overcome and sit down with Christ upon His throne will follow the example of Jesus, and from a willing, happy choice will sacrifice for Him in the person of His saints. Those who cannot do this from choice will go away into everlasting punishment.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 116,
-        "title": "Chapter 113—Further Labors"
-      },
-      "nextChapter": {
-        "number": 118,
-        "title": "Chapter 115—Healthful Cookery"
-      }
+      ]
     },
     {
       "chapterNumber": 118,
-      "chapterTitle": "Healthful Cookery",
+      "chapterTitle": "Chapter 115—Healthful Cookery",
       "paragraphs": [
         {
           "pageRef": "680.2",
@@ -10293,19 +9599,11 @@
           "text": "“Mothers should take their daughters with them into the kitchen and patiently educate them. Their constitution will be better for such labor, their muscles will gain tone and strength, and their meditations will be more healthy and elevated at the close of the day. They may be weary, but how sweet is rest after a proper amount of labor. Sleep, nature’s sweet restorer, invigorates the weary body, and prepares it for the next day’s duties. Do not intimate to your children that it is no matter whether they labor or not. Teach them that their help is needed, that their time is of value, and that you depend on their labor.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 117,
-        "title": "Chapter 114—The Case of Hannah More"
-      },
-      "nextChapter": {
-        "number": 119,
-        "title": "Chapter 116—Books and Tracts"
-      }
+      ]
     },
     {
       "chapterNumber": 119,
-      "chapterTitle": "Books and Tracts",
+      "chapterTitle": "Chapter 116—Books and Tracts",
       "paragraphs": [
         {
           "pageRef": "687.2",
@@ -10347,20 +9645,17 @@
           "text": "In this charitable book matter, all must act upon the great plan of liberality, such as is carried out in the publication and sale of the American Bibles and tracts. In many respects the course of these mammoth societies is worthy of imitation. Liberality is seen in wills and donations, and it is carried out in sales and donations of Bibles and tracts. Seventh-day Adventists should be as far ahead of these in the book matter as in other things. May God help us. Our tracts should be offered by the hundred at what they cost, leaving a little margin to pay for packing, or wrapping for the mail, and directing. And ministers and people should engage in the circulation of books, pamphlets, and tracts, as never before. Sell where people are able and willing to purchase, and where they are not, give them the books.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 118,
-        "title": "Chapter 115—Healthful Cookery"
-      },
-      "nextChapter": {
-        "number": 120,
-        "title": "Chapter 117—The Christian’s Watchword"
-      }
+      ]
     },
     {
       "chapterNumber": 120,
-      "chapterTitle": "The Christian’s Watchword",
+      "chapterTitle": "Chapter 117—The Christian’s Watchword",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother B,",
+          "targetVerses": []
+        },
         {
           "pageRef": "690.1",
           "text": "I was shown that you move much from feeling instead of from firm principle. You lack a deep and thorough experience in the things of God. You need to be wholly converted to the truth. When a man’s heart is fully converted, all that he possesses is consecrated to the Lord. This consecration you have not yet experienced. You love the truth in word, but do not manifest that love in your deeds and by your fruits. Your acts, your deeds, are evidences of the sincerity of your love, or of your indifference to God, His cause, and your fellow men.",
@@ -10410,21 +9705,28 @@
           "pageRef": "694.1",
           "text": "Brother B, you should move carefully and keep self under; be patient, meek, and lowly. A meek and quiet spirit is in the sight of God of great price. You should cherish that which God esteems of worth. A work must be accomplished for you both before you can meet the measurement of God. Work while the day lasts, for the night cometh in which no man can work. Stand in the clear light yourselves, then can you let your light so shine that others by seeing your good works will be led to glorify your heavenly Father.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Greenville, Michigan,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "January 23, 1868.",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 119,
-        "title": "Chapter 116—Books and Tracts"
-      },
-      "nextChapter": {
-        "number": 121,
-        "title": "Chapter 118—Sympathy at Home"
-      }
+      ]
     },
     {
       "chapterNumber": 121,
-      "chapterTitle": "Sympathy at Home",
+      "chapterTitle": "Chapter 118—Sympathy at Home",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother and Sister C,",
+          "targetVerses": []
+        },
         {
           "pageRef": "694.2",
           "text": "Your cases have been brought before me in vision. As I viewed your lives, they appeared to be a terrible mistake. Brother C, you have not a happy temperament. And not being happy yourself, you fail to make others happy. You have not cultivated affection, tenderness, and love. Your wife has suffered all through her married life for sympathy. Your married life has been very much like a desert—but very few green spots to look back upon with grateful remembrance. It need not have been thus.",
@@ -10559,21 +9861,28 @@
           "pageRef": "706.2",
           "text": "These trials of life are God’s workmen to remove the impurities, infirmities, and roughness from our characters, and fit us for the society of pure, heavenly angels in glory. But as we pass through these trials, as the fires of affliction kindle upon us, we must not keep the eye on the fire which is seen, but let the eye of faith fasten upon the things unseen, the eternal inheritance, the immortal life, the eternal weight of glory; and while we do this the fire will not consume us, but only remove the dross, and we shall come forth seven times purified, bearing the impress of the Divine.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "Greenville, Michigan,",
+          "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "March 7, 1868",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 120,
-        "title": "Chapter 117—The Christian’s Watchword"
-      },
-      "nextChapter": {
-        "number": 122,
-        "title": "Chapter 119—The Husband’s Position"
-      }
+      ]
     },
     {
       "chapterNumber": 122,
-      "chapterTitle": "The Husband’s Position",
+      "chapterTitle": "Chapter 119—The Husband’s Position",
       "paragraphs": [
+        {
+          "pageRef": "",
+          "text": "Dear Brother and Sister D,",
+          "targetVerses": []
+        },
         {
           "pageRef": "707.1",
           "text": "While speaking in meeting Sunday afternoon, I could scarcely refrain from calling your names and relating some things which had been shown me. I saw that Brother D did not occupy that position in his family which God would have him. Sister D takes the lead; she possesses a strong will, which has not been subdued as God requires; and in order to please his wife and keep her from despondency, Brother D has yielded to her. Her judgment has swayed him, and he has not been a free man for years.",
@@ -10628,25 +9937,12 @@
           "pageRef": "712.1",
           "text": "I commit this to you, hoping and praying that God may bless it to you, and that you both may obtain a fitness to be counted worthy of eternal life.",
           "targetVerses": []
-        }
-      ],
-      "prevChapter": {
-        "number": 121,
-        "title": "Chapter 118—Sympathy at Home"
-      },
-      "nextChapter": {
-        "number": 123,
-        "title": "Appendix"
-      }
-    },
-    {
-      "chapterNumber": 123,
-      "chapterTitle": "Appendix",
-      "paragraphs": [
+        },
         {
           "pageRef": "713.1",
           "text": "As an aid to an understanding of the circumstances which led to the giving of certain testimonies, the following notes have been prepared by the Trustees of the Ellen G. White Publications.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Appendix"
         },
         {
           "pageRef": "713.2",
@@ -10797,12 +10093,13 @@
           "pageRef": "718.5",
           "text": "Page 689—Since the organization of tract societies in many states, the furnishing of books and tracts to the worthy poor has been assumed by them. Some of the works here mentioned are now out of print.",
           "targetVerses": []
+        },
+        {
+          "pageRef": "",
+          "text": "The Trustees of the Ellen G. White Publications",
+          "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 122,
-        "title": "Chapter 119—The Husband’s Position"
-      }
+      ]
     }
   ]
 }

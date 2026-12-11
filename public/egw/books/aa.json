@@ -6,54 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Acts of the Apostles",
-      "paragraphs": [
-        {
-          "pageRef": "v.1",
-          "text": "The fifth book of the New Testament has been known from ancient times as The Acts of the Apostles; but this title cannot be found in the book itself. One of the earliest manuscripts, the Codex Sinaiticus, gives as the title the simple word Acts, with no mention of the apostles. There is a reason for this. Acts was intended to be more than a brief history of the service rendered by the twelve disciples, much more than the principal events in the lifework of its four leading characters, Peter, James, John, and Paul.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.2",
-          "text": "The book of the Acts was written by “the beloved physician,” Luke, a Gentile convert, for the whole church, Jews and Gentiles alike. While it covers a period of a little more than three decades, it is filled with important lessons for the church in every age. In the book of the Acts God clearly indicates that the Christian today shall experience the presence of the same Spirit who came with power at Pentecost and fanned the gospel message into a flame. The acts of the Holy Spirit through Peter and Paul, John and James, and others, can be repeated in the modern disciple.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "v.3",
-          "text": "The abruptness with which the book of Acts closes is not accidental; it deliberately suggests that the thrilling narrative is unfinished, and that the acts of God through the Spirit are to have their sequel throughout the Christian dispensation—each successive generation adding a chapter full of beauty and power to the one that preceded it. The acts recorded in this remarkable book are in the truest sense the acts of the Spirit, for in apostolic times it was the Holy Ghost who appeared as the counselor and helper of the Christian leaders. At Pentecost the praying disciples were filled with the Spirit and preached the gospel with power. The seven men chosen as deacons were “full of the Holy Ghost and wisdom.” Acts 6:3. It was the Holy Spirit who led in the ordination of Saul (Acts 9:17); in the acceptance of Gentiles into church fellowship (Acts 10:44-47); in the separation of Barnabas and Saul for missionary work (Acts 13:2-4); in the Council of Jerusalem (Acts 15:28); and in Paul’s missionary journeys (Acts 16:6, 7). Another time when the church suffered intensely at the hands of Roman and Jewish persecutors, it was the Spirit who sustained the believers and kept them from error.",
-          "targetVerses": [
-            "Acts 6:3",
-            "Acts 9:17",
-            "Acts 10:44",
-            "Acts 13:2",
-            "Acts 15:28",
-            "Acts 16:6"
-          ]
-        },
-        {
-          "pageRef": "vi.1",
-          "text": "The Acts of the Apostles was one of the last books written by Ellen G. White. It was published a few years before her death. It is one of the most illuminating volumes that came from her prolific pen. The average reader will find in it light for Christian witnessing. The message of the book is up to date, and its relevancy is reflected in the effort of the author to show that the church will soon witness a bestowal of spiritual power exceeding that of Pentecost. The work of the gospel is not to close with a lesser display of the Holy Spirit’s power than marked its beginning.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "vi.2",
-          "text": "That the reader might participate in this re-enactment of the glorious scenes of the early church and at the same time be preserved from the subtle counterfeits of the enemy of souls is the prayer and earnest wish of",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "vi.3",
-          "text": "Acts of the Apostles Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—God’s Purpose for His Church"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "God’s Purpose for His Church",
+      "chapterTitle": "Chapter 1—God’s Purpose for His Church",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Training of the Twelve"
+      },
       "paragraphs": [
         {
           "pageRef": "9.1",
@@ -161,19 +131,19 @@
           "text": "The Jewish leaders thought themselves too wise to need instruction, too righteous to need salvation, too highly honored to need the honor that comes from Christ. The Saviour turned from them to entrust to others the privileges they had abused and the work they had slighted. God’s glory must be revealed, His word established. Christ’s kingdom must be set up in the world. The salvation of God must be made known in the cities of the wilderness; and the disciples were called to do the work that the Jewish leaders had failed to do.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Acts of the Apostles"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Training of the Twelve"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Training of the Twelve",
+      "chapterTitle": "Chapter 2—The Training of the Twelve",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—God’s Purpose for His Church"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Great Commission"
+      },
       "paragraphs": [
         {
           "pageRef": "17.1",
@@ -282,19 +252,19 @@
             "John 17:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—God’s Purpose for His Church"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Great Commission"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Great Commission",
+      "chapterTitle": "Chapter 3—The Great Commission",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Training of the Twelve"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Pentecost"
+      },
       "paragraphs": [
         {
           "pageRef": "25.1",
@@ -439,19 +409,19 @@
           "text": "Well might the disciples rejoice in the hope of their Lord’s return.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Training of the Twelve"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Pentecost"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Pentecost",
+      "chapterTitle": "Chapter 4—Pentecost",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Great Commission"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Gift of the Spirit"
+      },
       "paragraphs": [
         {
           "pageRef": "35.1",
@@ -623,18 +593,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Great Commission"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Gift of the Spirit"
-      }
+      "basedOn": "This chapter is based on Acts 2:1-39, (35) 36 THE ACTS OF THE APOSTLES ask the Father in My name, He will give it you."
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The Gift of the Spirit",
+      "chapterTitle": "Chapter 5—The Gift of the Spirit",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Pentecost"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—At the Temple Gate"
+      },
       "paragraphs": [
         {
           "pageRef": "47.1",
@@ -780,19 +751,19 @@
           "text": "Every worker who follows the example of Christ will be prepared to receive and use the power that God has promised to His church for the ripening of earth’s harvest. Morning by morning, as the heralds of the gospel kneel before the Lord and renew their vows of consecration to Him, He will grant them the presence of His Spirit, with its reviving, sanctifying power. As they go forth to the day’s duties, they have the assurance that the unseen agency of the Holy Spirit enables them to be “laborers together with God.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Pentecost"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—At the Temple Gate"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "At the Temple Gate",
+      "chapterTitle": "Chapter 6—At the Temple Gate",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Gift of the Spirit"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—A Warning Against Hypocrisy"
+      },
       "paragraphs": [
         {
           "pageRef": "57.1",
@@ -981,18 +952,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Gift of the Spirit"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—A Warning Against Hypocrisy"
-      }
+      "basedOn": "This chapter is based on Acts 3; 4:1-31."
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "A Warning Against Hypocrisy",
+      "chapterTitle": "Chapter 7—A Warning Against Hypocrisy",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—At the Temple Gate"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Before the Sanhedrin"
+      },
       "paragraphs": [
         {
           "pageRef": "70.1",
@@ -1090,18 +1062,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—At the Temple Gate"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Before the Sanhedrin"
-      }
+      "basedOn": "This chapter is based on Acts 4:32 to 5:11."
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Before the Sanhedrin",
+      "chapterTitle": "Chapter 8—Before the Sanhedrin",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—A Warning Against Hypocrisy"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—The Seven Deacons"
+      },
       "paragraphs": [
         {
           "pageRef": "77.1",
@@ -1242,18 +1215,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—A Warning Against Hypocrisy"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—The Seven Deacons"
-      }
+      "basedOn": "This chapter is based on Acts 5:12-42."
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "The Seven Deacons",
+      "chapterTitle": "Chapter 9—The Seven Deacons",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Before the Sanhedrin"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—The First Christian Martyr"
+      },
       "paragraphs": [
         {
           "pageRef": "87.1",
@@ -1390,18 +1364,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Before the Sanhedrin"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—The First Christian Martyr"
-      }
+      "basedOn": "This chapter is based on Acts 6:1-7."
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "The First Christian Martyr",
+      "chapterTitle": "Chapter 10—The First Christian Martyr",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—The Seven Deacons"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Gospel in Samaria"
+      },
       "paragraphs": [
         {
           "pageRef": "97.1",
@@ -1476,18 +1451,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—The Seven Deacons"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Gospel in Samaria"
-      }
+      "basedOn": "This chapter is based on Acts 6:5-15; 7."
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Gospel in Samaria",
+      "chapterTitle": "Chapter 11—The Gospel in Samaria",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—The First Christian Martyr"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—From Persecutor to Disciple"
+      },
       "paragraphs": [
         {
           "pageRef": "103.1",
@@ -1631,18 +1607,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—The First Christian Martyr"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—From Persecutor to Disciple"
-      }
+      "basedOn": "This chapter is based on Acts 8."
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "From Persecutor to Disciple",
+      "chapterTitle": "Chapter 12—From Persecutor to Disciple",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Gospel in Samaria"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Days of Preparation"
+      },
       "paragraphs": [
         {
           "pageRef": "112.1",
@@ -1824,18 +1801,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Gospel in Samaria"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Days of Preparation"
-      }
+      "basedOn": "This chapter is based on Acts 9:1-18."
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Days of Preparation",
+      "chapterTitle": "Chapter 13—Days of Preparation",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—From Persecutor to Disciple"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—A Seeker for Truth"
+      },
       "paragraphs": [
         {
           "pageRef": "123.1",
@@ -1971,18 +1949,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—From Persecutor to Disciple"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—A Seeker for Truth"
-      }
+      "basedOn": "This chapter is based on Acts 9:19-30, (123) 124 THE ACTS OF THE APOSTLES preaching the gospel of a crucified and risen Saviour, strengthening the hands of those who were already its disci- ples, and continually bringing in new converts to the faith he had once so bitterly opposed."
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "A Seeker for Truth",
+      "chapterTitle": "Chapter 14—A Seeker for Truth",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Days of Preparation"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—Delivered From Prison"
+      },
       "paragraphs": [
         {
           "pageRef": "131.1",
@@ -2192,18 +2171,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Days of Preparation"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Delivered From Prison"
-      }
+      "basedOn": "This chapter is based on Acts 9:32 to 11:18."
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Delivered From Prison",
+      "chapterTitle": "Chapter 15—Delivered From Prison",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—A Seeker for Truth"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Gospel Message in Antioch"
+      },
       "paragraphs": [
         {
           "pageRef": "143.1",
@@ -2397,18 +2377,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—A Seeker for Truth"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Gospel Message in Antioch"
-      }
+      "basedOn": "This chapter is based on Acts 12:1-23."
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "The Gospel Message in Antioch",
+      "chapterTitle": "Chapter 16—The Gospel Message in Antioch",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—Delivered From Prison"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Heralds of the Gospel"
+      },
       "paragraphs": [
         {
           "pageRef": "155.1",
@@ -2561,18 +2542,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Delivered From Prison"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Heralds of the Gospel"
-      }
+      "basedOn": "This chapter is based on Acts 11:19-26; 13:1-3."
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Heralds of the Gospel",
+      "chapterTitle": "Chapter 17—Heralds of the Gospel",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—The Gospel Message in Antioch"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Preaching Among the Heathen"
+      },
       "paragraphs": [
         {
           "pageRef": "166.1",
@@ -2756,18 +2738,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—The Gospel Message in Antioch"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Preaching Among the Heathen"
-      }
+      "basedOn": "This chapter is based on Acts 13:4-52, (166) HERALDS OF THE GOSPEL 167 mother’s home, that Mark proposed to Paul and Barnabas that he should accompany them on their missionary tour."
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Preaching Among the Heathen",
+      "chapterTitle": "Chapter 18—Preaching Among the Heathen",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Heralds of the Gospel"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Jew and Gentile"
+      },
       "paragraphs": [
         {
           "pageRef": "177.1",
@@ -2927,18 +2910,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Heralds of the Gospel"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Jew and Gentile"
-      }
+      "basedOn": "This chapter is based on Acts 14:1-26."
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Jew and Gentile",
+      "chapterTitle": "Chapter 19—Jew and Gentile",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Preaching Among the Heathen"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Exalting the Cross"
+      },
       "paragraphs": [
         {
           "pageRef": "188.1",
@@ -3129,18 +3113,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Preaching Among the Heathen"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Exalting the Cross"
-      }
+      "basedOn": "This chapter is based on Acts 15:1-35."
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Exalting the Cross",
+      "chapterTitle": "Chapter 20—Exalting the Cross",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Jew and Gentile"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—In the Regions Beyond"
+      },
       "paragraphs": [
         {
           "pageRef": "201.1",
@@ -3291,18 +3276,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Jew and Gentile"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—In the Regions Beyond"
-      }
+      "basedOn": "This chapter is based on Acts 15:36-41; 16:1-6."
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "In the Regions Beyond",
+      "chapterTitle": "Chapter 21—In the Regions Beyond",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Exalting the Cross"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Thessalonica"
+      },
       "paragraphs": [
         {
           "pageRef": "211.1",
@@ -3454,18 +3440,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Exalting the Cross"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Thessalonica"
-      }
+      "basedOn": "This chapter is based on Acts 16:7-40."
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Thessalonica",
+      "chapterTitle": "Chapter 22—Thessalonica",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—In the Regions Beyond"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Berea and Athens"
+      },
       "paragraphs": [
         {
           "pageRef": "221.1",
@@ -3657,18 +3644,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—In the Regions Beyond"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Berea and Athens"
-      }
+      "basedOn": "This chapter is based on Acts 17:1-10."
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Berea and Athens",
+      "chapterTitle": "Chapter 23—Berea and Athens",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Thessalonica"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Corinth"
+      },
       "paragraphs": [
         {
           "pageRef": "231.1",
@@ -3847,18 +3835,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Thessalonica"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Corinth"
-      }
+      "basedOn": "This chapter is based on Acts 17:11-34."
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Corinth",
+      "chapterTitle": "Chapter 24—Corinth",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Berea and Athens"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Thessalonian Letters"
+      },
       "paragraphs": [
         {
           "pageRef": "243.1",
@@ -4026,18 +4015,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Berea and Athens"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Thessalonian Letters"
-      }
+      "basedOn": "This chapter is based on Acts 18:1-18."
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "The Thessalonian Letters",
+      "chapterTitle": "Chapter 25—The Thessalonian Letters",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Corinth"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—Apollos at Corinth"
+      },
       "paragraphs": [
         {
           "pageRef": "255.1",
@@ -4225,18 +4215,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Corinth"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Apollos at Corinth"
-      }
+      "basedOn": "This chapter is based on the Epistles to the Thessalonians."
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Apollos at Corinth",
+      "chapterTitle": "Chapter 26—Apollos at Corinth",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Thessalonian Letters"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Ephesus"
+      },
       "paragraphs": [
         {
           "pageRef": "269.1",
@@ -4405,18 +4396,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Thessalonian Letters"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Ephesus"
-      }
+      "basedOn": "This chapter is based on Acts 18:18-28."
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Ephesus",
+      "chapterTitle": "Chapter 27—Ephesus",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—Apollos at Corinth"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Days of Toil and Trial"
+      },
       "paragraphs": [
         {
           "pageRef": "281.1",
@@ -4570,18 +4562,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Apollos at Corinth"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Days of Toil and Trial"
-      }
+      "basedOn": "This chapter is based on Acts 19:1-20."
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Days of Toil and Trial",
+      "chapterTitle": "Chapter 28—Days of Toil and Trial",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Ephesus"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—A Message of Warning and Entreaty"
+      },
       "paragraphs": [
         {
           "pageRef": "291.1",
@@ -4681,18 +4674,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Ephesus"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—A Message of Warning and Entreaty"
-      }
+      "basedOn": "This chapter is based on Acts 19:21-41; 20:1."
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "A Message of Warning and Entreaty",
+      "chapterTitle": "Chapter 29—A Message of Warning and Entreaty",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Days of Toil and Trial"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Called to Reach a Higher Standard"
+      },
       "paragraphs": [
         {
           "pageRef": "298.1",
@@ -4822,18 +4816,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Days of Toil and Trial"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Called to Reach a Higher Standard"
-      }
+      "basedOn": "This chapter is based on the First Epistle to the Corinthians."
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Called to Reach a Higher Standard",
+      "chapterTitle": "Chapter 30—Called to Reach a Higher Standard",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—A Message of Warning and Entreaty"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Message Heeded"
+      },
       "paragraphs": [
         {
           "pageRef": "309.1",
@@ -5012,18 +5007,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—A Message of Warning and Entreaty"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Message Heeded"
-      }
+      "basedOn": "This chapter is based on the First Epistle to the Corinthians."
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Message Heeded",
+      "chapterTitle": "Chapter 31—The Message Heeded",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—Called to Reach a Higher Standard"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—A Liberal Church"
+      },
       "paragraphs": [
         {
           "pageRef": "323.1",
@@ -5170,18 +5166,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Called to Reach a Higher Standard"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—A Liberal Church"
-      }
+      "basedOn": "This chapter is based on the Second Epistle to the Corinthians."
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "A Liberal Church",
+      "chapterTitle": "Chapter 32—A Liberal Church",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Message Heeded"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 33—Laboring Under Difficulties"
+      },
       "paragraphs": [
         {
           "pageRef": "335.1",
@@ -5355,19 +5352,19 @@
             "Luke 6:38"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Message Heeded"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—Laboring Under Difficulties"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Laboring Under Difficulties",
+      "chapterTitle": "Chapter 33—Laboring Under Difficulties",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 32—A Liberal Church"
+      },
+      "nextChapter": {
+        "number": 35,
+        "title": "Chapter 34—A Consecrated Ministry"
+      },
       "paragraphs": [
         {
           "pageRef": "346.1",
@@ -5546,19 +5543,19 @@
           "text": "When God’s messengers recognize their responsibilities toward the needy portions of the Lord’s vineyard, and in the spirit of the Master Worker labor untiringly for the conversion of souls, the angels of God will prepare the way before them, and the means necessary for the carrying forward of the work will be provided. Those who are enlightened will give freely to support the work done in their behalf. They will respond liberally to every call for help, and the Spirit of God will move upon their hearts to sustain the Lord’s cause not only in the home fields, but in the regions beyond. Thus strength will come to the working forces in other places, and the work of the Lord will advance in His own appointed way.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—A Liberal Church"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 34—A Consecrated Ministry"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "A Consecrated Ministry",
+      "chapterTitle": "Chapter 34—A Consecrated Ministry",
+      "prevChapter": {
+        "number": 34,
+        "title": "Chapter 33—Laboring Under Difficulties"
+      },
+      "nextChapter": {
+        "number": 36,
+        "title": "Chapter 35—Salvation to the Jews"
+      },
       "paragraphs": [
         {
           "pageRef": "359.1",
@@ -5744,19 +5741,19 @@
             "Revelation 17:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 33—Laboring Under Difficulties"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 35—Salvation to the Jews"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "Salvation to the Jews",
+      "chapterTitle": "Chapter 35—Salvation to the Jews",
+      "prevChapter": {
+        "number": 35,
+        "title": "Chapter 34—A Consecrated Ministry"
+      },
+      "nextChapter": {
+        "number": 37,
+        "title": "Chapter 36—Apostasy in Galatia"
+      },
       "paragraphs": [
         {
           "pageRef": "372.1",
@@ -5890,18 +5887,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 34—A Consecrated Ministry"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 36—Apostasy in Galatia"
-      }
+      "basedOn": "This chapter is based on the Epistle to the Romans."
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "Apostasy in Galatia",
+      "chapterTitle": "Chapter 36—Apostasy in Galatia",
+      "prevChapter": {
+        "number": 36,
+        "title": "Chapter 35—Salvation to the Jews"
+      },
+      "nextChapter": {
+        "number": 38,
+        "title": "Chapter 37—Paul’s Last Journey to Jerusalem"
+      },
       "paragraphs": [
         {
           "pageRef": "383.1",
@@ -5988,18 +5986,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 35—Salvation to the Jews"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 37—Paul’s Last Journey to Jerusalem"
-      }
+      "basedOn": "This chapter is based on the Epistle to the Galatians."
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "Paul’s Last Journey to Jerusalem",
+      "chapterTitle": "Chapter 37—Paul’s Last Journey to Jerusalem",
+      "prevChapter": {
+        "number": 37,
+        "title": "Chapter 36—Apostasy in Galatia"
+      },
+      "nextChapter": {
+        "number": 39,
+        "title": "Chapter 38—Paul a Prisoner"
+      },
       "paragraphs": [
         {
           "pageRef": "389.1",
@@ -6149,18 +6148,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 36—Apostasy in Galatia"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Chapter 38—Paul a Prisoner"
-      }
+      "basedOn": "This chapter is based on Acts 20:4 to 21:16."
     },
     {
       "chapterNumber": 39,
-      "chapterTitle": "Paul a Prisoner",
+      "chapterTitle": "Chapter 38—Paul a Prisoner",
+      "prevChapter": {
+        "number": 38,
+        "title": "Chapter 37—Paul’s Last Journey to Jerusalem"
+      },
+      "nextChapter": {
+        "number": 40,
+        "title": "Chapter 39—The Trial at Caesarea"
+      },
       "paragraphs": [
         {
           "pageRef": "399.1",
@@ -6449,18 +6449,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 37—Paul’s Last Journey to Jerusalem"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "Chapter 39—The Trial at Caesarea"
-      }
+      "basedOn": "This chapter is based on Acts 21:17 to 23:35."
     },
     {
       "chapterNumber": 40,
-      "chapterTitle": "The Trial at Caesarea",
+      "chapterTitle": "Chapter 39—The Trial at Caesarea",
+      "prevChapter": {
+        "number": 39,
+        "title": "Chapter 38—Paul a Prisoner"
+      },
+      "nextChapter": {
+        "number": 41,
+        "title": "Chapter 40—Paul Appeals to Caesar"
+      },
       "paragraphs": [
         {
           "pageRef": "419.1",
@@ -6580,18 +6581,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 39,
-        "title": "Chapter 38—Paul a Prisoner"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "Chapter 40—Paul Appeals to Caesar"
-      }
+      "basedOn": "This chapter is based on Acts 24."
     },
     {
       "chapterNumber": 41,
-      "chapterTitle": "Paul Appeals to Caesar",
+      "chapterTitle": "Chapter 40—Paul Appeals to Caesar",
+      "prevChapter": {
+        "number": 40,
+        "title": "Chapter 39—The Trial at Caesarea"
+      },
+      "nextChapter": {
+        "number": 42,
+        "title": "Chapter 41—“Almost Thou Persuadest Me”"
+      },
       "paragraphs": [
         {
           "pageRef": "428.1",
@@ -6644,18 +6646,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 40,
-        "title": "Chapter 39—The Trial at Caesarea"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "Chapter 41—“Almost Thou Persuadest Me”"
-      }
+      "basedOn": "This chapter is based on Acts 25:1-12."
     },
     {
       "chapterNumber": 42,
-      "chapterTitle": "“Almost Thou Persuadest Me”",
+      "chapterTitle": "Chapter 41—“Almost Thou Persuadest Me”",
+      "prevChapter": {
+        "number": 41,
+        "title": "Chapter 40—Paul Appeals to Caesar"
+      },
+      "nextChapter": {
+        "number": 43,
+        "title": "Chapter 42—The Voyage and Shipwreck"
+      },
       "paragraphs": [
         {
           "pageRef": "433.1",
@@ -6758,18 +6761,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 41,
-        "title": "Chapter 40—Paul Appeals to Caesar"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "Chapter 42—The Voyage and Shipwreck"
-      }
+      "basedOn": "This chapter is based on Acts 25:13-27; 26."
     },
     {
       "chapterNumber": 43,
-      "chapterTitle": "The Voyage and Shipwreck",
+      "chapterTitle": "Chapter 42—The Voyage and Shipwreck",
+      "prevChapter": {
+        "number": 42,
+        "title": "Chapter 41—“Almost Thou Persuadest Me”"
+      },
+      "nextChapter": {
+        "number": 44,
+        "title": "Chapter 43—In Rome"
+      },
       "paragraphs": [
         {
           "pageRef": "439.1",
@@ -6884,18 +6888,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 42,
-        "title": "Chapter 41—“Almost Thou Persuadest Me”"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "Chapter 43—In Rome"
-      }
+      "basedOn": "This chapter is based on Acts 27; 28:1-10."
     },
     {
       "chapterNumber": 44,
-      "chapterTitle": "In Rome",
+      "chapterTitle": "Chapter 43—In Rome",
+      "prevChapter": {
+        "number": 43,
+        "title": "Chapter 42—The Voyage and Shipwreck"
+      },
+      "nextChapter": {
+        "number": 45,
+        "title": "Chapter 44—Caesar’s Household"
+      },
       "paragraphs": [
         {
           "pageRef": "447.1",
@@ -7095,18 +7100,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 43,
-        "title": "Chapter 42—The Voyage and Shipwreck"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "Chapter 44—Caesar’s Household"
-      }
+      "basedOn": "This chapter is based on Acts 28:11-31 and the Epistle to Philemon."
     },
     {
       "chapterNumber": 45,
-      "chapterTitle": "Caesar’s Household",
+      "chapterTitle": "Chapter 44—Caesar’s Household",
+      "prevChapter": {
+        "number": 44,
+        "title": "Chapter 43—In Rome"
+      },
+      "nextChapter": {
+        "number": 46,
+        "title": "Chapter 45—Written From Rome"
+      },
       "paragraphs": [
         {
           "pageRef": "461.1",
@@ -7220,19 +7226,19 @@
           "text": "Not in freedom from trial, but in the midst of it, is Christian character developed. Exposure to rebuffs and opposition leads the follower of Christ to greater watchfulness and more earnest prayer to the mighty Helper. Severe trial endured by the grace of God develops patience, vigilance, fortitude, and a deep and abiding trust in God. It is the triumph of the Christian faith that it enables its followers to suffer and be strong; to submit, and thus to conquer; to be killed all the day long, and yet to live; to bear the cross, and thus to win the crown of glory.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 44,
-        "title": "Chapter 43—In Rome"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "Chapter 45—Written From Rome"
-      }
+      ]
     },
     {
       "chapterNumber": 46,
-      "chapterTitle": "Written From Rome",
+      "chapterTitle": "Chapter 45—Written From Rome",
+      "prevChapter": {
+        "number": 45,
+        "title": "Chapter 44—Caesar’s Household"
+      },
+      "nextChapter": {
+        "number": 47,
+        "title": "Chapter 46—At Liberty"
+      },
       "paragraphs": [
         {
           "pageRef": "469.1",
@@ -7455,18 +7461,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 45,
-        "title": "Chapter 44—Caesar’s Household"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "Chapter 46—At Liberty"
-      }
+      "basedOn": "This chapter is based on the Epistles to the Colossians and the Philippians."
     },
     {
       "chapterNumber": 47,
-      "chapterTitle": "At Liberty",
+      "chapterTitle": "Chapter 46—At Liberty",
+      "prevChapter": {
+        "number": 46,
+        "title": "Chapter 45—Written From Rome"
+      },
+      "nextChapter": {
+        "number": 48,
+        "title": "Chapter 47—The Final Arrest"
+      },
       "paragraphs": [
         {
           "pageRef": "485.1",
@@ -7518,19 +7525,19 @@
           "text": "The trials and anxieties that Paul had endured had preyed upon his physical powers. The infirmities of age were upon him. He felt that he was now doing his last work, and, as the time of his labor grew shorter, his efforts became more intense. There seemed to be no limit to his zeal. Resolute in purpose, prompt in action, strong in faith, he journeyed from church to church, in many lands, and sought by every means within his power to strengthen the hands of the believers, that they might do faithful work in winning souls to Jesus, and that in the trying times upon which they were even then entering, they might remain steadfast to the gospel, bearing faithful witness for Christ.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 46,
-        "title": "Chapter 45—Written From Rome"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "Chapter 47—The Final Arrest"
-      }
+      ]
     },
     {
       "chapterNumber": 48,
-      "chapterTitle": "The Final Arrest",
+      "chapterTitle": "Chapter 47—The Final Arrest",
+      "prevChapter": {
+        "number": 47,
+        "title": "Chapter 46—At Liberty"
+      },
+      "nextChapter": {
+        "number": 49,
+        "title": "Chapter 48—Paul Before Nero"
+      },
       "paragraphs": [
         {
           "pageRef": "489.1",
@@ -7571,19 +7578,19 @@
           "text": "The desire for love and sympathy is implanted in the heart by God Himself. Christ, in His hour of agony in Gethsemane, longed for the sympathy of His disciples. And Paul, though apparently indifferent to hardship and suffering, yearned for sympathy and companionship. The visit of Onesiphorus, testifying to his fidelity at a time of loneliness and desertion, brought gladness and cheer to one who had spent his life in service for others.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 47,
-        "title": "Chapter 46—At Liberty"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "Chapter 48—Paul Before Nero"
-      }
+      ]
     },
     {
       "chapterNumber": 49,
-      "chapterTitle": "Paul Before Nero",
+      "chapterTitle": "Chapter 48—Paul Before Nero",
+      "prevChapter": {
+        "number": 48,
+        "title": "Chapter 47—The Final Arrest"
+      },
+      "nextChapter": {
+        "number": 50,
+        "title": "Chapter 49—Paul’s Last Letter"
+      },
       "paragraphs": [
         {
           "pageRef": "492.1",
@@ -7664,19 +7671,19 @@
           "text": "In this time of peril, Nero had not, like the faithful Paul, a powerful and compassionate God on whom to rely. Fearful of the suffering and possible torture he might be compelled to endure at the hands of the mob, the wretched tyrant thought to end his life by his own hand, but at the critical moment his courage failed. Completely unmanned, he fled ignominiously from the city and sought shelter at a countryseat a few miles distant, but to no avail. His hiding place was soon discovered, and as the pursuing horsemen drew near, he summoned a slave to his aid and inflicted on himself a mortal wound. Thus perished the tyrant Nero, at the early age of thirty-two.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 48,
-        "title": "Chapter 47—The Final Arrest"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "Chapter 49—Paul’s Last Letter"
-      }
+      ]
     },
     {
       "chapterNumber": 50,
-      "chapterTitle": "Paul’s Last Letter",
+      "chapterTitle": "Chapter 49—Paul’s Last Letter",
+      "prevChapter": {
+        "number": 49,
+        "title": "Chapter 48—Paul Before Nero"
+      },
+      "nextChapter": {
+        "number": 51,
+        "title": "Chapter 50—Condemned to Die"
+      },
       "paragraphs": [
         {
           "pageRef": "498.1",
@@ -7821,18 +7828,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 49,
-        "title": "Chapter 48—Paul Before Nero"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "Chapter 50—Condemned to Die"
-      }
+      "basedOn": "This chapter is based on the Second Epistle to Timothy."
     },
     {
       "chapterNumber": 51,
-      "chapterTitle": "Condemned to Die",
+      "chapterTitle": "Chapter 50—Condemned to Die",
+      "prevChapter": {
+        "number": 50,
+        "title": "Chapter 49—Paul’s Last Letter"
+      },
+      "nextChapter": {
+        "number": 52,
+        "title": "Chapter 51—A Faithful Under-Shepherd"
+      },
       "paragraphs": [
         {
           "pageRef": "509.1",
@@ -7888,19 +7896,19 @@
             "2 Timothy 4:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 50,
-        "title": "Chapter 49—Paul’s Last Letter"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Chapter 51—A Faithful Under-Shepherd"
-      }
+      ]
     },
     {
       "chapterNumber": 52,
-      "chapterTitle": "A Faithful Under-Shepherd",
+      "chapterTitle": "Chapter 51—A Faithful Under-Shepherd",
+      "prevChapter": {
+        "number": 51,
+        "title": "Chapter 50—Condemned to Die"
+      },
+      "nextChapter": {
+        "number": 53,
+        "title": "Chapter 52—Steadfast Unto the End"
+      },
       "paragraphs": [
         {
           "pageRef": "514.1",
@@ -8122,18 +8130,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 51,
-        "title": "Chapter 50—Condemned to Die"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "Chapter 52—Steadfast Unto the End"
-      }
+      "basedOn": "This chapter is based on the First Epistle of Peter."
     },
     {
       "chapterNumber": 53,
-      "chapterTitle": "Steadfast Unto the End",
+      "chapterTitle": "Chapter 52—Steadfast Unto the End",
+      "prevChapter": {
+        "number": 52,
+        "title": "Chapter 51—A Faithful Under-Shepherd"
+      },
+      "nextChapter": {
+        "number": 54,
+        "title": "Chapter 53—John the Beloved"
+      },
       "paragraphs": [
         {
           "pageRef": "529.1",
@@ -8267,18 +8276,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Chapter 51—A Faithful Under-Shepherd"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "Chapter 53—John the Beloved"
-      }
+      "basedOn": "This chapter is based on the Second Epistle of Peter."
     },
     {
       "chapterNumber": 54,
-      "chapterTitle": "John the Beloved",
+      "chapterTitle": "Chapter 53—John the Beloved",
+      "prevChapter": {
+        "number": 53,
+        "title": "Chapter 52—Steadfast Unto the End"
+      },
+      "nextChapter": {
+        "number": 55,
+        "title": "Chapter 54—A Faithful Witness"
+      },
       "paragraphs": [
         {
           "pageRef": "539.1",
@@ -8390,19 +8400,19 @@
             "1 John 3:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 53,
-        "title": "Chapter 52—Steadfast Unto the End"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Chapter 54—A Faithful Witness"
-      }
+      ]
     },
     {
       "chapterNumber": 55,
-      "chapterTitle": "A Faithful Witness",
+      "chapterTitle": "Chapter 54—A Faithful Witness",
+      "prevChapter": {
+        "number": 54,
+        "title": "Chapter 53—John the Beloved"
+      },
+      "nextChapter": {
+        "number": 56,
+        "title": "Chapter 55—Transformed by Grace"
+      },
       "paragraphs": [
         {
           "pageRef": "546.1",
@@ -8543,18 +8553,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 54,
-        "title": "Chapter 53—John the Beloved"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "Chapter 55—Transformed by Grace"
-      }
+      "basedOn": "This chapter is based on the Epistles of John."
     },
     {
       "chapterNumber": 56,
-      "chapterTitle": "Transformed by Grace",
+      "chapterTitle": "Chapter 55—Transformed by Grace",
+      "prevChapter": {
+        "number": 55,
+        "title": "Chapter 54—A Faithful Witness"
+      },
+      "nextChapter": {
+        "number": 57,
+        "title": "Chapter 56—Patmos"
+      },
       "paragraphs": [
         {
           "pageRef": "557.1",
@@ -8709,19 +8720,19 @@
             "2 Peter 3:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Chapter 54—A Faithful Witness"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "Chapter 56—Patmos"
-      }
+      ]
     },
     {
       "chapterNumber": 57,
-      "chapterTitle": "Patmos",
+      "chapterTitle": "Chapter 56—Patmos",
+      "prevChapter": {
+        "number": 56,
+        "title": "Chapter 55—Transformed by Grace"
+      },
+      "nextChapter": {
+        "number": 58,
+        "title": "Chapter 57—The Revelation"
+      },
       "paragraphs": [
         {
           "pageRef": "568.1",
@@ -8856,19 +8867,19 @@
             "Romans 8:18"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 56,
-        "title": "Chapter 55—Transformed by Grace"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "Chapter 57—The Revelation"
-      }
+      ]
     },
     {
       "chapterNumber": 58,
-      "chapterTitle": "The Revelation",
+      "chapterTitle": "Chapter 57—The Revelation",
+      "prevChapter": {
+        "number": 57,
+        "title": "Chapter 56—Patmos"
+      },
+      "nextChapter": {
+        "number": 59,
+        "title": "Chapter 58—The Church Triumphant"
+      },
       "paragraphs": [
         {
           "pageRef": "578.1",
@@ -9111,24 +9122,20 @@
         },
         {
           "pageRef": "592.4",
-          "text": "“Behold, the tabernacle of God is with men,And He will dwell with them,And they shall be His people,And God Himself shall be with them,And be their God.” Revelation 21:3.",
+          "text": "“Behold, the tabernacle of God is with men,\nAnd He will dwell with them,\nAnd they shall be His people,\nAnd God Himself shall be with them,\nAnd be their God.” Revelation 21:3.",
           "targetVerses": [
             "Revelation 21:3"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 57,
-        "title": "Chapter 56—Patmos"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "Chapter 58—The Church Triumphant"
-      }
+      ]
     },
     {
       "chapterNumber": 59,
-      "chapterTitle": "The Church Triumphant",
+      "chapterTitle": "Chapter 58—The Church Triumphant",
+      "prevChapter": {
+        "number": 58,
+        "title": "Chapter 57—The Revelation"
+      },
       "paragraphs": [
         {
           "pageRef": "593.1",
@@ -9288,11 +9295,7 @@
             "Revelation 7:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 58,
-        "title": "Chapter 57—The Revelation"
-      }
+      ]
     }
   ]
 }

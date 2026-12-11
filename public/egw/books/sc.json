@@ -6,11 +6,23 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "God’s Love for Man",
-      "prevChapter": null,
+      "chapterTitle": "Foreword",
       "nextChapter": {
         "number": 2,
-        "title": "Chapter 2— The Sinner’s Need of Christ"
+        "title": "Chapter 1—God’s Love for Man"
+      },
+      "paragraphs": []
+    },
+    {
+      "chapterNumber": 2,
+      "chapterTitle": "Chapter 1—God’s Love for Man",
+      "prevChapter": {
+        "number": 1,
+        "title": "Foreword"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Sinner’s Need of Christ"
       },
       "paragraphs": [
         {
@@ -20,7 +32,7 @@
         },
         {
           "pageRef": "9.2",
-          "text": "“The eyes of all wait upon Thee; And Thou givest them their meat in due season. Thou openest Thine hand, And satisfiest the desire of every living thing.” Psalm 145:15, 16.",
+          "text": "“The eyes of all wait upon Thee;\nAnd Thou givest them their meat in due season.\nThou openest Thine hand,\nAnd satisfiest the desire of every living thing.” Psalm 145:15, 16.",
           "targetVerses": [
             "Psalm 145:15"
           ]
@@ -130,15 +142,15 @@
       ]
     },
     {
-      "chapterNumber": 2,
-      "chapterTitle": "The Sinner’s Need of Christ",
+      "chapterNumber": 3,
+      "chapterTitle": "Chapter 2—The Sinner’s Need of Christ",
       "prevChapter": {
-        "number": 1,
-        "title": "Chapter 1— God’s Love for Man"
+        "number": 2,
+        "title": "Chapter 1—God’s Love for Man"
       },
       "nextChapter": {
-        "number": 3,
-        "title": "Chapter 3— Repentance"
+        "number": 4,
+        "title": "Chapter 3—Repentance"
       },
       "paragraphs": [
         {
@@ -224,15 +236,15 @@
       ]
     },
     {
-      "chapterNumber": 3,
-      "chapterTitle": "Repentance",
+      "chapterNumber": 4,
+      "chapterTitle": "Chapter 3—Repentance",
       "prevChapter": {
-        "number": 2,
-        "title": "Chapter 2— The Sinner’s Need of Christ"
+        "number": 3,
+        "title": "Chapter 2—The Sinner’s Need of Christ"
       },
       "nextChapter": {
-        "number": 4,
-        "title": "Chapter 4— Confession"
+        "number": 5,
+        "title": "Chapter 4—Confession"
       },
       "paragraphs": [
         {
@@ -274,14 +286,14 @@
         },
         {
           "pageRef": "25.1",
-          "text": "“Blessed is he whose transgression is forgiven, whose sin is covered. Blessed is the man unto whom the Lord imputeth not iniquity, And in whose spirit there is no guile.” Psalm 32:1, 2.",
+          "text": "“Blessed is he whose transgression is forgiven,\nwhose sin is covered.\nBlessed is the man unto whom the Lord\nimputeth not iniquity,\nAnd in whose spirit there is no guile.” Psalm 32:1, 2.",
           "targetVerses": [
             "Psalm 32:1"
           ]
         },
         {
           "pageRef": "25.2",
-          "text": "“Have mercy upon me, O God, according toThy loving-kindness:According unto the multitude of Thy tendermercies blot out my transgressions....For I acknowledge my transgressions: and mysin is ever before me....Purge me with hyssop, and I shall be clean:wash me, and I shall be whiter than snow....Create in me a clean heart, O God;And renew a right spirit within me.Cast me not away from Thy presence;And take not Thy Holy Spirit from me.Restore unto me the joy of Thy salvation;And uphold me with Thy free spirit....Deliver me from bloodguiltiness, O God, ThouGod of my salvation:And my tongue shall sing aloud of Thyrighteousness.” Psalm 51:1-14.",
+          "text": "“Have mercy upon me, O God, according to\nThy loving-kindness:\nAccording unto the multitude of Thy tender\nmercies blot out my transgressions....\nFor I acknowledge my transgressions: and my\nsin is ever before me....\nPurge me with hyssop, and I shall be clean:\nwash me, and I shall be whiter than snow....\nCreate in me a clean heart, O God;\nAnd renew a right spirit within me.\nCast me not away from Thy presence;\nAnd take not Thy Holy Spirit from me.\nRestore unto me the joy of Thy salvation;\nAnd uphold me with Thy free spirit....\nDeliver me from bloodguiltiness, O God, Thou\nGod of my salvation:\nAnd my tongue shall sing aloud of Thy\nrighteousness.” Psalm 51:1-14.",
           "targetVerses": [
             "Psalm 51:1"
           ]
@@ -467,15 +479,15 @@
       ]
     },
     {
-      "chapterNumber": 4,
-      "chapterTitle": "Confession",
+      "chapterNumber": 5,
+      "chapterTitle": "Chapter 4—Confession",
       "prevChapter": {
-        "number": 3,
-        "title": "Chapter 3— Repentance"
+        "number": 4,
+        "title": "Chapter 3—Repentance"
       },
       "nextChapter": {
-        "number": 5,
-        "title": "Chapter 5— Consecration"
+        "number": 6,
+        "title": "Chapter 5—Consecration"
       },
       "paragraphs": [
         {
@@ -556,15 +568,15 @@
       ]
     },
     {
-      "chapterNumber": 5,
-      "chapterTitle": "Consecration",
+      "chapterNumber": 6,
+      "chapterTitle": "Chapter 5—Consecration",
       "prevChapter": {
-        "number": 4,
-        "title": "Chapter 4— Confession"
+        "number": 5,
+        "title": "Chapter 4—Confession"
       },
       "nextChapter": {
-        "number": 6,
-        "title": "Chapter 6— Faith and Acceptance"
+        "number": 7,
+        "title": "Chapter 6—Faith and Acceptance"
       },
       "paragraphs": [
         {
@@ -652,15 +664,15 @@
       ]
     },
     {
-      "chapterNumber": 6,
-      "chapterTitle": "Faith and Acceptance",
+      "chapterNumber": 7,
+      "chapterTitle": "Chapter 6—Faith and Acceptance",
       "prevChapter": {
-        "number": 5,
-        "title": "Chapter 5— Consecration"
+        "number": 6,
+        "title": "Chapter 5—Consecration"
       },
       "nextChapter": {
-        "number": 7,
-        "title": "Chapter 7— The Test of Discipleship"
+        "number": 8,
+        "title": "Chapter 7—The Test of Discipleship"
       },
       "paragraphs": [
         {
@@ -776,15 +788,15 @@
       ]
     },
     {
-      "chapterNumber": 7,
-      "chapterTitle": "The Test of Discipleship",
+      "chapterNumber": 8,
+      "chapterTitle": "Chapter 7—The Test of Discipleship",
       "prevChapter": {
-        "number": 6,
-        "title": "Chapter 6— Faith and Acceptance"
+        "number": 7,
+        "title": "Chapter 6—Faith and Acceptance"
       },
       "nextChapter": {
-        "number": 8,
-        "title": "Chapter 8— Growing Up Into Christ"
+        "number": 9,
+        "title": "Chapter 8—Growing Up Into Christ"
       },
       "paragraphs": [
         {
@@ -932,15 +944,15 @@
       ]
     },
     {
-      "chapterNumber": 8,
-      "chapterTitle": "Growing Up Into Christ",
+      "chapterNumber": 9,
+      "chapterTitle": "Chapter 8—Growing Up Into Christ",
       "prevChapter": {
-        "number": 7,
-        "title": "Chapter 7— The Test of Discipleship"
+        "number": 8,
+        "title": "Chapter 7—The Test of Discipleship"
       },
       "nextChapter": {
-        "number": 9,
-        "title": "Chapter 9— The Work and the Life"
+        "number": 10,
+        "title": "Chapter 9—The Work and the Life"
       },
       "paragraphs": [
         {
@@ -1086,15 +1098,15 @@
       ]
     },
     {
-      "chapterNumber": 9,
-      "chapterTitle": "The Work and the Life",
+      "chapterNumber": 10,
+      "chapterTitle": "Chapter 9—The Work and the Life",
       "prevChapter": {
-        "number": 8,
-        "title": "Chapter 8— Growing Up Into Christ"
+        "number": 9,
+        "title": "Chapter 8—Growing Up Into Christ"
       },
       "nextChapter": {
-        "number": 10,
-        "title": "Chapter 10— A Knowledge of God"
+        "number": 11,
+        "title": "Chapter 10—A Knowledge of God"
       },
       "paragraphs": [
         {
@@ -1215,15 +1227,15 @@
       ]
     },
     {
-      "chapterNumber": 10,
-      "chapterTitle": "A Knowledge of God",
+      "chapterNumber": 11,
+      "chapterTitle": "Chapter 10—A Knowledge of God",
       "prevChapter": {
-        "number": 9,
-        "title": "Chapter 9— The Work and the Life"
+        "number": 10,
+        "title": "Chapter 9—The Work and the Life"
       },
       "nextChapter": {
-        "number": 11,
-        "title": "Chapter 11— The Privilege of Prayer"
+        "number": 12,
+        "title": "Chapter 11—The Privilege of Prayer"
       },
       "paragraphs": [
         {
@@ -1345,15 +1357,15 @@
       ]
     },
     {
-      "chapterNumber": 11,
-      "chapterTitle": "The Privilege of Prayer",
+      "chapterNumber": 12,
+      "chapterTitle": "Chapter 11—The Privilege of Prayer",
       "prevChapter": {
-        "number": 10,
-        "title": "Chapter 10— A Knowledge of God"
+        "number": 11,
+        "title": "Chapter 10—A Knowledge of God"
       },
       "nextChapter": {
-        "number": 12,
-        "title": "Chapter 12— What to Do with Doubt"
+        "number": 13,
+        "title": "Chapter 12—What to Do with Doubt"
       },
       "paragraphs": [
         {
@@ -1548,15 +1560,15 @@
       ]
     },
     {
-      "chapterNumber": 12,
-      "chapterTitle": "What to Do with Doubt",
+      "chapterNumber": 13,
+      "chapterTitle": "Chapter 12—What to Do with Doubt",
       "prevChapter": {
-        "number": 11,
-        "title": "Chapter 11— The Privilege of Prayer"
+        "number": 12,
+        "title": "Chapter 11—The Privilege of Prayer"
       },
       "nextChapter": {
-        "number": 13,
-        "title": "Chapter 13— Rejoicing in the Lord"
+        "number": 14,
+        "title": "Chapter 13—Rejoicing in the Lord"
       },
       "paragraphs": [
         {
@@ -1686,11 +1698,11 @@
       ]
     },
     {
-      "chapterNumber": 13,
-      "chapterTitle": "Rejoicing in the Lord",
+      "chapterNumber": 14,
+      "chapterTitle": "Chapter 13—Rejoicing in the Lord",
       "prevChapter": {
-        "number": 12,
-        "title": "Chapter 12— What to Do with Doubt"
+        "number": 13,
+        "title": "Chapter 12—What to Do with Doubt"
       },
       "paragraphs": [
         {
@@ -1878,8 +1890,7 @@
             "Matthew 16:26"
           ]
         }
-      ],
-      "nextChapter": null
+      ]
     }
   ]
 }

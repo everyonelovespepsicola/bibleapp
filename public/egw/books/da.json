@@ -6,62 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Desire of Ages",
-      "paragraphs": [
-        {
-          "pageRef": "17.1",
-          "text": "In the hearts of all mankind, of whatever race or station in life, there are inexpressible longings for something they do not now possess. This longing is implanted in the very constitution of man by a merciful God, that man may not be satisfied with his present conditions or attainments, whether bad, or good, or better. God desires that the human shall seek the best, and find it to the eternal blessing of his soul.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.2",
-          "text": "Satan, by wily scheme and craft, has perverted these longings of the human heart. He makes men believe that this desire may be satisfied by pleasure, by wealth, by ease, by fame, by power; but those who have been thus deceived by him (and they number myriads) find all these things pall upon the sense, leaving the soul as barren and unsatisfied as before.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.3",
-          "text": "It is God’s design that this longing of the human heart should lead to the one who alone is able to satisfy it. The desire is of Him that it may lead to Him, the fullness and fulfillment of that desire. That fullness is found in Jesus the Christ, the Son of the Eternal God. “For it was the good pleasure of the Father that in Him should all the fullness dwell;” “For in Him dwelleth all the fullness of the Godhead bodily.” And it is also true that “In Him ye are made full” with respect to every desire divinely implanted and normally followed.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.4",
-          "text": "Haggai calls him “The Desire of all nations,” and we may well call him “The Desire of all ages,” even as He is “The King of ages.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.5",
-          "text": "It is the purpose of this book to set forth Jesus Christ as the one in whom every longing may be satisfied. There is many a “Life of Christ” written, excellent books, large funds of information, elaborate essays on chronology and contemporaneous history, customs, and events, with much of the teaching and many glimpses of the many-sided life of Jesus of Nazareth. Yet it may be truly said, “the half has never been told.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.6",
-          "text": "It is not, however, the purpose of this work to set forth a harmony of the gospels, or even to give in strictly chronological order the important events and wonderful lessons of the life of Christ; its purpose is to present the love of God as revealed in his Son, the divine beauty of the life of Christ, of which all may partake, and not to satisfy the desires of the merely curious nor the questionings of critics. But even as by the attraction of His own goodness of character Jesus drew His disciples unto Himself, and by His personal presence, by His sympathetic touch and feeling in all their infirmities and needs, and by His constant association, transformed their characters from the earthly to the heavenly, from the selfish to the sacrificing, from smallhearted ignorance and prejudice to largehearted knowledge and profound love for souls of all nations and races, even so it is the purpose of this book so to present the blessed Redeemer as to help the reader to come to Him face to face, heart to heart, and find in Him, even as did the disciples of old, Jesus the Mighty One, who saves “to the uttermost,” and transforms to His own divine image all those who come unto God by Him. Yet how impossible it is to reveal His life! It is like attempting to put upon canvas the living rainbow; into characters of black and white the sweetest music.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.7",
-          "text": "In the following pages the author, a woman of large and deep and long experience in the things of God, has set forth new beauties from the life of Jesus. She has brought many new gems from the precious casket. She opens before the reader undreamed-of riches from this infinite treasure house. New and glorious light flashes forth from many a familiar passage, the depth of which the reader supposed he had long before fathomed. To state it in brief, Jesus Christ is revealed as the Fullness of the Godhead, the infinitely merciful Saviour of sinners, the Sun of Righteousness, the merciful High Priest, the Healer of all human maladies and diseases, the tender, compassionate Friend, the constant, ever-present and helpful Companion, the Prince of the House of David, the Shield of His people, the Prince of Peace, the Coming King, the Everlasting Father, the culmination and fruition of the desires and hopes of all the ages.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.8",
-          "text": "Under the blessing of God this book is given to the world with the prayer that the Lord by His Spirit will make the words of this book words of life to many souls whose longings and desires are yet unsatisfied; that they “may know Him, and the power of His resurrection, and the fellowship of His sufferings,” and finally, throughout a blessed eternity, at His right hand, share in “that fullness of joy,” and “pleasures forevermore,” which will be the ripened fruitage of all those who find in Him the all in all, “the Chiefest among ten thousand,” and “the One altogether lovely.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "17.9",
-          "text": "The Desire of Ages Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—“God With Us”"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "“God With Us”",
+      "chapterTitle": "Chapter 1—“God With Us”",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Chosen People"
+      },
       "paragraphs": [
         {
           "pageRef": "19.1",
@@ -216,19 +178,19 @@
           "text": "The work of redemption will be complete. In the place where sin abounded, God’s grace much more abounds. The earth itself, the very field that Satan claims as his, is to be not only ransomed but exalted. Our little world, under the curse of sin the one dark blot in His glorious creation, will be honored above all other worlds in the universe of God. Here, where the Son of God tabernacled in humanity; where the King of glory lived and suffered and died,—here, when He shall make all things new, the tabernacle of God shall be with men, “and He will dwell with them, and they shall be His people, and God Himself shall be with them, and be their God.” And through endless ages as the redeemed walk in the light of the Lord, they will praise Him for His unspeakable Gift,— Immanuel, “God with us.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Desire of Ages"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Chosen People"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Chosen People",
+      "chapterTitle": "Chapter 2—The Chosen People",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—“God With Us”"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—“The Fullness of the Time”"
+      },
       "paragraphs": [
         {
           "pageRef": "27.1",
@@ -309,19 +271,19 @@
           "text": "Hatred of the Romans, and national and spiritual pride, led the Jews still to adhere rigorously to their forms of worship. The priests tried to maintain a reputation for sanctity by scrupulous attention to the ceremonies of religion. The people, in their darkness and oppression, and the rulers, thirsting for power, longed for the coming of One who would vanquish their enemies and restore the kingdom to Israel. They had studied the prophecies, but without spiritual insight. Thus they overlooked those scriptures that point to the humiliation of Christ’s first advent, and misapplied those that speak of the glory of His second coming. Pride obscured their vision. They interpreted prophecy in accordance with their selfish desires.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—“God With Us”"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—“The Fullness of the Time”"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "“The Fullness of the Time”",
+      "chapterTitle": "Chapter 3—“The Fullness of the Time”",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—The Chosen People"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Unto You a Saviour"
+      },
       "paragraphs": [
         {
           "pageRef": "31.1",
@@ -439,19 +401,19 @@
           "text": "Satan was exulting that he had succeeded in debasing the image of God in humanity. Then Jesus came to restore in man the image of his Maker. None but Christ can fashion anew the character that has been ruined by sin. He came to expel the demons that had controlled the will. He came to lift us up from the dust, to reshape the marred character after the pattern of His divine character, and to make it beautiful with His own glory.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Chosen People"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Unto You a Saviour"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Unto You a Saviour",
+      "chapterTitle": "Chapter 4—Unto You a Saviour",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—“The Fullness of the Time”"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Dedication"
+      },
       "paragraphs": [
         {
           "pageRef": "43.1",
@@ -505,7 +467,7 @@
         },
         {
           "pageRef": "48.1",
-          "text": "“Glory to God in the highest, And on earth peace, good will toward men.”",
+          "text": "“Glory to God in the highest,\nAnd on earth peace, good will toward men.”",
           "targetVerses": []
         },
         {
@@ -548,18 +510,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—“The Fullness of the Time”"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Dedication"
-      }
+      "basedOn": "This chapter is based on Luke 2:1-20."
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The Dedication",
+      "chapterTitle": "Chapter 5—The Dedication",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Unto You a Saviour"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—“We Have Seen His Star”"
+      },
       "paragraphs": [
         {
           "pageRef": "50.1",
@@ -706,18 +669,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Unto You a Saviour"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—“We Have Seen His Star”"
-      }
+      "basedOn": "This chapter is based on Luke 2:21-38."
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "“We Have Seen His Star”",
+      "chapterTitle": "Chapter 6—“We Have Seen His Star”",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—The Dedication"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—As a Child"
+      },
       "paragraphs": [
         {
           "pageRef": "59.1",
@@ -775,7 +739,7 @@
         },
         {
           "pageRef": "62.2",
-          "text": "“And thou Bethlehem, land of Judah, Art in nowise least among the princes of Judah: For out of thee shall come forth a governor, Which shall be shepherd of My people Israel.” R. V.",
+          "text": "“And thou Bethlehem, land of Judah,\nArt in nowise least among the princes of Judah:\nFor out of thee shall come forth a governor,\nWhich shall be shepherd of My people Israel.” R. V.",
           "targetVerses": []
         },
         {
@@ -868,18 +832,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Dedication"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—As a Child"
-      }
+      "basedOn": "This chapter is based on Matthew 2."
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "As a Child",
+      "chapterTitle": "Chapter 7—As a Child",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—“We Have Seen His Star”"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Passover Visit"
+      },
       "paragraphs": [
         {
           "pageRef": "68.1",
@@ -1009,18 +974,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—“We Have Seen His Star”"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Passover Visit"
-      }
+      "basedOn": "This chapter is based on Luke 2:39, 40."
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Passover Visit",
+      "chapterTitle": "Chapter 8—The Passover Visit",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—As a Child"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Days of Conflict"
+      },
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -1034,7 +1000,7 @@
         },
         {
           "pageRef": "76.1",
-          "text": "“Our feet shall stand Within thy gates, O Jerusalem.... Peace be within thy walls, And prosperity within thy palaces.” Psalm 122:2-7.",
+          "text": "“Our feet shall stand\nWithin thy gates, O Jerusalem....\nPeace be within thy walls,\nAnd prosperity within thy palaces.” Psalm 122:2-7.",
           "targetVerses": [
             "Psalm 122:2"
           ]
@@ -1184,18 +1150,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—As a Child"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Days of Conflict"
-      }
+      "basedOn": "This chapter is based on Luke 2:41-51."
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Days of Conflict",
+      "chapterTitle": "Chapter 9—Days of Conflict",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Passover Visit"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Voice in the Wilderness"
+      },
       "paragraphs": [
         {
           "pageRef": "84.1",
@@ -1336,19 +1303,19 @@
           "text": "Yet through childhood, youth, and manhood, Jesus walked alone. In His purity and His faithfulness, He trod the wine press alone, and of the people there was none with Him. He carried the awful weight of responsibility for the salvation of men. He knew that unless there was a decided change in the principles and purposes of the human race, all would be lost. This was the burden of His soul, and none could appreciate the weight that rested upon Him. Filled with intense purpose, He carried out the design of His life that He Himself should be the light of men.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Passover Visit"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Voice in the Wilderness"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "The Voice in the Wilderness",
+      "chapterTitle": "Chapter 10—The Voice in the Wilderness",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Days of Conflict"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Baptism"
+      },
       "paragraphs": [
         {
           "pageRef": "97.1",
@@ -1418,7 +1385,7 @@
         },
         {
           "pageRef": "100.2",
-          "text": "“Thou, child, shalt be called the prophet of the Highest; For thou shalt go before the face of the Lord to prepare His ways; To give knowledge of salvation unto His people By the remission of their sins, Through the tender mercy of our God, Whereby the Dayspring from on high hath visited us, To give light to them that sit in darkness and in the shadow of death, To guide our feet into the way of peace.”",
+          "text": "“Thou, child, shalt be called the prophet of the Highest;\nFor thou shalt go before the face of the Lord to prepare His ways;\nTo give knowledge of salvation unto His people\nBy the remission of their sins,\nThrough the tender mercy of our God,\nWhereby the Dayspring from on high hath visited us,\nTo give light to them that sit in darkness and in the shadow of\ndeath,\nTo guide our feet into the way of peace.”",
           "targetVerses": []
         },
         {
@@ -1508,7 +1475,7 @@
         },
         {
           "pageRef": "103.5",
-          "text": "“To remember His holy covenant; ... That we being delivered out of the hand of our enemies Might serve Him without fear, In holiness and righteousness before Him, all the days of our life.”",
+          "text": "“To remember His holy covenant; ...\nThat we being delivered out of the hand of our enemies\nMight serve Him without fear,\nIn holiness and righteousness before Him, all the days of our\nlife.”",
           "targetVerses": []
         },
         {
@@ -1613,18 +1580,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Days of Conflict"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Baptism"
-      }
+      "basedOn": "This chapter is based on Luke 1:5-23, 57-80; 3:1-18; Matt."
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Baptism",
+      "chapterTitle": "Chapter 11—The Baptism",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—The Voice in the Wilderness"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—The Temptation"
+      },
       "paragraphs": [
         {
           "pageRef": "109.1",
@@ -1720,18 +1688,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—The Voice in the Wilderness"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—The Temptation"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "The Temptation",
+      "chapterTitle": "Chapter 12—The Temptation",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—The Baptism"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Victory"
+      },
       "paragraphs": [
         {
           "pageRef": "114.1",
@@ -1917,18 +1886,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—The Baptism"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Victory"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "The Victory",
+      "chapterTitle": "Chapter 13—The Victory",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—The Temptation"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—“We Have Found the Messias”"
+      },
       "paragraphs": [
         {
           "pageRef": "124.1",
@@ -1937,7 +1907,7 @@
         },
         {
           "pageRef": "124.2",
-          "text": "“He shall give His angels charge concerning Thee: And in their hands they shall bear Thee up, Lest at any time Thou dash Thy foot against a stone.”",
+          "text": "“He shall give His angels charge concerning Thee:\nAnd in their hands they shall bear Thee up,\nLest at any time Thou dash Thy foot against a stone.”",
           "targetVerses": []
         },
         {
@@ -2051,18 +2021,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—The Temptation"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—“We Have Found the Messias”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "“We Have Found the Messias”",
+      "chapterTitle": "Chapter 14—“We Have Found the Messias”",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—The Victory"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—At the Marriage Feast"
+      },
       "paragraphs": [
         {
           "pageRef": "132.1",
@@ -2355,18 +2326,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—The Victory"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—At the Marriage Feast"
-      }
+      "basedOn": "This chapter is based on John 1:19-51."
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "At the Marriage Feast",
+      "chapterTitle": "Chapter 15—At the Marriage Feast",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—“We Have Found the Messias”"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—In His Temple"
+      },
       "paragraphs": [
         {
           "pageRef": "144.1",
@@ -2565,18 +2537,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—“We Have Found the Messias”"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—In His Temple"
-      }
+      "basedOn": "This chapter is based on John 2:1-11."
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "In His Temple",
+      "chapterTitle": "Chapter 16—In His Temple",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—At the Marriage Feast"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Nicodemus"
+      },
       "paragraphs": [
         {
           "pageRef": "154.1",
@@ -2794,18 +2767,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—At the Marriage Feast"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Nicodemus"
-      }
+      "basedOn": "This chapter is based on John 2:12-22."
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Nicodemus",
+      "chapterTitle": "Chapter 17—Nicodemus",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—In His Temple"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—“He Must Increase”"
+      },
       "paragraphs": [
         {
           "pageRef": "167.1",
@@ -2991,18 +2965,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—In His Temple"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—“He Must Increase”"
-      }
+      "basedOn": "This chapter is based on John 3:1-17."
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "“He Must Increase”",
+      "chapterTitle": "Chapter 18—“He Must Increase”",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Nicodemus"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—At Jacob’s Well"
+      },
       "paragraphs": [
         {
           "pageRef": "178.1",
@@ -3090,18 +3065,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Nicodemus"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—At Jacob’s Well"
-      }
+      "basedOn": "This chapter is based on John 3:22-36."
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "At Jacob’s Well",
+      "chapterTitle": "Chapter 19—At Jacob’s Well",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—“He Must Increase”"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—“Except Ye See Signs and Wonders”"
+      },
       "paragraphs": [
         {
           "pageRef": "183.1",
@@ -3327,18 +3303,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—“He Must Increase”"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—“Except Ye See Signs and Wonders”"
-      }
+      "basedOn": "This chapter is based on John 4:1-42."
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "“Except Ye See Signs and Wonders”",
+      "chapterTitle": "Chapter 20—“Except Ye See Signs and Wonders”",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—At Jacob’s Well"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Bethesda and the Sanhedrin"
+      },
       "paragraphs": [
         {
           "pageRef": "196.1",
@@ -3420,18 +3397,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—At Jacob’s Well"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Bethesda and the Sanhedrin"
-      }
+      "basedOn": "This chapter is based on John 4:43-54."
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Bethesda and the Sanhedrin",
+      "chapterTitle": "Chapter 21—Bethesda and the Sanhedrin",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—“Except Ye See Signs and Wonders”"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Imprisonment and Death of John"
+      },
       "paragraphs": [
         {
           "pageRef": "201.1",
@@ -3698,18 +3676,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—“Except Ye See Signs and Wonders”"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Imprisonment and Death of John"
-      }
+      "basedOn": "This chapter is based on John 5."
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Imprisonment and Death of John",
+      "chapterTitle": "Chapter 22—Imprisonment and Death of John",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Bethesda and the Sanhedrin"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—“The Kingdom of God Is at Hand”"
+      },
       "paragraphs": [
         {
           "pageRef": "214.1",
@@ -3820,7 +3799,7 @@
         },
         {
           "pageRef": "219.2",
-          "text": "“Behold, I send My messenger before Thy face, Which shall prepare Thy way before Thee.",
+          "text": "“Behold, I send My messenger before Thy face,\nWhich shall prepare Thy way before Thee.",
           "targetVerses": []
         },
         {
@@ -3963,18 +3942,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Bethesda and the Sanhedrin"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—“The Kingdom of God Is at Hand”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "“The Kingdom of God Is at Hand”",
+      "chapterTitle": "Chapter 23—“The Kingdom of God Is at Hand”",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Imprisonment and Death of John"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—“Is Not This the Carpenter’s Son?”"
+      },
       "paragraphs": [
         {
           "pageRef": "231.1",
@@ -4087,19 +4067,19 @@
             "1 Thessalonians 5:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Imprisonment and Death of John"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—“Is Not This the Carpenter’s Son?”"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "“Is Not This the Carpenter’s Son?”",
+      "chapterTitle": "Chapter 24—“Is Not This the Carpenter’s Son?”",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—“The Kingdom of God Is at Hand”"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Call by the Sea"
+      },
       "paragraphs": [
         {
           "pageRef": "236.1",
@@ -4125,7 +4105,7 @@
         },
         {
           "pageRef": "237.1",
-          "text": "“The Spirit of the Lord is upon Me, Because He hath anointed Me to preach the gospel to the poor; He hath sent Me to heal the brokenhearted, To preach deliverance to the captives, And recovering of sight to the blind, To set at liberty them that are bruised, To preach the acceptable year of the Lord.”",
+          "text": "“The Spirit of the Lord is upon Me,\nBecause He hath anointed Me to preach the gospel to the poor;\nHe hath sent Me to heal the brokenhearted,\nTo preach deliverance to the captives,\nAnd recovering of sight to the blind,\nTo set at liberty them that are bruised,\nTo preach the acceptable year of the Lord.”",
           "targetVerses": []
         },
         {
@@ -4265,18 +4245,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—“The Kingdom of God Is at Hand”"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Call by the Sea"
-      }
+      "basedOn": "This chapter is based on Luke 4:16-30."
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "The Call by the Sea",
+      "chapterTitle": "Chapter 25—The Call by the Sea",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—“Is Not This the Carpenter’s Son?”"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—At Capernaum"
+      },
       "paragraphs": [
         {
           "pageRef": "244.1",
@@ -4295,7 +4276,7 @@
         },
         {
           "pageRef": "245.2",
-          "text": "“The land of Zebulon and the land of Naphtali, Toward the sea, beyond Jordan, Galilee of the Gentiles, The people which sat in darkness Saw a great light, And to them which sat in the region and shadow of death, To them did light spring up.” R. V.",
+          "text": "“The land of Zebulon and the land of Naphtali,\nToward the sea, beyond Jordan,\nGalilee of the Gentiles,\nThe people which sat in darkness\nSaw a great light,\nAnd to them which sat in the region and shadow of death,\nTo them did light spring up.” R. V.",
           "targetVerses": []
         },
         {
@@ -4394,18 +4375,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—“Is Not This the Carpenter’s Son?”"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—At Capernaum"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "At Capernaum",
+      "chapterTitle": "Chapter 26—At Capernaum",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—The Call by the Sea"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—“Thou Canst Make Me Clean”"
+      },
       "paragraphs": [
         {
           "pageRef": "252.1",
@@ -4631,19 +4613,19 @@
             "Malachi 4:2"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—The Call by the Sea"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—“Thou Canst Make Me Clean”"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "“Thou Canst Make Me Clean”",
+      "chapterTitle": "Chapter 27—“Thou Canst Make Me Clean”",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—At Capernaum"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Levi-Matthew"
+      },
       "paragraphs": [
         {
           "pageRef": "262.1",
@@ -4862,18 +4844,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—At Capernaum"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Levi-Matthew"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Levi-Matthew",
+      "chapterTitle": "Chapter 28—Levi-Matthew",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—“Thou Canst Make Me Clean”"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Sabbath"
+      },
       "paragraphs": [
         {
           "pageRef": "272.1",
@@ -5076,18 +5059,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—“Thou Canst Make Me Clean”"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Sabbath"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "The Sabbath",
+      "chapterTitle": "Chapter 29—The Sabbath",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Levi-Matthew"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—“He Ordained Twelve”"
+      },
       "paragraphs": [
         {
           "pageRef": "281.1",
@@ -5127,7 +5111,7 @@
         },
         {
           "pageRef": "282.2",
-          "text": "“Thou, Lord, hast made me glad through Thy work; I will triumph in the works of Thy hands. O Lord, how great are Thy works! And Thy thoughts are very deep.” Psalm 92:4, 5.",
+          "text": "“Thou, Lord, hast made me glad through Thy work;\nI will triumph in the works of Thy hands.\nO Lord, how great are Thy works!\nAnd Thy thoughts are very deep.” Psalm 92:4, 5.",
           "targetVerses": [
             "Psalm 92:4"
           ]
@@ -5286,19 +5270,19 @@
             "Matthew 11:28"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Levi-Matthew"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—“He Ordained Twelve”"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "“He Ordained Twelve”",
+      "chapterTitle": "Chapter 30—“He Ordained Twelve”",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Sabbath"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Sermon on the Mount"
+      },
       "paragraphs": [
         {
           "pageRef": "290.1",
@@ -5452,18 +5436,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Sabbath"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Sermon on the Mount"
-      }
+      "basedOn": "This chapter is based on Mark 3 :13-19; Luke 6:12-16."
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Sermon on the Mount",
+      "chapterTitle": "Chapter 31—The Sermon on the Mount",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—“He Ordained Twelve”"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—The Centurion"
+      },
       "paragraphs": [
         {
           "pageRef": "298.1",
@@ -5641,7 +5626,7 @@
         },
         {
           "pageRef": "308.1",
-          "text": "God has given us His holy precepts, because He loves mankind. To shield us from the results of transgression, He reveals the principles of righteousness. The law is an expression of the thought of God; when received in Christ, it becomes our thought. It lifts us above the power of natural desires and tendencies, above temptations that lead to sin. God desires us to be happy, and He gave us the precepts of the law that in obeying them we might have joy. When at Jesus’ birth the angels sang,— “Glory to God in the highest, And on earth peace, good will toward men” (Luke 2:14), they were declaring the principles of the law which He had come to magnify and make honorable.",
+          "text": "God has given us His holy precepts, because He loves mankind. To shield us from the results of transgression, He reveals the principles of righteousness. The law is an expression of the thought of God; when received in Christ, it becomes our thought. It lifts us above the power of natural desires and tendencies, above temptations that lead to sin. God desires us to be happy, and He gave us the precepts of the law that in obeying them we might have joy. When at Jesus’ birth the angels sang,— “Glory to God in the highest,\nAnd on earth peace, good will toward men” (Luke 2:14), they were declaring the principles of the law which He had come to magnify and make honorable.",
           "targetVerses": [
             "Luke 2:14"
           ]
@@ -5809,18 +5794,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—“He Ordained Twelve”"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—The Centurion"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "The Centurion",
+      "chapterTitle": "Chapter 32—The Centurion",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—The Sermon on the Mount"
+      },
+      "nextChapter": {
+        "number": 34,
+        "title": "Chapter 33—Who Are My Brethren?"
+      },
       "paragraphs": [
         {
           "pageRef": "315.1",
@@ -5863,7 +5849,7 @@
         },
         {
           "pageRef": "317.2",
-          "text": "“In my hand no price I bring; Simply to Thy cross I cling.”",
+          "text": "“In my hand no price I bring;\nSimply to Thy cross I cling.”",
           "targetVerses": []
         },
         {
@@ -5935,18 +5921,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Sermon on the Mount"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—Who Are My Brethren?"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Who Are My Brethren?",
+      "chapterTitle": "Chapter 33—Who Are My Brethren?",
+      "prevChapter": {
+        "number": 33,
+        "title": "Chapter 32—The Centurion"
+      },
+      "nextChapter": {
+        "number": 35,
+        "title": "Chapter 34—The Invitation"
+      },
       "paragraphs": [
         {
           "pageRef": "321.1",
@@ -6065,18 +6052,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—The Centurion"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 34—The Invitation"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "The Invitation",
+      "chapterTitle": "Chapter 34—The Invitation",
+      "prevChapter": {
+        "number": 34,
+        "title": "Chapter 33—Who Are My Brethren?"
+      },
+      "nextChapter": {
+        "number": 36,
+        "title": "Chapter 35—“Peace, Be Still”"
+      },
       "paragraphs": [
         {
           "pageRef": "328.1",
@@ -6169,18 +6157,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 33—Who Are My Brethren?"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 35—“Peace, Be Still”"
-      }
+      "basedOn": "This chapter is based on Mark 3 :13-19; Luke 6:12-16."
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "“Peace, Be Still”",
+      "chapterTitle": "Chapter 35—“Peace, Be Still”",
+      "prevChapter": {
+        "number": 35,
+        "title": "Chapter 34—The Invitation"
+      },
+      "nextChapter": {
+        "number": 37,
+        "title": "Chapter 36—The Touch of Faith"
+      },
       "paragraphs": [
         {
           "pageRef": "333.1",
@@ -6363,18 +6352,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 34—The Invitation"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 36—The Touch of Faith"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "The Touch of Faith",
+      "chapterTitle": "Chapter 36—The Touch of Faith",
+      "prevChapter": {
+        "number": 36,
+        "title": "Chapter 35—“Peace, Be Still”"
+      },
+      "nextChapter": {
+        "number": 38,
+        "title": "Chapter 37—The First Evangelists"
+      },
       "paragraphs": [
         {
           "pageRef": "342.1",
@@ -6473,18 +6463,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 35—“Peace, Be Still”"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 37—The First Evangelists"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "The First Evangelists",
+      "chapterTitle": "Chapter 37—The First Evangelists",
+      "prevChapter": {
+        "number": 37,
+        "title": "Chapter 36—The Touch of Faith"
+      },
+      "nextChapter": {
+        "number": 39,
+        "title": "Chapter 38—Come Rest Awhile"
+      },
       "paragraphs": [
         {
           "pageRef": "349.1",
@@ -6658,18 +6649,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 36—The Touch of Faith"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Chapter 38—Come Rest Awhile"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 39,
-      "chapterTitle": "Come Rest Awhile",
+      "chapterTitle": "Chapter 38—Come Rest Awhile",
+      "prevChapter": {
+        "number": 38,
+        "title": "Chapter 37—The First Evangelists"
+      },
+      "nextChapter": {
+        "number": 40,
+        "title": "Chapter 39—“Give Ye Them to Eat”"
+      },
       "paragraphs": [
         {
           "pageRef": "359.1",
@@ -6773,18 +6765,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 37—The First Evangelists"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "Chapter 39—“Give Ye Them to Eat”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 40,
-      "chapterTitle": "“Give Ye Them to Eat”",
+      "chapterTitle": "Chapter 39—“Give Ye Them to Eat”",
+      "prevChapter": {
+        "number": 39,
+        "title": "Chapter 38—Come Rest Awhile"
+      },
+      "nextChapter": {
+        "number": 41,
+        "title": "Chapter 40—A Night on the Lake"
+      },
       "paragraphs": [
         {
           "pageRef": "364.1",
@@ -6898,25 +6891,26 @@
         },
         {
           "pageRef": "371.2",
-          "text": "The Lord says, “Give, and it shall be given unto you.” “He that soweth sparingly shall reap also sparingly; and he that soweth with blessings shall reap also with blessings.... And God is able to make all grace abound unto you; that ye, having always all sufficiency in everything, may abound unto every good work; as it is written,— “He hath scattered abroad, he hath given to the poor: His righteousness abideth forever. “And He that supplieth seed to the sower and bread for food, shall supply and multiply your seed for sowing, and increase the fruits of your righteousness: ye being enriched in everything unto all liberality, which worketh through us thanksgiving to God.” Luke 6:38; 2 Corinthians 9:6-11, R. V., margin.",
+          "text": "The Lord says, “Give, and it shall be given unto you.” “He that soweth sparingly shall reap also sparingly; and he that soweth with blessings shall reap also with blessings.... And God is able to make all grace abound unto you; that ye, having always all sufficiency in everything, may abound unto every good work; as it is written,— “He hath scattered abroad, he hath given to the poor:\nHis righteousness abideth forever. “And He that supplieth seed to the sower and bread for food, shall supply and multiply your seed for sowing, and increase the fruits of your righteousness: ye being enriched in everything unto all liberality, which worketh through us thanksgiving to God.” Luke 6:38; 2 Corinthians 9:6-11, R. V., margin.",
           "targetVerses": [
             "Luke 6:38",
             "2 Corinthians 9:6"
           ]
         }
       ],
-      "prevChapter": {
-        "number": 39,
-        "title": "Chapter 38—Come Rest Awhile"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "Chapter 40—A Night on the Lake"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 41,
-      "chapterTitle": "A Night on the Lake",
+      "chapterTitle": "Chapter 40—A Night on the Lake",
+      "prevChapter": {
+        "number": 40,
+        "title": "Chapter 39—“Give Ye Them to Eat”"
+      },
+      "nextChapter": {
+        "number": 42,
+        "title": "Chapter 41—The Crisis in Galilee"
+      },
       "paragraphs": [
         {
           "pageRef": "377.1",
@@ -7031,18 +7025,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 40,
-        "title": "Chapter 39—“Give Ye Them to Eat”"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "Chapter 41—The Crisis in Galilee"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 42,
-      "chapterTitle": "The Crisis in Galilee",
+      "chapterTitle": "Chapter 41—The Crisis in Galilee",
+      "prevChapter": {
+        "number": 41,
+        "title": "Chapter 40—A Night on the Lake"
+      },
+      "nextChapter": {
+        "number": 43,
+        "title": "Chapter 42—Tradition"
+      },
       "paragraphs": [
         {
           "pageRef": "383.1",
@@ -7322,18 +7317,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 41,
-        "title": "Chapter 40—A Night on the Lake"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "Chapter 42—Tradition"
-      }
+      "basedOn": "This chapter is based on John 6:22-71."
     },
     {
       "chapterNumber": 43,
-      "chapterTitle": "Tradition",
+      "chapterTitle": "Chapter 42—Tradition",
+      "prevChapter": {
+        "number": 42,
+        "title": "Chapter 41—The Crisis in Galilee"
+      },
+      "nextChapter": {
+        "number": 44,
+        "title": "Chapter 43—Barriers Broken Down"
+      },
       "paragraphs": [
         {
           "pageRef": "395.1",
@@ -7420,18 +7416,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 42,
-        "title": "Chapter 41—The Crisis in Galilee"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "Chapter 43—Barriers Broken Down"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 44,
-      "chapterTitle": "Barriers Broken Down",
+      "chapterTitle": "Chapter 43—Barriers Broken Down",
+      "prevChapter": {
+        "number": 43,
+        "title": "Chapter 42—Tradition"
+      },
+      "nextChapter": {
+        "number": 45,
+        "title": "Chapter 44—The True Sign"
+      },
       "paragraphs": [
         {
           "pageRef": "399.1",
@@ -7525,18 +7522,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 43,
-        "title": "Chapter 42—Tradition"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "Chapter 44—The True Sign"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 45,
-      "chapterTitle": "The True Sign",
+      "chapterTitle": "Chapter 44—The True Sign",
+      "prevChapter": {
+        "number": 44,
+        "title": "Chapter 43—Barriers Broken Down"
+      },
+      "nextChapter": {
+        "number": 46,
+        "title": "Chapter 45—The Foreshadowing of the Cross"
+      },
       "paragraphs": [
         {
           "pageRef": "404.1",
@@ -7652,18 +7650,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 44,
-        "title": "Chapter 43—Barriers Broken Down"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "Chapter 45—The Foreshadowing of the Cross"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 46,
-      "chapterTitle": "The Foreshadowing of the Cross",
+      "chapterTitle": "Chapter 45—The Foreshadowing of the Cross",
+      "prevChapter": {
+        "number": 45,
+        "title": "Chapter 44—The True Sign"
+      },
+      "nextChapter": {
+        "number": 47,
+        "title": "Chapter 46—He Was Transfigured"
+      },
       "paragraphs": [
         {
           "pageRef": "410.1",
@@ -7864,18 +7863,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 45,
-        "title": "Chapter 44—The True Sign"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "Chapter 46—He Was Transfigured"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 47,
-      "chapterTitle": "He Was Transfigured",
+      "chapterTitle": "Chapter 46—He Was Transfigured",
+      "prevChapter": {
+        "number": 46,
+        "title": "Chapter 45—The Foreshadowing of the Cross"
+      },
+      "nextChapter": {
+        "number": 48,
+        "title": "Chapter 47—Ministry"
+      },
       "paragraphs": [
         {
           "pageRef": "419.1",
@@ -7954,18 +7954,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 46,
-        "title": "Chapter 45—The Foreshadowing of the Cross"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "Chapter 47—Ministry"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 48,
-      "chapterTitle": "Ministry",
+      "chapterTitle": "Chapter 47—Ministry",
+      "prevChapter": {
+        "number": 47,
+        "title": "Chapter 46—He Was Transfigured"
+      },
+      "nextChapter": {
+        "number": 49,
+        "title": "Chapter 48—Who Is the Greatest?"
+      },
       "paragraphs": [
         {
           "pageRef": "426.1",
@@ -8077,18 +8078,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 47,
-        "title": "Chapter 46—He Was Transfigured"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "Chapter 48—Who Is the Greatest?"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 49,
-      "chapterTitle": "Who Is the Greatest?",
+      "chapterTitle": "Chapter 48—Who Is the Greatest?",
+      "prevChapter": {
+        "number": 48,
+        "title": "Chapter 47—Ministry"
+      },
+      "nextChapter": {
+        "number": 50,
+        "title": "Chapter 49—At the Feast of Tabernacles"
+      },
       "paragraphs": [
         {
           "pageRef": "432.1",
@@ -8326,18 +8328,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 48,
-        "title": "Chapter 47—Ministry"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "Chapter 49—At the Feast of Tabernacles"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 50,
-      "chapterTitle": "At the Feast of Tabernacles",
+      "chapterTitle": "Chapter 49—At the Feast of Tabernacles",
+      "prevChapter": {
+        "number": 49,
+        "title": "Chapter 48—Who Is the Greatest?"
+      },
+      "nextChapter": {
+        "number": 51,
+        "title": "Chapter 50—Among Snares"
+      },
       "paragraphs": [
         {
           "pageRef": "447.1",
@@ -8473,18 +8476,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 49,
-        "title": "Chapter 48—Who Is the Greatest?"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "Chapter 50—Among Snares"
-      }
+      "basedOn": "This chapter is based on John 7 :1-15, 37-39."
     },
     {
       "chapterNumber": 51,
-      "chapterTitle": "Among Snares",
+      "chapterTitle": "Chapter 50—Among Snares",
+      "prevChapter": {
+        "number": 50,
+        "title": "Chapter 49—At the Feast of Tabernacles"
+      },
+      "nextChapter": {
+        "number": 52,
+        "title": "Chapter 51—“The Light of Life”"
+      },
       "paragraphs": [
         {
           "pageRef": "455.1",
@@ -8668,18 +8672,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 50,
-        "title": "Chapter 49—At the Feast of Tabernacles"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Chapter 51—“The Light of Life”"
-      }
+      "basedOn": "This chapter is based on John 7 :16-36, 40-53; 8:1-11."
     },
     {
       "chapterNumber": 52,
-      "chapterTitle": "“The Light of Life”",
+      "chapterTitle": "Chapter 51—“The Light of Life”",
+      "prevChapter": {
+        "number": 51,
+        "title": "Chapter 50—Among Snares"
+      },
+      "nextChapter": {
+        "number": 53,
+        "title": "Chapter 52—The Divine Shepherd"
+      },
       "paragraphs": [
         {
           "pageRef": "463.1",
@@ -8969,7 +8974,7 @@
         },
         {
           "pageRef": "474.4",
-          "text": "Jesus heard what had been done; and finding him soon after, He said, ��Dost thou believe on the Son of God?”",
+          "text": "Jesus heard what had been done; and finding him soon after, He said, “Dost thou believe on the Son of God?”",
           "targetVerses": []
         },
         {
@@ -8993,18 +8998,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 51,
-        "title": "Chapter 50—Among Snares"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "Chapter 52—The Divine Shepherd"
-      }
+      "basedOn": "This chapter is based on John 8:12-59; 9."
     },
     {
       "chapterNumber": 53,
-      "chapterTitle": "The Divine Shepherd",
+      "chapterTitle": "Chapter 52—The Divine Shepherd",
+      "prevChapter": {
+        "number": 52,
+        "title": "Chapter 51—“The Light of Life”"
+      },
+      "nextChapter": {
+        "number": 54,
+        "title": "Chapter 53—The Last Journey From Galilee"
+      },
       "paragraphs": [
         {
           "pageRef": "476.1",
@@ -9154,18 +9160,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Chapter 51—“The Light of Life”"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "Chapter 53—The Last Journey From Galilee"
-      }
+      "basedOn": "This chapter is based on John 10:1-30."
     },
     {
       "chapterNumber": 54,
-      "chapterTitle": "The Last Journey From Galilee",
+      "chapterTitle": "Chapter 53—The Last Journey From Galilee",
+      "prevChapter": {
+        "number": 53,
+        "title": "Chapter 52—The Divine Shepherd"
+      },
+      "nextChapter": {
+        "number": 55,
+        "title": "Chapter 54—The Good Samaritan"
+      },
       "paragraphs": [
         {
           "pageRef": "485.1",
@@ -9386,18 +9393,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 53,
-        "title": "Chapter 52—The Divine Shepherd"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Chapter 54—The Good Samaritan"
-      }
+      "basedOn": "This chapter is based on Luke 9:51-56; 10:1-24, The Last Journey From Galilee | (485) 486 THE DESIRE OF AGES in the divine character of Jesus, that had led His brothers to urge Him to present Himself publicly to the people at the Feast of Tabernacles."
     },
     {
       "chapterNumber": 55,
-      "chapterTitle": "The Good Samaritan",
+      "chapterTitle": "Chapter 54—The Good Samaritan",
+      "prevChapter": {
+        "number": 54,
+        "title": "Chapter 53—The Last Journey From Galilee"
+      },
+      "nextChapter": {
+        "number": 56,
+        "title": "Chapter 55—Not With Outward Show"
+      },
       "paragraphs": [
         {
           "pageRef": "497.1",
@@ -9550,18 +9558,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 54,
-        "title": "Chapter 53—The Last Journey From Galilee"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "Chapter 55—Not With Outward Show"
-      }
+      "basedOn": "This chapter is based on Luke 10 :25-37."
     },
     {
       "chapterNumber": 56,
-      "chapterTitle": "Not With Outward Show",
+      "chapterTitle": "Chapter 55—Not With Outward Show",
+      "prevChapter": {
+        "number": 55,
+        "title": "Chapter 54—The Good Samaritan"
+      },
+      "nextChapter": {
+        "number": 57,
+        "title": "Chapter 56—Blessing the Children"
+      },
       "paragraphs": [
         {
           "pageRef": "506.1",
@@ -9661,18 +9670,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Chapter 54—The Good Samaritan"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "Chapter 56—Blessing the Children"
-      }
+      "basedOn": "This chapter is based on Luke 17 :20-22, (506) | | SAN se FA 4 JA NOT WITH OUTWARD SHOW 507 could not comprehend the spiritual glory which He sought to reveal unto them."
     },
     {
       "chapterNumber": 57,
-      "chapterTitle": "Blessing the Children",
+      "chapterTitle": "Chapter 56—Blessing the Children",
+      "prevChapter": {
+        "number": 56,
+        "title": "Chapter 55—Not With Outward Show"
+      },
+      "nextChapter": {
+        "number": 58,
+        "title": "Chapter 57—“One Thing Thou Lackest”"
+      },
       "paragraphs": [
         {
           "pageRef": "511.1",
@@ -9780,18 +9790,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 56,
-        "title": "Chapter 55—Not With Outward Show"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "Chapter 57—“One Thing Thou Lackest”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 58,
-      "chapterTitle": "“One Thing Thou Lackest”",
+      "chapterTitle": "Chapter 57—“One Thing Thou Lackest”",
+      "prevChapter": {
+        "number": 57,
+        "title": "Chapter 56—Blessing the Children"
+      },
+      "nextChapter": {
+        "number": 59,
+        "title": "Chapter 58—“Lazarus, Come Forth”"
+      },
       "paragraphs": [
         {
           "pageRef": "518.1",
@@ -9889,18 +9900,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 57,
-        "title": "Chapter 56—Blessing the Children"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "Chapter 58—“Lazarus, Come Forth”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 59,
-      "chapterTitle": "“Lazarus, Come Forth”",
+      "chapterTitle": "Chapter 58—“Lazarus, Come Forth”",
+      "prevChapter": {
+        "number": 58,
+        "title": "Chapter 57—“One Thing Thou Lackest”"
+      },
+      "nextChapter": {
+        "number": 60,
+        "title": "Chapter 59—Priestly Plottings"
+      },
       "paragraphs": [
         {
           "pageRef": "524.1",
@@ -10124,18 +10136,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 58,
-        "title": "Chapter 57—“One Thing Thou Lackest”"
-      },
-      "nextChapter": {
-        "number": 60,
-        "title": "Chapter 59—Priestly Plottings"
-      }
+      "basedOn": "This chapter is based on Luke 10:38-42; John 11 :1-44."
     },
     {
       "chapterNumber": 60,
-      "chapterTitle": "Priestly Plottings",
+      "chapterTitle": "Chapter 59—Priestly Plottings",
+      "prevChapter": {
+        "number": 59,
+        "title": "Chapter 58—“Lazarus, Come Forth”"
+      },
+      "nextChapter": {
+        "number": 61,
+        "title": "Chapter 60—The Law of the New Kingdom"
+      },
       "paragraphs": [
         {
           "pageRef": "537.1",
@@ -10215,18 +10228,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 59,
-        "title": "Chapter 58—“Lazarus, Come Forth”"
-      },
-      "nextChapter": {
-        "number": 61,
-        "title": "Chapter 60—The Law of the New Kingdom"
-      }
+      "basedOn": "This chapter is based on John 11 :47-54."
     },
     {
       "chapterNumber": 61,
-      "chapterTitle": "The Law of the New Kingdom",
+      "chapterTitle": "Chapter 60—The Law of the New Kingdom",
+      "prevChapter": {
+        "number": 60,
+        "title": "Chapter 59—Priestly Plottings"
+      },
+      "nextChapter": {
+        "number": 62,
+        "title": "Chapter 61—Zacchaeus"
+      },
       "paragraphs": [
         {
           "pageRef": "547.1",
@@ -10355,18 +10369,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 60,
-        "title": "Chapter 59—Priestly Plottings"
-      },
-      "nextChapter": {
-        "number": 62,
-        "title": "Chapter 61—Zacchaeus"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 62,
-      "chapterTitle": "Zacchaeus",
+      "chapterTitle": "Chapter 61—Zacchaeus",
+      "prevChapter": {
+        "number": 61,
+        "title": "Chapter 60—The Law of the New Kingdom"
+      },
+      "nextChapter": {
+        "number": 63,
+        "title": "Chapter 62—The Feast at Simon’s House"
+      },
       "paragraphs": [
         {
           "pageRef": "552.1",
@@ -10475,18 +10490,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 61,
-        "title": "Chapter 60—The Law of the New Kingdom"
-      },
-      "nextChapter": {
-        "number": 63,
-        "title": "Chapter 62—The Feast at Simon’s House"
-      }
+      "basedOn": "This chapter is based on Luke 19:1-10."
     },
     {
       "chapterNumber": 63,
-      "chapterTitle": "The Feast at Simon’s House",
+      "chapterTitle": "Chapter 62—The Feast at Simon’s House",
+      "prevChapter": {
+        "number": 62,
+        "title": "Chapter 61—Zacchaeus"
+      },
+      "nextChapter": {
+        "number": 64,
+        "title": "Chapter 63—“Thy King Cometh”"
+      },
       "paragraphs": [
         {
           "pageRef": "557.1",
@@ -10717,18 +10733,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 62,
-        "title": "Chapter 61—Zacchaeus"
-      },
-      "nextChapter": {
-        "number": 64,
-        "title": "Chapter 63—“Thy King Cometh”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 64,
-      "chapterTitle": "“Thy King Cometh”",
+      "chapterTitle": "Chapter 63—“Thy King Cometh”",
+      "prevChapter": {
+        "number": 63,
+        "title": "Chapter 62—The Feast at Simon’s House"
+      },
+      "nextChapter": {
+        "number": 65,
+        "title": "Chapter 64—A Doomed People"
+      },
       "paragraphs": [
         {
           "pageRef": "569.1",
@@ -10929,18 +10946,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 63,
-        "title": "Chapter 62—The Feast at Simon’s House"
-      },
-      "nextChapter": {
-        "number": 65,
-        "title": "Chapter 64—A Doomed People"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 65,
-      "chapterTitle": "A Doomed People",
+      "chapterTitle": "Chapter 64—A Doomed People",
+      "prevChapter": {
+        "number": 64,
+        "title": "Chapter 63—“Thy King Cometh”"
+      },
+      "nextChapter": {
+        "number": 66,
+        "title": "Chapter 65—The Temple Cleansed Again"
+      },
       "paragraphs": [
         {
           "pageRef": "580.1",
@@ -11072,18 +11090,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 64,
-        "title": "Chapter 63—“Thy King Cometh”"
-      },
-      "nextChapter": {
-        "number": 66,
-        "title": "Chapter 65—The Temple Cleansed Again"
-      }
+      "basedOn": "This chapter is based on Mark 11:11-14, 20, 21; Matt."
     },
     {
       "chapterNumber": 66,
-      "chapterTitle": "The Temple Cleansed Again",
+      "chapterTitle": "Chapter 65—The Temple Cleansed Again",
+      "prevChapter": {
+        "number": 65,
+        "title": "Chapter 64—A Doomed People"
+      },
+      "nextChapter": {
+        "number": 67,
+        "title": "Chapter 66—Controversy"
+      },
       "paragraphs": [
         {
           "pageRef": "589.1",
@@ -11302,18 +11321,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 65,
-        "title": "Chapter 64—A Doomed People"
-      },
-      "nextChapter": {
-        "number": 67,
-        "title": "Chapter 66—Controversy"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 67,
-      "chapterTitle": "Controversy",
+      "chapterTitle": "Chapter 66—Controversy",
+      "prevChapter": {
+        "number": 66,
+        "title": "Chapter 65—The Temple Cleansed Again"
+      },
+      "nextChapter": {
+        "number": 68,
+        "title": "Chapter 67—Woes on the Pharisees"
+      },
       "paragraphs": [
         {
           "pageRef": "601.1",
@@ -11474,18 +11494,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 66,
-        "title": "Chapter 65—The Temple Cleansed Again"
-      },
-      "nextChapter": {
-        "number": 68,
-        "title": "Chapter 67—Woes on the Pharisees"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 68,
-      "chapterTitle": "Woes on the Pharisees",
+      "chapterTitle": "Chapter 67—Woes on the Pharisees",
+      "prevChapter": {
+        "number": 67,
+        "title": "Chapter 66—Controversy"
+      },
+      "nextChapter": {
+        "number": 69,
+        "title": "Chapter 68—In the Outer Court"
+      },
       "paragraphs": [
         {
           "pageRef": "610.1",
@@ -11677,18 +11698,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 67,
-        "title": "Chapter 66—Controversy"
-      },
-      "nextChapter": {
-        "number": 69,
-        "title": "Chapter 68—In the Outer Court"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 69,
-      "chapterTitle": "In the Outer Court",
+      "chapterTitle": "Chapter 68—In the Outer Court",
+      "prevChapter": {
+        "number": 68,
+        "title": "Chapter 67—Woes on the Pharisees"
+      },
+      "nextChapter": {
+        "number": 70,
+        "title": "Chapter 69—On the Mount of Olives"
+      },
       "paragraphs": [
         {
           "pageRef": "621.1",
@@ -11815,18 +11837,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 68,
-        "title": "Chapter 67—Woes on the Pharisees"
-      },
-      "nextChapter": {
-        "number": 70,
-        "title": "Chapter 69—On the Mount of Olives"
-      }
+      "basedOn": "This chapter is based on John 12:20-43."
     },
     {
       "chapterNumber": 70,
-      "chapterTitle": "On the Mount of Olives",
+      "chapterTitle": "Chapter 69—On the Mount of Olives",
+      "prevChapter": {
+        "number": 69,
+        "title": "Chapter 68—In the Outer Court"
+      },
+      "nextChapter": {
+        "number": 71,
+        "title": "Chapter 70—“The Least of These My Brethren”"
+      },
       "paragraphs": [
         {
           "pageRef": "627.1",
@@ -11837,7 +11860,7 @@
         },
         {
           "pageRef": "627.2",
-          "text": "As Christ’s attention was attracted to the magnificence of the temple, what must have been the unuttered thoughts of that Rejected One! The view before Him was indeed beautiful, but He said with sadness, I see it all. The buildings are indeed wonderful. You point to these walls as apparently indestructible; but listen to My words: The day will come when “there shall not be left one stone upon another, that shall not be thrown down.���",
+          "text": "As Christ’s attention was attracted to the magnificence of the temple, what must have been the unuttered thoughts of that Rejected One! The view before Him was indeed beautiful, but He said with sadness, I see it all. The buildings are indeed wonderful. You point to these walls as apparently indestructible; but listen to My words: The day will come when “there shall not be left one stone upon another, that shall not be thrown down.”",
           "targetVerses": []
         },
         {
@@ -12000,18 +12023,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 69,
-        "title": "Chapter 68—In the Outer Court"
-      },
-      "nextChapter": {
-        "number": 71,
-        "title": "Chapter 70—“The Least of These My Brethren”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 71,
-      "chapterTitle": "“The Least of These My Brethren”",
+      "chapterTitle": "Chapter 70—“The Least of These My Brethren”",
+      "prevChapter": {
+        "number": 70,
+        "title": "Chapter 69—On the Mount of Olives"
+      },
+      "nextChapter": {
+        "number": 72,
+        "title": "Chapter 71—A Servant of Servants"
+      },
       "paragraphs": [
         {
           "pageRef": "637.1",
@@ -12137,18 +12161,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 70,
-        "title": "Chapter 69—On the Mount of Olives"
-      },
-      "nextChapter": {
-        "number": 72,
-        "title": "Chapter 71—A Servant of Servants"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 72,
-      "chapterTitle": "A Servant of Servants",
+      "chapterTitle": "Chapter 71—A Servant of Servants",
+      "prevChapter": {
+        "number": 71,
+        "title": "Chapter 70—“The Least of These My Brethren”"
+      },
+      "nextChapter": {
+        "number": 73,
+        "title": "Chapter 72—“In Remembrance of Me”"
+      },
       "paragraphs": [
         {
           "pageRef": "642.1",
@@ -12316,18 +12341,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 71,
-        "title": "Chapter 70—“The Least of These My Brethren”"
-      },
-      "nextChapter": {
-        "number": 73,
-        "title": "Chapter 72—“In Remembrance of Me”"
-      }
+      "basedOn": "This chapter is based on Luke 22 :7-18, 24; John 13 :1-17."
     },
     {
       "chapterNumber": 73,
-      "chapterTitle": "“In Remembrance of Me”",
+      "chapterTitle": "Chapter 72—“In Remembrance of Me”",
+      "prevChapter": {
+        "number": 72,
+        "title": "Chapter 71—A Servant of Servants"
+      },
+      "nextChapter": {
+        "number": 74,
+        "title": "Chapter 73—“Let Not Your Heart Be Troubled”"
+      },
       "paragraphs": [
         {
           "pageRef": "652.1",
@@ -12508,18 +12534,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 72,
-        "title": "Chapter 71—A Servant of Servants"
-      },
-      "nextChapter": {
-        "number": 74,
-        "title": "Chapter 73—“Let Not Your Heart Be Troubled”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 74,
-      "chapterTitle": "“Let Not Your Heart Be Troubled”",
+      "chapterTitle": "Chapter 73—“Let Not Your Heart Be Troubled”",
+      "prevChapter": {
+        "number": 73,
+        "title": "Chapter 72—“In Remembrance of Me”"
+      },
+      "nextChapter": {
+        "number": 75,
+        "title": "Chapter 74—Gethsemane"
+      },
       "paragraphs": [
         {
           "pageRef": "662.1",
@@ -12729,7 +12756,7 @@
         },
         {
           "pageRef": "672.4",
-          "text": "“O praise the Lord, all ye nations:Praise Him, all ye people.For His merciful kindness is great toward us:And the truth of the Lord endureth forever.Praise ye the Lord.” Psalm 117.",
+          "text": "“O praise the Lord, all ye nations:\nPraise Him, all ye people.\nFor His merciful kindness is great toward us:\nAnd the truth of the Lord endureth forever.\nPraise ye the Lord.” Psalm 117.",
           "targetVerses": []
         },
         {
@@ -12885,18 +12912,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 73,
-        "title": "Chapter 72—“In Remembrance of Me”"
-      },
-      "nextChapter": {
-        "number": 75,
-        "title": "Chapter 74—Gethsemane"
-      }
+      "basedOn": "This chapter is based on John 13:31-38; 14-17, (662) | | | | | | LET NOT YOUR HEART BE TROUBLED 663 “Let not your heart be troubled,” He said; “ye believe in God, believe il also in Me."
     },
     {
       "chapterNumber": 75,
-      "chapterTitle": "Gethsemane",
+      "chapterTitle": "Chapter 74—Gethsemane",
+      "prevChapter": {
+        "number": 74,
+        "title": "Chapter 73—“Let Not Your Heart Be Troubled”"
+      },
+      "nextChapter": {
+        "number": 76,
+        "title": "Chapter 75—Before Annas and the Court of Caiaphas"
+      },
       "paragraphs": [
         {
           "pageRef": "685.1",
@@ -13098,18 +13126,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 74,
-        "title": "Chapter 73—“Let Not Your Heart Be Troubled”"
-      },
-      "nextChapter": {
-        "number": 76,
-        "title": "Chapter 75—Before Annas and the Court of Caiaphas"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 76,
-      "chapterTitle": "Before Annas and the Court of Caiaphas",
+      "chapterTitle": "Chapter 75—Before Annas and the Court of Caiaphas",
+      "prevChapter": {
+        "number": 75,
+        "title": "Chapter 74—Gethsemane"
+      },
+      "nextChapter": {
+        "number": 77,
+        "title": "Chapter 76—Judas"
+      },
       "paragraphs": [
         {
           "pageRef": "698.1",
@@ -13412,18 +13441,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 75,
-        "title": "Chapter 74—Gethsemane"
-      },
-      "nextChapter": {
-        "number": 77,
-        "title": "Chapter 76—Judas"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 77,
-      "chapterTitle": "Judas",
+      "chapterTitle": "Chapter 76—Judas",
+      "prevChapter": {
+        "number": 76,
+        "title": "Chapter 75—Before Annas and the Court of Caiaphas"
+      },
+      "nextChapter": {
+        "number": 78,
+        "title": "Chapter 77—In Pilate’s Judgment Hall"
+      },
       "paragraphs": [
         {
           "pageRef": "716.1",
@@ -13565,19 +13595,19 @@
           "text": "Later that same day, on the road from Pilate’s hall to Calvary, there came an interruption to the shouts and jeers of the wicked throng who were leading Jesus to the place of crucifixion. As they passed a retired spot, they saw at the foot of a lifeless tree, the body of Judas. It was a most revolting sight. His weight had broken the cord by which he had hanged himself to the tree. In falling, his body had been horribly mangled, and dogs were now devouring it. His remains were immediately buried out of sight; but there was less mockery among the throng, and many a pale face revealed the thoughts within. Retribution seemed already visiting those who were guilty of the blood of Jesus.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 76,
-        "title": "Chapter 75—Before Annas and the Court of Caiaphas"
-      },
-      "nextChapter": {
-        "number": 78,
-        "title": "Chapter 77—In Pilate’s Judgment Hall"
-      }
+      ]
     },
     {
       "chapterNumber": 78,
-      "chapterTitle": "In Pilate’s Judgment Hall",
+      "chapterTitle": "Chapter 77—In Pilate’s Judgment Hall",
+      "prevChapter": {
+        "number": 77,
+        "title": "Chapter 76—Judas"
+      },
+      "nextChapter": {
+        "number": 79,
+        "title": "Chapter 78—Calvary"
+      },
       "paragraphs": [
         {
           "pageRef": "723.1",
@@ -13983,18 +14013,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 77,
-        "title": "Chapter 76—Judas"
-      },
-      "nextChapter": {
-        "number": 79,
-        "title": "Chapter 78—Calvary"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 79,
-      "chapterTitle": "Calvary",
+      "chapterTitle": "Chapter 78—Calvary",
+      "prevChapter": {
+        "number": 78,
+        "title": "Chapter 77—In Pilate’s Judgment Hall"
+      },
+      "nextChapter": {
+        "number": 80,
+        "title": "Chapter 79—“It is Finished”"
+      },
       "paragraphs": [
         {
           "pageRef": "741.1",
@@ -14273,18 +14304,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 78,
-        "title": "Chapter 77—In Pilate’s Judgment Hall"
-      },
-      "nextChapter": {
-        "number": 80,
-        "title": "Chapter 79—“It is Finished”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 80,
-      "chapterTitle": "“It is Finished”",
+      "chapterTitle": "Chapter 79—“It is Finished”",
+      "prevChapter": {
+        "number": 79,
+        "title": "Chapter 78—Calvary"
+      },
+      "nextChapter": {
+        "number": 81,
+        "title": "Chapter 80—In Joseph’s Tomb"
+      },
       "paragraphs": [
         {
           "pageRef": "758.1",
@@ -14467,19 +14499,19 @@
           "text": "Well, then, might the angels rejoice as they looked upon the Saviour’s cross; for though they did not then understand all, they knew that the destruction of sin and Satan was forever made certain, that the redemption of man was assured, and that the universe was made eternally secure. Christ Himself fully comprehended the results of the sacrifice made upon Calvary. To all these He looked forward when upon the cross He cried out, “It is finished.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 79,
-        "title": "Chapter 78—Calvary"
-      },
-      "nextChapter": {
-        "number": 81,
-        "title": "Chapter 80—In Joseph’s Tomb"
-      }
+      ]
     },
     {
       "chapterNumber": 81,
-      "chapterTitle": "In Joseph’s Tomb",
+      "chapterTitle": "Chapter 80—In Joseph’s Tomb",
+      "prevChapter": {
+        "number": 80,
+        "title": "Chapter 79—“It is Finished”"
+      },
+      "nextChapter": {
+        "number": 82,
+        "title": "Chapter 81—“The Lord Is Risen”"
+      },
       "paragraphs": [
         {
           "pageRef": "769.1",
@@ -14668,19 +14700,19 @@
             "Psalm 2:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 80,
-        "title": "Chapter 79—“It is Finished”"
-      },
-      "nextChapter": {
-        "number": 82,
-        "title": "Chapter 81—“The Lord Is Risen”"
-      }
+      ]
     },
     {
       "chapterNumber": 82,
-      "chapterTitle": "“The Lord Is Risen”",
+      "chapterTitle": "Chapter 81—“The Lord Is Risen”",
+      "prevChapter": {
+        "number": 81,
+        "title": "Chapter 80—In Joseph’s Tomb"
+      },
+      "nextChapter": {
+        "number": 83,
+        "title": "Chapter 82—“Why Weepest Thou?”"
+      },
       "paragraphs": [
         {
           "pageRef": "779.1",
@@ -14818,18 +14850,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 81,
-        "title": "Chapter 80—In Joseph’s Tomb"
-      },
-      "nextChapter": {
-        "number": 83,
-        "title": "Chapter 82—“Why Weepest Thou?”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 83,
-      "chapterTitle": "“Why Weepest Thou?”",
+      "chapterTitle": "Chapter 82—“Why Weepest Thou?”",
+      "prevChapter": {
+        "number": 82,
+        "title": "Chapter 81—“The Lord Is Risen”"
+      },
+      "nextChapter": {
+        "number": 84,
+        "title": "Chapter 83—The Walk to Emmaus"
+      },
       "paragraphs": [
         {
           "pageRef": "788.1",
@@ -14943,18 +14976,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 82,
-        "title": "Chapter 81—“The Lord Is Risen”"
-      },
-      "nextChapter": {
-        "number": 84,
-        "title": "Chapter 83—The Walk to Emmaus"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 84,
-      "chapterTitle": "The Walk to Emmaus",
+      "chapterTitle": "Chapter 83—The Walk to Emmaus",
+      "prevChapter": {
+        "number": 83,
+        "title": "Chapter 82—“Why Weepest Thou?”"
+      },
+      "nextChapter": {
+        "number": 85,
+        "title": "Chapter 84—“Peace Be Unto You”"
+      },
       "paragraphs": [
         {
           "pageRef": "795.1",
@@ -15043,18 +15077,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 83,
-        "title": "Chapter 82—“Why Weepest Thou?”"
-      },
-      "nextChapter": {
-        "number": 85,
-        "title": "Chapter 84—“Peace Be Unto You”"
-      }
+      "basedOn": "This chapter is based on Luke 24 :13-33."
     },
     {
       "chapterNumber": 85,
-      "chapterTitle": "“Peace Be Unto You”",
+      "chapterTitle": "Chapter 84—“Peace Be Unto You”",
+      "prevChapter": {
+        "number": 84,
+        "title": "Chapter 83—The Walk to Emmaus"
+      },
+      "nextChapter": {
+        "number": 86,
+        "title": "Chapter 85—By the Sea Once More"
+      },
       "paragraphs": [
         {
           "pageRef": "802.1",
@@ -15174,18 +15209,19 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 84,
-        "title": "Chapter 83—The Walk to Emmaus"
-      },
-      "nextChapter": {
-        "number": 86,
-        "title": "Chapter 85—By the Sea Once More"
-      }
+      "basedOn": "This chapter is based on Luke 24 233-48; John 20:19-29, (802) PEACE BE UNTO YOU 803 footstep has been heard."
     },
     {
       "chapterNumber": 86,
-      "chapterTitle": "By the Sea Once More",
+      "chapterTitle": "Chapter 85—By the Sea Once More",
+      "prevChapter": {
+        "number": 85,
+        "title": "Chapter 84—“Peace Be Unto You”"
+      },
+      "nextChapter": {
+        "number": 87,
+        "title": "Chapter 86—Go Teach All Nations"
+      },
       "paragraphs": [
         {
           "pageRef": "809.1",
@@ -15333,18 +15369,19 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 85,
-        "title": "Chapter 84—“Peace Be Unto You”"
-      },
-      "nextChapter": {
-        "number": 87,
-        "title": "Chapter 86—Go Teach All Nations"
-      }
+      "basedOn": "This chapter is based on John 21 :1-22."
     },
     {
       "chapterNumber": 87,
-      "chapterTitle": "Go Teach All Nations",
+      "chapterTitle": "Chapter 86—Go Teach All Nations",
+      "prevChapter": {
+        "number": 86,
+        "title": "Chapter 85—By the Sea Once More"
+      },
+      "nextChapter": {
+        "number": 88,
+        "title": "Chapter 87—“To My Father, and Your Father”"
+      },
       "paragraphs": [
         {
           "pageRef": "818.1",
@@ -15584,18 +15621,15 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 86,
-        "title": "Chapter 85—By the Sea Once More"
-      },
-      "nextChapter": {
-        "number": 88,
-        "title": "Chapter 87—“To My Father, and Your Father”"
-      }
+      "basedOn": "This chapter is based on Matt."
     },
     {
       "chapterNumber": 88,
-      "chapterTitle": "“To My Father, and Your Father”",
+      "chapterTitle": "Chapter 87—“To My Father, and Your Father”",
+      "prevChapter": {
+        "number": 87,
+        "title": "Chapter 86—Go Teach All Nations"
+      },
       "paragraphs": [
         {
           "pageRef": "829.1",
@@ -15673,7 +15707,7 @@
         },
         {
           "pageRef": "833.4",
-          "text": "“Lift up your heads, O ye gates; And be ye lift up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“Lift up your heads, O ye gates;\nAnd be ye lift up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -15693,7 +15727,7 @@
         },
         {
           "pageRef": "833.8",
-          "text": "“The Lord strong and mighty, The Lord mighty in battle! Lift up your heads, O ye gates; Even lift them up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“The Lord strong and mighty,\nThe Lord mighty in battle!\nLift up your heads, O ye gates;\nEven lift them up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -15703,7 +15737,7 @@
         },
         {
           "pageRef": "833.10",
-          "text": "“The Lord of hosts; He is the King of glory.” Psalm 24:7-10.",
+          "text": "“The Lord of hosts;\nHe is the King of glory.” Psalm 24:7-10.",
           "targetVerses": [
             "Psalm 24:7"
           ]
@@ -15757,10 +15791,7 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 87,
-        "title": "Chapter 86—Go Teach All Nations"
-      }
+      "basedOn": "This chapter is based on Luke 24:50-53; Acts 1:9-12."
     }
   ]
 }

@@ -5,9 +5,9 @@ const https = require('https');
 function fetchUrl(url) {
   return new Promise((resolve, reject) => {
     https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' } }, (res) => {
-      let data = '';
-      res.on('data', chunk => data += chunk);
-      res.on('end', () => resolve(data));
+      const chunks = [];
+      res.on('data', chunk => chunks.push(chunk));
+      res.on('end', () => resolve(Buffer.concat(chunks).toString('utf8')));
     }).on('error', reject);
   });
 }
@@ -15,6 +15,7 @@ function fetchUrl(url) {
 function cleanHtml(html) {
   return html
     .replace(/<span class="egw_refcode"[\s\S]*?<\/span>/gi, '')
+    .replace(/<br\s*\/?>/gi, '\n')
     .replace(/<[^>]+>/g, '')
     .replace(/&quot;/g, '"')
     .replace(/&amp;/g, '&')
@@ -23,9 +24,15 @@ function cleanHtml(html) {
     .replace(/&lsquo;/g, "'")
     .replace(/&ldquo;/g, '"')
     .replace(/&rdquo;/g, '"')
+    .replace(/&#x2019;/gi, "'")
+    .replace(/&#x2018;/gi, "'")
+    .replace(/&#x201c;/gi, '"')
+    .replace(/&#x201d;/gi, '"')
     .replace(/&mdash;/g, '—')
     .replace(/&hellip;/g, '...')
-    .replace(/\s+/g, ' ')
+    .replace(/[ \t]+/g, ' ')
+    .replace(/\n[ \t]+/g, '\n')
+    .replace(/\n{2,}/g, '\n')
     .trim();
 }
 
@@ -62,13 +69,15 @@ async function downloadBook(bookMeta) {
   const tocUrl = `https://m.egwwritings.org/en/book/${bookMeta.id}/toc`;
   const tocHtml = await fetchUrl(tocUrl);
 
-  const tocRegex = /<li[^>]*><a[^>]*href="\/en\/book\/([^"]+)"[^>]*>([^<]+)<\/a><\/li>/g;
+  const tocRegex = /<a[^>]*href="\/en\/book\/(\d+\.\d+)"[^>]*>([^<]+)<\/a>/g;
   const chapterLinks = [];
+  const seenParams = new Set();
   let tMatch;
   while ((tMatch = tocRegex.exec(tocHtml)) !== null) {
     const pageParam = tMatch[1]; // e.g. "108.7"
     const rawTitle = cleanHtml(tMatch[2]);
-    // Skip preface/contents if you only want chapters, or keep all
+    if (pageParam.endsWith('.0') || rawTitle === 'Read' || seenParams.has(pageParam)) continue;
+    seenParams.add(pageParam);
     chapterLinks.push({ pageParam, title: rawTitle });
   }
 
@@ -87,64 +96,148 @@ async function downloadBook(bookMeta) {
   for (let cIdx = 0; cIdx < chapterLinks.length; cIdx++) {
     const cLink = chapterLinks[cIdx];
     const chapterNumber = cIdx + 1;
-    const url = `https://m.egwwritings.org/en/book/${cLink.pageParam}`;
+    const nextChapterParam = cIdx < chapterLinks.length - 1 ? chapterLinks[cIdx + 1].pageParam : null;
     process.stdout.write(`  [${chapterNumber}/${chapterLinks.length}] ${cLink.title.slice(0, 30)}... `);
 
+    const paragraphs = [];
+    const visitedParams = new Set();
+    let currentParam = cLink.pageParam;
+    let subPageCount = 0;
+    let pendingChapterTitle = null;
+    let pendingSubHeading = null;
+
     try {
-      const pageHtml = await fetchUrl(url);
-      const paraRegex = /<p[^>]*class="[^"]*egw_content_wrapper[^"]*"[^>]*data-refcode="([A-Za-z0-9]+)\s+([^"]+)"[^>]*>([\s\S]*?)<\/p>/gi;
-      const paragraphs = [];
-      let pMatch;
+      while (currentParam && !visitedParams.has(currentParam)) {
+        visitedParams.add(currentParam);
+        subPageCount++;
+        const url = `https://m.egwwritings.org/en/book/${currentParam}`;
+        const pageHtml = await fetchUrl(url);
+        const blockRegex = /<(h[2-5]|p)[^>]*class="[^"]*egw_content_wrapper[^"]*"([^>]*)>([\s\S]*?)<\/\1>/gi;
+        let bMatch;
 
-      while ((pMatch = paraRegex.exec(pageHtml)) !== null) {
-        const pageRef = pMatch[2].trim();
-        const text = cleanHtml(pMatch[3]);
-        if (text.length > 10) {
-          const targetVerses = extractTargetVerses(text);
-          paragraphs.push({
-            pageRef,
-            text,
-            targetVerses
-          });
+        while ((bMatch = blockRegex.exec(pageHtml)) !== null) {
+          const tag = bMatch[1].toLowerCase();
+          const attrs = bMatch[2];
+          const inner = bMatch[3];
 
-          // Add to verse index entries
-          for (const vRef of targetVerses) {
-            verseIndexEntries.push({
-              verse: vRef,
-              comment: {
-                id: `${bookMeta.code}-${pageRef.replace('.', '-')}`,
-                sourceBook: bookMeta.title,
-                sourceAbbrev: bookMeta.abbrev,
-                year: bookMeta.year,
-                pageRef,
-                chapterNumber,
-                chapterTitle: cLink.title,
-                paragraphText: text,
-                targetVerses
+          if (tag.startsWith('h')) {
+            const headingText = cleanHtml(inner);
+            if (headingText && headingText !== cLink.title) {
+              if (/^Chapter\s+\d+/i.test(headingText)) {
+                pendingChapterTitle = headingText;
+              } else {
+                pendingSubHeading = headingText;
               }
-            });
+            }
+            continue;
           }
+
+          const refMatch = attrs.match(/data-refcode="([A-Za-z0-9]+)\s+([^"]+)"/i);
+          const pageRef = refMatch ? refMatch[2].trim() : '';
+          const text = cleanHtml(inner);
+          if (text.length > 0 && !/^\[See Appendix\.?\]$/i.test(text) && !/^[\*\s]{3,}$/.test(text)) {
+            const targetVerses = extractTargetVerses(text);
+            const paraObj = {
+              pageRef,
+              text,
+              targetVerses
+            };
+            if (pendingChapterTitle) {
+              paraObj.chapterHeading = pendingChapterTitle;
+              pendingChapterTitle = null;
+            }
+            if (pendingSubHeading) {
+              paraObj.subHeading = pendingSubHeading;
+              pendingSubHeading = null;
+            }
+            paragraphs.push(paraObj);
+
+            // Add to verse index entries (only when pageRef exists)
+            if (pageRef) {
+              for (const vRef of targetVerses) {
+                verseIndexEntries.push({
+                  verse: vRef,
+                  comment: {
+                    id: `${bookMeta.code}-${pageRef.replace('.', '-')}`,
+                    sourceBook: bookMeta.title,
+                    sourceAbbrev: bookMeta.abbrev,
+                    year: bookMeta.year,
+                    pageRef,
+                    chapterNumber,
+                    chapterTitle: cLink.title,
+                    paragraphText: text,
+                    targetVerses
+                  }
+                });
+              }
+            }
+          }
+        }
+
+        const nextMatch = pageHtml.match(/href="\/en\/book\/([^"]+)"[^>]*>[^<]*Next/i)
+          || pageHtml.match(/class="[^"]*next[^"]*"[^>]*href="\/en\/book\/([^"]+)"/i);
+        const nextParam = nextMatch ? nextMatch[1] : null;
+
+        if (nextParam && nextParam !== nextChapterParam && !visitedParams.has(nextParam)) {
+          currentParam = nextParam;
+          await new Promise(r => setTimeout(r, 500));
+        } else {
+          break;
         }
       }
 
       const prevChapter = cIdx > 0 ? { number: cIdx, title: chapterLinks[cIdx - 1].title } : undefined;
       const nextChapter = cIdx < chapterLinks.length - 1 ? { number: cIdx + 2, title: chapterLinks[cIdx + 1].title } : undefined;
 
-      bookData.chapters.push({
-        chapterNumber,
-        chapterTitle: cLink.title,
-        prevChapter,
-        nextChapter,
-        paragraphs
-      });
+      // If this section contains nested "Chapter N..." headings,
+      // split them into individual top-level chapters.
+      const hasNestedChapters = paragraphs.some(p => p.chapterHeading || (p.subHeading && /^Chapter\s+\d+/i.test(p.subHeading)));
+      if (hasNestedChapters) {
+        let currentTitle = cLink.title;
+        let currentParas = [];
+        for (const p of paragraphs) {
+          const chHeading = p.chapterHeading || (p.subHeading && /^Chapter\s+\d+/i.test(p.subHeading) ? p.subHeading : null);
+          if (chHeading) {
+            if (currentParas.length > 0) {
+              bookData.chapters.push({
+                chapterNumber: bookData.chapters.length + 1,
+                chapterTitle: currentTitle,
+                paragraphs: currentParas
+              });
+            }
+            currentTitle = chHeading;
+            const { chapterHeading, ...rest } = p;
+            if (rest.subHeading === chHeading) delete rest.subHeading;
+            currentParas = [rest];
+          } else {
+            const { chapterHeading, ...rest } = p;
+            currentParas.push(rest);
+          }
+        }
+        if (currentParas.length > 0) {
+          bookData.chapters.push({
+            chapterNumber: bookData.chapters.length + 1,
+            chapterTitle: currentTitle,
+            paragraphs: currentParas
+          });
+        }
+      } else {
+        bookData.chapters.push({
+          chapterNumber: bookData.chapters.length + 1,
+          chapterTitle: cLink.title,
+          prevChapter,
+          nextChapter,
+          paragraphs
+        });
+      }
 
-      console.log(`(${paragraphs.length} paras)`);
+      console.log(`(${paragraphs.length} paras, ${subPageCount} pages)`);
     } catch (err) {
       console.log(`❌ Error: ${err.message}`);
     }
 
     // Gentle delay to respect server
-    await new Promise(r => setTimeout(r, 200));
+    await new Promise(r => setTimeout(r, 600));
   }
 
   // Save book JSON file

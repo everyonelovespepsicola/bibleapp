@@ -6,57 +6,16 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Education",
-      "paragraphs": [
-        {
-          "pageRef": "7.1",
-          "text": "It is rare, indeed, for a book devoted to the subject of education to be read so widely or to endure so well the tests of changing times as has the present work now appearing in this new, popular form. The fundamental principles clearly unfolded in this volume have for many decades made it the handbook of tens of thousands of parents and teachers. Now, to further augment its already wide distribution and reading, it is published as one of the Christian Home Library volumes, but without change in wording or paging.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.2",
-          "text": "Every person must face the practical realities of life—its opportunities, its responsibilities, its defeats, and its successes. How he is to meet these experiences, whether he is to become master or victim of circumstances, depends largely upon his preparation to cope with them—his education.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.3",
-          "text": "True education is well defined as the harmonious development of all the faculties—a full and adequate preparation for this life and the future eternal life. It is in the early years in the home and in the formal schoolwork that the mind develops, a pattern of living is established, and character is formed.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "7.4",
-          "text": "Keenly discerning the relative and lasting values of what constitutes true education in its broadest sense, the author of this book points the way to their realization. An education in which the mental faculties are properly developed is clearly outlined. An education in which the hands are skilled in useful trades is emphasized. An education which recognizes God as the source of all wisdom and understanding is earnestly recommended.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.1",
-          "text": "The motivating objective of the author in her extensive writings upon the subject of education was that youth on the threshold of life might be ready to take their place as good citizens, well prepared for the practical experiences of living, fully developed physically, God-fearing, with characters untarnished and hearts true to principle. This volume is the paramount work in this group of writings in which are set forth principles essential to the understanding of those who guide the youth in the home and in the school.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.2",
-          "text": "The writer of these pages was a friend of young men and women. She was for many years in close touch with institutions of learning and was well acquainted with the problems of youth in preparation for their lifework. Above all, she was endued with more than ordinary knowledge and skill as a writer and speaker.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.3",
-          "text": "Concerned as it is with great guiding principles, and not with the details of curriculum or the merits of differing educational systems, the influence of this volume has been world wide, with editions published in a number of the leading languages of other continents. That this new American printing may still more widely disseminate the great principles of character education is the ardent hope of the publishers and—",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "8.4",
-          "text": "Education Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Foreword",
       "nextChapter": {
         "number": 2,
-        "title": "Chapter 1—Source and Aim of True Education"
-      }
+        "title": "First Principles"
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Source and Aim of True Education",
+      "chapterTitle": "Chapter 1—Source and Aim of True Education",
       "paragraphs": [
         {
           "pageRef": "13.1",
@@ -155,7 +114,7 @@
         },
         {
           "pageRef": "18.3",
-          "text": "“It cannot be gotten for gold,Neither shall silver be weighed for the price thereof.It cannot be valued with the gold of Ophir,With the precious onyx, or the sapphire.The gold and the crystal cannot equal itAnd the exchange of it shall not be for jewels of fine gold.No mention shall be made of coral, or of pearls:For the price of wisdom is above rubies.” Job 28:15-18.",
+          "text": "“It cannot be gotten for gold,\nNeither shall silver be weighed for the price thereof.\nIt cannot be valued with the gold of Ophir,\nWith the precious onyx, or the sapphire.\nThe gold and the crystal cannot equal it\nAnd the exchange of it shall not be for jewels of fine gold.\nNo mention shall be made of coral, or of pearls:\nFor the price of wisdom is above rubies.” Job 28:15-18.",
           "targetVerses": [
             "Job 28:15"
           ]
@@ -170,19 +129,11 @@
           "text": "He who co-operates with the divine purpose in imparting to the youth a knowledge of God, and molding the character into harmony with His, does a high and noble work. As he awakens a desire to reach God’s ideal, he presents an education that is as high as heaven and as broad as the universe; an education that cannot be completed in this life, but that will be continued in the life to come; an education that secures to the successful student his passport from the preparatory school of earth to the higher grade, the school above.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Education"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Eden School"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "The Eden School",
+      "chapterTitle": "Chapter 2—The Eden School",
       "paragraphs": [
         {
           "pageRef": "20.1",
@@ -241,19 +192,11 @@
             "Exodus 34:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Source and Aim of True Education"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Knowledge of Good and Evil"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Knowledge of Good and Evil",
+      "chapterTitle": "Chapter 3—The Knowledge of Good and Evil",
       "paragraphs": [
         {
           "pageRef": "23.1",
@@ -349,19 +292,11 @@
           "text": "As far as evil extends, the voice of our Father is heard, bidding His children see in its results the nature of sin, warning them to forsake the evil, and inviting them to receive the good.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—The Eden School"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Relation of Education to Redemption"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Relation of Education to Redemption",
+      "chapterTitle": "Chapter 4—Relation of Education to Redemption",
       "paragraphs": [
         {
           "pageRef": "28.1",
@@ -419,19 +354,11 @@
             "Psalm 111:8"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Knowledge of Good and Evil"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Education of Israel"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "The Education of Israel",
+      "chapterTitle": "Chapter 5—The Education of Israel",
       "paragraphs": [
         {
           "pageRef": "33.1",
@@ -678,19 +605,11 @@
           "text": "A knowledge of God, fellowship with Him in study and in labor, likeness to Him in character, were to be the source, the means, and the aim of Israel’s education—the education imparted by God to the parents, and by them to be given to their children.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Relation of Education to Redemption"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—The Schools of the Prophets"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "The Schools of the Prophets",
+      "chapterTitle": "Chapter 6—The Schools of the Prophets",
       "paragraphs": [
         {
           "pageRef": "45.1",
@@ -784,19 +703,11 @@
             "1 Corinthians 10:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—The Education of Israel"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Lives of Great Men"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Lives of Great Men",
+      "chapterTitle": "Chapter 7—Lives of Great Men",
       "paragraphs": [
         {
           "pageRef": "51.1",
@@ -847,7 +758,7 @@
         },
         {
           "pageRef": "53.3",
-          "text": "“Joseph is a fruitful bough,Even a fruitful bough by a well;Whose branches run over the wall:The archers have sorely grieved him,And shot at him, and hated him:But his bow abode in strength,And the arms of his hands were made strongBy the hands of the mighty God of Jacob; ...Even by the God of thy father, who shall help thee;And by the Almighty, who shall bless theeWith blessings of heaven above,Blessings of the deep that lieth under: ...The blessings of thy father have prevailedAbove the blessings of my progenitorsUnto the utmost bound of the everlasting hills:They shall be on the head of Joseph,And on the crown of the head of him that was separatefrom his brethren.” Genesis 49:22-26.",
+          "text": "“Joseph is a fruitful bough,\nEven a fruitful bough by a well;\nWhose branches run over the wall:\nThe archers have sorely grieved him,\nAnd shot at him, and hated him:\nBut his bow abode in strength,\nAnd the arms of his hands were made strong\nBy the hands of the mighty God of Jacob; ...\nEven by the God of thy father, who shall help thee;\nAnd by the Almighty, who shall bless thee\nWith blessings of heaven above,\nBlessings of the deep that lieth under: ...\nThe blessings of thy father have prevailed\nAbove the blessings of my progenitors\nUnto the utmost bound of the everlasting hills:\nThey shall be on the head of Joseph,\nAnd on the crown of the head of him that was separate\nfrom his brethren.” Genesis 49:22-26.",
           "targetVerses": [
             "Genesis 49:22"
           ]
@@ -859,13 +770,14 @@
         },
         {
           "pageRef": "54.2",
-          "text": "“The arms of his hands were made strongBy the hands of the mighty God of Jacob.”",
+          "text": "“The arms of his hands were made strong\nBy the hands of the mighty God of Jacob.”",
           "targetVerses": []
         },
         {
           "pageRef": "54.3",
           "text": "Daniel and his companions in Babylon were, in their youth, apparently more favored of fortune than was Joseph in the earlier years of his life in Egypt; yet they were subjected to tests of character scarcely less severe. From the comparative simplicity of their Judean home these youth of royal line were transported to the most magnificent of cities, to the court of its greatest monarch, and were singled out to be trained for the king’s special service. Strong were the temptations surrounding them in that corrupt and luxurious court. The fact that they, the worshipers of Jehovah, were captives to Babylon; that the vessels of God’s house had been placed in the temple of the gods of Babylon; that the king of Israel was himself a prisoner in the hands of the Babylonians, was boastfully cited by the victors as evidence that their religion and customs were superior to the religion and customs of the Hebrews. Under such circumstances, through the very humiliations that Israel’s departure from His commandments had invited, God gave to Babylon evidence of His supremacy, of the holiness of His requirements, and of the sure result of obedience. And this testimony He gave, as alone it could be given, through those who still held fast their loyalty.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Daniel, an Ambassador of Heaven"
         },
         {
           "pageRef": "54.4",
@@ -903,7 +815,8 @@
         {
           "pageRef": "56.2",
           "text": "By their wisdom and justice, by the purity and benevolence of their daily life, by their devotion to the interests of the people,—and they, idolaters,—Joseph and Daniel proved themselves true to the principles of their early training, true to Him whose representatives they were. These men, both in Egypt and in Babylon, the whole nation honored; and in them a heathen people, and all the nations with which they were connected, beheld an illustration of the goodness and beneficence of God, an illustration of the love of Christ.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "True and Honest Men"
         },
         {
           "pageRef": "57.1",
@@ -938,7 +851,8 @@
         {
           "pageRef": "58.2",
           "text": "The early years of the prophet Elisha were passed in the quietude of country life, under the teaching of God and nature and the discipline of useful work. In a time of almost universal apostasy his father’s household were among the number who had not bowed the knee to Baal. Theirs was a home where God was honored and where faithfulness to duty was the rule of daily life.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Elisha, Faithful in Little Things"
         },
         {
           "pageRef": "58.3",
@@ -1001,7 +915,8 @@
         {
           "pageRef": "61.2",
           "text": "Younger than Joseph or Daniel was Moses when removed from the sheltering care of his childhood home; yet already the same agencies that shaped their lives had molded his. Only twelve years did he spend with his Hebrew kindred; but during these years was laid the foundation of his greatness; it was laid by the hand of one little known to fame.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Moses, Powerful Through Faith"
         },
         {
           "pageRef": "61.3",
@@ -1070,7 +985,8 @@
         {
           "pageRef": "64.3",
           "text": "With the faith and experience of the Galilean disciples who had companied with Jesus were united, in the work of the gospel, the fiery vigor and intellectual power of a rabbi of Jerusalem. A Roman citizen, born in a Gentile city; a Jew, not only by descent but by lifelong training, patriotic devotion, and religious faith; educated in Jerusalem by the most eminent of the rabbis, and instructed in all the laws and traditions of the fathers, Saul of Tarsus shared to the fullest extent the pride and the prejudices of his nation. While still a young man, he became an honored member of the Sanhedrin. He was looked upon as a man of promise, a zealous defender of the ancient faith.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Paul, Joyful in Service"
         },
         {
           "pageRef": "64.4",
@@ -1213,19 +1129,11 @@
           "text": "What is it worth to any life to have been God’s instrument in setting in motion such influences of blessing? What will it be worth in eternity to witness the results of such a lifework?",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—The Schools of the Prophets"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Teacher Sent From God"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Teacher Sent From God",
+      "chapterTitle": "Chapter 8—The Teacher Sent From God",
       "paragraphs": [
         {
           "pageRef": "73.1",
@@ -1492,19 +1400,11 @@
             "John 7:37"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Lives of Great Men"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—An Illustration of His Methods"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "An Illustration of His Methods",
+      "chapterTitle": "Chapter 9—An Illustration of His Methods",
       "paragraphs": [
         {
           "pageRef": "84.1",
@@ -1548,7 +1448,8 @@
         {
           "pageRef": "86.2",
           "text": "Of the twelve disciples, four were to act a leading part, each in a distinct line. In preparation for this, Christ taught them, foreseeing all. James, destined to swift-coming death by the sword; John, longest of the brethren to follow his Master in labor and persecution; Peter, the pioneer in breaking through the barriers of ages, and teaching the heathen world; and Judas, in service capable of pre-eminence above his brethren, yet brooding in his soul purposes of whose ripening he little dreamed—these were the objects of Christ’s greatest solicitude and the recipients of His most frequent and careful instruction.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Transforming Power of Christ"
         },
         {
           "pageRef": "87.1",
@@ -1573,7 +1474,8 @@
         {
           "pageRef": "88.1",
           "text": "The history of no one of the disciples better illustrates Christ’s method of training than does the history of Peter. Bold, aggressive, and self-confident, quick to perceive and forward to act, prompt in retaliation yet generous in forgiving, Peter often erred, and often received reproof. Nor were his warmhearted loyalty and devotion to Christ the less decidedly recognized and commended. Patiently, with discriminating love, the Saviour dealt with His impetuous disciple, seeking to check his self-confidence, and to teach him humility, obedience, and trust.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "From Weakness to Strength"
         },
         {
           "pageRef": "88.2",
@@ -1653,7 +1555,8 @@
         {
           "pageRef": "91.2",
           "text": "Jesus reproved His disciples, He warned and cautioned them; but John and Peter and their brethren did not leave Him. Notwithstanding the reproofs, they chose to be with Jesus. And the Saviour did not, because of their errors, withdraw from them. He takes men as they are, with all their faults and weaknesses, and trains them for His service, if they will be disciplined and taught by Him.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "A Lesson in Love"
         },
         {
           "pageRef": "91.3",
@@ -1689,7 +1592,7 @@
         },
         {
           "pageRef": "93.1",
-          "text": "“Many waters cannot quench love,Neither can the floods drown it;”“For love is strong as death.” Song of Solomon 8:7, 6.",
+          "text": "“Many waters cannot quench love,\nNeither can the floods drown it;”\n“For love is strong as death.” Song of Solomon 8:7, 6.",
           "targetVerses": [
             "Song of Solomon 8:7"
           ]
@@ -1778,19 +1681,11 @@
           "text": "The presence of the same guide in educational work today will produce the same results as of old. This is the end to which true education tends; this is the work that God designs it to accomplish.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Teacher Sent From God"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—God in Nature"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "God in Nature",
+      "chapterTitle": "Chapter 10—God in Nature",
       "paragraphs": [
         {
           "pageRef": "99.1",
@@ -1841,19 +1736,11 @@
             "Jeremiah 29:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—An Illustration of His Methods"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—Lessons of Life"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Lessons of Life",
+      "chapterTitle": "Chapter 11—Lessons of Life",
       "paragraphs": [
         {
           "pageRef": "102.1",
@@ -1881,7 +1768,8 @@
           "targetVerses": [
             "Luke 22:27",
             "Hebrews 1:14"
-          ]
+          ],
+          "subHeading": "The Law of Ministry"
         },
         {
           "pageRef": "103.3",
@@ -1898,7 +1786,8 @@
         {
           "pageRef": "104.1",
           "text": "Of the almost innumerable lessons taught in the varied processes of growth, some of the most precious are conveyed in the Saviour’s parable of the growing seed. It has lessons for old and young.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Sowing in Faith"
         },
         {
           "pageRef": "104.2",
@@ -2017,7 +1906,8 @@
           "text": "The lesson of seed sowing teaches liberality. “He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.” 2 Corinthians 9:6.",
           "targetVerses": [
             "2 Corinthians 9:6"
-          ]
+          ],
+          "subHeading": "Life Through Death"
         },
         {
           "pageRef": "109.5",
@@ -2065,19 +1955,11 @@
           "text": "In the cultivation of the soil the thoughtful worker will find that treasures little dreamed of are opening up before him. No one can succeed in agriculture or gardening without attention to the laws involved. The special needs of every variety of plant must be studied. Different varieties require different soil and cultivation, and compliance with the laws governing each is the condition of success. The attention required in transplanting, that not even a root fiber shall be crowded or misplaced, the care of the young plants, the pruning and watering, the shielding from frost at night and sun by day, keeping out weeds, disease, and insect pests, the training and arranging, not only teach important lessons concerning the development of character, but the work itself is a means of development. In cultivating carefulness, patience, attention to detail, obedience to law, it imparts a most essential training. The constant contact with the mystery of life and the loveliness of nature, as well as the tenderness called forth in ministering to these beautiful objects of God’s creation, tends to quicken the mind and refine and elevate the character; and the lessons taught prepare the worker to deal more successfully with other minds.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—God in Nature"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—Other Object Lessons"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Other Object Lessons",
+      "chapterTitle": "Chapter 12—Other Object Lessons",
       "paragraphs": [
         {
           "pageRef": "113.1",
@@ -2138,7 +2020,8 @@
         {
           "pageRef": "115.4",
           "text": "The stars also have a message of good cheer for every human being. In those hours that come to all, when the heart is faint and temptation presses sore; when obstacles seem insurmountable, life’s aims impossible of achievement, its fair promises like apples of Sodom; where, then, can such courage and steadfastness be found as in that lesson which God has bidden us learn from the stars in their untroubled course?",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Message of the Stars"
         },
         {
           "pageRef": "115.5",
@@ -2161,7 +2044,7 @@
         },
         {
           "pageRef": "116.3",
-          "text": "The wide, deep river, that offers a highway for the traffic and travel of nations, is valued as a world-wide benefit; but what of the little rills that help to form this noble stream? Were it not for them, the river would disappear. Upon them its very existence depends. So men called to lead in some great work are honored as if its success were due to them alone; but that success required the faithful co-operation of humbler workers almost without number—workers of whom the world knows nothing. Tasks uncommended, labor without recognition, is the lot of most of the world’s toilers. And in such a lot many are filled with discontent. They feel that life is wasted. But the little rill that makes its noiseless way through grove and meadow, bearing health and fertility and beauty, is as useful in its way as the broad river. And in contributing to the river���s life, it helps achieve that which alone it could never have accomplished.",
+          "text": "The wide, deep river, that offers a highway for the traffic and travel of nations, is valued as a world-wide benefit; but what of the little rills that help to form this noble stream? Were it not for them, the river would disappear. Upon them its very existence depends. So men called to lead in some great work are honored as if its success were due to them alone; but that success required the faithful co-operation of humbler workers almost without number—workers of whom the world knows nothing. Tasks uncommended, labor without recognition, is the lot of most of the world’s toilers. And in such a lot many are filled with discontent. They feel that life is wasted. But the little rill that makes its noiseless way through grove and meadow, bearing health and fertility and beauty, is as useful in its way as the broad river. And in contributing to the river’s life, it helps achieve that which alone it could never have accomplished.",
           "targetVerses": []
         },
         {
@@ -2177,7 +2060,8 @@
             "Proverbs 6:6",
             "Matthew 6:26",
             "Luke 12:24"
-          ]
+          ],
+          "subHeading": "A Lesson of Trust"
         },
         {
           "pageRef": "117.3",
@@ -2186,7 +2070,7 @@
         },
         {
           "pageRef": "118.1",
-          "text": "How beautiful the psalmist’s description of God’s care for the creatures of the woods— “The high hills are a refuge for the wild goats;And the rocks for the conies.” Psalm 104:18. He sends the springs to run among the hills, where the birds have their habitation, and “sing among the branches.” Psalm 104:12. All the creatures of the woods and hills are a part of His great household. He opens His hand, and satisfies “the desire of every living thing.” Psalm 145:16.",
+          "text": "How beautiful the psalmist’s description of God’s care for the creatures of the woods— “The high hills are a refuge for the wild goats;\nAnd the rocks for the conies.” Psalm 104:18. He sends the springs to run among the hills, where the birds have their habitation, and “sing among the branches.” Psalm 104:12. All the creatures of the woods and hills are a part of His great household. He opens His hand, and satisfies “the desire of every living thing.” Psalm 145:16.",
           "targetVerses": [
             "Psalm 104:18",
             "Psalm 104:12",
@@ -2228,19 +2112,11 @@
           "text": "To those who thus acquaint themselves with Christ, the earth will nevermore be a lonely and desolate place. It will be their Father’s house, filled with the presence of Him who once dwelt among men.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—Lessons of Life"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Mental and Spiritual Culture"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Mental and Spiritual Culture",
+      "chapterTitle": "Chapter 13—Mental and Spiritual Culture",
       "paragraphs": [
         {
           "pageRef": "123.1",
@@ -2334,19 +2210,11 @@
             "1 Peter 1:12"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—Other Object Lessons"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Science and the Bible"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Science and the Bible",
+      "chapterTitle": "Chapter 14—Science and the Bible",
       "paragraphs": [
         {
           "pageRef": "128.1",
@@ -2405,26 +2273,26 @@
         },
         {
           "pageRef": "131.1",
-          "text": "“These wait all upon Thee....That Thou givest them they gather:Thou openest Thine hand, they are filled with good.Thou hidest Thy face, they are troubled:Thou takest away their breath, they die,And return to their dust.Thou sendest forth Thy Spirit, they are created:And Thou renewest the face of the earth.” Psalm 104:27-30.",
+          "text": "“These wait all upon Thee....\nThat Thou givest them they gather:\nThou openest Thine hand, they are filled with good.\nThou hidest Thy face, they are troubled:\nThou takest away their breath, they die,\nAnd return to their dust.\nThou sendest forth Thy Spirit, they are created:\nAnd Thou renewest the face of the earth.” Psalm 104:27-30.",
           "targetVerses": [
             "Psalm 104:27"
           ]
         },
         {
           "pageRef": "131.2",
-          "text": "“He stretcheth out the north over the empty place, And hangeth the earth upon nothing. He bindeth up the waters in His thick clouds; And the cloud is not rent under them.... He hath compassed the waters with bounds, Until the day and night come to an end.”",
+          "text": "“He stretcheth out the north over the empty place,\nAnd hangeth the earth upon nothing.\nHe bindeth up the waters in His thick clouds;\nAnd the cloud is not rent under them....\nHe hath compassed the waters with bounds,\nUntil the day and night come to an end.”",
           "targetVerses": []
         },
         {
           "pageRef": "131.3",
-          "text": "“The pillars of heaven tremble And are astonished at His rebuke. He stilleth the sea with His power.... By His Spirit the heavens are beauty; His hand hath pierced the gliding serpent. Lo, these are but the outskirts of His ways: And how small a whisper do we hear of Him! But the thunder of His power who can understand?” Job 26:7-10; 26:11-14, R.V., margin.",
+          "text": "“The pillars of heaven tremble\nAnd are astonished at His rebuke.\nHe stilleth the sea with His power....\nBy His Spirit the heavens are beauty;\nHis hand hath pierced the gliding serpent.\nLo, these are but the outskirts of His ways:\nAnd how small a whisper do we hear of Him!\nBut the thunder of His power who can understand?” Job 26:7-10; 26:11-14, R.V., margin.",
           "targetVerses": [
             "Job 26:7"
           ]
         },
         {
           "pageRef": "131.4",
-          "text": "“The Lord hath His way in the whirlwind and in the storm, And the clouds are the dust of His feet.”.",
+          "text": "“The Lord hath His way in the whirlwind and in the storm,\nAnd the clouds are the dust of His feet.”.",
           "targetVerses": []
         },
         {
@@ -2451,12 +2319,12 @@
         },
         {
           "pageRef": "132.3",
-          "text": "“Who is like unto the Lord our God, who dwelleth on high, Who humbleth Himself to behold the things that are in heaven, and in the earth!”",
+          "text": "“Who is like unto the Lord our God, who dwelleth on high,\nWho humbleth Himself to behold the things that\nare in heaven, and in the earth!”",
           "targetVerses": []
         },
         {
           "pageRef": "132.4",
-          "text": "“Whither shall I go from Thy Spirit?Or whither shall I flee from Thy presence?If I ascend up into heaven, Thou art there:If I make my bed in the grave (see Psalm 139:8, R.V.;Job 26:6, R.V., margin), behold, Thou art there.",
+          "text": "“Whither shall I go from Thy Spirit?\nOr whither shall I flee from Thy presence?\nIf I ascend up into heaven, Thou art there:\nIf I make my bed in the grave (see Psalm 139:8, R.V.;\nJob 26:6, R.V., margin), behold, Thou art there.",
           "targetVerses": [
             "Psalm 139:8",
             "Job 26:6"
@@ -2464,14 +2332,14 @@
         },
         {
           "pageRef": "132.5",
-          "text": "“If I take the wings of the morning,And dwell in the uttermost parts of the sea;Even there shall Thy hand lead me,And Thy right hand shall hold me.” Psalm 113:5, 6; 139:7-10.",
+          "text": "“If I take the wings of the morning,\nAnd dwell in the uttermost parts of the sea;\nEven there shall Thy hand lead me,\nAnd Thy right hand shall hold me.” Psalm 113:5, 6; 139:7-10.",
           "targetVerses": [
             "Psalm 113:5"
           ]
         },
         {
           "pageRef": "133.1",
-          "text": "“Thou knowest my downsitting and mine uprising,Thou understandest my thought afar off.Thou searchest out my path and my lying down,And art acquainted with all my ways....Thou hast beset me behind and before,And laid Thine hand upon me.Such knowledge is too wonderful for me;It is high, I cannot attain unto it.” Psalm 139:2-6, R.V.",
+          "text": "“Thou knowest my downsitting and mine uprising,\nThou understandest my thought afar off.\nThou searchest out my path and my lying down,\nAnd art acquainted with all my ways....\nThou hast beset me behind and before,\nAnd laid Thine hand upon me.\nSuch knowledge is too wonderful for me;\nIt is high, I cannot attain unto it.” Psalm 139:2-6, R.V.",
           "targetVerses": [
             "Psalm 139:2"
           ]
@@ -2521,19 +2389,11 @@
           "text": "Only under the direction of the Omniscient One shall we, in the study of His works, be enabled to think His thoughts after Him.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Mental and Spiritual Culture"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Business Principles and Methods"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Business Principles and Methods",
+      "chapterTitle": "Chapter 15—Business Principles and Methods",
       "paragraphs": [
         {
           "pageRef": "135.1",
@@ -2796,7 +2656,8 @@
           "text": "“The Lord knoweth the days of the upright: and their inheritance shall be forever. They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied.” Psalm 37:18, 19.",
           "targetVerses": [
             "Psalm 37:18"
-          ]
+          ],
+          "subHeading": "Honest Business Dealings"
         },
         {
           "pageRef": "141.4",
@@ -2813,27 +2674,27 @@
         },
         {
           "pageRef": "142.2",
-          "text": "“In the ripeness of my days, When the secret of God was upon my tent; When the Almighty was yet with me, And my children were about me; ... When I went forth to the gate unto the city, When I prepared my seat in the broad place [margin], The young men saw me and hid themselves, And the aged rose up and stood; The princes refrained talking, And laid their hand on their mouth; The voice of the nobles was hushed....",
+          "text": "“In the ripeness of my days,\nWhen the secret of God was upon my tent;\nWhen the Almighty was yet with me,\nAnd my children were about me; ...\nWhen I went forth to the gate unto the city,\nWhen I prepared my seat in the broad place [margin],\nThe young men saw me and hid themselves,\nAnd the aged rose up and stood;\nThe princes refrained talking,\nAnd laid their hand on their mouth;\nThe voice of the nobles was hushed....",
           "targetVerses": []
         },
         {
           "pageRef": "142.3",
-          "text": "“For when the ear heard me, then it blessed me; And when the eye saw me, it gave witness unto me; Because I delivered the poor that cried, The fatherless also, and him [margin], that had none to help him.",
+          "text": "“For when the ear heard me, then it blessed me;\nAnd when the eye saw me, it gave witness unto me;\nBecause I delivered the poor that cried,\nThe fatherless also, and him [margin], that had none to\nhelp him.",
           "targetVerses": []
         },
         {
           "pageRef": "142.4",
-          "text": "“The blessing of him that was ready to perish came upon me;And I caused the widow’s heart to sing for joy.I put on righteousness, and it clothed me:My justice was as a robe and a diadem.I was eyes to the blind,And feet was I to the lame.I was a father to the needy:And the cause of him that I knew not I searched out.”",
+          "text": "“The blessing of him that was ready to perish came upon me;\nAnd I caused the widow’s heart to sing for joy.\nI put on righteousness, and it clothed me:\nMy justice was as a robe and a diadem.\nI was eyes to the blind,\nAnd feet was I to the lame.\nI was a father to the needy:\nAnd the cause of him that I knew not I searched out.”",
           "targetVerses": []
         },
         {
           "pageRef": "142.5",
-          "text": "“The stranger did not lodge in the street:But I opened my doors to the traveler.”",
+          "text": "“The stranger did not lodge in the street:\nBut I opened my doors to the traveler.”",
           "targetVerses": []
         },
         {
           "pageRef": "142.6",
-          "text": "“Unto me men gave ear, and waited.... And the light of my countenance they cast not down. I chose out their way, and sat chief, And dwelt as a king in the army, As one that comforteth the mourners.” Job 29:4-16, R.V.; 31:32; 29:21-25.",
+          "text": "“Unto me men gave ear, and waited....\nAnd the light of my countenance they cast not down.\nI chose out their way, and sat chief,\nAnd dwelt as a king in the army,\nAs one that comforteth the mourners.” Job 29:4-16, R.V.; 31:32; 29:21-25.",
           "targetVerses": [
             "Job 29:4"
           ]
@@ -2939,19 +2800,11 @@
             "1 Timothy 4:8"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Science and the Bible"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—Bible Biographies"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Bible Biographies",
+      "chapterTitle": "Chapter 16—Bible Biographies",
       "paragraphs": [
         {
           "pageRef": "146.1",
@@ -3054,7 +2907,8 @@
           "targetVerses": [
             "Proverbs 23:7",
             "Numbers 13:31"
-          ]
+          ],
+          "subHeading": "By Faith to Conquest"
         },
         {
           "pageRef": "149.2",
@@ -3101,7 +2955,8 @@
         {
           "pageRef": "151.4",
           "text": "All who in this world render true service to God or man receive a preparatory training in the school of sorrow. The weightier the trust and the higher the service, the closer is the test and the more severe the discipline.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Discipline of Suffering"
         },
         {
           "pageRef": "151.5",
@@ -3160,7 +3015,8 @@
             "Romans 8:28",
             "Isaiah 43:12",
             "1 Corinthians 4:9"
-          ]
+          ],
+          "subHeading": "The Testing of Job"
         },
         {
           "pageRef": "154.3",
@@ -3218,19 +3074,19 @@
         },
         {
           "pageRef": "155.9",
-          "text": "“O that Thou wouldest hide me in the grave,That Thou wouldest keep me secret, until Thy wrath bepast,That Thou wouldest appoint me a set time, andremember me!” Job 10:1; 14:13.",
+          "text": "“O that Thou wouldest hide me in the grave,\nThat Thou wouldest keep me secret, until Thy wrath be\npast,\nThat Thou wouldest appoint me a set time, and\nremember me!” Job 10:1; 14:13.",
           "targetVerses": [
             "Job 10:1"
           ]
         },
         {
           "pageRef": "156.1",
-          "text": "“Behold, I cry out of wrong, but I am not heard:I cry for help, but there is no judgment....He hath stripped me of my glory,And taken the crown from my head....My kinsfolk have failed,And my familiar friends have forgotten me....They whom I loved are turned against me....Have pity upon me, have pity upon me, O ye my friends;For the hand of God hath touched me.”",
+          "text": "“Behold, I cry out of wrong, but I am not heard:\nI cry for help, but there is no judgment....\nHe hath stripped me of my glory,\nAnd taken the crown from my head....\nMy kinsfolk have failed,\nAnd my familiar friends have forgotten me....\nThey whom I loved are turned against me....\nHave pity upon me, have pity upon me, O ye my friends;\nFor the hand of God hath touched me.”",
           "targetVerses": []
         },
         {
           "pageRef": "156.2",
-          "text": "“Oh that I knew where I might find Him,That I might come even to His seat!...Behold, I go forward, but He is not there;And backward, but I cannot perceive Him:On the left hand, where He doth work, but I cannotbehold Him:He hideth Himself on the right hand, that I cannot seeHim.But He knoweth the way that I take;When He hath tried me, I shall come forth as gold.”",
+          "text": "“Oh that I knew where I might find Him,\nThat I might come even to His seat!...\nBehold, I go forward, but He is not there;\nAnd backward, but I cannot perceive Him:\nOn the left hand, where He doth work, but I cannot\nbehold Him:\nHe hideth Himself on the right hand, that I cannot see\nHim.\nBut He knoweth the way that I take;\nWhen He hath tried me, I shall come forth as gold.”",
           "targetVerses": []
         },
         {
@@ -3240,7 +3096,7 @@
         },
         {
           "pageRef": "156.4",
-          "text": "“I know that my Redeemer liveth,And that He shall stand up at the last upon the earth:And after my skin hath been destroyed, this shall be,Even from my flesh shall I see God:Whom I shall see for myself,And mine eyes shall behold, and not as a stranger.” Job 19:7-21, R.V.; 23:3-10, R.V.; 13:15; 19:25-27, R.V., margin.",
+          "text": "“I know that my Redeemer liveth,\nAnd that He shall stand up at the last upon the earth:\nAnd after my skin hath been destroyed, this shall be,\nEven from my flesh shall I see God:\nWhom I shall see for myself,\nAnd mine eyes shall behold, and not as a stranger.” Job 19:7-21, R.V.; 23:3-10, R.V.; 13:15; 19:25-27, R.V., margin.",
           "targetVerses": [
             "Job 19:7"
           ]
@@ -3309,19 +3165,11 @@
             "Hebrews 11:32"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Business Principles and Methods"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Poetry and Song"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Poetry and Song",
+      "chapterTitle": "Chapter 17—Poetry and Song",
       "paragraphs": [
         {
           "pageRef": "159.1",
@@ -3330,32 +3178,32 @@
         },
         {
           "pageRef": "159.2",
-          "text": "“Where wast thou when I laid the foundations of the earth? ... Or who shut up the sea with doors, When it brake forth; ... When I made the cloud the garment thereof, And thick darkness a swaddling band for it, And prescribed for it My decree, And set bars and doors, And said, Hitherto shalt thou come, but no further; And here shall thy proud waves be stayed?",
+          "text": "“Where wast thou when I laid the foundations of the\nearth? ...\nOr who shut up the sea with doors,\nWhen it brake forth; ...\nWhen I made the cloud the garment thereof,\nAnd thick darkness a swaddling band for it,\nAnd prescribed for it My decree,\nAnd set bars and doors,\nAnd said, Hitherto shalt thou come, but no further;\nAnd here shall thy proud waves be stayed?",
           "targetVerses": []
         },
         {
           "pageRef": "159.3",
-          "text": "“Hast thou commanded the morning since thy days began, And caused the dayspring to know its place? ...",
+          "text": "“Hast thou commanded the morning since thy days began,\nAnd caused the dayspring to know its place? ...",
           "targetVerses": []
         },
         {
           "pageRef": "159.4",
-          "text": "“Hast thou entered into the springs of the sea? Or hast thou walked in the recesses of the deep? Have the gates of death been revealed unto thee? Or hast thou seen the gates of the shadow of death? Hast thou comprehended the breadth of the earth? Declare, if thou knowest it all.",
+          "text": "“Hast thou entered into the springs of the sea?\nOr hast thou walked in the recesses of the deep?\nHave the gates of death been revealed unto thee?\nOr hast thou seen the gates of the shadow of death?\nHast thou comprehended the breadth of the earth?\nDeclare, if thou knowest it all.",
           "targetVerses": []
         },
         {
           "pageRef": "159.5",
-          "text": "“Where is the way to the dwelling of light, And as for darkness, where is the place thereof? ...",
+          "text": "“Where is the way to the dwelling of light,\nAnd as for darkness, where is the place thereof? ...",
           "targetVerses": []
         },
         {
           "pageRef": "160.1",
-          "text": "“Hast thou entered the treasuries of the snow,Or hast thou seen the treasuries of the hail? ...By what way is the light parted,Or the east wind scattered upon the earth?Who hath cleft a channel for the water flood,Or a way for the lightning of the thunder;To cause it to rain on a land where no man is;On the wilderness, wherein there is no man;To satisfy the waste and desolate ground;And to cause the tender grass to spring forth?”",
+          "text": "“Hast thou entered the treasuries of the snow,\nOr hast thou seen the treasuries of the hail? ...\nBy what way is the light parted,\nOr the east wind scattered upon the earth?\nWho hath cleft a channel for the water flood,\nOr a way for the lightning of the thunder;\nTo cause it to rain on a land where no man is;\nOn the wilderness, wherein there is no man;\nTo satisfy the waste and desolate ground;\nAnd to cause the tender grass to spring forth?”",
           "targetVerses": []
         },
         {
           "pageRef": "160.2",
-          "text": "“Canst thou bind the sweet influences of Pleiades,Or loose the bands of Orion?Canst thou bring forth Mazzaroth in his season?Or canst thou guide Arcturus with his sons?” Job 38:4-27, R.V.; 38:31, 32.",
+          "text": "“Canst thou bind the sweet influences of Pleiades,\nOr loose the bands of Orion?\nCanst thou bring forth Mazzaroth in his season?\nOr canst thou guide Arcturus with his sons?” Job 38:4-27, R.V.; 38:31, 32.",
           "targetVerses": [
             "Job 38:4"
           ]
@@ -3367,7 +3215,7 @@
         },
         {
           "pageRef": "160.4",
-          "text": "“Lo, the winter is past, The rain is over and gone; The flowers appear on the earth; The time of the singing of birds is come, And the voice of the turtle is heard in our land; The fig tree ripeneth her green figs, And the vines are in blossom, They give forth their fragrance. Arise, my love, my fair one, and come away.” Song of Solomon 2:11-13, R.V.",
+          "text": "“Lo, the winter is past,\nThe rain is over and gone;\nThe flowers appear on the earth;\nThe time of the singing of birds is come,\nAnd the voice of the turtle is heard in our land;\nThe fig tree ripeneth her green figs,\nAnd the vines are in blossom,\nThey give forth their fragrance.\nArise, my love, my fair one, and come away.” Song of Solomon 2:11-13, R.V.",
           "targetVerses": [
             "Song of Solomon 2:11"
           ]
@@ -3379,22 +3227,22 @@
         },
         {
           "pageRef": "160.6",
-          "text": "“From Aram hath Balak brought me, The king of Moab from the mountains of the East: Come, curse me Jacob, And come, defy Israel. How shall I curse, whom God hath not cursed? And how shall I defy, whom the Lord hath not defied? For from the top of the rocks I see him? And from the hills I behold him: Lo, it is a people that dwell alone, And shall not be reckoned among the nations....",
+          "text": "“From Aram hath Balak brought me,\nThe king of Moab from the mountains of the East:\nCome, curse me Jacob,\nAnd come, defy Israel.\nHow shall I curse, whom God hath not cursed?\nAnd how shall I defy, whom the Lord hath not defied?\nFor from the top of the rocks I see him?\nAnd from the hills I behold him:\nLo, it is a people that dwell alone,\nAnd shall not be reckoned among the nations....",
           "targetVerses": []
         },
         {
           "pageRef": "161.1",
-          "text": "“Behold, I have received commandment to bless: And He hath blessed, and I cannot reverse it. He hath not beheld iniquity in Jacob, Neither hath He seen perverseness in Israel: The Lord his God is with him, And the shout of a King is among them.... Surely there is no enchantment against (margin) Jacob, Neither is there any divination against (margin) Israel: Now shall it be said of Jacob and of Israel, What hath God wrought!”",
+          "text": "“Behold, I have received commandment to bless:\nAnd He hath blessed, and I cannot reverse it.\nHe hath not beheld iniquity in Jacob,\nNeither hath He seen perverseness in Israel:\nThe Lord his God is with him,\nAnd the shout of a King is among them....\nSurely there is no enchantment against (margin) Jacob,\nNeither is there any divination against (margin) Israel:\nNow shall it be said of Jacob and of Israel,\nWhat hath God wrought!”",
           "targetVerses": []
         },
         {
           "pageRef": "161.2",
-          "text": "“He saith, which heareth the words of God, Which seeth the vision of the Almighty: ... How goodly are thy tents, O Jacob, Thy tabernacles, O Israel! As valleys are they spread forth, As gardens by the riverside, As lign-aloes which the Lord hath planted, As cedar trees beside the waters.”",
+          "text": "“He saith, which heareth the words of God,\nWhich seeth the vision of the Almighty: ...\nHow goodly are thy tents, O Jacob,\nThy tabernacles, O Israel!\nAs valleys are they spread forth,\nAs gardens by the riverside,\nAs lign-aloes which the Lord hath planted,\nAs cedar trees beside the waters.”",
           "targetVerses": []
         },
         {
           "pageRef": "161.3",
-          "text": "“He hath said, which heard the words of God, And knew the knowledge of the Most High: ... I shall see Him, but not now: I shall behold Him, but not nigh: There shall come a Star out of Jacob, And a Scepter shall rise out of Israel.... Out of Jacob shall come He that shall have dominion.” Numbers 23:7-23, R.V.; 24:4-6, R.V.; 24:16-19.",
+          "text": "“He hath said, which heard the words of God,\nAnd knew the knowledge of the Most High: ...\nI shall see Him, but not now:\nI shall behold Him, but not nigh:\nThere shall come a Star out of Jacob,\nAnd a Scepter shall rise out of Israel....\nOut of Jacob shall come He that shall have dominion.” Numbers 23:7-23, R.V.; 24:4-6, R.V.; 24:16-19.",
           "targetVerses": [
             "Numbers 23:7"
           ]
@@ -3420,17 +3268,17 @@
         },
         {
           "pageRef": "162.2",
-          "text": "“I will sing unto the Lord, for He hath triumphed gloriously: The horse and his rider hath He thrown into the sea. The Lord is my strength and song, And He is become my salvation: This is my God, and I will praise Him; My father’s God, and I will exalt Him.”",
+          "text": "“I will sing unto the Lord, for He hath triumphed gloriously:\nThe horse and his rider hath He thrown into the sea.\nThe Lord is my strength and song,\nAnd He is become my salvation:\nThis is my God, and I will praise Him;\nMy father’s God, and I will exalt Him.”",
           "targetVerses": []
         },
         {
           "pageRef": "162.3",
-          "text": "“Thy right hand, O Lord, is glorious in power, Thy right hand, O Lord, dasheth in pieces the enemy.... Who is like unto Thee, O Lord, among the gods? Who is like Thee, glorious in holiness, Fearful in praises, doing wonders?”",
+          "text": "“Thy right hand, O Lord, is glorious in power,\nThy right hand, O Lord, dasheth in pieces the enemy....\nWho is like unto Thee, O Lord, among the gods?\nWho is like Thee, glorious in holiness,\nFearful in praises, doing wonders?”",
           "targetVerses": []
         },
         {
           "pageRef": "162.4",
-          "text": "“The Lord shall reign for ever and ever.... Sing ye to the Lord, for He hath triumphed gloriously.” Exodus 15:1, 2, 6-11, 18, 21, R.V.",
+          "text": "“The Lord shall reign for ever and ever....\nSing ye to the Lord, for He hath triumphed gloriously.” Exodus 15:1, 2, 6-11, 18, 21, R.V.",
           "targetVerses": [
             "Exodus 15:1"
           ]
@@ -3449,7 +3297,7 @@
         },
         {
           "pageRef": "162.7",
-          "text": "“Spring up, O well; sing ye unto it: The well, which the princes digged, Which the nobles of the people delved, With the scepter, and with their staves.” Numbers 21:17, 18, R.V.",
+          "text": "“Spring up, O well; sing ye unto it:\nThe well, which the princes digged,\nWhich the nobles of the people delved,\nWith the scepter, and with their staves.” Numbers 21:17, 18, R.V.",
           "targetVerses": [
             "Numbers 21:17"
           ]
@@ -3492,7 +3340,7 @@
         },
         {
           "pageRef": "164.2",
-          "text": "“The Lord is my Shepherd; I shall not want.He maketh me to lie down in green pastures:He leadeth me beside the still waters....Though I walk through the valley of the shadow of death,I will fear no evil: for Thou art with me;Thy rod and Thy staff they comfort me.” Psalm 23:1-4.",
+          "text": "“The Lord is my Shepherd; I shall not want.\nHe maketh me to lie down in green pastures:\nHe leadeth me beside the still waters....\nThough I walk through the valley of the shadow of death,\nI will fear no evil: for Thou art with me;\nThy rod and Thy staff they comfort me.” Psalm 23:1-4.",
           "targetVerses": [
             "Psalm 23:1"
           ]
@@ -3504,17 +3352,17 @@
         },
         {
           "pageRef": "164.4",
-          "text": "“O God, Thou art my God; early will I seek Thee:My soul thirsteth for Thee, my flesh longeth for Thee,In a dry and weary land, where no water is....Thou hast been my help,And in the shadow of Thy wings will I rejoice.”",
+          "text": "“O God, Thou art my God; early will I seek Thee:\nMy soul thirsteth for Thee, my flesh longeth for Thee,\nIn a dry and weary land, where no water is....\nThou hast been my help,\nAnd in the shadow of Thy wings will I rejoice.”",
           "targetVerses": []
         },
         {
           "pageRef": "164.5",
-          "text": "“Why art thou cast down, O my soul?And why art thou disquieted within me?Hope thou in God:For I shall yet praise Him,Who is the health of my countenance,And my God.”",
+          "text": "“Why art thou cast down, O my soul?\nAnd why art thou disquieted within me?\nHope thou in God:\nFor I shall yet praise Him,\nWho is the health of my countenance,\nAnd my God.”",
           "targetVerses": []
         },
         {
           "pageRef": "164.6",
-          "text": "“The Lord is my light and my salvation;Whom shall I fear?The Lord is the strength of my life;Of whom shall I be afraid?” Psalm 63:1-7, R.V.; 42:11; 27:1.",
+          "text": "“The Lord is my light and my salvation;\nWhom shall I fear?\nThe Lord is the strength of my life;\nOf whom shall I be afraid?” Psalm 63:1-7, R.V.; 42:11; 27:1.",
           "targetVerses": [
             "Psalm 63:1"
           ]
@@ -3531,12 +3379,12 @@
         },
         {
           "pageRef": "165.2",
-          "text": "“I cried unto the Lord with my voice, And He heard me out of His holy hill.",
+          "text": "“I cried unto the Lord with my voice,\nAnd He heard me out of His holy hill.",
           "targetVerses": []
         },
         {
           "pageRef": "165.3",
-          "text": "“I laid me down and slept; I awaked; for the Lord sustained me. I will not be afraid of ten thousands of people, That have set themselves against me around about.” Psalm 3:4-6.",
+          "text": "“I laid me down and slept;\nI awaked; for the Lord sustained me.\nI will not be afraid of ten thousands of people,\nThat have set themselves against me around about.” Psalm 3:4-6.",
           "targetVerses": [
             "Psalm 3:4"
           ]
@@ -3548,7 +3396,7 @@
         },
         {
           "pageRef": "165.5",
-          "text": "“Have mercy upon me, O God, according to Thy loving- kindness: According unto the multitude of Thy tender mercies blot out my transgressions.... Purge me with hyssop, and I shall be clean: Wash me, and I shall be whiter than snow.” Psalm 51:1-7.",
+          "text": "“Have mercy upon me, O God, according to Thy loving-\nkindness:\nAccording unto the multitude of Thy tender mercies\nblot out my transgressions....\nPurge me with hyssop, and I shall be clean:\nWash me, and I shall be whiter than snow.” Psalm 51:1-7.",
           "targetVerses": [
             "Psalm 51:1"
           ]
@@ -3562,17 +3410,17 @@
         },
         {
           "pageRef": "165.7",
-          "text": "“God is our refuge and strength, A very present help in trouble. Therefore will not we fear, though the earth be removed, And though the mountains be carried into the midst of the sea.”",
+          "text": "“God is our refuge and strength,\nA very present help in trouble.\nTherefore will not we fear, though the earth be removed,\nAnd though the mountains be carried into the midst of\nthe sea.”",
           "targetVerses": []
         },
         {
           "pageRef": "165.8",
-          "text": "“There is a river, the streams whereof make glad the City of God, The holy place of the tabernacles of the Most High. God is in the midst of her; she shall not be moved God shall help her, at the dawn of morning.... The Lord of hosts is with us; The God of Jacob is our refuge.”",
+          "text": "“There is a river, the streams whereof make glad the City\nof God,\nThe holy place of the tabernacles of the Most High.\nGod is in the midst of her; she shall not be moved\nGod shall help her, at the dawn of morning....\nThe Lord of hosts is with us;\nThe God of Jacob is our refuge.”",
           "targetVerses": []
         },
         {
           "pageRef": "165.9",
-          "text": "“This God is our God for ever and ever: He will be our guide even unto death.” Psalm 46:1, 2; 46:4-7, R.V., margin; 48:14.",
+          "text": "“This God is our God for ever and ever:\nHe will be our guide even unto death.” Psalm 46:1, 2; 46:4-7, R.V., margin; 48:14.",
           "targetVerses": [
             "Psalm 46:1"
           ]
@@ -3589,22 +3437,22 @@
         },
         {
           "pageRef": "166.3",
-          "text": "“Blessed be the name of the Lord From this time forth and for evermore. From the rising of the sun until the going down of the same The Lord’s name is to be praised.”",
+          "text": "“Blessed be the name of the Lord\nFrom this time forth and for evermore.\nFrom the rising of the sun until the going down of the same\nThe Lord’s name is to be praised.”",
           "targetVerses": []
         },
         {
           "pageRef": "166.4",
-          "text": "“I love the Lord because He hath heard my voice and my supplications. Because He hath inclined His ear unto me, Therefore will I call upon Him as long as I live.",
+          "text": "“I love the Lord because He hath heard my voice and my\nsupplications.\nBecause He hath inclined His ear unto me,\nTherefore will I call upon Him as long as I live.",
           "targetVerses": []
         },
         {
           "pageRef": "166.5",
-          "text": "“The sorrows of death compassed me, And the pains of hell gat hold upon me: I found trouble and sorrow. Then called I upon the name of the Lord; O Lord, I beseech Thee, deliver my soul. Gracious is the Lord, and righteous; Yea, our God is merciful.",
+          "text": "“The sorrows of death compassed me,\nAnd the pains of hell gat hold upon me:\nI found trouble and sorrow.\nThen called I upon the name of the Lord;\nO Lord, I beseech Thee, deliver my soul.\nGracious is the Lord, and righteous;\nYea, our God is merciful.",
           "targetVerses": []
         },
         {
           "pageRef": "166.6",
-          "text": "“The Lord preserveth the simple: I was brought low, and He helped me. Return unto thy rest, O my soul; For the Lord hath dealt bountifully with thee. For Thou hast delivered my soul from death, mine eyes from tears, and my feet from falling.” Psalm 113:2, 3; 116:1-8.",
+          "text": "“The Lord preserveth the simple:\nI was brought low, and He helped me.\nReturn unto thy rest, O my soul;\nFor the Lord hath dealt bountifully with thee.\nFor Thou hast delivered my soul from death, mine eyes\nfrom tears, and my feet from falling.” Psalm 113:2, 3; 116:1-8.",
           "targetVerses": [
             "Psalm 113:2"
           ]
@@ -3616,7 +3464,7 @@
         },
         {
           "pageRef": "167.1",
-          "text": "“In that day shall this song be sung in the land of Judah; We have a strong city; Salvation will God appoint for walls and bulwarks. Open ye the gates, That the righteous nation which keepeth the truth may enter in. Thou wilt keep him in perfect peace, Whose mind is stayed on Thee: because he trusteth in Thee. Trust ye in the Lord forever: For in the Lord Jehovah is everlasting strength.” Isaiah 26:1-4.",
+          "text": "“In that day shall this song be sung in the land of Judah;\nWe have a strong city;\nSalvation will God appoint for walls and bulwarks.\nOpen ye the gates,\nThat the righteous nation which keepeth the truth may\nenter in.\nThou wilt keep him in perfect peace,\nWhose mind is stayed on Thee: because he trusteth in Thee.\nTrust ye in the Lord forever:\nFor in the Lord Jehovah is everlasting strength.” Isaiah 26:1-4.",
           "targetVerses": [
             "Isaiah 26:1"
           ]
@@ -3638,7 +3486,8 @@
         {
           "pageRef": "167.4",
           "text": "The history of the songs of the Bible is full of suggestion as to the uses and benefits of music and song. Music is often perverted to serve purposes of evil, and it thus becomes one of the most alluring agencies of temptation. But, rightly employed, it is a precious gift of God, designed to uplift the thoughts to high and noble themes, to inspire and elevate the soul.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "The Power of Song"
         },
         {
           "pageRef": "167.5",
@@ -3665,19 +3514,11 @@
           "text": "As our Redeemer leads us to the threshold of the Infinite, flushed with the glory of God, we may catch the themes of praise and thanksgiving from the heavenly choir round about the throne; and as the echo of the angels’ song is awakened in our earthly homes, hearts will be drawn closer to the heavenly singers. Heaven’s communion begins on earth. We learn here the keynote of its praise.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—Bible Biographies"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Mysteries of the Bible"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Mysteries of the Bible",
+      "chapterTitle": "Chapter 18—Mysteries of the Bible",
       "paragraphs": [
         {
           "pageRef": "169.1",
@@ -3749,19 +3590,11 @@
           "text": "And this development is gained through the constant unfolding to us of the character of God—the glory and the mystery of the written word. If it were possible for us to attain to a full understanding of God and His word, there would be for us no further discovery of truth, no greater knowledge, no further development. God would cease to be supreme, and man would cease to advance. Thank God, it is not so. Since God is infinite, and in Him are all the treasures of wisdom, we may to all eternity be ever searching, ever learning, yet never exhaust the riches of His wisdom, His goodness, or His power.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Poetry and Song"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—History and Prophecy"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "History and Prophecy",
+      "chapterTitle": "Chapter 19—History and Prophecy",
       "paragraphs": [
         {
           "pageRef": "173.1",
@@ -3848,19 +3681,19 @@
         },
         {
           "pageRef": "176.3",
-          "text": "“Come down, and sit in the dust, O virgin daughter of Babylon, Sit on the ground: there is no throne.... Sit thou silent, And get thee into darkness, O daughter of the Chaldeans; For thou shalt no more be called, The lady of kingdoms.” Isaiah 47:1-5.",
+          "text": "“Come down, and sit in the dust, O virgin daughter of\nBabylon,\nSit on the ground: there is no throne....\nSit thou silent,\nAnd get thee into darkness, O daughter of the Chaldeans;\nFor thou shalt no more be called, The lady of kingdoms.” Isaiah 47:1-5.",
           "targetVerses": [
             "Isaiah 47:1"
           ]
         },
         {
           "pageRef": "176.4",
-          "text": "“O thou that dwellest upon many waters, abundant in treasures, Thine end is come, and the measure of thy covetousness,”",
+          "text": "“O thou that dwellest upon many waters, abundant in\ntreasures,\nThine end is come, and the measure of thy covetousness,”",
           "targetVerses": []
         },
         {
           "pageRef": "176.5",
-          "text": "“Babylon, the glory of kingdoms, The beauty of the Chaldees’ excellency, Shall be as when God overthrew Sodom and Gomorrah.”",
+          "text": "“Babylon, the glory of kingdoms,\nThe beauty of the Chaldees’ excellency,\nShall be as when God overthrew Sodom and Gomorrah.”",
           "targetVerses": []
         },
         {
@@ -3989,19 +3822,19 @@
         },
         {
           "pageRef": "181.4",
-          "text": "“Because thou hast made the Lord, which is my refuge, Even the Most High, thy habitation; There shall no evil befall thee, Neither shall any plague come nigh thy dwelling.” Psalm 91:9, 10.",
+          "text": "“Because thou hast made the Lord, which is my refuge,\nEven the Most High, thy habitation;\nThere shall no evil befall thee,\nNeither shall any plague come nigh thy dwelling.” Psalm 91:9, 10.",
           "targetVerses": [
             "Psalm 91:9"
           ]
         },
         {
           "pageRef": "181.5",
-          "text": "“The mighty God, even the Lord, hath spoken,And called the earth from the rising of the sun unto thegoing down thereof.Out of Zion, the perfection of beauty, God hath shined.Our God shall come, and shall not keep silence.”",
+          "text": "“The mighty God, even the Lord, hath spoken,\nAnd called the earth from the rising of the sun unto the\ngoing down thereof.\nOut of Zion, the perfection of beauty, God hath shined.\nOur God shall come, and shall not keep silence.”",
           "targetVerses": []
         },
         {
           "pageRef": "181.6",
-          "text": "“He shall call to the heavens above,And to the earth, that He may judge His people....And the heavens shall declare His righteousness;For God is judge Himself.” Psalm 50:1-3; 50:4-6, R.V.",
+          "text": "“He shall call to the heavens above,\nAnd to the earth, that He may judge His people....\nAnd the heavens shall declare His righteousness;\nFor God is judge Himself.” Psalm 50:1-3; 50:4-6, R.V.",
           "targetVerses": [
             "Psalm 50:1"
           ]
@@ -4016,7 +3849,7 @@
         },
         {
           "pageRef": "182.1",
-          "text": "“And it shall be said in that day, Lo, this is our God; We have waited for Him, and He will save us: This is the Lord; we have waited for Him, We will be glad and rejoice in His salvation.”",
+          "text": "“And it shall be said in that day, Lo, this is our God;\nWe have waited for Him, and He will save us:\nThis is the Lord; we have waited for Him,\nWe will be glad and rejoice in His salvation.”",
           "targetVerses": []
         },
         {
@@ -4047,12 +3880,12 @@
         },
         {
           "pageRef": "182.6",
-          "text": "“Violence shall no more be heard in thy land, Wasting nor destruction within thy borders; But thou shalt call thy walls Salvation, And thy gates Praise.”",
+          "text": "“Violence shall no more be heard in thy land,\nWasting nor destruction within thy borders;\nBut thou shalt call thy walls Salvation,\nAnd thy gates Praise.”",
           "targetVerses": []
         },
         {
           "pageRef": "182.7",
-          "text": "“In righteousness shalt thou be established: Thou shalt be far from oppression; for thou shalt not fear: And from terror; for it shall not come near thee.” Isaiah 60:18; 54:14.",
+          "text": "“In righteousness shalt thou be established:\nThou shalt be far from oppression; for thou shalt not\nfear:\nAnd from terror; for it shall not come near thee.” Isaiah 60:18; 54:14.",
           "targetVerses": [
             "Isaiah 60:18"
           ]
@@ -4096,19 +3929,11 @@
             "Ezekiel 12:27"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Mysteries of the Bible"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Bible Teaching and Study"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Bible Teaching and Study",
+      "chapterTitle": "Chapter 20—Bible Teaching and Study",
       "paragraphs": [
         {
           "pageRef": "185.1",
@@ -4251,19 +4076,11 @@
           "text": "The springs of heavenly peace and joy unsealed in the soul by the words of Inspiration will become a mighty river of influence to bless all who come within its reach. Let the youth of today, the youth who are growing up with the Bible in their hands, become the recipients and the channels of its life-giving energy, and what streams of blessing would flow forth to the world!—influences of whose power to heal and comfort we can scarcely conceive—rivers of living water, fountains “springing up unto everlasting life.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—History and Prophecy"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Study of Physiology"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Study of Physiology",
+      "chapterTitle": "Chapter 21—Study of Physiology",
       "paragraphs": [
         {
           "pageRef": "195.1",
@@ -4384,19 +4201,11 @@
             "Psalm 139:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Bible Teaching and Study"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Temperance and Dietetics"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Temperance and Dietetics",
+      "chapterTitle": "Chapter 22—Temperance and Dietetics",
       "paragraphs": [
         {
           "pageRef": "202.1",
@@ -4431,7 +4240,8 @@
         {
           "pageRef": "204.1",
           "text": "The relation of diet to intellectual development should be given far more attention than it has received. Mental confusion and dullness are often the result of errors in diet.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Diet and Mental Development"
         },
         {
           "pageRef": "204.2",
@@ -4486,19 +4296,11 @@
             "Ecclesiastes 10:17"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Study of Physiology"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Recreation"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Recreation",
+      "chapterTitle": "Chapter 23—Recreation",
       "paragraphs": [
         {
           "pageRef": "207.1",
@@ -4610,19 +4412,11 @@
           "text": "Attention to recreation and physical culture will at times, no doubt, interrupt the regular routine of school-work; but the interruption will prove no real hindrance. In the invigoration of mind and body, the fostering of an unselfish spirit, and the binding together of pupil and teacher by the ties of common interest and friendly association, the expenditure of time and effort will be repaid a hundredfold. A blessed outlet will be afforded for that restless energy which is so often a source of danger to the young. As a safeguard against evil, the preoccupation of the mind with good is worth more than unnumbered barriers of law and discipline.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Temperance and Dietetics"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Manual Training"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Manual Training",
+      "chapterTitle": "Chapter 24—Manual Training",
       "paragraphs": [
         {
           "pageRef": "214.1",
@@ -4775,19 +4569,11 @@
           "text": "A youth so trained, whatever his calling in life, so long as it is honest, will make his position one of usefulness and honor.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Recreation"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—Education and Character"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "Education and Character",
+      "chapterTitle": "Chapter 25—Education and Character",
       "paragraphs": [
         {
           "pageRef": "225.1",
@@ -4903,19 +4689,11 @@
             "Psalm 19:8"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Manual Training"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—Methods of Teaching"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "Methods of Teaching",
+      "chapterTitle": "Chapter 26—Methods of Teaching",
       "paragraphs": [
         {
           "pageRef": "230.1",
@@ -5150,19 +4928,11 @@
           "text": "In this way every study may become an aid in the solution of that greatest of all problems, the training of men and women for the best discharge of life’s responsibilities.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—Education and Character"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Deportment"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Deportment",
+      "chapterTitle": "Chapter 27—Deportment",
       "paragraphs": [
         {
           "pageRef": "240.1",
@@ -5218,7 +4988,7 @@
         },
         {
           "pageRef": "242.3",
-          "text": "“Love suffereth long, and is kind;Love envieth not;Love vaunteth not itself,Is not puffed up,Doth not behave itself unseemly,Seeketh not its own,Is not provoked,Taketh not account of evil;Rejoiceth not in unrighteousness,But rejoiceth with the truth;Beareth all things,Believeth all things,Hopeth all things,Endureth all things.Love never faileth.” 1 Corinthians 13:4-8, R.V.",
+          "text": "“Love suffereth long, and is kind;\nLove envieth not;\nLove vaunteth not itself,\nIs not puffed up,\nDoth not behave itself unseemly,\nSeeketh not its own,\nIs not provoked,\nTaketh not account of evil;\nRejoiceth not in unrighteousness,\nBut rejoiceth with the truth;\nBeareth all things,\nBelieveth all things,\nHopeth all things,\nEndureth all things.\nLove never faileth.” 1 Corinthians 13:4-8, R.V.",
           "targetVerses": [
             "1 Corinthians 13:4"
           ]
@@ -5256,12 +5026,12 @@
         },
         {
           "pageRef": "243.5",
-          "text": "“The Lord is a great God,And a great King above all gods....O come, let us worship and bow down:Let us kneel before the Lord our Maker.”",
+          "text": "“The Lord is a great God,\nAnd a great King above all gods....\nO come, let us worship and bow down:\nLet us kneel before the Lord our Maker.”",
           "targetVerses": []
         },
         {
           "pageRef": "243.6",
-          "text": "“It is He that hath made us, and not we ourselves;We are His people, and the sheep of His pasture.Enter into His gates with thanksgiving,And into His courts with praise:Be thankful unto Him, and bless His name.” Psalm 95:3-6; 100:3, 4.",
+          "text": "“It is He that hath made us, and not we ourselves;\nWe are His people, and the sheep of His pasture.\nEnter into His gates with thanksgiving,\nAnd into His courts with praise:\nBe thankful unto Him, and bless His name.” Psalm 95:3-6; 100:3, 4.",
           "targetVerses": [
             "Psalm 95:3"
           ]
@@ -5317,19 +5087,11 @@
           "text": "Happy the child in whom such words as these awaken love and gratitude and trust; the child to whom the tenderness and justice and long-suffering of father and mother and teacher interpret the love and justice and long-suffering of God; the child who by trust and submission and reverence toward his earthly protectors learns to trust and obey and reverence his God. He who imparts to child or pupil such a gift has endowed him with a treasure more precious than the wealth of all the ages—a treasure as enduring as eternity.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—Methods of Teaching"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Relation of Dress to Education"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Relation of Dress to Education",
+      "chapterTitle": "Chapter 28—Relation of Dress to Education",
       "paragraphs": [
         {
           "pageRef": "246.1",
@@ -5432,19 +5194,11 @@
             "Revelation 3:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Deportment"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Sabbath"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "The Sabbath",
+      "chapterTitle": "Chapter 29—The Sabbath",
       "paragraphs": [
         {
           "pageRef": "250.1",
@@ -5497,19 +5251,11 @@
             "Psalm 119:48"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Relation of Dress to Education"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Faith and Prayer"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Faith and Prayer",
+      "chapterTitle": "Chapter 30—Faith and Prayer",
       "paragraphs": [
         {
           "pageRef": "253.1",
@@ -5710,24 +5456,16 @@
         },
         {
           "pageRef": "261.2",
-          "text": "“As the apple tree among the trees of the wood,So is my Beloved among the sons.I sat down under His shadow with great delight,And His fruit was sweet to my taste.He brought me to the banqueting house,And His banner over me was love.” Song of Solomon 2:3, 4.",
+          "text": "“As the apple tree among the trees of the wood,\nSo is my Beloved among the sons.\nI sat down under His shadow with great delight,\nAnd His fruit was sweet to my taste.\nHe brought me to the banqueting house,\nAnd His banner over me was love.” Song of Solomon 2:3, 4.",
           "targetVerses": [
             "Song of Solomon 2:3"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Sabbath"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Lifework"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "The Lifework",
+      "chapterTitle": "Chapter 31—The Lifework",
       "paragraphs": [
         {
           "pageRef": "262.1",
@@ -5910,19 +5648,11 @@
             "Isaiah 33:24"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Faith and Prayer"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—Preparation"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "Preparation",
+      "chapterTitle": "Chapter 32—Preparation",
       "paragraphs": [
         {
           "pageRef": "275.1",
@@ -6100,19 +5830,11 @@
           "text": "This is the secret of power over your pupils. Reflect Him.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—The Lifework"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 33—Co-operation"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Co-operation",
+      "chapterTitle": "Chapter 33—Co-operation",
       "paragraphs": [
         {
           "pageRef": "283.1",
@@ -6192,19 +5914,11 @@
             "Isaiah 41:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 32—Preparation"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 34—Discipline"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "Discipline",
+      "chapterTitle": "Chapter 34—Discipline",
       "paragraphs": [
         {
           "pageRef": "287.1",
@@ -6355,7 +6069,8 @@
         {
           "pageRef": "295.1",
           "text": "Beyond the discipline of the home and the school, all have to meet the stern discipline of life. How to meet this wisely is a lesson that should be made plain to every child and to every youth. It is true that God loves us, that He is working for our happiness, and that, if His law had always been obeyed, we should never have known suffering; and it is no less true that, in this world, as the result of sin, suffering, trouble, burdens, come to every life. We may do the children and the youth a lifelong good by teaching them to meet bravely these troubles and burdens. While we should give them sympathy, let it never be such as to foster self-pity. What they need is that which stimulates and strengthens rather than weakens.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Meeting Life’s Discipline"
         },
         {
           "pageRef": "295.2",
@@ -6374,17 +6089,17 @@
         },
         {
           "pageRef": "296.2",
-          "text": "“The heights by great men reached and kept Were not attained by sudden flight, But they, while their companions slept, Were toiling upward in the night.”",
+          "text": "“The heights by great men reached and kept\nWere not attained by sudden flight,\nBut they, while their companions slept,\nWere toiling upward in the night.”",
           "targetVerses": []
         },
         {
           "pageRef": "296.3",
-          "text": "“We rise by things that are under our feet;By what we have mastered of good and gain;By the pride deposed and the passion slain,And the vanquished ills that we hourly meet.”",
+          "text": "“We rise by things that are under our feet;\nBy what we have mastered of good and gain;\nBy the pride deposed and the passion slain,\nAnd the vanquished ills that we hourly meet.”",
           "targetVerses": []
         },
         {
           "pageRef": "296.4",
-          "text": "“All common things, each day’s events, That with the hour begin and end, Our pleasures and our discontents, Are rounds by which we may ascend.”",
+          "text": "“All common things, each day’s events,\nThat with the hour begin and end,\nOur pleasures and our discontents,\nAre rounds by which we may ascend.”",
           "targetVerses": []
         },
         {
@@ -6406,19 +6121,11 @@
             "2 Corinthians 5:14"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 33—Co-operation"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 35—The School of the Hereafter"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "The School of the Hereafter",
+      "chapterTitle": "Chapter 35—The School of the Hereafter",
       "paragraphs": [
         {
           "pageRef": "301.1",
@@ -6472,7 +6179,7 @@
         },
         {
           "pageRef": "302.3",
-          "text": "“Thy people also shall be all righteous:They shall inherit the land forever,The branch of My planting,The work of My hands,That I may be glorified.” Isaiah 60:21.",
+          "text": "“Thy people also shall be all righteous:\nThey shall inherit the land forever,\nThe branch of My planting,\nThe work of My hands,\nThat I may be glorified.” Isaiah 60:21.",
           "targetVerses": [
             "Isaiah 60:21"
           ]
@@ -6670,11 +6377,7 @@
             "Isaiah 53:11"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 34—Discipline"
-      }
+      ]
     }
   ]
 }

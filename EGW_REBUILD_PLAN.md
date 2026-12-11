@@ -1,0 +1,53 @@
+# EGW Books Rebuild & Verification Plan
+
+## 1. Why We Need to Rebuild
+During our audit of `public/egw/books/col.json` (*Christ's Object Lessons*, 1900), we found:
+- **Our `col.json`**: 23 chapters, 66,288 words
+- **Archive.org 1900 scan (`christsobjectles00whit`)**: 29 chapters, 119,235 words
+
+The White Estate website splits chapters into separate sub-heading pages (e.g., `36/61`, `37/61`, etc.). Our original scrape (`scripts/bookDownloader.cjs`) skipped or merged several of those sub-heading pages, leaving missing chapters and sub-headings in the local JSONs.
+
+---
+
+## 2. Step-by-Step Rebuild Workflow
+
+1. **Use Archive.org Scans as the Structural Base**
+   - For each book (starting with *Christ's Object Lessons* and the core Conflict Series), locate the pre-1929 public-domain scan on Archive.org.
+   - Extract the canonical Table of Contents: exact chapter count, chapter titles, and every sub-heading within each chapter.
+
+2. **Update `scripts/bookDownloader.cjs` for Sub-Headings**
+   - Follow **all** pages/sub-heading links in the White Estate book navigation instead of stopping at top-level chapter links.
+   - Nest sub-heading sections under their parent chapter (preserving sub-heading titles and `{BOOK PAGE.PARA}` refcodes).
+
+3. **Process a Handful of Books at a Time**
+   - Rebuild 3–5 books per batch into `public/egw/books/`.
+   - Run a comparison script against the Archive.org scan text to verify:
+     - Chapter count matches
+     - Every chapter title and sub-heading is present in order
+     - Word count aligns with the scan (excluding front/back index matter)
+
+4. **Re-Index & Test**
+   - Run `node scripts/reindexAll.cjs` to regenerate `public/egw/egw_verse_index.json`.
+   - Run `npx vitest run && npm run build` to verify all tests and the production bundle pass.
+
+---
+
+## 3. Completed Books
+
+- [x] **Christ's Object Lessons (`col`, 1900)** — 29 chapters (+ Preface), 1,092 paragraphs, 32 inline sub-headings, 105,008 words (`christsobjectles00whit`)
+- [x] **Patriarchs and Prophets (`pp`, 1890)** — 75 chapters (+ Preface), 2,280 paragraphs, 61 *"This chapter is based on..."* lines, 276,700 words (`storyofpatriarch0000elle_c7x2`)
+- [x] **Prophets and Kings (`pk`, 1917)** — 60 chapters (+ Foreword & Introduction), 1,924 paragraphs, 20 *"This chapter is based on..."* lines, 175,428 words (`storyofprophetsk0000elle`)
+- [x] **The Desire of Ages (`da`, 1898)** — 87 chapters (+ Preface), 2,605 paragraphs, 77 *"This chapter is based on..."* lines, 283,547 words (`desireofages0000elle_f1x7`)
+- [x] **The Acts of the Apostles (`aa`, 1911)** — 58 chapters (+ Preface), 1,539 paragraphs, 41 *"This chapter is based on..."* lines, 153,916 words (`actsofapostles0000elle`)
+- [x] **The Great Controversy (`gc`, 1911)** — 42 chapters (+ Preface, Introduction, Appendix), 1,907 paragraphs, 238,204 words (`greatcontroversy00whit`)
+- [x] **Education (`ed`, 1903)** — 35 chapters (+ Foreword), 1,052 paragraphs, 20 inline sub-headings, 76,253 words (`education00whit`)
+- [x] **The Ministry of Healing (`mh`, 1905)** — 43 chapters (+ Preface), 1,646 paragraphs, 134 inline sub-headings, 121,645 words (`ministryofhealin00whitrich`)
+- [x] **Steps to Christ (`sc`, 1892)** — 13 chapters (+ Foreword), 273 paragraphs, 30,366 words
+- [x] **Thoughts From the Mount of Blessing (`mb`, 1896)** — 6 chapters (+ Foreword & Preface), 413 paragraphs, 51 inline sub-headings, 41,488 words
+- [x] **Testimonies for the Church, Vol. 1 (`1t`, 1868)** — 121 chapters (+ Preface), 1,766 paragraphs, 247,200 words
+- [x] **Testimonies for the Church, Vol. 2 (`2t`, 1871)** — 82 chapters (+ intro), 1,575 paragraphs, 5 inline sub-headings, 240,404 words
+- [x] **Testimonies for the Church, Vol. 3 (`3t`, 1875)** — 49 chapters (+ intro), 1,540 paragraphs, 44 inline sub-headings, 209,449 words
+- [x] **Testimonies for the Church, Vol. 4 (`4t`, 1881)** — 64 chapters (+ intro), 1,960 paragraphs, 29 inline sub-headings, 238,115 words
+- [x] **Testimonies for the Church, Vol. 5 (`5t`, 1889)** — 91 chapters (+ intro), 2,171 paragraphs, 33 inline sub-headings, 264,329 words
+- [x] **Testimonies for the Church, Vol. 6 (`6t`, 1900)** — 67 chapters (+ intro), 1,635 paragraphs, 115 inline sub-headings, 147,518 words
+- [x] **Testimonies for the Church, Vol. 7 (`7t`, 1902)** — 64 chapters (+ intro), 979 paragraphs, 59 inline sub-headings, 85,238 words

@@ -6,67 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Prophets and Kings",
-      "paragraphs": [
-        {
-          "pageRef": "9.1",
-          "text": "The Story of Prophets and Kings is the second in a series of five outstanding volumes spanning sacred history. It was, however, the last book of the series to be written, and the last of many rich works to come from the gifted pen of Ellen G. White. Through her seventy years of speaking and writing in America and abroad, Mrs. White ever kept before the public the larger significance of the events of history, revealing that in the affairs of men are to be detected the unseen influences of righteousness and evil—the hand of God and the work of the great adversary.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "9.2",
-          "text": "The author with deep insight in providential workings draws the curtain aside and reveals a philosophy of history by which the events of the past take on eternal significance. She expressed this philosophy in this way:",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "9.3",
-          "text": "“The strength of nations and of individuals is not found in the opportunities and facilities that appear to make them invincible; It is not found in their boasted greatness. That which alone can make them great or strong is the power and purpose of God. They themselves by their attitude toward His purpose, decide their own destiny.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "9.4",
-          "text": "“Human histories relate man’s achievements, his victories in battle, his success in climbing to worldly greatness. God’s history describes man as heaven views him.”",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "9.5",
-          "text": "This volume, Prophets and Kings, opens with the account of Solomon’s glorious reign over Israel, a united kingdom, with the temple of Jehovah—the center of true worship. Here are traced the vicissitudes of a favored and chosen people, torn between allegiance to God and serving the gods of the nations about them. And here are seen vividly, through a crucial period of this world’s history, the dramatic evidences of the raging conflict between Christ and Satan for the hearts and allegiance of men.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "9.6",
-          "text": "The book abounds in fascinating character studies—the wise Solomon, whose wisdom did not keep him from transgression; Jeroboam, the self-serving man of policy, and the evil results which followed his reign; The mighty and fearless Elijah; Elisha, the prophet of peace and healing; Ahaz, the fearful and wicked; Hezekiah, the loyal and good-hearted; Daniel, the beloved of God; Jeremiah, the prophet of sorrow; Haggai, Zechariah, and Malachi, prophets of the restoration. Beyond them all rises in glory the coming King, the Lamb of God, the only-begotten Son, in whom the typical sacrifices find fulfillment.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "10.1",
-          "text": "Patriarchs and Prophets, the first book of the series, spans world history from creation to the close of David’s reign; The Desire of Ages, the third book, treats of the life and ministry of Christ; this volume, Prophets and Kings fits between these two. The Acts of the Apostles, the fourth, portrays the history of the early Christian church, and The Great Controversy, the last in the series, traces the conflict story to our day and then on in a prophetic vein to the earth made new.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "10.2",
-          "text": "The Story of Prophets and Kings, having enjoyed a circulation which has demanded many printings since its first appearance, is now presented to the public in attractive form with type reset, but with no change of text or pagination. This new edition is embellished with attractive illustrations, many of them original paintings designed especially for this work.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "10.3",
-          "text": "That this volume with its rich lessons of faith in God and His Son, the Saviour of the world, and the stories of His providence in the lives of great men and women of Old Testament times may deepen the religious experience and enlighten the minds of all who read its pages is the sincere wish of the Publishers and",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "10.4",
-          "text": "Prophets and Kings Study Guide. A complete chapter by chapter guide with questions to aid in your reading and understanding of the book.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Foreword",
       "nextChapter": {
         "number": 2,
         "title": "Introduction—The Vineyard of the Lord"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
       "chapterTitle": "Introduction—The Vineyard of the Lord",
+      "prevChapter": {
+        "number": 1,
+        "title": "Foreword"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Section 1—From Strength to Weakness"
+      },
       "paragraphs": [
         {
           "pageRef": "15.1",
@@ -194,19 +151,11 @@
           "text": "Let Israel hope in God. The Master of the vineyard is even now gathering from among men of all nations and peoples the precious fruits for which He has long been waiting. Soon He will come unto His own; and in that glad day His eternal purpose for the house of Israel will finally be fulfilled. “He shall cause them that come of Jacob to take root: Israel shall blossom and bud, and fill the face of the world with fruit.” Verse 6.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Prophets and Kings"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 1—Solomon"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Solomon",
+      "chapterTitle": "Chapter 1—Solomon",
       "paragraphs": [
         {
           "pageRef": "25.1",
@@ -237,17 +186,17 @@
         },
         {
           "pageRef": "26.4",
-          "text": "“Give the king Thy judgments, O God, And Thy righteousness unto the king’s son. He shall judge Thy people with righteousness, And Thy poor with judgment.... He shall come down like rain upon the mown grass: As showers that water the earth.",
+          "text": "“Give the king Thy judgments, O God,\nAnd Thy righteousness unto the king’s son.\nHe shall judge Thy people with righteousness,\nAnd Thy poor with judgment....\nHe shall come down like rain upon the mown grass:\nAs showers that water the earth.",
           "targetVerses": []
         },
         {
           "pageRef": "27.1",
-          "text": "In his days shall the righteous flourish; And abundance of peace so long as the moon endureth. He shall have dominion also from sea to sea, And from the river unto the ends of the earth.... The kings of Tarshish and of the isles shall bring presents: The kings of Sheba and Seba shall offer gifts. Yea, all kings shall fall down before him: All nations shall serve him. For he shall deliver the needy when he crieth; The poor also, and him that hath no helper.... Prayer also shall be made for him continually; And daily shall he be praised.... His name shall endure forever: His name shall be continued as long as the sun: And men shall be blessed in him: All nations shall call him blessed.",
+          "text": "In his days shall the righteous flourish;\nAnd abundance of peace so long as the moon endureth.\nHe shall have dominion also from sea to sea,\nAnd from the river unto the ends of the earth....\nThe kings of Tarshish and of the isles shall bring presents:\nThe kings of Sheba and Seba shall offer gifts.\nYea, all kings shall fall down before him:\nAll nations shall serve him.\nFor he shall deliver the needy when he crieth;\nThe poor also, and him that hath no helper....\nPrayer also shall be made for him continually;\nAnd daily shall he be praised....\nHis name shall endure forever:\nHis name shall be continued as long as the sun:\nAnd men shall be blessed in him:\nAll nations shall call him blessed.",
           "targetVerses": []
         },
         {
           "pageRef": "27.2",
-          "text": "“Blessed be the Lord God, the God of Israel, Who only doeth wondrous things. And blessed be His glorious name forever: And let the whole earth be filled with His glory; Amen, and Amen.”",
+          "text": "“Blessed be the Lord God, the God of Israel,\nWho only doeth wondrous things.\nAnd blessed be His glorious name forever:\nAnd let the whole earth be filled with His glory; Amen, and Amen.”",
           "targetVerses": []
         },
         {
@@ -389,19 +338,11 @@
             "Proverbs 15:7"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Introduction—The Vineyard of the Lord"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Temple and Its Dedication"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Temple and Its Dedication",
+      "chapterTitle": "Chapter 2—The Temple and Its Dedication",
       "paragraphs": [
         {
           "pageRef": "35.1",
@@ -482,17 +423,17 @@
         },
         {
           "pageRef": "39.2",
-          "text": "“The Lord reigneth;Let the people tremble:He sitteth between the cherubims;Let the earth be moved.",
+          "text": "“The Lord reigneth;\nLet the people tremble:\nHe sitteth between the cherubims;\nLet the earth be moved.",
           "targetVerses": []
         },
         {
           "pageRef": "39.3",
-          "text": "“The Lord is great in Zion;And He is high above all the people.Let them praise Thy great and terrible name;For it is holy....",
+          "text": "“The Lord is great in Zion;\nAnd He is high above all the people.\nLet them praise Thy great and terrible name;\nFor it is holy....",
           "targetVerses": []
         },
         {
           "pageRef": "39.4",
-          "text": "“Exalt ye the Lord our God,And worship at His footstool;For He is holy.” Psalm 99:1-5.",
+          "text": "“Exalt ye the Lord our God,\nAnd worship at His footstool;\nFor He is holy.” Psalm 99:1-5.",
           "targetVerses": [
             "Psalm 99:1"
           ]
@@ -611,7 +552,7 @@
         },
         {
           "pageRef": "48.1",
-          "text": "“The Lord is a great God, And a great King above all gods.... O come, let us worship and bow down: Let us kneel before the Lord our Maker.” Psalm 95:3-6.",
+          "text": "“The Lord is a great God,\nAnd a great King above all gods....\nO come, let us worship and bow down:\nLet us kneel before the Lord our Maker.” Psalm 95:3-6.",
           "targetVerses": [
             "Psalm 95:3"
           ]
@@ -656,17 +597,17 @@
         },
         {
           "pageRef": "50.1",
-          "text": "“Blessed is the nation whose God is the Lord; And the people whom He hath chosen for His own inheritance. The Lord looketh from heaven; He beholdeth all the sons of men. From the place of His habitation He looketh upon all the inhabitants of the earth.”",
+          "text": "“Blessed is the nation whose God is the Lord;\nAnd the people whom He hath chosen for His own inheritance.\nThe Lord looketh from heaven;\nHe beholdeth all the sons of men.\nFrom the place of His habitation\nHe looketh upon all the inhabitants of the earth.”",
           "targetVerses": []
         },
         {
           "pageRef": "50.2",
-          "text": "“The Lord hath prepared His throne in the heavens; And His kingdom ruleth over all.”",
+          "text": "“The Lord hath prepared His throne in the heavens;\nAnd His kingdom ruleth over all.”",
           "targetVerses": []
         },
         {
           "pageRef": "50.3",
-          "text": "“Thy way, O God, is in the sanctuary: Who is so great a God as our God? Thou art the God that doest wonders: Thou hast declared Thy strength among the people.” Psalm 33:12-14; 103:19; 77:13, 14.",
+          "text": "“Thy way, O God, is in the sanctuary:\nWho is so great a God as our God?\nThou art the God that doest wonders:\nThou hast declared Thy strength among the people.” Psalm 33:12-14; 103:19; 77:13, 14.",
           "targetVerses": [
             "Psalm 33:12"
           ]
@@ -686,19 +627,11 @@
             "Habakkuk 2:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 1—Solomon"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 3—Pride of Prosperity"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Pride of Prosperity",
+      "chapterTitle": "Chapter 3—Pride of Prosperity",
       "paragraphs": [
         {
           "pageRef": "51.1",
@@ -852,19 +785,11 @@
             "Proverbs 10:22"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 2—The Temple and Its Dedication"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 4—Results of Transgression"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Results of Transgression",
+      "chapterTitle": "Chapter 4—Results of Transgression",
       "paragraphs": [
         {
           "pageRef": "61.1",
@@ -1025,7 +950,7 @@
         },
         {
           "pageRef": "70.1",
-          "text": "“I will praise the name of God, ... And will magnify Him with thanksgiving.”",
+          "text": "“I will praise the name of God, ...\nAnd will magnify Him with thanksgiving.”",
           "targetVerses": []
         },
         {
@@ -1035,12 +960,12 @@
         },
         {
           "pageRef": "70.3",
-          "text": "“I will praise Thee, O Lord my God, with all my heart: And I will glorify Thy name forevermore.”",
+          "text": "“I will praise Thee, O Lord my God, with all my heart:\nAnd I will glorify Thy name forevermore.”",
           "targetVerses": []
         },
         {
           "pageRef": "70.4",
-          "text": "“O magnify the Lord with me, And let us exalt His name together.” Psalm 69:30; Revelation 4:11; Psalm 86:12; 34:3.",
+          "text": "“O magnify the Lord with me,\nAnd let us exalt His name together.” Psalm 69:30; Revelation 4:11; Psalm 86:12; 34:3.",
           "targetVerses": [
             "Psalm 69:30",
             "Revelation 4:11",
@@ -1104,19 +1029,11 @@
           "text": "Solemn are the lessons of Israel’s failure during the years when ruler and people turned from the high purpose they had been called to fulfill. Wherein they were weak, even to the point of failure, the Israel of God today, the representatives of heaven that make up the true church of Christ, must be strong; for upon them devolves the task of finishing the work that has been committed to man, and of ushering in the day of final awards. Yet the same influences that prevailed against Israel in the time when Solomon reigned are to be met with still. The forces of the enemy of all righteousness are strongly entrenched; only by the power of God can the victory be gained. The conflict before us calls for the exercise of a spirit of self-denial, for distrust of self and for dependence on God alone, for the wise use of every opportunity for the saving of souls. The Lord’s blessing will attend His church as they advance unitedly, revealing to a world lying in the darkness of error the beauty of holiness as manifested in a Christlike spirit of self-sacrifice, in an exaltation of the divine rather than the human, and in loving and untiring service for those so much in need of the blessings of the gospel.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 3—Pride of Prosperity"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 5—Solomon’s Repentance"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Solomon’s Repentance",
+      "chapterTitle": "Chapter 5—Solomon’s Repentance",
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -1220,47 +1137,47 @@
         },
         {
           "pageRef": "81.1",
-          "text": "“Remember now thy Creator in the days of thy youth, While the evil days come not, Nor the years draw nigh, When thou shalt say, I have no pleasure in them;",
+          "text": "“Remember now thy Creator in the days of thy youth,\nWhile the evil days come not,\nNor the years draw nigh,\nWhen thou shalt say, I have no pleasure in them;",
           "targetVerses": []
         },
         {
           "pageRef": "81.2",
-          "text": "“While the sun, Or the light, Or the moon, Or the stars, Be not darkened, Nor the clouds return after the rain:",
+          "text": "“While the sun,\nOr the light,\nOr the moon,\nOr the stars,\nBe not darkened,\nNor the clouds return after the rain:",
           "targetVerses": []
         },
         {
           "pageRef": "81.3",
-          "text": "“In the day when the keepers of the house shall tremble, And the strong men shall bow themselves, And the grinders cease because they are few, And those that look out of the windows be darkened, And the doors shall be shut in the streets,",
+          "text": "“In the day when the keepers of the house shall tremble,\nAnd the strong men shall bow themselves,\nAnd the grinders cease because they are few,\nAnd those that look out of the windows be darkened,\nAnd the doors shall be shut in the streets,",
           "targetVerses": []
         },
         {
           "pageRef": "81.4",
-          "text": "“When the sound of the grinding is low, And he shall rise up at the voice of the bird, And all the daughters of music shall be brought low;",
+          "text": "“When the sound of the grinding is low,\nAnd he shall rise up at the voice of the bird,\nAnd all the daughters of music shall be brought low;",
           "targetVerses": []
         },
         {
           "pageRef": "81.5",
-          "text": "“Also when they shall be afraid of that which is high, And fears shall be in the way,",
+          "text": "“Also when they shall be afraid of that which is high,\nAnd fears shall be in the way,",
           "targetVerses": []
         },
         {
           "pageRef": "81.6",
-          "text": "“And the almond tree shall flourish, And the grasshopper shall be a burden, And desire shall fail:",
+          "text": "“And the almond tree shall flourish,\nAnd the grasshopper shall be a burden,\nAnd desire shall fail:",
           "targetVerses": []
         },
         {
           "pageRef": "81.7",
-          "text": "“Because man goeth to his long home, And the mourners go about the streets:",
+          "text": "“Because man goeth to his long home,\nAnd the mourners go about the streets:",
           "targetVerses": []
         },
         {
           "pageRef": "81.8",
-          "text": "“Or ever the silver cord be loosed, Or the golden bowl be broken, Or the pitcher be broken at the fountain, Or the wheel broken at the cistern.",
+          "text": "“Or ever the silver cord be loosed,\nOr the golden bowl be broken,\nOr the pitcher be broken at the fountain,\nOr the wheel broken at the cistern.",
           "targetVerses": []
         },
         {
           "pageRef": "82.1",
-          "text": "“Then shall the dust return to the earth As it was: And the spirit shall return unto God Who gave it.” Ecclesiastes 12:1-7.",
+          "text": "“Then shall the dust return to the earth\nAs it was:\nAnd the spirit shall return unto God\nWho gave it.” Ecclesiastes 12:1-7.",
           "targetVerses": [
             "Ecclesiastes 12:1"
           ]
@@ -1345,19 +1262,11 @@
             "Hebrews 12:15"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 4—Results of Transgression"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 6—The Rending of the Kingdom"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Rending of the Kingdom",
+      "chapterTitle": "Chapter 6—The Rending of the Kingdom",
       "paragraphs": [
         {
           "pageRef": "87.1",
@@ -1532,7 +1441,7 @@
         },
         {
           "pageRef": "97.5",
-          "text": "“He hath made the earth by His power, He hath established the world by His wisdom, And hath stretched out the heavens by His discretion.",
+          "text": "“He hath made the earth by His power,\nHe hath established the world by His wisdom,\nAnd hath stretched out the heavens by His discretion.",
           "targetVerses": []
         },
         {
@@ -1542,37 +1451,29 @@
         },
         {
           "pageRef": "98.2",
-          "text": "And He causeth the vapors to ascend from the ends of the earth; He maketh lightnings with rain, and bringeth forth the wind out of His treasures.",
+          "text": "And He causeth the vapors to ascend from the ends of the earth;\nHe maketh lightnings with rain, and bringeth forth the wind out of His treasures.",
           "targetVerses": []
         },
         {
           "pageRef": "98.3",
-          "text": "“Every man is brutish in his knowledge: Every founder is confounded by the graven image: For his molten image is falsehood, and there is no breath in them.",
+          "text": "“Every man is brutish in his knowledge:\nEvery founder is confounded by the graven image:\nFor his molten image is falsehood, and there is no breath in them.",
           "targetVerses": []
         },
         {
           "pageRef": "98.4",
-          "text": "“They are vanity, and the work of errors: In the time of their visitation they shall perish. The portion of Jacob is not like them:",
+          "text": "“They are vanity, and the work of errors:\nIn the time of their visitation they shall perish.\nThe portion of Jacob is not like them:",
           "targetVerses": []
         },
         {
           "pageRef": "98.5",
-          "text": "“For He is the former of all things; And Israel is the rod of His inheritance: The Lord of hosts is His name.” Verse 12-16.",
+          "text": "“For He is the former of all things;\nAnd Israel is the rod of His inheritance:\nThe Lord of hosts is His name.” Verse 12-16.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 5—Solomon’s Repentance"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 7—Jeroboam"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Jeroboam",
+      "chapterTitle": "Chapter 7—Jeroboam",
       "paragraphs": [
         {
           "pageRef": "99.1",
@@ -1693,19 +1594,11 @@
           "text": "Yet the Lord did not give Israel up without first doing all that could be done to lead them back to their allegiance to Him. Through long, dark years when ruler after ruler stood up in bold defiance of Heaven and led Israel deeper and still deeper into idolatry, God sent message after message to His backslidden people. Through His prophets He gave them every opportunity to stay the tide of apostasy and to return to Him. During the years that were to follow the rending of the kingdom, Elijah and Elisha were to live and labor, and the tender appeals of Hosea and Amos and Obadiah were to be heard in the land. Never was the kingdom of Israel to be left without noble witnesses to the mighty power of God to save from sin. Even in the darkest hours some would remain true to their divine Ruler and in the midst of idolatry would live blameless in the sight of a holy God. These faithful ones were numbered among the goodly remnant through whom the eternal purpose of Jehovah was finally to be fulfilled.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 6—The Rending of the Kingdom"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 8—National Apostasy"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "National Apostasy",
+      "chapterTitle": "Chapter 8—National Apostasy",
       "paragraphs": [
         {
           "pageRef": "109.1",
@@ -1845,19 +1738,11 @@
             "1 Kings 18:19"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 7—Jeroboam"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 9—Elijah the Tishbite"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Elijah the Tishbite",
+      "chapterTitle": "Chapter 9—Elijah the Tishbite",
       "paragraphs": [
         {
           "pageRef": "119.1",
@@ -1968,18 +1853,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 8—National Apostasy"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 10—The Voice of Stern Rebuke"
-      }
+      "basedOn": "This chapter is based on 1 Kings 17:1-7."
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "The Voice of Stern Rebuke",
+      "chapterTitle": "Chapter 10—The Voice of Stern Rebuke",
       "paragraphs": [
         {
           "pageRef": "129.1",
@@ -2070,7 +1948,7 @@
         },
         {
           "pageRef": "133.4",
-          "text": "“O God of our salvation, ... Thou makest the outgoings of the morning and evening to rejoice. Thou visitest the earth, and waterest it: Thou greatly enrichest it with the river of God, which is full of water: Thou preparest them corn, when Thou hast so provided for it. Thou waterest the ridges thereof abundantly: Thou causest rain to descend into the furrows thereof: Thou makest it soft with showers: Thou blessest the springing thereof. Thou crownest the year with Thy goodness; And Thy paths drop fatness. They drop upon the pastures of the wilderness: And the little hills rejoice on every side. The pastures are clothed with flocks; The valleys also are covered over with corn; They shout for joy, they also sing.” Psalm 65:5, 8-13, margin.",
+          "text": "“O God of our salvation, ...\nThou makest the outgoings of the morning and evening to rejoice.\nThou visitest the earth, and waterest it:\nThou greatly enrichest it with the river of God, which is full of water:\nThou preparest them corn, when Thou hast so provided for it. Thou waterest the ridges thereof abundantly: Thou causest rain to descend into the furrows thereof:\nThou makest it soft with showers: Thou blessest the springing thereof.\nThou crownest the year with Thy goodness;\nAnd Thy paths drop fatness.\nThey drop upon the pastures of the wilderness:\nAnd the little hills rejoice on every side.\nThe pastures are clothed with flocks;\nThe valleys also are covered over with corn;\nThey shout for joy, they also sing.” Psalm 65:5, 8-13, margin.",
           "targetVerses": [
             "Psalm 65:5"
           ]
@@ -2082,7 +1960,7 @@
         },
         {
           "pageRef": "134.2",
-          "text": "“Thou coveredst it with the deep as with a garment: The waters stood above the mountains. At Thy rebuke they fled; At the voice of Thy thunder they hasted away. They go up by the mountains; they go down by the valleys Unto the place which Thou hast founded for them. Thou hast set a bound that they may not pass over; That they turn not again to cover the earth.” Psalm 104:5-9.",
+          "text": "“Thou coveredst it with the deep as with a garment:\nThe waters stood above the mountains.\nAt Thy rebuke they fled;\nAt the voice of Thy thunder they hasted away.\nThey go up by the mountains; they go down by the valleys\nUnto the place which Thou hast founded for them.\nThou hast set a bound that they may not pass over;\nThat they turn not again to cover the earth.” Psalm 104:5-9.",
           "targetVerses": [
             "Psalm 104:5"
           ]
@@ -2096,17 +1974,17 @@
         },
         {
           "pageRef": "134.4",
-          "text": "“He sendeth the springs into the valleys, Which run among the hills. They give drink to every beast of the field: The wild asses quench their thirst. By them shall the fowls of the heaven have their habitation, Which sing among the branches.... He causeth the grass to grow for the cattle, And herb for the service of man: That He may bring forth food out of the earth; And wine that maketh glad the heart of man, And oil to make his face to shine, And bread which strengtheneth man’s heart....",
+          "text": "“He sendeth the springs into the valleys,\nWhich run among the hills.\nThey give drink to every beast of the field:\nThe wild asses quench their thirst.\nBy them shall the fowls of the heaven have their habitation,\nWhich sing among the branches.... He causeth the grass to grow for the cattle,\nAnd herb for the service of man:\nThat He may bring forth food out of the earth;\nAnd wine that maketh glad the heart of man,\nAnd oil to make his face to shine,\nAnd bread which strengtheneth man’s heart....",
           "targetVerses": []
         },
         {
           "pageRef": "135.1",
-          "text": "“O Lord, how manifold are Thy works! In wisdom has Thou made them all: The earth is full of Thy riches. So is this great and wide sea, Wherein are things creeping innumerable, Both small and great beasts.... These wait all upon Thee; That Thou mayest give them their meat in due season. That Thou givest them they gather:",
+          "text": "“O Lord, how manifold are Thy works!\nIn wisdom has Thou made them all:\nThe earth is full of Thy riches.\nSo is this great and wide sea,\nWherein are things creeping innumerable,\nBoth small and great beasts....\nThese wait all upon Thee;\nThat Thou mayest give them their meat in due season.\nThat Thou givest them they gather:",
           "targetVerses": []
         },
         {
           "pageRef": "135.2",
-          "text": "“Thou openest Thine hand, They are filled with good.” Psalm 104:10-15, 24-28.",
+          "text": "“Thou openest Thine hand,\nThey are filled with good.” Psalm 104:10-15, 24-28.",
           "targetVerses": [
             "Psalm 104:10"
           ]
@@ -2248,18 +2126,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 9—Elijah the Tishbite"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 11—Carmel"
-      }
+      "basedOn": "This chapter is based on 1 Kings 17:8-24; 18:1-19."
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "Carmel",
+      "chapterTitle": "Chapter 11—Carmel",
       "paragraphs": [
         {
           "pageRef": "143.1",
@@ -2409,18 +2280,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 10—The Voice of Stern Rebuke"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 12—From Jezreel to Horeb"
-      }
+      "basedOn": "This chapter is based on I Kings 18:19-40."
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "From Jezreel to Horeb",
+      "chapterTitle": "Chapter 12—From Jezreel to Horeb",
       "paragraphs": [
         {
           "pageRef": "155.1",
@@ -2517,22 +2381,22 @@
         },
         {
           "pageRef": "162.3",
-          "text": "“Let the day perish wherein I was born.” “O that my grief were throughly weighed, And my calamity laid in the balances together!”",
+          "text": "“Let the day perish wherein I was born.”\n“O that my grief were throughly weighed,\nAnd my calamity laid in the balances together!”",
           "targetVerses": []
         },
         {
           "pageRef": "163.1",
-          "text": "“O that I might have my request; And that God would grant me the thing that I long for! Even that it would please God to destroy me; That He would let loose His hand, and cut me off! Then should I yet have comfort.”",
+          "text": "“O that I might have my request;\nAnd that God would grant me the thing that I long for!\nEven that it would please God to destroy me;\nThat He would let loose His hand, and cut me off!\nThen should I yet have comfort.”",
           "targetVerses": []
         },
         {
           "pageRef": "163.2",
-          "text": "“I will not refrain my mouth; I will speak in the anguish of my spirit; I will complain in the bitterness of my soul.”",
+          "text": "“I will not refrain my mouth;\nI will speak in the anguish of my spirit;\nI will complain in the bitterness of my soul.”",
           "targetVerses": []
         },
         {
           "pageRef": "163.3",
-          "text": "“My soul chooseth ... death rather than my life. I loathe it; I would not live alway: Let me alone; For my days are vanity.” Job 3:3; 6:2, 8-10; 7:11, 15, 16.",
+          "text": "“My soul chooseth ... death rather than my life.\nI loathe it;\nI would not live alway:\nLet me alone;\nFor my days are vanity.” Job 3:3; 6:2, 8-10; 7:11, 15, 16.",
           "targetVerses": [
             "Job 3:3"
           ]
@@ -2544,7 +2408,7 @@
         },
         {
           "pageRef": "163.5",
-          "text": "“Thou shalt be steadfast, and shalt not fear: Because thou shalt forget thy misery, And remember it as waters that pass away: And thine age shall be clearer than the noonday; Thou shalt shine forth, thou shalt be as the morning. And thou shalt be secure, Because there is hope.... Thou shalt lie down, And none shall make thee afraid; Yea, many shall make suit unto thee. But the eyes of the wicked shall fail, And they shall not escape, And their hope shall be as the giving up of the ghost.” Job 11:15-20.",
+          "text": "“Thou shalt be steadfast, and shalt not fear:\nBecause thou shalt forget thy misery,\nAnd remember it as waters that pass away:\nAnd thine age shall be clearer than the noonday;\nThou shalt shine forth, thou shalt be as the morning.\nAnd thou shalt be secure,\nBecause there is hope....\nThou shalt lie down,\nAnd none shall make thee afraid;\nYea, many shall make suit unto thee.\nBut the eyes of the wicked shall fail,\nAnd they shall not escape,\nAnd their hope shall be as the giving up of the ghost.” Job 11:15-20.",
           "targetVerses": [
             "Job 11:15"
           ]
@@ -2556,7 +2420,7 @@
         },
         {
           "pageRef": "164.1",
-          "text": "“Though He slay me, yet will I trust in Him: ... He also shall be my salvation.” “I know that my Redeemer liveth, And that He shall stand at the latter day upon the earth: And though after my skin worms destroy this body, Yet in my flesh shall I see God: Whom I shall see for myself, And mine eyes shall behold, and not another.” Job 13:15, 16; 19:25-27.",
+          "text": "“Though He slay me, yet will I trust in Him: ...\nHe also shall be my salvation.”\n“I know that my Redeemer liveth,\nAnd that He shall stand at the latter day upon the earth:\nAnd though after my skin worms destroy this body,\nYet in my flesh shall I see God:\nWhom I shall see for myself,\nAnd mine eyes shall behold, and not another.” Job 13:15, 16; 19:25-27.",
           "targetVerses": [
             "Job 13:15"
           ]
@@ -2593,18 +2457,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 11—Carmel"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 13—“What Doest Thou Here?”"
-      }
+      "basedOn": "This chapter is based on 1 Kings 18:41-46; 19:1-8."
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "“What Doest Thou Here?”",
+      "chapterTitle": "Chapter 13—“What Doest Thou Here?”",
       "paragraphs": [
         {
           "pageRef": "167.1",
@@ -2741,18 +2598,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 12—From Jezreel to Horeb"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 14—“In the Spirit and Power of Elias”"
-      }
+      "basedOn": "This chapter is based on 1 Kings 19:9-18."
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "“In the Spirit and Power of Elias”",
+      "chapterTitle": "Chapter 14—“In the Spirit and Power of Elias”",
       "paragraphs": [
         {
           "pageRef": "177.1",
@@ -2931,19 +2781,11 @@
           "text": "Then let no man attempt to number Israel today, but let everyone have a heart of flesh, a heart of tender sympathy, a heart that, like the heart of Christ, reaches out for the salvation of a lost world.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 13—“What Doest Thou Here?”"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 15—Jehoshaphat"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Jehoshaphat",
+      "chapterTitle": "Chapter 15—Jehoshaphat",
       "paragraphs": [
         {
           "pageRef": "190.1",
@@ -3099,7 +2941,7 @@
         },
         {
           "pageRef": "200.2",
-          "text": "“Keep not Thou silence, O God: Hold not Thy peace, and be not still, O God. For, lo, Thine enemies make a tumult: And they that hate Thee have lifted up the head. They have taken crafty counsel against Thy people, And consulted against Thy hidden ones. They have said, Come, and let us cut them off from being a nation; That the name of Israel may be no more in remembrance. For they have consulted together with one consent: They are confederate against Thee: The tabernacles of Edom, and the Ishmaelites; Of Moab, and the Hagarenes; Gebal, and Ammon, and Amalek.... Do unto them as unto the Midianites; As to Sisera, as to Jabin, at the brook of Kison: ... Let them be confounded and troubled forever; Yea, let them be put to shame, and perish: That men may know that Thou, whose name alone is Jehovah, Art the Most High over all the earth.” Psalm 83.",
+          "text": "“Keep not Thou silence, O God:\nHold not Thy peace, and be not still, O God.\nFor, lo, Thine enemies make a tumult:\nAnd they that hate Thee have lifted up the head.\nThey have taken crafty counsel against Thy people,\nAnd consulted against Thy hidden ones.\nThey have said, Come, and let us cut them off from being a nation;\nThat the name of Israel may be no more in remembrance.\nFor they have consulted together with one consent:\nThey are confederate against Thee:\nThe tabernacles of Edom, and the Ishmaelites;\nOf Moab, and the Hagarenes;\nGebal, and Ammon, and Amalek....\nDo unto them as unto the Midianites;\nAs to Sisera, as to Jabin, at the brook of Kison: ...\nLet them be confounded and troubled forever;\nYea, let them be put to shame, and perish:\nThat men may know that Thou, whose name alone is Jehovah,\nArt the Most High over all the earth.” Psalm 83.",
           "targetVerses": []
         },
         {
@@ -3146,7 +2988,7 @@
         },
         {
           "pageRef": "202.5",
-          "text": "“Save us, O God of our salvation, And gather us together, And deliver us from the heathen, That we may give thanks to Thy holy name, And glory in Thy praise.” 1 Chronicles 16:35.",
+          "text": "“Save us, O God of our salvation,\nAnd gather us together,\nAnd deliver us from the heathen,\nThat we may give thanks to Thy holy name,\nAnd glory in Thy praise.” 1 Chronicles 16:35.",
           "targetVerses": [
             "1 Chronicles 16:35"
           ]
@@ -3160,17 +3002,17 @@
         },
         {
           "pageRef": "203.2",
-          "text": "“God is our refuge and strength, A very present help in trouble.... He breaketh the bow, and cutteth the spear in sunder; He burneth the chariot in the fire. Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth. The Lord of hosts is with us; The God of Jacob is our refuge.” Psalm 46.",
+          "text": "“God is our refuge and strength,\nA very present help in trouble....\nHe breaketh the bow, and cutteth the spear in sunder;\nHe burneth the chariot in the fire.\nBe still, and know that I am God:\nI will be exalted among the heathen, I will be exalted in the earth.\nThe Lord of hosts is with us;\nThe God of Jacob is our refuge.” Psalm 46.",
           "targetVerses": []
         },
         {
           "pageRef": "203.3",
-          "text": "“According to Thy name, O God, So is Thy praise unto the ends of the earth: Thy right hand is full of righteousness. Let Mount Zion rejoice, Let the daughters of Judah be glad, Because of Thy judgments....",
+          "text": "“According to Thy name, O God,\nSo is Thy praise unto the ends of the earth:\nThy right hand is full of righteousness.\nLet Mount Zion rejoice,\nLet the daughters of Judah be glad,\nBecause of Thy judgments....",
           "targetVerses": []
         },
         {
           "pageRef": "203.4",
-          "text": "“This God is our God for ever and ever: He will be our guide even unto death.” Psalm 48:10-14.",
+          "text": "“This God is our God for ever and ever:\nHe will be our guide even unto death.” Psalm 48:10-14.",
           "targetVerses": [
             "Psalm 48:10"
           ]
@@ -3182,19 +3024,11 @@
             "2 Chronicles 20:29"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 14—“In the Spirit and Power of Elias”"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 16—The Fall of the House of Ahab"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "The Fall of the House of Ahab",
+      "chapterTitle": "Chapter 16—The Fall of the House of Ahab",
       "paragraphs": [
         {
           "pageRef": "204.1",
@@ -3444,18 +3278,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 15—Jehoshaphat"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 17—The Call of Elisha"
-      }
+      "basedOn": "This chapter is based on 1 Kings 21; 2 Kings 1."
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "The Call of Elisha",
+      "chapterTitle": "Chapter 17—The Call of Elisha",
       "paragraphs": [
         {
           "pageRef": "217.1",
@@ -3636,19 +3463,11 @@
           "text": "Henceforth Elisha stood in Elijah’s place. He who had been faithful in that which was least was to prove himself faithful also in much.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 16—The Fall of the House of Ahab"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 18—The Healing of the Waters"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "The Healing of the Waters",
+      "chapterTitle": "Chapter 18—The Healing of the Waters",
       "paragraphs": [
         {
           "pageRef": "229.1",
@@ -3752,19 +3571,11 @@
             "Song of Solomon 4:15"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 17—The Call of Elisha"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 19—A Prophet of Peace"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "A Prophet of Peace",
+      "chapterTitle": "Chapter 19—A Prophet of Peace",
       "paragraphs": [
         {
           "pageRef": "235.1",
@@ -3892,18 +3703,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 18—The Healing of the Waters"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 20—Naaman"
-      }
+      "basedOn": "This chapter is based on 2 Kings 4."
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Naaman",
+      "chapterTitle": "Chapter 20—Naaman",
       "paragraphs": [
         {
           "pageRef": "244.1",
@@ -4046,18 +3850,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 19—A Prophet of Peace"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 21—Elisha’s Closing Ministry"
-      }
+      "basedOn": "This chapter is based on 2 Kings 5."
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Elisha’s Closing Ministry",
+      "chapterTitle": "Chapter 21—Elisha’s Closing Ministry",
       "paragraphs": [
         {
           "pageRef": "254.1",
@@ -4213,19 +4010,11 @@
             "Psalm 17:15"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 20—Naaman"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 22—“Nineveh, That Great City”"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "“Nineveh, That Great City”",
+      "chapterTitle": "Chapter 22—“Nineveh, That Great City”",
       "paragraphs": [
         {
           "pageRef": "265.1",
@@ -4313,32 +4102,32 @@
         },
         {
           "pageRef": "268.7",
-          "text": "“I cried by reason of mine affliction unto the Lord, And He heard me; Out of the belly of hell cried I, And Thou heardest my voice.",
+          "text": "“I cried by reason of mine affliction unto the Lord,\nAnd He heard me;\nOut of the belly of hell cried I,\nAnd Thou heardest my voice.",
           "targetVerses": []
         },
         {
           "pageRef": "269.1",
-          "text": "“For Thou hadst cast me into the deep, In the midst of the seas; And the floods compassed me about: And Thy billows and Thy waves passed over me.",
+          "text": "“For Thou hadst cast me into the deep,\nIn the midst of the seas;\nAnd the floods compassed me about:\nAnd Thy billows and Thy waves passed over me.",
           "targetVerses": []
         },
         {
           "pageRef": "269.2",
-          "text": "“Then I said, I am cast out of Thy sight; Yet I will look again toward Thy holy temple. The waters compassed me about, Even to the soul:",
+          "text": "“Then I said, I am cast out of Thy sight;\nYet I will look again toward Thy holy temple.\nThe waters compassed me about,\nEven to the soul:",
           "targetVerses": []
         },
         {
           "pageRef": "269.3",
-          "text": "“The depth closed me round about, The weeds were wrapped about my head. I went down to the bottoms of the mountains; The earth with her bars was about me forever:",
+          "text": "“The depth closed me round about,\nThe weeds were wrapped about my head.\nI went down to the bottoms of the mountains;\nThe earth with her bars was about me forever:",
           "targetVerses": []
         },
         {
           "pageRef": "269.4",
-          "text": "“Yet hast Thou brought up my life from corruption, O Lord my God. When my soul fainted within me I remembered the Lord: And my prayer came in unto Thee, Into Thine holy temple.",
+          "text": "“Yet hast Thou brought up my life from corruption, O Lord my God.\nWhen my soul fainted within me I remembered the Lord:\nAnd my prayer came in unto Thee,\nInto Thine holy temple.",
           "targetVerses": []
         },
         {
           "pageRef": "269.5",
-          "text": "“They that observe lying vanities forsake their own mercy. But I will sacrifice unto Thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the Lord.” Verse 7 to 2:9.",
+          "text": "“They that observe lying vanities forsake their own mercy.\nBut I will sacrifice unto Thee with the voice of thanksgiving;\nI will pay that that I have vowed.\nSalvation is of the Lord.” Verse 7 to 2:9.",
           "targetVerses": []
         },
         {
@@ -4493,27 +4282,19 @@
         },
         {
           "pageRef": "278.3",
-          "text": "“Other refuge have I none, Hangs my helpless soul on Thee; Leave, O, leave me not alone! Still support and comfort me.",
+          "text": "“Other refuge have I none,\nHangs my helpless soul on Thee;\nLeave, O, leave me not alone!\nStill support and comfort me.",
           "targetVerses": []
         },
         {
           "pageRef": "278.4",
-          "text": "“Hide me, O my Saviour, hide! Till the storm of life is past; Safe into the haven guide, O receive my soul at last!”",
+          "text": "“Hide me, O my Saviour, hide!\nTill the storm of life is past;\nSafe into the haven guide,\nO receive my soul at last!”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 21—Elisha’s Closing Ministry"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 23—The Assyrian Captivity"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "The Assyrian Captivity",
+      "chapterTitle": "Chapter 23—The Assyrian Captivity",
       "paragraphs": [
         {
           "pageRef": "279.1",
@@ -4612,7 +4393,7 @@
         },
         {
           "pageRef": "284.1",
-          "text": "“Who is wise, and he shall understand these things? Prudent, and he shall know them? For the ways of the Lord are right, And the just shall walk in them: But the transgressors shall fall therein.” Hosea 14:4-9.",
+          "text": "“Who is wise, and he shall understand these things?\nPrudent, and he shall know them?\nFor the ways of the Lord are right,\nAnd the just shall walk in them:\nBut the transgressors shall fall therein.” Hosea 14:4-9.",
           "targetVerses": [
             "Hosea 14:4"
           ]
@@ -4756,19 +4537,11 @@
             "Hosea 1:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 22—“Nineveh, That Great City”"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 24—“Destroyed for Lack of Knowledge”"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "“Destroyed for Lack of Knowledge”",
+      "chapterTitle": "Chapter 24—“Destroyed for Lack of Knowledge”",
       "paragraphs": [
         {
           "pageRef": "293.1",
@@ -4881,19 +4654,11 @@
             "Amos 9:13"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 23—The Assyrian Captivity"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 25—The Call of Isaiah"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "The Call of Isaiah",
+      "chapterTitle": "Chapter 25—The Call of Isaiah",
       "paragraphs": [
         {
           "pageRef": "303.1",
@@ -4982,7 +4747,7 @@
         },
         {
           "pageRef": "308.2",
-          "text": "“Hear ye indeed, but understand not; And see ye indeed, but perceive not. Make the heart of this people fat, And make their ears heavy, and shut their eyes; Lest they see with their eyes, and hear with their ears, And understand with their heart, And convert, and be healed.” Verses 9, 10.",
+          "text": "“Hear ye indeed, but understand not;\nAnd see ye indeed, but perceive not.\nMake the heart of this people fat,\nAnd make their ears heavy, and shut their eyes;\nLest they see with their eyes, and hear with their ears,\nAnd understand with their heart,\nAnd convert, and be healed.” Verses 9, 10.",
           "targetVerses": []
         },
         {
@@ -4997,7 +4762,7 @@
         },
         {
           "pageRef": "309.1",
-          "text": "“Until the cities be wasted without inhabitant, And the houses without man, And the land be utterly desolate, And the Lord have removed men far away, And there be a great forsaking in the midst of the land.” Verse 11, 12.",
+          "text": "“Until the cities be wasted without inhabitant,\nAnd the houses without man,\nAnd the land be utterly desolate,\nAnd the Lord have removed men far away,\nAnd there be a great forsaking in the midst of the land.” Verse 11, 12.",
           "targetVerses": []
         },
         {
@@ -5007,7 +4772,7 @@
         },
         {
           "pageRef": "309.3",
-          "text": "“In it shall be a tenth, And it shall return, and shall be eaten: As a teil tree, and as an oak, Whose substance is in them, when they cast their leaves: So the holy seed shall be the substance thereof.” Verse 13.",
+          "text": "“In it shall be a tenth,\nAnd it shall return, and shall be eaten: As a teil tree, and as an oak,\nWhose substance is in them, when they cast their leaves:\nSo the holy seed shall be the substance thereof.” Verse 13.",
           "targetVerses": []
         },
         {
@@ -5015,19 +4780,11 @@
           "text": "This assurance of the final fulfillment of God’s purpose brought courage to the heart of Isaiah. What though earthly powers array themselves against Judah? What though the Lord’s messenger meet with opposition and resistance? Isaiah had seen the King, the Lord of hosts; he had heard the song of the seraphim, “The whole earth is full of His glory;” he had the promise that the messages of Jehovah to backsliding Judah would be accompanied by the convicting power of the Holy Spirit; and the prophet was nerved for the work before him. Verse 3. Throughout his long and arduous mission he carried with him the memory of this vision. For sixty years or more he stood before the children of Judah as a prophet of hope, waxing bolder and still bolder in his predictions of the future triumph of the church.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 24—“Destroyed for Lack of Knowledge”"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 26—“Behold Your God!”"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "“Behold Your God!”",
+      "chapterTitle": "Chapter 26—“Behold Your God!”",
       "paragraphs": [
         {
           "pageRef": "311.1",
@@ -5188,39 +4945,31 @@
         },
         {
           "pageRef": "321.3",
-          "text": "“Remember these, O Jacob and Israel; For thou art My servant: I have formed thee; thou art My servant: O Israel, thou shalt not be forgotten of Me. I have blotted out, as a thick cloud, thy transgressions, And, as a cloud, thy sins: Return unto Me; for I have redeemed thee.” Isaiah 44:21, 22.",
+          "text": "“Remember these, O Jacob and Israel;\nFor thou art My servant:\nI have formed thee; thou art My servant:\nO Israel, thou shalt not be forgotten of Me.\nI have blotted out, as a thick cloud, thy transgressions,\nAnd, as a cloud, thy sins:\nReturn unto Me; for I have redeemed thee.” Isaiah 44:21, 22.",
           "targetVerses": [
             "Isaiah 44:21"
           ]
         },
         {
           "pageRef": "321.4",
-          "text": "“In that day thou shalt say, O Lord, I will praise Thee: Though Thou wast angry with me, Thine anger is turned away, and Thou comfortedst me.",
+          "text": "“In that day thou shalt say,\nO Lord, I will praise Thee:\nThough Thou wast angry with me,\nThine anger is turned away, and Thou comfortedst me.",
           "targetVerses": []
         },
         {
           "pageRef": "321.5",
-          "text": "“Behold, God is my salvation; I will trust, and not be afraid: For the Lord Jehovah is my strength and my song; He also is become my salvation....",
+          "text": "“Behold, God is my salvation;\nI will trust, and not be afraid:\nFor the Lord Jehovah is my strength and my song;\nHe also is become my salvation....",
           "targetVerses": []
         },
         {
           "pageRef": "321.6",
-          "text": "“Sing unto the Lord; for He hath done excellent things: This is known in all the earth. Cry out and shout, thou inhabitant of Zion: For great is the Holy One of Israel in the midst of thee.” Isaiah 12.",
+          "text": "“Sing unto the Lord; for He hath done excellent things:\nThis is known in all the earth.\nCry out and shout, thou inhabitant of Zion:\nFor great is the Holy One of Israel in the midst of thee.” Isaiah 12.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 25—The Call of Isaiah"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 27—Ahaz"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Ahaz",
+      "chapterTitle": "Chapter 27—Ahaz",
       "paragraphs": [
         {
           "pageRef": "322.1",
@@ -5384,19 +5133,11 @@
             "Isaiah 8:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 26—“Behold Your God!”"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 28—Hezekiah"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "Hezekiah",
+      "chapterTitle": "Chapter 28—Hezekiah",
       "paragraphs": [
         {
           "pageRef": "331.1",
@@ -5514,19 +5255,11 @@
           "text": "The reign of Hezekiah was characterized by a series of remarkable providences which revealed to the surrounding nations that the God of Israel was with His people. The success of the Assyrians in capturing Samaria and in scattering the shattered remnant of the ten tribes among the nations, during the earlier portion of his reign, was leading many to question the power of the God of the Hebrews. Emboldened by their successes, the Ninevites had long since set aside the message of Jonah and had become defiant in their opposition to the purposes of Heaven. A few years after the fall of Samaria the victorious armies reappeared in Palestine, this time directing their forces against the fenced cities of Judah, with some measure of success; but they withdrew for a season because of difficulties arising in other portions of their realm. Not until some years later, toward the close of Hezekiah’s reign, was it to be demonstrated before the nations of the world whether the gods of the heathen were finally to prevail.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 27—Ahaz"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 29—The Ambassadors From Babylon"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "The Ambassadors From Babylon",
+      "chapterTitle": "Chapter 29—The Ambassadors From Babylon",
       "paragraphs": [
         {
           "pageRef": "340.1",
@@ -5550,14 +5283,14 @@
         },
         {
           "pageRef": "341.1",
-          "text": "“Let my prayer come before Thee: Incline Thine ear unto my cry; For my soul is full of troubles: And my life draweth nigh unto the grave.” Psalm 88:2, 3.",
+          "text": "“Let my prayer come before Thee:\nIncline Thine ear unto my cry;\nFor my soul is full of troubles:\nAnd my life draweth nigh unto the grave.” Psalm 88:2, 3.",
           "targetVerses": [
             "Psalm 88:2"
           ]
         },
         {
           "pageRef": "341.2",
-          "text": "“Thou art my hope, O Lord God: Thou art my trust from my youth. By Thee have I been holden up.” “Forsake me not when my strength faileth.” “O God, be not far from me: O my God, make haste for my help.” “O God, forsake me not; Until I have showed Thy strength unto this generation, And Thy power to everyone that is to come.” Psalm 71:5, 6, 9, 12, 18.",
+          "text": "“Thou art my hope, O Lord God:\nThou art my trust from my youth.\nBy Thee have I been holden up.”\n“Forsake me not when my strength faileth.”\n“O God, be not far from me:\nO my God, make haste for my help.”\n“O God, forsake me not;\nUntil I have showed Thy strength unto this generation,\nAnd Thy power to everyone that is to come.” Psalm 71:5, 6, 9, 12, 18.",
           "targetVerses": [
             "Psalm 71:5"
           ]
@@ -5597,62 +5330,62 @@
         },
         {
           "pageRef": "343.1",
-          "text": "“I said In the cutting off of my days, I shall go to the gates of the grave: I am deprived of the residue of my years.",
+          "text": "“I said\nIn the cutting off of my days,\nI shall go to the gates of the grave:\nI am deprived of the residue of my years.",
           "targetVerses": []
         },
         {
           "pageRef": "343.2",
-          "text": "“I said, I shall not see the Lord, even the Lord, in the land of the living; I shall behold man no more with the inhabitants of the world.",
+          "text": "“I said,\nI shall not see the Lord, even the Lord, in the land of the living;\nI shall behold man no more with the inhabitants of the world.",
           "targetVerses": []
         },
         {
           "pageRef": "343.3",
-          "text": "“Mine age is departed,And is removed from me as a shepherd’s tent:",
+          "text": "“Mine age is departed,\nAnd is removed from me as a shepherd’s tent:",
           "targetVerses": []
         },
         {
           "pageRef": "343.4",
-          "text": "“I have cut off like a weaver my life:He will cut me off with pining sickness:",
+          "text": "“I have cut off like a weaver my life:\nHe will cut me off with pining sickness:",
           "targetVerses": []
         },
         {
           "pageRef": "343.5",
-          "text": "“From day even to night wilt Thou make an end of me. I reckoned till morning, that, As a lion, so will He break all my bones:",
+          "text": "“From day even to night wilt Thou make an end of me.\nI reckoned till morning, that,\nAs a lion, so will He break all my bones:",
           "targetVerses": []
         },
         {
           "pageRef": "343.6",
-          "text": "“From day even to night wilt Thou make an end of me. Like a crane or a swallow, so did I chatter: I did mourn as a dove: Mine eyes fail with looking upward: O Lord, I am oppressed; undertake for me.",
+          "text": "“From day even to night wilt Thou make an end of me.\nLike a crane or a swallow, so did I chatter:\nI did mourn as a dove:\nMine eyes fail with looking upward:\nO Lord, I am oppressed; undertake for me.",
           "targetVerses": []
         },
         {
           "pageRef": "343.7",
-          "text": "“What shall I say? He hath both spoken unto me, And Himself hath done it: I shall go softly all my years in the bitterness of my soul.",
+          "text": "“What shall I say?\nHe hath both spoken unto me,\nAnd Himself hath done it:\nI shall go softly all my years in the bitterness of my soul.",
           "targetVerses": []
         },
         {
           "pageRef": "343.8",
-          "text": "“O Lord, by these things men live, And in all these things is the life of my spirit: So wilt Thou recover me, and make me to live.",
+          "text": "“O Lord, by these things men live,\nAnd in all these things is the life of my spirit:\nSo wilt Thou recover me, and make me to live.",
           "targetVerses": []
         },
         {
           "pageRef": "343.9",
-          "text": "“Behold, for peace I had great bitterness: But Thou hast in love to my soul delivered it from the pit of corruption: For Thou hast cast all my sins behind Thy back.",
+          "text": "“Behold, for peace I had great bitterness:\nBut Thou hast in love to my soul delivered it from the pit of corruption:\nFor Thou hast cast all my sins behind Thy back.",
           "targetVerses": []
         },
         {
           "pageRef": "343.10",
-          "text": "“For the grave cannot praise Thee, Death cannot celebrate Thee: They that go down into the pit cannot hope for Thy truth.",
+          "text": "“For the grave cannot praise Thee,\nDeath cannot celebrate Thee:\nThey that go down into the pit cannot hope for Thy truth.",
           "targetVerses": []
         },
         {
           "pageRef": "344.1",
-          "text": "“The living, the living, he shall praise Thee, As I do this day: The father to the children shall make known Thy truth.",
+          "text": "“The living, the living, he shall praise Thee,\nAs I do this day:\nThe father to the children shall make known Thy truth.",
           "targetVerses": []
         },
         {
           "pageRef": "344.2",
-          "text": "“The Lord was ready to save me: Therefore we will sing my songs to the stringed instruments All the days of our life in the house of the Lord.” Isaiah 38:10-20.",
+          "text": "“The Lord was ready to save me:\nTherefore we will sing my songs to the stringed instruments\nAll the days of our life in the house of the Lord.” Isaiah 38:10-20.",
           "targetVerses": [
             "Isaiah 38:10"
           ]
@@ -5730,19 +5463,11 @@
           "text": "On the other hand, if by our example we aid others in the development of good principles, we give them power to do good. In their turn they exert the same beneficial influence over others. Thus hundreds and thousands are helped by our unconscious influence. The true follower of Christ strengthens the good purposes of all with whom he comes in contact. Before an unbelieving, sin-loving world he reveals the power of God’s grace and the perfection of His character.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 28—Hezekiah"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 30—Deliverance From Assyria"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "Deliverance From Assyria",
+      "chapterTitle": "Chapter 30—Deliverance From Assyria",
       "paragraphs": [
         {
           "pageRef": "349.1",
@@ -5893,27 +5618,27 @@
         },
         {
           "pageRef": "356.1",
-          "text": "“Give ear, O Shepherd of Israel, Thou that leadest Joseph like a flock; Thou that dwellest between the cherubims, shine forth. Before Ephraim and Benjamin and Manasseh stir up Thy strength, And come and save us. Turn us again, O God, And cause Thy face to shine; and we shall be saved.",
+          "text": "“Give ear, O Shepherd of Israel,\nThou that leadest Joseph like a flock;\nThou that dwellest between the cherubims, shine forth.\nBefore Ephraim and Benjamin and Manasseh stir up Thy strength,\nAnd come and save us.\nTurn us again, O God,\nAnd cause Thy face to shine; and we shall be saved.",
           "targetVerses": []
         },
         {
           "pageRef": "356.2",
-          "text": "“O Lord God of hosts, How long wilt Thou be angry against the prayer of Thy people? Thou feedest them with the bread of tears; And givest them tears to drink in great measure. Thou makest us a strife unto our neighbors: And our enemies laugh among themselves. Turn us again, O God of hosts, And cause Thy face to shine; and we shall be saved.",
+          "text": "“O Lord God of hosts,\nHow long wilt Thou be angry against the prayer of Thy people?\nThou feedest them with the bread of tears;\nAnd givest them tears to drink in great measure.\nThou makest us a strife unto our neighbors:\nAnd our enemies laugh among themselves.\nTurn us again, O God of hosts,\nAnd cause Thy face to shine; and we shall be saved.",
           "targetVerses": []
         },
         {
           "pageRef": "356.3",
-          "text": "“Thou hast brought a vine out of Egypt: Thou hast cast out the heathen, and planted it. Thou preparedst room before it, And didst cause it to take deep root, and it filled the land. The hills were covered with the shadow of it, And the boughs thereof were like the goodly cedars. She sent out her boughs unto the sea, And her branches unto the river.",
+          "text": "“Thou hast brought a vine out of Egypt:\nThou hast cast out the heathen, and planted it.\nThou preparedst room before it,\nAnd didst cause it to take deep root, and it filled the land.\nThe hills were covered with the shadow of it,\nAnd the boughs thereof were like the goodly cedars.\nShe sent out her boughs unto the sea,\nAnd her branches unto the river.",
           "targetVerses": []
         },
         {
           "pageRef": "359.1",
-          "text": "“Why hast Thou then broken down her hedges, So that all they which pass by the way do pluck her? The boar out of the wood doth waste it, And the wild beast of the field doth devour it. Return, we beseech Thee, O God of hosts: Look down from heaven, and behold, and visit this vine; And the vineyard which Thy right hand hath planted, And the branch that Thou madest strong for Thyself....",
+          "text": "“Why hast Thou then broken down her hedges,\nSo that all they which pass by the way do pluck her?\nThe boar out of the wood doth waste it,\nAnd the wild beast of the field doth devour it.\nReturn, we beseech Thee, O God of hosts:\nLook down from heaven, and behold, and visit this vine;\nAnd the vineyard which Thy right hand hath planted,\nAnd the branch that Thou madest strong for Thyself....",
           "targetVerses": []
         },
         {
           "pageRef": "359.2",
-          "text": "“Quicken us, and we will call upon Thy name. Turn us again, O Lord God of hosts, Cause Thy face to shine; and we shall be saved.” Psalm 80.",
+          "text": "“Quicken us, and we will call upon Thy name.\nTurn us again, O Lord God of hosts,\nCause Thy face to shine; and we shall be saved.” Psalm 80.",
           "targetVerses": []
         },
         {
@@ -5981,22 +5706,22 @@
         },
         {
           "pageRef": "362.1",
-          "text": "“In Judah is God known: His name is great in Israel. In Salem also is His tabernacle, And His dwelling place in Zion. There brake He the arrows of the bow, The shield, and the sword, and the battle.",
+          "text": "“In Judah is God known:\nHis name is great in Israel.\nIn Salem also is His tabernacle,\nAnd His dwelling place in Zion.\nThere brake He the arrows of the bow,\nThe shield, and the sword, and the battle.",
           "targetVerses": []
         },
         {
           "pageRef": "362.2",
-          "text": "“Thou art more glorious and excellent Than the mountains of prey. The stouthearted are spoiled, they have slept their sleep: And none of the men of might have found their hands. At Thy rebuke, O God of Jacob, Both the chariot and horse are cast into a dead sleep.",
+          "text": "“Thou art more glorious and excellent\nThan the mountains of prey.\nThe stouthearted are spoiled, they have slept their sleep:\nAnd none of the men of might have found their hands.\nAt Thy rebuke, O God of Jacob,\nBoth the chariot and horse are cast into a dead sleep.",
           "targetVerses": []
         },
         {
           "pageRef": "362.3",
-          "text": "“Thou, even Thou, art to be feared: And who may stand in Thy sight when once Thou art angry? Thou didst cause judgment to be heard from heaven; The earth feared, and was still, When God arose to judgment, To save all the meek of the earth.",
+          "text": "“Thou, even Thou, art to be feared:\nAnd who may stand in Thy sight when once Thou art angry?\nThou didst cause judgment to be heard from heaven;\nThe earth feared, and was still,\nWhen God arose to judgment,\nTo save all the meek of the earth.",
           "targetVerses": []
         },
         {
           "pageRef": "362.4",
-          "text": "“Surely the wrath of man shall praise Thee: The remainder of wrath shalt Thou restrain. Vow, and pay unto the Lord your God: Let all that be round about Him bring presents unto Him that ought to be feared. He shall cut off the spirit of princes: He is terrible to the kings of the earth.” Psalm 76.",
+          "text": "“Surely the wrath of man shall praise Thee:\nThe remainder of wrath shalt Thou restrain.\nVow, and pay unto the Lord your God:\nLet all that be round about Him bring presents unto Him that ought to be feared.\nHe shall cut off the spirit of princes:\nHe is terrible to the kings of the earth.” Psalm 76.",
           "targetVerses": []
         },
         {
@@ -6023,22 +5748,22 @@
         },
         {
           "pageRef": "363.4",
-          "text": "“Woe to the bloody city! It is all full of lies and robbery; The prey departeth not;",
+          "text": "“Woe to the bloody city!\nIt is all full of lies and robbery;\nThe prey departeth not;",
           "targetVerses": []
         },
         {
           "pageRef": "363.5",
-          "text": "“The noise of a whip, and the noise of the rattling of the wheels, And of the prancing horses, and of the jumping chariots.",
+          "text": "“The noise of a whip, and the noise of the rattling of the wheels,\nAnd of the prancing horses, and of the jumping chariots.",
           "targetVerses": []
         },
         {
           "pageRef": "364.1",
-          "text": "The horseman lifteth up both the bright sword and the glittering spear: And there is a multitude of slain....",
+          "text": "The horseman lifteth up both the bright sword and the glittering spear:\nAnd there is a multitude of slain....",
           "targetVerses": []
         },
         {
           "pageRef": "364.2",
-          "text": "“Behold, I am against thee, Saith the Lord of hosts.” Nahum 3:1-5.",
+          "text": "“Behold, I am against thee,\nSaith the Lord of hosts.” Nahum 3:1-5.",
           "targetVerses": [
             "Nahum 3:1"
           ]
@@ -6107,19 +5832,11 @@
             "Isaiah 30:28"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 29—The Ambassadors From Babylon"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 31—Hope for the Heathen"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "Hope for the Heathen",
+      "chapterTitle": "Chapter 31—Hope for the Heathen",
       "paragraphs": [
         {
           "pageRef": "367.1",
@@ -6242,7 +5959,7 @@
         },
         {
           "pageRef": "374.3",
-          "text": "“How beautiful upon the mountains Are the feet of him that bringeth good tidings, That publisheth peace; That bringeth good tidings of good, That publisheth salvation; That saith unto Zion, Thy God reigneth!” Isaiah 52:7.",
+          "text": "“How beautiful upon the mountains\nAre the feet of him that bringeth good tidings,\nThat publisheth peace;\nThat bringeth good tidings of good,\nThat publisheth salvation;\nThat saith unto Zion, Thy God reigneth!” Isaiah 52:7.",
           "targetVerses": [
             "Isaiah 52:7"
           ]
@@ -6254,27 +5971,27 @@
         },
         {
           "pageRef": "375.2",
-          "text": "“Arise, shine; for thy light is come, And the glory of the Lord is risen upon thee.",
+          "text": "“Arise, shine; for thy light is come,\nAnd the glory of the Lord is risen upon thee.",
           "targetVerses": []
         },
         {
           "pageRef": "375.3",
-          "text": "“For, behold, the darkness shall cover the earth, And gross darkness the people: But the Lord shall arise upon thee, And His glory shall be seen upon thee. And the Gentiles shall come to thy light, And kings to the brightness of thy rising.",
+          "text": "“For, behold, the darkness shall cover the earth,\nAnd gross darkness the people:\nBut the Lord shall arise upon thee,\nAnd His glory shall be seen upon thee.\nAnd the Gentiles shall come to thy light,\nAnd kings to the brightness of thy rising.",
           "targetVerses": []
         },
         {
           "pageRef": "375.4",
-          "text": "“Lift up thine eyes round about, and see: All they gather themselves together, they come to thee: Thy sons shall come from far, And thy daughters shall be nursed at thy side.”",
+          "text": "“Lift up thine eyes round about, and see:\nAll they gather themselves together, they come to thee:\nThy sons shall come from far,\nAnd thy daughters shall be nursed at thy side.”",
           "targetVerses": []
         },
         {
           "pageRef": "375.5",
-          "text": "“And the sons of strangers shall build up thy walls, And their kings shall minister unto thee: For in My wrath I smote thee, But in My favor have I had mercy on thee. Therefore thy gates shall be open continually; They shall not be shut day nor night; That men may bring unto thee the forces of the Gentiles, And that their kings may be brought.”",
+          "text": "“And the sons of strangers shall build up thy walls,\nAnd their kings shall minister unto thee:\nFor in My wrath I smote thee,\nBut in My favor have I had mercy on thee.\nTherefore thy gates shall be open continually;\nThey shall not be shut day nor night;\nThat men may bring unto thee the forces of the Gentiles,\nAnd that their kings may be brought.”",
           "targetVerses": []
         },
         {
           "pageRef": "375.6",
-          "text": "“Look unto Me, and be ye saved, all the ends of the earth: For I am God, and there is none else.” Isaiah 60:1-4, 10, 11; 45:22.",
+          "text": "“Look unto Me, and be ye saved, all the ends of the earth:\nFor I am God, and there is none else.” Isaiah 60:1-4, 10, 11; 45:22.",
           "targetVerses": [
             "Isaiah 60:1"
           ]
@@ -6332,19 +6049,11 @@
             "Isaiah 42:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 30—Deliverance From Assyria"
-      },
-      "nextChapter": {
-        "number": 34,
-        "title": "Chapter 32—Manasseh and Josiah"
-      }
+      ]
     },
     {
       "chapterNumber": 34,
-      "chapterTitle": "Manasseh and Josiah",
+      "chapterTitle": "Chapter 32—Manasseh and Josiah",
       "paragraphs": [
         {
           "pageRef": "381.1",
@@ -6446,22 +6155,22 @@
         },
         {
           "pageRef": "388.1",
-          "text": "“O Lord, revive Thy work in the midst of the years, In the midst of the years make known; In wrath remember mercy.",
+          "text": "“O Lord, revive Thy work in the midst of the years,\nIn the midst of the years make known;\nIn wrath remember mercy.",
           "targetVerses": []
         },
         {
           "pageRef": "388.2",
-          "text": "“God came from Teman, And the Holy One from Mount Paran. His glory covered the heavens, And the earth was full of His praise. And His brightness was as the light; He had bright beams out of His side: And there was the hiding of His power. Before Him went the pestilence, And burning coals went forth at His feet. He stood, and measured the earth: He beheld, and drove asunder the nations; And the everlasting mountains were scattered, The perpetual hills did bow: His ways are everlasting.”",
+          "text": "“God came from Teman,\nAnd the Holy One from Mount Paran.\nHis glory covered the heavens,\nAnd the earth was full of His praise.\nAnd His brightness was as the light;\nHe had bright beams out of His side:\nAnd there was the hiding of His power.\nBefore Him went the pestilence,\nAnd burning coals went forth at His feet.\nHe stood, and measured the earth:\nHe beheld, and drove asunder the nations;\nAnd the everlasting mountains were scattered,\nThe perpetual hills did bow:\nHis ways are everlasting.”",
           "targetVerses": []
         },
         {
           "pageRef": "388.3",
-          "text": "“Thou wentest forth for the salvation of Thy people, Even for salvation with Thine anointed.”",
+          "text": "“Thou wentest forth for the salvation of Thy people,\nEven for salvation with Thine anointed.”",
           "targetVerses": []
         },
         {
           "pageRef": "388.4",
-          "text": "“Although the fig tree shall not blossom, Neither shall fruit be in the vines; The labor of the olive shall fail, And the fields shall yield no meat; The flock shall be cut off from the fold, And there shall be no herd in the stalls: Yet I will rejoice in the Lord, I will joy in the God of my salvation. The Lord God is my strength.” Habakkuk 3:2-6, 13, 17-19, margin.",
+          "text": "“Although the fig tree shall not blossom,\nNeither shall fruit be in the vines;\nThe labor of the olive shall fail,\nAnd the fields shall yield no meat;\nThe flock shall be cut off from the fold,\nAnd there shall be no herd in the stalls:\nYet I will rejoice in the Lord,\nI will joy in the God of my salvation.\nThe Lord God is my strength.” Habakkuk 3:2-6, 13, 17-19, margin.",
           "targetVerses": [
             "Habakkuk 3:2"
           ]
@@ -6473,17 +6182,17 @@
         },
         {
           "pageRef": "390.1",
-          "text": "“The great day of the Lord is near, It is near, and hasteth greatly, Even the voice of the day of the Lord: The mighty man shall cry there bitterly.",
+          "text": "“The great day of the Lord is near,\nIt is near, and hasteth greatly,\nEven the voice of the day of the Lord:\nThe mighty man shall cry there bitterly.",
           "targetVerses": []
         },
         {
           "pageRef": "390.2",
-          "text": "“That day is a day of wrath, A day of trouble and distress, A day of wasteness and desolation, A day of darkness and gloominess,",
+          "text": "“That day is a day of wrath,\nA day of trouble and distress,\nA day of wasteness and desolation,\nA day of darkness and gloominess,",
           "targetVerses": []
         },
         {
           "pageRef": "390.3",
-          "text": "“A day of clouds and thick darkness, A day of the trumpet and alarm Against the fenced cities, And against the high towers.” Zephaniah 1:14-16.",
+          "text": "“A day of clouds and thick darkness,\nA day of the trumpet and alarm\nAgainst the fenced cities,\nAnd against the high towers.” Zephaniah 1:14-16.",
           "targetVerses": [
             "Zephaniah 1:14"
           ]
@@ -6495,12 +6204,12 @@
         },
         {
           "pageRef": "390.5",
-          "text": "“Gather yourselves together, yea, gather together, O nation not desired; Before the decree bring forth, Before the day pass as the chaff, Before the fierce anger of the Lord come upon you, Before the day of the Lord’s anger come upon you.",
+          "text": "“Gather yourselves together, yea, gather together,\nO nation not desired;\nBefore the decree bring forth,\nBefore the day pass as the chaff,\nBefore the fierce anger of the Lord come upon you,\nBefore the day of the Lord’s anger come upon you.",
           "targetVerses": []
         },
         {
           "pageRef": "390.6",
-          "text": "“Seek ye the Lord, all ye meek of the earth, Which have wrought His judgment; Seek righteousness, Seek meekness: It may be ye shall be hid In the day of the Lord’s anger.” Zephaniah 2:1-3.",
+          "text": "“Seek ye the Lord, all ye meek of the earth,\nWhich have wrought His judgment;\nSeek righteousness,\nSeek meekness:\nIt may be ye shall be hid\nIn the day of the Lord’s anger.” Zephaniah 2:1-3.",
           "targetVerses": [
             "Zephaniah 2:1"
           ]
@@ -6514,27 +6223,19 @@
         },
         {
           "pageRef": "391.2",
-          "text": "“Sing, O daughter of Zion; shout, O Israel; Be glad and rejoice with all the heart, O daughter of Jerusalem. The Lord hath taken away thy judgments, He hath cast out thine enemy: The King of Israel, even the Lord, Is in the midst of thee: Thou shalt not see evil any more.",
+          "text": "“Sing, O daughter of Zion; shout, O Israel;\nBe glad and rejoice with all the heart,\nO daughter of Jerusalem.\nThe Lord hath taken away thy judgments,\nHe hath cast out thine enemy:\nThe King of Israel, even the Lord,\nIs in the midst of thee:\nThou shalt not see evil any more.",
           "targetVerses": []
         },
         {
           "pageRef": "391.3",
-          "text": "“In that day it shall be said to Jerusalem, Fear thou not: And to Zion, Let not thine hands be slack. The Lord thy God in the midst of thee Is mighty; He will save, He will rejoice over thee with joy; He will rest in His love, He will joy over thee with singing.” Verses 14-17.",
+          "text": "“In that day it shall be said to Jerusalem, Fear thou not:\nAnd to Zion, Let not thine hands be slack.\nThe Lord thy God in the midst of thee\nIs mighty; He will save,\nHe will rejoice over thee with joy;\nHe will rest in His love,\nHe will joy over thee with singing.” Verses 14-17.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 33,
-        "title": "Chapter 31—Hope for the Heathen"
-      },
-      "nextChapter": {
-        "number": 35,
-        "title": "Chapter 33—The Book of the Law"
-      }
+      ]
     },
     {
       "chapterNumber": 35,
-      "chapterTitle": "The Book of the Law",
+      "chapterTitle": "Chapter 33—The Book of the Law",
       "paragraphs": [
         {
           "pageRef": "392.1",
@@ -6571,39 +6272,39 @@
         },
         {
           "pageRef": "394.1",
-          "text": "“Give ear, O ye heavens, and I will speak; And hear, O earth, the words of my mouth. My doctrine shall drop as the rain, My speech shall distill as the dew, As the small rain upon the tender herb, And as the showers upon the grass: Because I will publish the name of the Lord: Ascribe ye greatness unto our God. He is the Rock, His work is perfect: For all His ways are judgment: A God of truth and without iniquity, Just and right is He.” Deuteronomy 32:1-4.",
+          "text": "“Give ear, O ye heavens, and I will speak;\nAnd hear, O earth, the words of my mouth.\nMy doctrine shall drop as the rain,\nMy speech shall distill as the dew,\nAs the small rain upon the tender herb,\nAnd as the showers upon the grass:\nBecause I will publish the name of the Lord:\nAscribe ye greatness unto our God.\nHe is the Rock, His work is perfect:\nFor all His ways are judgment:\nA God of truth and without iniquity,\nJust and right is He.” Deuteronomy 32:1-4.",
           "targetVerses": [
             "Deuteronomy 32:1"
           ]
         },
         {
           "pageRef": "394.2",
-          "text": "“Remember the days of old, Consider the years of many generations: Ask thy father, and he will show thee; Thy elders, and they will tell thee. When the Most High divided to the nations their inheritance, When He separated the sons of Adam, He set the bounds of the people According to the number of the children of Israel. For the Lord’s portion is His people; Jacob is the lot of His inheritance. He found him in a desert land, And in the waste howling wilderness; He led him about, He instructed him, He kept him as the apple of His eye.” Verses 7-10.",
+          "text": "“Remember the days of old,\nConsider the years of many generations:\nAsk thy father, and he will show thee;\nThy elders, and they will tell thee.\nWhen the Most High divided to the nations their inheritance,\nWhen He separated the sons of Adam,\nHe set the bounds of the people\nAccording to the number of the children of Israel.\nFor the Lord’s portion is His people;\nJacob is the lot of His inheritance. He found him in a desert land,\nAnd in the waste howling wilderness;\nHe led him about, He instructed him,\nHe kept him as the apple of His eye.” Verses 7-10.",
           "targetVerses": []
         },
         {
           "pageRef": "395.1",
-          "text": "But Israel “forsook God which made him, And lightly esteemed the Rock of his salvation. They provoked Him to jealousy with strange gods, With abominations provoked they Him to anger. They sacrificed unto devils, not to God; To gods whom they knew not, To new gods that came newly up, Whom your fathers feared not. Of the Rock that begat thee thou art unmindful, And hast forgotten God that formed thee.",
+          "text": "But Israel “forsook God which made him,\nAnd lightly esteemed the Rock of his salvation.\nThey provoked Him to jealousy with strange gods,\nWith abominations provoked they Him to anger.\nThey sacrificed unto devils, not to God;\nTo gods whom they knew not,\nTo new gods that came newly up,\nWhom your fathers feared not.\nOf the Rock that begat thee thou art unmindful,\nAnd hast forgotten God that formed thee.",
           "targetVerses": []
         },
         {
           "pageRef": "395.2",
-          "text": "“And when the Lord saw it, He abhorred them, Because of the provoking of His sons, and of His daughters. And He said, I will hide My face from them, I will see what their end shall be: For they are a very froward generation, Children in whom is no faith. They have moved Me to jealousy with that which is not God; They have provoked Me to anger with their vanities: And I will move them to jealousy with those which are not a people; I will provoke them to anger with a foolish nation.”",
+          "text": "“And when the Lord saw it, He abhorred them,\nBecause of the provoking of His sons, and of His daughters.\nAnd He said, I will hide My face from them,\nI will see what their end shall be:\nFor they are a very froward generation,\nChildren in whom is no faith.\nThey have moved Me to jealousy with that which is not God;\nThey have provoked Me to anger with their vanities:\nAnd I will move them to jealousy with those which are not a people;\nI will provoke them to anger with a foolish nation.”",
           "targetVerses": []
         },
         {
           "pageRef": "395.3",
-          "text": "“I will heap mischiefs upon them; I will spend Mine arrows upon them. They shall be burnt with hunger, and devoured with burning heat, And with bitter destruction.”",
+          "text": "“I will heap mischiefs upon them;\nI will spend Mine arrows upon them.\nThey shall be burnt with hunger, and devoured with burning heat,\nAnd with bitter destruction.”",
           "targetVerses": []
         },
         {
           "pageRef": "395.4",
-          "text": "“For they are a nation void of counsel, Neither is there any understanding in them. O that they were wise, that they understood this, That they would consider their latter end! How should one chase a thousand, And two put ten thousand to flight, Except their Rock had sold them, And the Lord had shut them up? For their rock is not as our Rock, Even our enemies themselves being judges.”",
+          "text": "“For they are a nation void of counsel,\nNeither is there any understanding in them.\nO that they were wise, that they understood this,\nThat they would consider their latter end! How should one chase a thousand,\nAnd two put ten thousand to flight,\nExcept their Rock had sold them,\nAnd the Lord had shut them up?\nFor their rock is not as our Rock,\nEven our enemies themselves being judges.”",
           "targetVerses": []
         },
         {
           "pageRef": "396.1",
-          "text": "“Is not this laid up in store with Me, And sealed up among My treasures? To Me belongeth vengeance, and recompense; Their foot shall slide in due time: For the day of their calamity is at hand, And the things that shall come upon them make haste.” Verses 15-21, 23, 24, 28-31, 34, 35.",
+          "text": "“Is not this laid up in store with Me,\nAnd sealed up among My treasures?\nTo Me belongeth vengeance, and recompense;\nTheir foot shall slide in due time:\nFor the day of their calamity is at hand,\nAnd the things that shall come upon them make haste.” Verses 15-21, 23, 24, 28-31, 34, 35.",
           "targetVerses": []
         },
         {
@@ -6733,19 +6434,11 @@
             "2 Kings 23:25"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 34,
-        "title": "Chapter 32—Manasseh and Josiah"
-      },
-      "nextChapter": {
-        "number": 36,
-        "title": "Chapter 34—Jeremiah"
-      }
+      ]
     },
     {
       "chapterNumber": 36,
-      "chapterTitle": "Jeremiah",
+      "chapterTitle": "Chapter 34—Jeremiah",
       "paragraphs": [
         {
           "pageRef": "407.1",
@@ -6984,19 +6677,11 @@
             "Lamentations 3:18"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 35,
-        "title": "Chapter 33—The Book of the Law"
-      },
-      "nextChapter": {
-        "number": 37,
-        "title": "Chapter 35—Approaching Doom"
-      }
+      ]
     },
     {
       "chapterNumber": 37,
-      "chapterTitle": "Approaching Doom",
+      "chapterTitle": "Chapter 35—Approaching Doom",
       "paragraphs": [
         {
           "pageRef": "422.1",
@@ -7242,19 +6927,11 @@
           "text": "The kingdom of Judah, broken in power and robbed of its strength both in men and in treasure, was nevertheless still permitted to exist as a separate government. At its head Nebuchadnezzar placed Mattaniah, a younger son of Josiah, changing his name to Zedekiah.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 36,
-        "title": "Chapter 34—Jeremiah"
-      },
-      "nextChapter": {
-        "number": 38,
-        "title": "Chapter 36—The Last King of Judah"
-      }
+      ]
     },
     {
       "chapterNumber": 38,
-      "chapterTitle": "The Last King of Judah",
+      "chapterTitle": "Chapter 36—The Last King of Judah",
       "paragraphs": [
         {
           "pageRef": "440.1",
@@ -7439,19 +7116,11 @@
             "Ezekiel 21:25"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 37,
-        "title": "Chapter 35—Approaching Doom"
-      },
-      "nextChapter": {
-        "number": 39,
-        "title": "Chapter 37—Carried Captive Into Babylon"
-      }
+      ]
     },
     {
       "chapterNumber": 39,
-      "chapterTitle": "Carried Captive Into Babylon",
+      "chapterTitle": "Chapter 37—Carried Captive Into Babylon",
       "paragraphs": [
         {
           "pageRef": "452.1",
@@ -7637,19 +7306,11 @@
             "Lamentations 1:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 38,
-        "title": "Chapter 36—The Last King of Judah"
-      },
-      "nextChapter": {
-        "number": 40,
-        "title": "Chapter 38—Light Through Darkness"
-      }
+      ]
     },
     {
       "chapterNumber": 40,
-      "chapterTitle": "Light Through Darkness",
+      "chapterTitle": "Chapter 38—Light Through Darkness",
       "paragraphs": [
         {
           "pageRef": "464.1",
@@ -7807,19 +7468,11 @@
             "Jeremiah 31:10"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 39,
-        "title": "Chapter 37—Carried Captive Into Babylon"
-      },
-      "nextChapter": {
-        "number": 41,
-        "title": "Chapter 39—In the Court of Babylon"
-      }
+      ]
     },
     {
       "chapterNumber": 41,
-      "chapterTitle": "In the Court of Babylon",
+      "chapterTitle": "Chapter 39—In the Court of Babylon",
       "paragraphs": [
         {
           "pageRef": "479.1",
@@ -8001,18 +7654,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 40,
-        "title": "Chapter 38—Light Through Darkness"
-      },
-      "nextChapter": {
-        "number": 42,
-        "title": "Chapter 40—Nebuchadnezzar’s Dream"
-      }
+      "basedOn": "This chapter is based on Daniel 1."
     },
     {
       "chapterNumber": 42,
-      "chapterTitle": "Nebuchadnezzar’s Dream",
+      "chapterTitle": "Chapter 40—Nebuchadnezzar’s Dream",
       "paragraphs": [
         {
           "pageRef": "491.1",
@@ -8198,18 +7844,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 41,
-        "title": "Chapter 39—In the Court of Babylon"
-      },
-      "nextChapter": {
-        "number": 43,
-        "title": "Chapter 41—The Fiery Furnace"
-      }
+      "basedOn": "This chapter is based on Daniel 2."
     },
     {
       "chapterNumber": 43,
-      "chapterTitle": "The Fiery Furnace",
+      "chapterTitle": "Chapter 41—The Fiery Furnace",
       "paragraphs": [
         {
           "pageRef": "503.1",
@@ -8356,18 +7995,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 42,
-        "title": "Chapter 40—Nebuchadnezzar’s Dream"
-      },
-      "nextChapter": {
-        "number": 44,
-        "title": "Chapter 42—True Greatness"
-      }
+      "basedOn": "This chapter is based on Daniel 3."
     },
     {
       "chapterNumber": 44,
-      "chapterTitle": "True Greatness",
+      "chapterTitle": "Chapter 42—True Greatness",
       "paragraphs": [
         {
           "pageRef": "514.1",
@@ -8489,18 +8121,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 43,
-        "title": "Chapter 41—The Fiery Furnace"
-      },
-      "nextChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Unseen Watcher"
-      }
+      "basedOn": "This chapter is based on Daniel 4."
     },
     {
       "chapterNumber": 45,
-      "chapterTitle": "The Unseen Watcher",
+      "chapterTitle": "Chapter 43—The Unseen Watcher",
       "paragraphs": [
         {
           "pageRef": "522.1",
@@ -8651,42 +8276,42 @@
         },
         {
           "pageRef": "533.2",
-          "text": "“Come down, and sit in the dust, O virgin daughter of Babylon, Sit on the ground: there is no throne.... Sit thou silent, And get thee into darkness, O daughter of the Chaldeans: For thou shalt no more be called, The lady of kingdoms.",
+          "text": "“Come down, and sit in the dust, O virgin daughter of Babylon,\nSit on the ground: there is no throne....\nSit thou silent,\nAnd get thee into darkness, O daughter of the Chaldeans:\nFor thou shalt no more be called, The lady of kingdoms.",
           "targetVerses": []
         },
         {
           "pageRef": "533.3",
-          "text": "“I was wroth with My people, I have polluted Mine inheritance, and given them into thine hand: Thou didst show them no mercy; ...",
+          "text": "“I was wroth with My people,\nI have polluted Mine inheritance, and given them into thine hand:\nThou didst show them no mercy; ...",
           "targetVerses": []
         },
         {
           "pageRef": "533.4",
-          "text": "“And thou saidst, I shall be a lady forever: So that thou didst not lay these things to thy heart, Neither didst remember the latter end of it.",
+          "text": "“And thou saidst, I shall be a lady forever:\nSo that thou didst not lay these things to thy heart,\nNeither didst remember the latter end of it.",
           "targetVerses": []
         },
         {
           "pageRef": "534.1",
-          "text": "“Therefore hear now this, Thou that art given to pleasures That dwellest carelessly, That sayest in thine heart, I am, and none else beside me; I shall not sit as a widow, Neither shall I know the loss of children: ...",
+          "text": "“Therefore hear now this,\nThou that art given to pleasures\nThat dwellest carelessly,\nThat sayest in thine heart,\nI am, and none else beside me;\nI shall not sit as a widow,\nNeither shall I know the loss of children: ...",
           "targetVerses": []
         },
         {
           "pageRef": "534.2",
-          "text": "“These two things shall come to thee in a moment in one day, The loss of children, and widowhood: They shall come upon thee in their perfection for the multitude of thy sorceries, and for the great abundance of thine enchantments. For thou hast trusted in thy wickedness: Thou hast said, None seeth me.",
+          "text": "“These two things shall come to thee in a moment in one day,\nThe loss of children, and widowhood:\nThey shall come upon thee in their perfection for the multitude of thy sorceries, and for the great abundance of thine enchantments.\nFor thou hast trusted in thy wickedness:\nThou hast said, None seeth me.",
           "targetVerses": []
         },
         {
           "pageRef": "534.3",
-          "text": "“Thy wisdom and thy knowledge, it hath perverted thee; And thou hast said in thine heart, I am, and none else beside me. Therefore shall evil come upon thee; Thou shalt not know from whence it riseth: And mischief shall fall upon thee; Thou shalt not be able to put it off: And desolation shall come upon thee suddenly, which thou shalt not know.",
+          "text": "“Thy wisdom and thy knowledge, it hath perverted thee;\nAnd thou hast said in thine heart,\nI am, and none else beside me.\nTherefore shall evil come upon thee;\nThou shalt not know from whence it riseth:\nAnd mischief shall fall upon thee;\nThou shalt not be able to put it off:\nAnd desolation shall come upon thee suddenly, which thou shalt not know.",
           "targetVerses": []
         },
         {
           "pageRef": "534.4",
-          "text": "“Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast labored from thy youth; If so be thou shalt be able to profit, If so be thou mayest prevail.",
+          "text": "“Stand now with thine enchantments, and with the multitude of thy sorceries, wherein thou hast labored from thy youth;\nIf so be thou shalt be able to profit,\nIf so be thou mayest prevail.",
           "targetVerses": []
         },
         {
           "pageRef": "534.5",
-          "text": "“Thou art wearied in the multitude of thy counsels. Let now the astrologers, the stargazers, the monthly prognosticators, Stand up, and save thee from these things that shall come upon thee. Behold, they shall be as stubble; ... They shall not deliver themselves from the power of the flame: ... None shall save thee.” Isaiah 47:1-15.",
+          "text": "“Thou art wearied in the multitude of thy counsels.\nLet now the astrologers, the stargazers, the monthly prognosticators,\nStand up, and save thee from these things that shall come upon thee.\nBehold, they shall be as stubble; ...\nThey shall not deliver themselves from the power of the flame: ...\nNone shall save thee.” Isaiah 47:1-15.",
           "targetVerses": [
             "Isaiah 47:1"
           ]
@@ -8770,7 +8395,7 @@
         },
         {
           "pageRef": "538.3",
-          "text": "“Because thou hast made the Lord, which is my refuge, Even the Most High, thy habitation; There shall no evil befall thee, Neither shall any plague come nigh thy dwelling.” Psalm 91:9, 10.",
+          "text": "“Because thou hast made the Lord, which is my refuge,\nEven the Most High, thy habitation;\nThere shall no evil befall thee,\nNeither shall any plague come nigh thy dwelling.” Psalm 91:9, 10.",
           "targetVerses": [
             "Psalm 91:9"
           ]
@@ -8789,18 +8414,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 44,
-        "title": "Chapter 42—True Greatness"
-      },
-      "nextChapter": {
-        "number": 46,
-        "title": "Chapter 44—In the Lions’ Den"
-      }
+      "basedOn": "This chapter is based on Daniel 5."
     },
     {
       "chapterNumber": 46,
-      "chapterTitle": "In the Lions’ Den",
+      "chapterTitle": "Chapter 44—In the Lions’ Den",
       "paragraphs": [
         {
           "pageRef": "539.1",
@@ -8953,18 +8571,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 45,
-        "title": "Chapter 43—The Unseen Watcher"
-      },
-      "nextChapter": {
-        "number": 47,
-        "title": "Chapter 45—The Return of the Exiles"
-      }
+      "basedOn": "This chapter is based on Daniel 6."
     },
     {
       "chapterNumber": 47,
-      "chapterTitle": "The Return of the Exiles",
+      "chapterTitle": "Chapter 45—The Return of the Exiles",
       "paragraphs": [
         {
           "pageRef": "551.1",
@@ -9104,7 +8715,7 @@
         },
         {
           "pageRef": "559.1",
-          "text": "“When the Lord turned again the captivity of Zion, We were like them that dream. Then was our mouth filled with laughter, And our tongue with singing: Then said they among the heathen, The Lord hath done great things for them. The Lord hath done great things for us; Whereof we are glad.” Psalm 126:1-3.",
+          "text": "“When the Lord turned again the captivity of Zion,\nWe were like them that dream.\nThen was our mouth filled with laughter,\nAnd our tongue with singing:\nThen said they among the heathen,\nThe Lord hath done great things for them.\nThe Lord hath done great things for us;\nWhereof we are glad.” Psalm 126:1-3.",
           "targetVerses": [
             "Psalm 126:1"
           ]
@@ -9187,34 +8798,26 @@
         },
         {
           "pageRef": "566.2",
-          "text": "“Give thanks unto the Lord, for He is good: For His mercy endureth forever. Let the redeemed of the Lord say so, Whom He hath redeemed from the hand of the enemy.”",
+          "text": "“Give thanks unto the Lord, for He is good:\nFor His mercy endureth forever.\nLet the redeemed of the Lord say so,\nWhom He hath redeemed from the hand of the enemy.”",
           "targetVerses": []
         },
         {
           "pageRef": "566.3",
-          "text": "“Sing unto Him, sing psalms unto Him: Talk ye of all His wondrous works. Glory ye in His holy name: Let the heart of them rejoice that seek the Lord.”",
+          "text": "“Sing unto Him, sing psalms unto Him:\nTalk ye of all His wondrous works.\nGlory ye in His holy name:\nLet the heart of them rejoice that seek the Lord.”",
           "targetVerses": []
         },
         {
           "pageRef": "566.4",
-          "text": "“For He satisfieth the longing soul, And filleth the hungry soul with goodness.” Psalm 107:1, 2; 105:2, 3; 107:9.",
+          "text": "“For He satisfieth the longing soul,\nAnd filleth the hungry soul with goodness.” Psalm 107:1, 2; 105:2, 3; 107:9.",
           "targetVerses": [
             "Psalm 107:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 46,
-        "title": "Chapter 44—In the Lions’ Den"
-      },
-      "nextChapter": {
-        "number": 48,
-        "title": "Chapter 46—“The Prophets of God Helping Them”"
-      }
+      ]
     },
     {
       "chapterNumber": 48,
-      "chapterTitle": "“The Prophets of God Helping Them”",
+      "chapterTitle": "Chapter 46—“The Prophets of God Helping Them”",
       "paragraphs": [
         {
           "pageRef": "567.1",
@@ -9459,19 +9062,11 @@
             "Isaiah 12:6"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 47,
-        "title": "Chapter 45—The Return of the Exiles"
-      },
-      "nextChapter": {
-        "number": 49,
-        "title": "Chapter 47—Joshua and the Angel"
-      }
+      ]
     },
     {
       "chapterNumber": 49,
-      "chapterTitle": "Joshua and the Angel",
+      "chapterTitle": "Chapter 47—Joshua and the Angel",
       "paragraphs": [
         {
           "pageRef": "582.1",
@@ -9632,19 +9227,11 @@
             "Isaiah 4:2"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 48,
-        "title": "Chapter 46—“The Prophets of God Helping Them”"
-      },
-      "nextChapter": {
-        "number": 50,
-        "title": "Chapter 48—“Not by Might, nor by Power”"
-      }
+      ]
     },
     {
       "chapterNumber": 50,
-      "chapterTitle": "“Not by Might, nor by Power”",
+      "chapterTitle": "Chapter 48—“Not by Might, nor by Power”",
       "paragraphs": [
         {
           "pageRef": "593.1",
@@ -9737,19 +9324,11 @@
             "1 Timothy 3:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 49,
-        "title": "Chapter 47—Joshua and the Angel"
-      },
-      "nextChapter": {
-        "number": 51,
-        "title": "Chapter 49—In the Days of Queen Esther"
-      }
+      ]
     },
     {
       "chapterNumber": 51,
-      "chapterTitle": "In the Days of Queen Esther",
+      "chapterTitle": "Chapter 49—In the Days of Queen Esther",
       "paragraphs": [
         {
           "pageRef": "598.1",
@@ -9854,19 +9433,11 @@
           "text": "Satan will arouse indignation against the minority who refuse to accept popular customs and traditions. Men of position and reputation will join with the lawless and the vile to take counsel against the people of God. Wealth, genius, education, will combine to cover them with contempt. Persecuting rulers, ministers, and church members will conspire against them. With voice and pen, by boasts, threats, and ridicule, they will seek to overthrow their faith. By false representations and angry appeals, men will stir up the passions of the people. Not having a “Thus saith the Scriptures” to bring against the advocates of the Bible Sabbath, they will resort to oppressive enactments to supply the lack. To secure popularity and patronage, legislators will yield to the demand for Sunday laws. But those who fear God, cannot accept an institution that violates a precept of the Decalogue. On this battlefield will be fought the last great conflict in the controversy between truth and error. And we are not left in doubt as to the issue. Today, as in the days of Esther and Mordecai, the Lord will vindicate His truth and His people.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 50,
-        "title": "Chapter 48—“Not by Might, nor by Power”"
-      },
-      "nextChapter": {
-        "number": 52,
-        "title": "Chapter 50—Ezra, the Priest and Scribe"
-      }
+      ]
     },
     {
       "chapterNumber": 52,
-      "chapterTitle": "Ezra, the Priest and Scribe",
+      "chapterTitle": "Chapter 50—Ezra, the Priest and Scribe",
       "paragraphs": [
         {
           "pageRef": "607.1",
@@ -10006,19 +9577,11 @@
           "text": "During the few days that the Israelites tarried at the river, every provision was completed for the long journey. “We departed,” Ezra writes, “on the twelfth day of the first month, to go unto Jerusalem: and the hand of our God was upon us, and He delivered us from the hand of the enemy, and of such as lay in wait by the way.” Verse 31. About four months were occupied on the journey, the multitude that accompanied Ezra, several thousand in all, including women and children, necessitating slow progress. But all were preserved in safety. Their enemies were restrained from harming them. Their journey was a prosperous one, and on the first day of the fifth month, in the seventh year of Artaxerxes, they reached Jerusalem.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 51,
-        "title": "Chapter 49—In the Days of Queen Esther"
-      },
-      "nextChapter": {
-        "number": 53,
-        "title": "Chapter 51—A Spiritual Revival"
-      }
+      ]
     },
     {
       "chapterNumber": 53,
-      "chapterTitle": "A Spiritual Revival",
+      "chapterTitle": "Chapter 51—A Spiritual Revival",
       "paragraphs": [
         {
           "pageRef": "618.1",
@@ -10175,19 +9738,11 @@
             "Joel 2:15"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 52,
-        "title": "Chapter 50—Ezra, the Priest and Scribe"
-      },
-      "nextChapter": {
-        "number": 54,
-        "title": "Chapter 52—A Man of Opportunity"
-      }
+      ]
     },
     {
       "chapterNumber": 54,
-      "chapterTitle": "A Man of Opportunity",
+      "chapterTitle": "Chapter 52—A Man of Opportunity",
       "paragraphs": [
         {
           "pageRef": "628.1",
@@ -10267,18 +9822,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 53,
-        "title": "Chapter 51—A Spiritual Revival"
-      },
-      "nextChapter": {
-        "number": 55,
-        "title": "Chapter 53—The Builders on the Wall"
-      }
+      "basedOn": "This chapter is based on Nehemiah 1; 2."
     },
     {
       "chapterNumber": 55,
-      "chapterTitle": "The Builders on the Wall",
+      "chapterTitle": "Chapter 53—The Builders on the Wall",
       "paragraphs": [
         {
           "pageRef": "635.1",
@@ -10438,18 +9986,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 54,
-        "title": "Chapter 52—A Man of Opportunity"
-      },
-      "nextChapter": {
-        "number": 56,
-        "title": "Chapter 54—A Rebuke Against Extortion"
-      }
+      "basedOn": "This chapter is based on Nehemiah 2; 3; and 4."
     },
     {
       "chapterNumber": 56,
-      "chapterTitle": "A Rebuke Against Extortion",
+      "chapterTitle": "Chapter 54—A Rebuke Against Extortion",
       "paragraphs": [
         {
           "pageRef": "646.1",
@@ -10561,18 +10102,11 @@
           ]
         }
       ],
-      "prevChapter": {
-        "number": 55,
-        "title": "Chapter 53—The Builders on the Wall"
-      },
-      "nextChapter": {
-        "number": 57,
-        "title": "Chapter 55—Heathen Plots"
-      }
+      "basedOn": "This chapter is based on Nehemiah 5."
     },
     {
       "chapterNumber": 57,
-      "chapterTitle": "Heathen Plots",
+      "chapterTitle": "Chapter 55—Heathen Plots",
       "paragraphs": [
         {
           "pageRef": "653.1",
@@ -10679,18 +10213,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 56,
-        "title": "Chapter 54—A Rebuke Against Extortion"
-      },
-      "nextChapter": {
-        "number": 58,
-        "title": "Chapter 56—Instructed in the Law of God"
-      }
+      "basedOn": "This chapter is based on Nehemiah 6."
     },
     {
       "chapterNumber": 58,
-      "chapterTitle": "Instructed in the Law of God",
+      "chapterTitle": "Chapter 56—Instructed in the Law of God",
       "paragraphs": [
         {
           "pageRef": "661.1",
@@ -10744,7 +10271,7 @@
         },
         {
           "pageRef": "666.2",
-          "text": "“Blessed be Thy glorious name, Which is exalted above all blessing and praise. Thou, even Thou, art Lord alone; Thou hast made heaven, the heaven of heavens, with all their host, The earth, and all things that are therein, The seas, and all that is therein, And Thou preservest them all; And the host of heaven worshippeth Thee.”",
+          "text": "“Blessed be Thy glorious name,\nWhich is exalted above all blessing and praise.\nThou, even Thou, art Lord alone;\nThou hast made heaven, the heaven of heavens, with all their host,\nThe earth, and all things that are therein,\nThe seas, and all that is therein,\nAnd Thou preservest them all;\nAnd the host of heaven worshippeth Thee.”",
           "targetVerses": []
         },
         {
@@ -10783,18 +10310,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 57,
-        "title": "Chapter 55—Heathen Plots"
-      },
-      "nextChapter": {
-        "number": 59,
-        "title": "Chapter 57—Reformation"
-      }
+      "basedOn": "This chapter is based on Nehemiah 8:9; and 10."
     },
     {
       "chapterNumber": 59,
-      "chapterTitle": "Reformation",
+      "chapterTitle": "Chapter 57—Reformation",
       "paragraphs": [
         {
           "pageRef": "669.1",
@@ -10925,18 +10445,11 @@
           "targetVerses": []
         }
       ],
-      "prevChapter": {
-        "number": 58,
-        "title": "Chapter 56—Instructed in the Law of God"
-      },
-      "nextChapter": {
-        "number": 60,
-        "title": "Chapter 58—The Coming of a Deliverer"
-      }
+      "basedOn": "This chapter is based on Nehemiah 13."
     },
     {
       "chapterNumber": 60,
-      "chapterTitle": "The Coming of a Deliverer",
+      "chapterTitle": "Chapter 58—The Coming of a Deliverer",
       "paragraphs": [
         {
           "pageRef": "681.1",
@@ -10987,7 +10500,7 @@
         },
         {
           "pageRef": "683.3",
-          "text": "“Judah, thou art he whom thy brethren shall praise: Thy hand shall be in the neck of thine enemies; Thy father’s children shall bow down before thee.... The scepter shall not depart from Judah, Nor a lawgiver from between his feet, Until Shiloh come; And unto Him shall the gathering of the people be.” Genesis 49:8-10.",
+          "text": "“Judah, thou art he whom thy brethren shall praise:\nThy hand shall be in the neck of thine enemies;\nThy father’s children shall bow down before thee....\nThe scepter shall not depart from Judah,\nNor a lawgiver from between his feet,\nUntil Shiloh come;\nAnd unto Him shall the gathering of the people be.” Genesis 49:8-10.",
           "targetVerses": [
             "Genesis 49:8"
           ]
@@ -10999,7 +10512,7 @@
         },
         {
           "pageRef": "684.2",
-          "text": "“I shall see Him, but not now: I shall behold Him, but not nigh: There shall come a Star out of Jacob, and a Scepter shall rise out of Israel, And shall smite the corners of Moab, and destroy all the children of Sheth.” Numbers 24:17.",
+          "text": "“I shall see Him, but not now: I shall behold Him, but not nigh:\nThere shall come a Star out of Jacob, and a Scepter shall rise out of Israel,\nAnd shall smite the corners of Moab, and destroy all the children of Sheth.” Numbers 24:17.",
           "targetVerses": [
             "Numbers 24:17"
           ]
@@ -11066,7 +10579,7 @@
         },
         {
           "pageRef": "688.3",
-          "text": "“Unto us a Child is born, Unto us a Son is given: And the government shall be upon His shoulder: And His name shall be called Wonderful, Counselor, The mighty God, The everlasting Father, The Prince of Peace. Of the increase of His government and peace there shall be no end, Upon the throne of David, And upon His kingdom, To order it, and to establish it With judgment and with justice From henceforth even forever. The zeal of the Lord of hosts will perform this.” Verses 6, 7.",
+          "text": "“Unto us a Child is born,\nUnto us a Son is given:\nAnd the government shall be upon His shoulder:\nAnd His name shall be called\nWonderful, Counselor, The mighty God,\nThe everlasting Father, The Prince of Peace.\nOf the increase of His government and peace there shall be no end,\nUpon the throne of David,\nAnd upon His kingdom,\nTo order it, and to establish it\nWith judgment and with justice\nFrom henceforth even forever.\nThe zeal of the Lord of hosts will perform this.” Verses 6, 7.",
           "targetVerses": []
         },
         {
@@ -11093,47 +10606,47 @@
         },
         {
           "pageRef": "690.1",
-          "text": "“Who hath believed our report? And to whom is the arm of the Lord revealed?",
+          "text": "“Who hath believed our report?\nAnd to whom is the arm of the Lord revealed?",
           "targetVerses": []
         },
         {
           "pageRef": "690.2",
-          "text": "“For He shall grow up before Him as a tender plant, And as a root out of a dry ground: He hath no form nor comeliness; And when we shall see Him, There is no beauty that we should desire Him.",
+          "text": "“For He shall grow up before Him as a tender plant,\nAnd as a root out of a dry ground:\nHe hath no form nor comeliness;\nAnd when we shall see Him,\nThere is no beauty that we should desire Him.",
           "targetVerses": []
         },
         {
           "pageRef": "690.3",
-          "text": "“He is despised and rejected of men; A Man of Sorrows, and acquainted with grief: And we hid as it were our faces from Him; He was despised, and we esteemed Him not.",
+          "text": "“He is despised and rejected of men;\nA Man of Sorrows, and acquainted with grief:\nAnd we hid as it were our faces from Him;\nHe was despised, and we esteemed Him not.",
           "targetVerses": []
         },
         {
           "pageRef": "690.4",
-          "text": "“Surely He hath borne our griefs, And carried our sorrows: Yet we did esteem Him stricken, Smitten of God, and afflicted.",
+          "text": "“Surely He hath borne our griefs,\nAnd carried our sorrows:\nYet we did esteem Him stricken,\nSmitten of God, and afflicted.",
           "targetVerses": []
         },
         {
           "pageRef": "690.5",
-          "text": "“But He was wounded for our transgressions, He was bruised for our iniquities: The chastisement of our peace was upon Him; And with His stripes we are healed.",
+          "text": "“But He was wounded for our transgressions,\nHe was bruised for our iniquities:\nThe chastisement of our peace was upon Him;\nAnd with His stripes we are healed.",
           "targetVerses": []
         },
         {
           "pageRef": "690.6",
-          "text": "“All we like sheep have gone astray; We have turned everyone to his own way; And the Lord hath laid on Him The iniquity of us all.",
+          "text": "“All we like sheep have gone astray;\nWe have turned everyone to his own way;\nAnd the Lord hath laid on Him\nThe iniquity of us all.",
           "targetVerses": []
         },
         {
           "pageRef": "690.7",
-          "text": "“He was oppressed, and He was afflicted, Yet He opened not His mouth: He is brought as a lamb to the slaughter, And as a sheep before her shearers is dumb, So He openeth not His mouth.",
+          "text": "“He was oppressed, and He was afflicted,\nYet He opened not His mouth:\nHe is brought as a lamb to the slaughter,\nAnd as a sheep before her shearers is dumb,\nSo He openeth not His mouth.",
           "targetVerses": []
         },
         {
           "pageRef": "691.1",
-          "text": "“He was taken from prison and from judgment: And who shall declare His generation? For He was cut off out of the land of the living: For the transgression of My people was He stricken.",
+          "text": "“He was taken from prison and from judgment:\nAnd who shall declare His generation?\nFor He was cut off out of the land of the living:\nFor the transgression of My people was He stricken.",
           "targetVerses": []
         },
         {
           "pageRef": "691.2",
-          "text": "“And He made His grave with the wicked, And with the rich in His death; Because He had done no violence, Neither was any deceit in His mouth.” Isaiah 53:1-9.",
+          "text": "“And He made His grave with the wicked,\nAnd with the rich in His death;\nBecause He had done no violence,\nNeither was any deceit in His mouth.” Isaiah 53:1-9.",
           "targetVerses": [
             "Isaiah 53:1"
           ]
@@ -11152,7 +10665,7 @@
         },
         {
           "pageRef": "691.5",
-          "text": "“Reproach hath broken My heart; And I am full of heaviness: And I looked for some to take pity, But there was none; And for comforters, But I found none. They gave Me also gall for My meat; And in My thirst they gave Me vinegar to drink.” Psalm 69:20, 21.",
+          "text": "“Reproach hath broken My heart;\nAnd I am full of heaviness:\nAnd I looked for some to take pity,\nBut there was none;\nAnd for comforters,\nBut I found none.\nThey gave Me also gall for My meat;\nAnd in My thirst they gave Me vinegar to drink.” Psalm 69:20, 21.",
           "targetVerses": [
             "Psalm 69:20"
           ]
@@ -11171,12 +10684,12 @@
         },
         {
           "pageRef": "692.2",
-          "text": "“He shall see His seed, He shall prolong His days, And the pleasure of the Lord shall prosper in His hand. He shall see of the travail of His soul, and shall be satisfied:",
+          "text": "“He shall see His seed, He shall prolong His days,\nAnd the pleasure of the Lord shall prosper in His hand.\nHe shall see of the travail of His soul, and shall be satisfied:",
           "targetVerses": []
         },
         {
           "pageRef": "692.3",
-          "text": "“By His knowledge shall My righteous Servant justify many; For He shall bear their iniquities. Therefore will I divide Him a portion with the great, And He shall divide the spoil with the strong; Because He hath poured out His soul unto death: And He was numbered with the transgressors; And He bare the sin of many, And made intercession for the transgressors.” Isaiah 53:10-12.",
+          "text": "“By His knowledge shall My righteous Servant justify many;\nFor He shall bear their iniquities.\nTherefore will I divide Him a portion with the great,\nAnd He shall divide the spoil with the strong;\nBecause He hath poured out His soul unto death:\nAnd He was numbered with the transgressors;\nAnd He bare the sin of many,\nAnd made intercession for the transgressors.” Isaiah 53:10-12.",
           "targetVerses": [
             "Isaiah 53:10"
           ]
@@ -11190,7 +10703,7 @@
         },
         {
           "pageRef": "692.5",
-          "text": "“Behold My Servant, whom I uphold; Mine Elect, in whom My soul delighteth; I have put My Spirit upon Him: He shall bring forth judgment to the Gentiles.” Isaiah 42:1.",
+          "text": "“Behold My Servant, whom I uphold;\nMine Elect, in whom My soul delighteth;\nI have put My Spirit upon Him:\nHe shall bring forth judgment to the Gentiles.” Isaiah 42:1.",
           "targetVerses": [
             "Isaiah 42:1"
           ]
@@ -11202,7 +10715,7 @@
         },
         {
           "pageRef": "693.1",
-          "text": "“He shall not cry, Nor lift up, Nor cause His voice to be heard in the street. A bruised reed shall He not break, And the smoking flax shall He not quench.” Verses 2, 3.",
+          "text": "“He shall not cry,\nNor lift up,\nNor cause His voice to be heard in the street.\nA bruised reed shall He not break,\nAnd the smoking flax shall He not quench.” Verses 2, 3.",
           "targetVerses": []
         },
         {
@@ -11250,17 +10763,17 @@
         },
         {
           "pageRef": "696.1",
-          "text": "“Ho, everyone that thirsteth, come ye to the waters, And he that hath no money; come ye, buy, and eat; Yea, come, buy wine and milk Without money and without price.",
+          "text": "“Ho, everyone that thirsteth, come ye to the waters,\nAnd he that hath no money; come ye, buy, and eat;\nYea, come, buy wine and milk\nWithout money and without price.",
           "targetVerses": []
         },
         {
           "pageRef": "696.2",
-          "text": "“Wherefore do ye spend money for that which is not bread? And your labor for that which satisfieth not? Hearken diligently unto Me, and eat ye that which is good, And let your soul delight itself in fatness.",
+          "text": "“Wherefore do ye spend money for that which is not bread?\nAnd your labor for that which satisfieth not?\nHearken diligently unto Me, and eat ye that which is good,\nAnd let your soul delight itself in fatness.",
           "targetVerses": []
         },
         {
           "pageRef": "696.3",
-          "text": "“Incline your ear, and come unto Me: Hear, and your soul shall live; And I will make an everlasting covenant with you, Even the sure mercies of David.” Isaiah 55:1-3.",
+          "text": "“Incline your ear, and come unto Me:\nHear, and your soul shall live;\nAnd I will make an everlasting covenant with you,\nEven the sure mercies of David.” Isaiah 55:1-3.",
           "targetVerses": [
             "Isaiah 55:1"
           ]
@@ -11284,24 +10797,24 @@
         },
         {
           "pageRef": "696.7",
-          "text": "“O Zion, that bringest good tidings, Get thee up into the high mountain; O Jerusalem, that bringest good tidings, Lift up thy voice with strength; Lift it up, be not afraid; Say unto the cities of Judah, Behold your God!",
+          "text": "“O Zion, that bringest good tidings,\nGet thee up into the high mountain;\nO Jerusalem, that bringest good tidings,\nLift up thy voice with strength;\nLift it up, be not afraid; Say unto the cities of Judah, Behold your God!",
           "targetVerses": []
         },
         {
           "pageRef": "697.1",
-          "text": "“Behold, the Lord God will come with strong hand, And His arm shall rule for Him: Behold, His reward is with Him, And His work before Him. He shall feed His flock like a shepherd: He shall gather the lambs with His arm, And carry them in His bosom, And shall gently lead those that are with young.” Isaiah 40:9-11.",
+          "text": "“Behold, the Lord God will come with strong hand,\nAnd His arm shall rule for Him:\nBehold, His reward is with Him,\nAnd His work before Him.\nHe shall feed His flock like a shepherd:\nHe shall gather the lambs with His arm,\nAnd carry them in His bosom,\nAnd shall gently lead those that are with young.” Isaiah 40:9-11.",
           "targetVerses": [
             "Isaiah 40:9"
           ]
         },
         {
           "pageRef": "697.2",
-          "text": "“And in that day shall the deaf hear the words of the Book, And the eyes of the blind shall see out of obscurity, and out of darkness. The meek also shall increase their joy in the Lord, And the poor among men shall rejoice in the Holy One of Israel.”",
+          "text": "“And in that day shall the deaf hear the words of the Book,\nAnd the eyes of the blind shall see out of obscurity, and out of darkness.\nThe meek also shall increase their joy in the Lord,\nAnd the poor among men shall rejoice in the Holy One of Israel.”",
           "targetVerses": []
         },
         {
           "pageRef": "697.3",
-          "text": "“They also that erred in spirit shall come to understanding, And they that murmured shall learn doctrine.” Isaiah 29:18, 19, 24.",
+          "text": "“They also that erred in spirit shall come to understanding,\nAnd they that murmured shall learn doctrine.” Isaiah 29:18, 19, 24.",
           "targetVerses": [
             "Isaiah 29:18"
           ]
@@ -11322,7 +10835,7 @@
         },
         {
           "pageRef": "697.6",
-          "text": "“And thou Bethlehem, land of Judah, Art in no wise least among the princes of Judah: For out of thee shall come forth a Governor, Which shall be Shepherd of My people Israel.” Matthew 2:6, R.V.",
+          "text": "“And thou Bethlehem, land of Judah,\nArt in no wise least among the princes of Judah:\nFor out of thee shall come forth a Governor,\nWhich shall be Shepherd of My people Israel.” Matthew 2:6, R.V.",
           "targetVerses": [
             "Matthew 2:6"
           ]
@@ -11405,24 +10918,16 @@
         },
         {
           "pageRef": "702.2",
-          "text": "“O Lord, Thou art my God; I will exalt Thee, I will praise Thy name; For Thou hast done wonderful things; Thy counsels of old are faithfulness and truth.” Isaiah 25:1.",
+          "text": "“O Lord, Thou art my God;\nI will exalt Thee,\nI will praise Thy name;\nFor Thou hast done wonderful things;\nThy counsels of old are faithfulness and truth.” Isaiah 25:1.",
           "targetVerses": [
             "Isaiah 25:1"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 59,
-        "title": "Chapter 57—Reformation"
-      },
-      "nextChapter": {
-        "number": 61,
-        "title": "Chapter 59—“The House of Israel”"
-      }
+      ]
     },
     {
       "chapterNumber": 61,
-      "chapterTitle": "“The House of Israel”",
+      "chapterTitle": "Chapter 59—“The House of Israel”",
       "paragraphs": [
         {
           "pageRef": "703.1",
@@ -11743,19 +11248,11 @@
             "Revelation 7:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 60,
-        "title": "Chapter 58—The Coming of a Deliverer"
-      },
-      "nextChapter": {
-        "number": 62,
-        "title": "Chapter 60—Visions of Future Glory"
-      }
+      ]
     },
     {
       "chapterNumber": 62,
-      "chapterTitle": "Visions of Future Glory",
+      "chapterTitle": "Chapter 60—Visions of Future Glory",
       "paragraphs": [
         {
           "pageRef": "722.1",
@@ -11790,37 +11287,37 @@
         },
         {
           "pageRef": "724.2",
-          "text": "“Awake, awake; put on thy strength, O Zion; Put on thy beautiful garments, O Jerusalem, the Holy City: For henceforth there shall no more come unto thee the uncircumcised and the unclean.",
+          "text": "“Awake, awake; put on thy strength, O Zion;\nPut on thy beautiful garments, O Jerusalem, the Holy City:\nFor henceforth there shall no more come unto thee the uncircumcised and the unclean.",
           "targetVerses": []
         },
         {
           "pageRef": "724.3",
-          "text": "“Shake thyself from the dust; Arise, and sit down, O Jerusalem: Loose thyself from the bands of thy neck, O captive daughter of Zion.”",
+          "text": "“Shake thyself from the dust;\nArise, and sit down, O Jerusalem:\nLoose thyself from the bands of thy neck, O captive daughter of Zion.”",
           "targetVerses": []
         },
         {
           "pageRef": "724.4",
-          "text": "“O thou afflicted, tossed with tempest, and not comforted, Behold, I will lay thy stones with fair colors, And lay thy foundations with sapphires.",
+          "text": "“O thou afflicted, tossed with tempest, and not comforted,\nBehold, I will lay thy stones with fair colors,\nAnd lay thy foundations with sapphires.",
           "targetVerses": []
         },
         {
           "pageRef": "724.5",
-          "text": "“And I will make thy windows of agates. And thy gates of carbuncles, And all thy borders of pleasant stones.",
+          "text": "“And I will make thy windows of agates.\nAnd thy gates of carbuncles,\nAnd all thy borders of pleasant stones.",
           "targetVerses": []
         },
         {
           "pageRef": "724.6",
-          "text": "“And all thy children shall be taught of the Lord; And great shall be the peace of thy children. In righteousness shalt thou be established:",
+          "text": "“And all thy children shall be taught of the Lord;\nAnd great shall be the peace of thy children.\nIn righteousness shalt thou be established:",
           "targetVerses": []
         },
         {
           "pageRef": "724.7",
-          "text": "“Thou shalt be far from oppression; for thou shalt not fear: And from terror; for it shall not come near thee. Behold, they shall surely gather together, but not by Me: Whosoever shall gather together against thee shall fall for thy sake....",
+          "text": "“Thou shalt be far from oppression; for thou shalt not fear:\nAnd from terror; for it shall not come near thee.\nBehold, they shall surely gather together, but not by Me:\nWhosoever shall gather together against thee shall fall for thy sake....",
           "targetVerses": []
         },
         {
           "pageRef": "725.1",
-          "text": "“No weapon that is formed against thee shall prosper; And every tongue that shall rise against thee in judgment thou shalt condemn. This is the heritage of the servants of the Lord, And their righteousness is of Me, saith the Lord.” Isaiah 25:8; 62:12; 61:3; 52:1, 2; 54:11-17.",
+          "text": "“No weapon that is formed against thee shall prosper;\nAnd every tongue that shall rise against thee in judgment thou shalt condemn.\nThis is the heritage of the servants of the Lord,\nAnd their righteousness is of Me, saith the Lord.” Isaiah 25:8; 62:12; 61:3; 52:1, 2; 54:11-17.",
           "targetVerses": [
             "Isaiah 25:8"
           ]
@@ -11895,7 +11392,7 @@
         },
         {
           "pageRef": "727.3",
-          "text": "The day of wrath to the enemies of God is the day of final deliverance to His church. The prophet declares: “Strengthen ye the weak hands, And confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not: Behold, your God will come with vengeance, Even God with a recompense; He will come and save you.” “He will swallow up death in victory; and the Lord God will wipe away tears from off all faces; and the rebuke of His people shall He take away from off all the earth: for the Lord hath spoken it.” Isaiah 35:3, 4; 25:8. And as the prophet beholds the Lord of glory descending from heaven with all the holy angels, to gather the remnant church from among the nations of earth, he hears the waiting ones unite in the exultant cry: “Lo, this is our God; We have waited for Him, And He will save us: This is the Lord; We have waited for Him, We will be glad and rejoice in His salvation.” Isaiah 25:9.",
+          "text": "The day of wrath to the enemies of God is the day of final deliverance to His church. The prophet declares: “Strengthen ye the weak hands,\nAnd confirm the feeble knees. Say to them that are of a fearful heart, Be strong, fear not:\nBehold, your God will come with vengeance,\nEven God with a recompense;\nHe will come and save you.” “He will swallow up death in victory; and the Lord God will wipe away tears from off all faces; and the rebuke of His people shall He take away from off all the earth: for the Lord hath spoken it.” Isaiah 35:3, 4; 25:8. And as the prophet beholds the Lord of glory descending from heaven with all the holy angels, to gather the remnant church from among the nations of earth, he hears the waiting ones unite in the exultant cry: “Lo, this is our God;\nWe have waited for Him,\nAnd He will save us:\nThis is the Lord;\nWe have waited for Him,\nWe will be glad and rejoice in His salvation.” Isaiah 25:9.",
           "targetVerses": [
             "Isaiah 35:3",
             "Isaiah 25:9"
@@ -11908,7 +11405,7 @@
         },
         {
           "pageRef": "728.2",
-          "text": "“Then the eyes of the blind shall be opened, And the ears of the deaf shall be unstopped. Then shall the lame man leap as an hart, And the tongue of the dumb sing.” Isaiah 26:19; 35:5, 6.",
+          "text": "“Then the eyes of the blind shall be opened,\nAnd the ears of the deaf shall be unstopped.\nThen shall the lame man leap as an hart,\nAnd the tongue of the dumb sing.” Isaiah 26:19; 35:5, 6.",
           "targetVerses": [
             "Isaiah 26:19"
           ]
@@ -11920,17 +11417,17 @@
         },
         {
           "pageRef": "729.2",
-          "text": "“In the wilderness shall waters break out, And streams in the desert. And the parched ground shall become a pool, And the thirsty land springs of water.”",
+          "text": "“In the wilderness shall waters break out,\nAnd streams in the desert.\nAnd the parched ground shall become a pool,\nAnd the thirsty land springs of water.”",
           "targetVerses": []
         },
         {
           "pageRef": "729.3",
-          "text": "“Instead of the thorn shall come up the fir tree, And instead of the brier shall come up the myrtle tree.”",
+          "text": "“Instead of the thorn shall come up the fir tree,\nAnd instead of the brier shall come up the myrtle tree.”",
           "targetVerses": []
         },
         {
           "pageRef": "729.4",
-          "text": "“And an highway shall be there, and a way, And it shall be called The way of holiness; The unclean shall not pass over it; But it shall be for those: The wayfaring men, though fools, shall not err therein.”",
+          "text": "“And an highway shall be there, and a way,\nAnd it shall be called The way of holiness;\nThe unclean shall not pass over it;\nBut it shall be for those:\nThe wayfaring men, though fools, shall not err therein.”",
           "targetVerses": []
         },
         {
@@ -11947,22 +11444,22 @@
         },
         {
           "pageRef": "730.1",
-          "text": "“Violence shall no more be heard in thy land, Wasting nor destruction within thy borders; But thou shalt call thy walls Salvation, And thy gates Praise.",
+          "text": "“Violence shall no more be heard in thy land,\nWasting nor destruction within thy borders;\nBut thou shalt call thy walls Salvation,\nAnd thy gates Praise.",
           "targetVerses": []
         },
         {
           "pageRef": "730.2",
-          "text": "“The sun shall be no more thy light by day; Neither for brightness shall the moon give light unto thee: But the Lord shall be unto thee an everlasting light, And thy God thy glory.",
+          "text": "“The sun shall be no more thy light by day;\nNeither for brightness shall the moon give light unto thee:\nBut the Lord shall be unto thee an everlasting light,\nAnd thy God thy glory.",
           "targetVerses": []
         },
         {
           "pageRef": "730.3",
-          "text": "“Thy sun shall no more go down; Neither shall thy moon withdraw itself: For the Lord shall be thine everlasting light, And the days of thy mourning shall be ended.",
+          "text": "“Thy sun shall no more go down;\nNeither shall thy moon withdraw itself:\nFor the Lord shall be thine everlasting light,\nAnd the days of thy mourning shall be ended.",
           "targetVerses": []
         },
         {
           "pageRef": "730.4",
-          "text": "“Thy people also shall be all righteous: They shall inherit the land forever, The branch of My planting, The work of My hands, That I may be glorified.” Isaiah 66:10; 60:18-21.",
+          "text": "“Thy people also shall be all righteous:\nThey shall inherit the land forever,\nThe branch of My planting,\nThe work of My hands,\nThat I may be glorified.” Isaiah 66:10; 60:18-21.",
           "targetVerses": [
             "Isaiah 66:10"
           ]
@@ -12033,11 +11530,7 @@
             "Isaiah 66:23"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 61,
-        "title": "Chapter 59—“The House of Israel”"
-      }
+      ]
     }
   ]
 }

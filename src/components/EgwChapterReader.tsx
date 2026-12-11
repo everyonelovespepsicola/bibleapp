@@ -64,28 +64,34 @@ export const EgwChapterReader: React.FC<EgwChapterReaderProps> = ({
           const isQuotedParagraph = activePageRef && p.pageRef === activePageRef;
 
           return (
-            <div
-              key={idx}
-              id={`egw-p-${p.pageRef}`}
-              className={`p-4 rounded-xl transition relative group ${
-                isQuotedParagraph
-                  ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-md text-amber-50'
-                  : 'hover:bg-slate-800/40'
-              }`}
-            >
-              <p className="indent-6 sm:indent-8 text-justify">
-                {p.text}
-                <span className="ml-2 inline-block font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50">
-                  {chapterData.bookAbbrev} {p.pageRef}
-                </span>
-              </p>
-
-              {isQuotedParagraph && (
-                <div className="flex items-center gap-1.5 mt-2 text-xs font-sans font-bold text-amber-400 uppercase tracking-wider">
-                  <Bookmark className="w-3.5 h-3.5" />
-                  <span>Quoted in Verse Notes</span>
-                </div>
+            <div key={idx}>
+              {p.subHeading && (
+                <h3 className="text-base sm:text-lg font-serif font-semibold text-amber-300/90 mt-6 mb-2 pt-3 border-t border-slate-800/80 tracking-tight">
+                  {p.subHeading}
+                </h3>
               )}
+              <div
+                id={`egw-p-${p.pageRef}`}
+                className={`p-4 rounded-xl transition relative group ${
+                  isQuotedParagraph
+                    ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-md text-amber-50'
+                    : 'hover:bg-slate-800/40'
+                }`}
+              >
+                <p className="indent-6 sm:indent-8 text-justify">
+                  {p.text}
+                  <span className="ml-2 inline-block font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50">
+                    {chapterData.bookAbbrev} {p.pageRef}
+                  </span>
+                </p>
+
+                {isQuotedParagraph && (
+                  <div className="flex items-center gap-1.5 mt-2 text-xs font-sans font-bold text-amber-400 uppercase tracking-wider">
+                    <Bookmark className="w-3.5 h-3.5" />
+                    <span>Quoted in Verse Notes</span>
+                  </div>
+                )}
+              </div>
             </div>
           );
         })}
