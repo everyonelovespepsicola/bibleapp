@@ -363,9 +363,6 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               <BookOpen className="w-4 h-4" />
               <span>{chapterData.bookTitle}</span>
               {meta?.year && <span className="text-slate-400">• {meta.year}</span>}
-              {!/^(chapter|section)\s+\d+/i.test(chapterData.chapterTitle) && (
-                <span className="text-slate-400">• Chapter {chapterData.chapterNumber}</span>
-              )}
             </div>
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-slate-100 tracking-tight leading-tight">
               {chapterData.chapterTitle}

@@ -67,6 +67,7 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Early Writings (`ew`, 1882)** — 6 sections (+ Preface), 790 paragraphs, 92 inline sub-headings, 101,179 words
 - [x] **Sketches from the Life of Paul (`lp`, 1883)** — 32 chapters (+ Preface), 791 paragraphs, 91,568 words
 - [x] **Christian Temperance and Bible Hygiene (`ctbh`, 1890)** — 19 chapters (+ Preface), 454 paragraphs, 3 inline sub-headings, 51,822 words
+- [x] **Spiritual Gifts, Vol. 1 (`1sg`, 1858)** — 42 chapters (+ Preface), 324 paragraphs, 51,450 words
 
 ---
 
@@ -83,7 +84,6 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [ ] **Life Sketches of James and Ellen White (1880) (`ls80`, 1880)**
 - [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
 - [ ] **Spiritual Gifts, Vol. 4a (`4asg`, 1864)**
-- [ ] **Spiritual Gifts, Vol. 1 (`1sg`, 1858)**
 - [ ] **The Story of Jesus (`sj`, 1896)**
 - [ ] **The Southern Work (`sw`, 1898)**
 - [ ] **The Impending Conflict (`ic`, 1888)**
