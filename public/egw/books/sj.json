@@ -6,32 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "The Story of Jesus (1896, 1900) [Adapted from EGW material]",
-      "paragraphs": [
-        {
-          "pageRef": "12.1",
-          "text": "The influence of the earthly life of Jesus our Saviour appears on every feature of nature, in every phase of human experience, in every fact of life. We can never fully realize how deep is the impression, how widespread is the influence, of the life of Jesus of Nazareth. Every blessing of every kind comes to us through that connection between heaven and earth which was formed when the Lord of glory espoused the cause of a world lost in sin.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "12.2",
-          "text": "The infinite pathos of that story has inspired the pen of the learned and the tongue of the eloquent. But it is best told in childlike language. The wonderful spectacle needs no human coloring. Its glory surpasses the art of men. It shines brightest in its own luster.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "12.3",
-          "text": "In these pages no effort is made toward artificial embellishment. The plain story, as told by one who is moved by a deep sense of the infinite proportions of the subject, has been put into the language of the young. In its simplicity not only does it speak to the hearts of the young, but it meets the desire expressed by us all in the familiar song—",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—The Birth of Jesus"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "The Birth of Jesus",
+      "chapterTitle": "Chapter 1—The Birth of Jesus",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Jesus Presented in the Temple"
+      },
       "paragraphs": [
         {
           "pageRef": "13.1",
@@ -140,19 +132,19 @@
             "Luke 2:9"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "The Story of Jesus (1896, 1900) [Adapted from EGW material]"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Jesus Presented in the Temple"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Jesus Presented in the Temple",
+      "chapterTitle": "Chapter 2—Jesus Presented in the Temple",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—The Birth of Jesus"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Visit of the Wise Men"
+      },
       "paragraphs": [
         {
           "pageRef": "17.1",
@@ -292,19 +284,19 @@
             "Isaiah 9:2"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—The Birth of Jesus"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Visit of the Wise Men"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "The Visit of the Wise Men",
+      "chapterTitle": "Chapter 3—The Visit of the Wise Men",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Jesus Presented in the Temple"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Flight Into Egypt"
+      },
       "paragraphs": [
         {
           "pageRef": "21.1",
@@ -397,19 +389,19 @@
           "text": "We may give to Him by giving to comfort the poor, and to teach people about the Saviour. So we can help to save those for whom He died. Such gifts Jesus blesses.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Jesus Presented in the Temple"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Flight Into Egypt"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "The Flight Into Egypt",
+      "chapterTitle": "Chapter 4—The Flight Into Egypt",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—The Visit of the Wise Men"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Child Life of Jesus"
+      },
       "paragraphs": [
         {
           "pageRef": "25.1",
@@ -477,19 +469,19 @@
           "text": "This made Joseph afraid to go there, and he did not know what to do; so God sent an angel to instruct him. Following the directions of the angel, Joseph returned to his old home in Nazareth.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—The Visit of the Wise Men"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Child Life of Jesus"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Child Life of Jesus",
+      "chapterTitle": "Chapter 5—Child Life of Jesus",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—The Flight Into Egypt"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Days of Conflict"
+      },
       "paragraphs": [
         {
           "pageRef": "29.1",
@@ -752,19 +744,19 @@
           "text": "The youth who try to please God in all that they do, who do right because it is right, will be useful in the world. By being faithful in a humble place they are fitting themselves for a higher position.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—The Flight Into Egypt"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Days of Conflict"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Days of Conflict",
+      "chapterTitle": "Chapter 6—Days of Conflict",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Child Life of Jesus"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Baptism"
+      },
       "paragraphs": [
         {
           "pageRef": "37.1",
@@ -848,7 +840,7 @@
         },
         {
           "pageRef": "39.3",
-          "text": "But His godly principles roused their anger. Often for refusing to join in some forbidden act, He was called a coward. Often He was sneered at, as being altogether too particular about little things. To all this His answer was: “It is written.” ��The fear of the Lord, that is wisdom; and to depart from evil is understanding.” Job 28:28. To love evil is to love death, for “the wages of sin is death.” Romans 6:23.",
+          "text": "But His godly principles roused their anger. Often for refusing to join in some forbidden act, He was called a coward. Often He was sneered at, as being altogether too particular about little things. To all this His answer was: “It is written.” “The fear of the Lord, that is wisdom; and to depart from evil is understanding.” Job 28:28. To love evil is to love death, for “the wages of sin is death.” Romans 6:23.",
           "targetVerses": [
             "Job 28:28",
             "Romans 6:23"
@@ -904,19 +896,19 @@
           "text": "So in a quiet way Jesus from His very childhood worked for others. This work none of the learned teachers, nor even His own brothers, could make Him give up. With an earnest purpose He carried out the design of His life, for He was to be the light of the world.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Child Life of Jesus"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Baptism"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "The Baptism",
+      "chapterTitle": "Chapter 7—The Baptism",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Days of Conflict"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Temptation"
+      },
       "paragraphs": [
         {
           "pageRef": "41.1",
@@ -1001,19 +993,19 @@
           "text": "The most needy, the most sinful, the most despised, may find access to the Father. When we come to Him in Jesus’ name, the voice which spoke to Jesus speaks to us, saying; “This is My beloved child, in whom I am well pleased.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Days of Conflict"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Temptation"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "The Temptation",
+      "chapterTitle": "Chapter 8—The Temptation",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—The Baptism"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Early Ministry"
+      },
       "paragraphs": [
         {
           "pageRef": "43.1",
@@ -1219,19 +1211,19 @@
             "James 4:7"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—The Baptism"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Early Ministry"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Early Ministry",
+      "chapterTitle": "Chapter 9—Early Ministry",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—The Temptation"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Teachings of Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "49.1",
@@ -1474,19 +1466,19 @@
           "text": "Christ worked for those who wanted His help, and all through the country the people flocked about Him. As He healed and taught them, there was great rejoicing. Heaven seemed to come down to the earth, and they feasted upon the grace of a merciful Saviour.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—The Temptation"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Teachings of Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Teachings of Christ",
+      "chapterTitle": "Chapter 10—Teachings of Christ",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Early Ministry"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—Sabbathkeeping"
+      },
       "paragraphs": [
         {
           "pageRef": "59.1",
@@ -1747,19 +1739,19 @@
           "text": "A kind, loving heart is worth more than all the riches in the world. Those who live to do good show that they are children of God. They are the ones who will dwell with Christ in His kingdom.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Early Ministry"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—Sabbathkeeping"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "Sabbathkeeping",
+      "chapterTitle": "Chapter 11—Sabbathkeeping",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Teachings of Christ"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—The Good Shepherd"
+      },
       "paragraphs": [
         {
           "pageRef": "67.1",
@@ -2011,19 +2003,19 @@
           "text": "Heaven’s work never ceases, and we should never rest from doing good. Our own work the law forbids us to do on the rest day of the Lord. The toil for a livelihood must cease; no labor for worldly pleasure or profit is lawful upon that day. But the Sabbath is not to be spent in useless inactivity. As God ceased from His labor of creating, and rested upon the Sabbath, so we are to rest. He bids us lay aside our daily occupations, and devote those sacred hours to healthful rest, to worship, and to holy deeds.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Teachings of Christ"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—The Good Shepherd"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "The Good Shepherd",
+      "chapterTitle": "Chapter 12—The Good Shepherd",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—Sabbathkeeping"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Riding Into Jerusalem"
+      },
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -2245,19 +2237,19 @@
             "Isaiah 53:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—Sabbathkeeping"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Riding Into Jerusalem"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Riding Into Jerusalem",
+      "chapterTitle": "Chapter 13—Riding Into Jerusalem",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—The Good Shepherd"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—“Take These Things Hence”"
+      },
       "paragraphs": [
         {
           "pageRef": "83.1",
@@ -2497,19 +2489,19 @@
           "text": "“And even the prince of the power of darkness acknowledges Him, saying, ‘I know Thee who Thou art, the Holy One of God!’”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—The Good Shepherd"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—“Take These Things Hence”"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "“Take These Things Hence”",
+      "chapterTitle": "Chapter 14—“Take These Things Hence”",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Riding Into Jerusalem"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—At the Passover Supper"
+      },
       "paragraphs": [
         {
           "pageRef": "89.1",
@@ -2649,19 +2641,19 @@
           "text": "His praises must be sounded; and God chose the children to do it. Had the voices of these rejoicing children been silenced, the very pillars of the temple would have cried out in the Saviour’s praise.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Riding Into Jerusalem"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—At the Passover Supper"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "At the Passover Supper",
+      "chapterTitle": "Chapter 15—At the Passover Supper",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—“Take These Things Hence”"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—In Gethsemane"
+      },
       "paragraphs": [
         {
           "pageRef": "93.1",
@@ -2925,19 +2917,19 @@
             "John 17:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—“Take These Things Hence”"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—In Gethsemane"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "In Gethsemane",
+      "chapterTitle": "Chapter 16—In Gethsemane",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—At the Passover Supper"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Betrayal and Arrest"
+      },
       "paragraphs": [
         {
           "pageRef": "101.1",
@@ -3144,19 +3136,19 @@
             "Matthew 26:45"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—At the Passover Supper"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Betrayal and Arrest"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "The Betrayal and Arrest",
+      "chapterTitle": "Chapter 17—The Betrayal and Arrest",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—In Gethsemane"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Before Annas, Caiaphas, and the Sanhedrin"
+      },
       "paragraphs": [
         {
           "pageRef": "107.1",
@@ -3284,19 +3276,19 @@
             "John 16:32"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—In Gethsemane"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Before Annas, Caiaphas, and the Sanhedrin"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Before Annas, Caiaphas, and the Sanhedrin",
+      "chapterTitle": "Chapter 18—Before Annas, Caiaphas, and the Sanhedrin",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—The Betrayal and Arrest"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Judas"
+      },
       "paragraphs": [
         {
           "pageRef": "113.1",
@@ -3492,19 +3484,19 @@
           "text": "The angels of God faithfully recorded every insulting look, word, and act against their beloved Commander. One day those base men who scorned and spat upon the calm, pale face of Christ will look upon it in its glory, shining brighter than the sun.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—The Betrayal and Arrest"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Judas"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Judas",
+      "chapterTitle": "Chapter 19—Judas",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Before Annas, Caiaphas, and the Sanhedrin"
+      },
+      "nextChapter": {
+        "number": 21,
+        "title": "Chapter 20—Before Pilate"
+      },
       "paragraphs": [
         {
           "pageRef": "119.1",
@@ -3610,19 +3602,19 @@
           "text": "His remains were immediately buried out of sight; but there was less mockery, and many a pale face revealed the fearful thoughts within. Retribution seemed already to be visiting those who were guilty of the blood of Jesus.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Before Annas, Caiaphas, and the Sanhedrin"
-      },
-      "nextChapter": {
-        "number": 21,
-        "title": "Chapter 20—Before Pilate"
-      }
+      ]
     },
     {
       "chapterNumber": 21,
-      "chapterTitle": "Before Pilate",
+      "chapterTitle": "Chapter 20—Before Pilate",
+      "prevChapter": {
+        "number": 20,
+        "title": "Chapter 19—Judas"
+      },
+      "nextChapter": {
+        "number": 22,
+        "title": "Chapter 21—Before Herod"
+      },
       "paragraphs": [
         {
           "pageRef": "123.1",
@@ -3798,19 +3790,19 @@
           "text": "Jesus was faint from hunger, and weary from loss of sleep. He was also suffering from the cruel treatment He had received. But Pilate delivered Him again to the soldiers, and He was dragged away, amid the jeers and insults of the merciless mob.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 20,
-        "title": "Chapter 19—Judas"
-      },
-      "nextChapter": {
-        "number": 22,
-        "title": "Chapter 21—Before Herod"
-      }
+      ]
     },
     {
       "chapterNumber": 22,
-      "chapterTitle": "Before Herod",
+      "chapterTitle": "Chapter 21—Before Herod",
+      "prevChapter": {
+        "number": 21,
+        "title": "Chapter 20—Before Pilate"
+      },
+      "nextChapter": {
+        "number": 23,
+        "title": "Chapter 22—Condemned by Pilate"
+      },
       "paragraphs": [
         {
           "pageRef": "129.1",
@@ -3884,19 +3876,19 @@
           "text": "Herod dared not ratify the condemnation of Jesus. He wished to relieve himself of the terrible responsibility, and so sent the Saviour back to Pilate.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 21,
-        "title": "Chapter 20—Before Pilate"
-      },
-      "nextChapter": {
-        "number": 23,
-        "title": "Chapter 22—Condemned by Pilate"
-      }
+      ]
     },
     {
       "chapterNumber": 23,
-      "chapterTitle": "Condemned by Pilate",
+      "chapterTitle": "Chapter 22—Condemned by Pilate",
+      "prevChapter": {
+        "number": 22,
+        "title": "Chapter 21—Before Herod"
+      },
+      "nextChapter": {
+        "number": 24,
+        "title": "Chapter 23—Calvary"
+      },
       "paragraphs": [
         {
           "pageRef": "133.1",
@@ -4177,19 +4169,19 @@
             "Revelation 6:16"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 22,
-        "title": "Chapter 21—Before Herod"
-      },
-      "nextChapter": {
-        "number": 24,
-        "title": "Chapter 23—Calvary"
-      }
+      ]
     },
     {
       "chapterNumber": 24,
-      "chapterTitle": "Calvary",
+      "chapterTitle": "Chapter 23—Calvary",
+      "prevChapter": {
+        "number": 23,
+        "title": "Chapter 22—Condemned by Pilate"
+      },
+      "nextChapter": {
+        "number": 25,
+        "title": "Chapter 24—Death of Christ"
+      },
       "paragraphs": [
         {
           "pageRef": "139.1",
@@ -4355,19 +4347,19 @@
             "Isaiah 53:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 23,
-        "title": "Chapter 22—Condemned by Pilate"
-      },
-      "nextChapter": {
-        "number": 25,
-        "title": "Chapter 24—Death of Christ"
-      }
+      ]
     },
     {
       "chapterNumber": 25,
-      "chapterTitle": "Death of Christ",
+      "chapterTitle": "Chapter 24—Death of Christ",
+      "prevChapter": {
+        "number": 24,
+        "title": "Chapter 23—Calvary"
+      },
+      "nextChapter": {
+        "number": 26,
+        "title": "Chapter 25—In Joseph’s Tomb"
+      },
       "paragraphs": [
         {
           "pageRef": "145.1",
@@ -4467,19 +4459,19 @@
           "text": "Satan was defeated, and knew that his kingdom was lost.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 24,
-        "title": "Chapter 23—Calvary"
-      },
-      "nextChapter": {
-        "number": 26,
-        "title": "Chapter 25—In Joseph’s Tomb"
-      }
+      ]
     },
     {
       "chapterNumber": 26,
-      "chapterTitle": "In Joseph’s Tomb",
+      "chapterTitle": "Chapter 25—In Joseph’s Tomb",
+      "prevChapter": {
+        "number": 25,
+        "title": "Chapter 24—Death of Christ"
+      },
+      "nextChapter": {
+        "number": 27,
+        "title": "Chapter 26—He Is Risen"
+      },
       "paragraphs": [
         {
           "pageRef": "149.1",
@@ -4587,19 +4579,19 @@
             "Matthew 27:65"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 25,
-        "title": "Chapter 24—Death of Christ"
-      },
-      "nextChapter": {
-        "number": 27,
-        "title": "Chapter 26—He Is Risen"
-      }
+      ]
     },
     {
       "chapterNumber": 27,
-      "chapterTitle": "He Is Risen",
+      "chapterTitle": "Chapter 26—He Is Risen",
+      "prevChapter": {
+        "number": 26,
+        "title": "Chapter 25—In Joseph’s Tomb"
+      },
+      "nextChapter": {
+        "number": 28,
+        "title": "Chapter 27—Go Tell My Disciples"
+      },
       "paragraphs": [
         {
           "pageRef": "153.1",
@@ -4676,19 +4668,19 @@
           "text": "Satan was bitterly angry that his angels had fled at the approach of the heavenly messengers. He had dared to hope that Christ would not take up His life again, and that the plan of redemption was to fail. But as he saw the Saviour come forth from the tomb in triumph, all hope was lost. Satan now knew that his kingdom would have an end, and that he must finally be destroyed.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 26,
-        "title": "Chapter 25—In Joseph’s Tomb"
-      },
-      "nextChapter": {
-        "number": 28,
-        "title": "Chapter 27—Go Tell My Disciples"
-      }
+      ]
     },
     {
       "chapterNumber": 28,
-      "chapterTitle": "Go Tell My Disciples",
+      "chapterTitle": "Chapter 27—Go Tell My Disciples",
+      "prevChapter": {
+        "number": 27,
+        "title": "Chapter 26—He Is Risen"
+      },
+      "nextChapter": {
+        "number": 29,
+        "title": "Chapter 28—Witnesses"
+      },
       "paragraphs": [
         {
           "pageRef": "157.1",
@@ -4784,6 +4776,11 @@
           "targetVerses": []
         },
         {
+          "pageRef": "160.5",
+          "text": "“Mary.”",
+          "targetVerses": []
+        },
+        {
           "pageRef": "160.6",
           "text": "Her tears were quickly brushed away, and she beheld the Saviour. Forgetting, in her joy, that He had been crucified, she stretched forth her hands to Him, saying:",
           "targetVerses": []
@@ -4810,19 +4807,19 @@
           "text": "All power in Heaven and on earth was given to the Prince of Life, and He returned to His followers in a world of sin, that He might impart to them His power and glory.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 27,
-        "title": "Chapter 26—He Is Risen"
-      },
-      "nextChapter": {
-        "number": 29,
-        "title": "Chapter 28—Witnesses"
-      }
+      ]
     },
     {
       "chapterNumber": 29,
-      "chapterTitle": "Witnesses",
+      "chapterTitle": "Chapter 28—Witnesses",
+      "prevChapter": {
+        "number": 28,
+        "title": "Chapter 27—Go Tell My Disciples"
+      },
+      "nextChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Ascension"
+      },
       "paragraphs": [
         {
           "pageRef": "161.1",
@@ -5009,19 +5006,19 @@
           "text": "Not all can preach to congregations; but all can minister to individuals. Those minister who receive the suffering, who help the needy, who comfort the sorrowing, and who tell the sinner of Christ’s pardoning love. These are Christ’s witnesses.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 28,
-        "title": "Chapter 27—Go Tell My Disciples"
-      },
-      "nextChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Ascension"
-      }
+      ]
     },
     {
       "chapterNumber": 30,
-      "chapterTitle": "The Ascension",
+      "chapterTitle": "Chapter 29—The Ascension",
+      "prevChapter": {
+        "number": 29,
+        "title": "Chapter 28—Witnesses"
+      },
+      "nextChapter": {
+        "number": 31,
+        "title": "Chapter 30—Coming Again"
+      },
       "paragraphs": [
         {
           "pageRef": "167.1",
@@ -5099,7 +5096,7 @@
         },
         {
           "pageRef": "170.4",
-          "text": "“Lift up your heads, O ye gates; And be ye lift up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“Lift up your heads, O ye gates;\nAnd be ye lift up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -5119,7 +5116,7 @@
         },
         {
           "pageRef": "170.8",
-          "text": "“The Lord strong and mighty, The Lord mighty in battle. Lift up your heads, O ye gates; Even lift them up, ye everlasting doors; And the King of glory shall come in.”",
+          "text": "“The Lord strong and mighty,\nThe Lord mighty in battle.\nLift up your heads, O ye gates;\nEven lift them up, ye everlasting doors;\nAnd the King of glory shall come in.”",
           "targetVerses": []
         },
         {
@@ -5139,7 +5136,7 @@
         },
         {
           "pageRef": "170.12",
-          "text": "“The Lord of hosts, He is the King of glory.” Psalm 24:7-10.",
+          "text": "“The Lord of hosts,\nHe is the King of glory.” Psalm 24:7-10.",
           "targetVerses": [
             "Psalm 24:7"
           ]
@@ -5210,19 +5207,19 @@
             "Revelation 5:13"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 29,
-        "title": "Chapter 28—Witnesses"
-      },
-      "nextChapter": {
-        "number": 31,
-        "title": "Chapter 30—Coming Again"
-      }
+      ]
     },
     {
       "chapterNumber": 31,
-      "chapterTitle": "Coming Again",
+      "chapterTitle": "Chapter 30—Coming Again",
+      "prevChapter": {
+        "number": 30,
+        "title": "Chapter 29—The Ascension"
+      },
+      "nextChapter": {
+        "number": 32,
+        "title": "Chapter 31—A Day of Judgment"
+      },
       "paragraphs": [
         {
           "pageRef": "173.1",
@@ -5372,19 +5369,19 @@
             "Luke 21:28"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 30,
-        "title": "Chapter 29—The Ascension"
-      },
-      "nextChapter": {
-        "number": 32,
-        "title": "Chapter 31—A Day of Judgment"
-      }
+      ]
     },
     {
       "chapterNumber": 32,
-      "chapterTitle": "A Day of Judgment",
+      "chapterTitle": "Chapter 31—A Day of Judgment",
+      "prevChapter": {
+        "number": 31,
+        "title": "Chapter 30—Coming Again"
+      },
+      "nextChapter": {
+        "number": 33,
+        "title": "Chapter 32—The Home of the Saved"
+      },
       "paragraphs": [
         {
           "pageRef": "179.1",
@@ -5541,19 +5538,15 @@
             "Luke 21:36"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 31,
-        "title": "Chapter 30—Coming Again"
-      },
-      "nextChapter": {
-        "number": 33,
-        "title": "Chapter 32—The Home of the Saved"
-      }
+      ]
     },
     {
       "chapterNumber": 33,
-      "chapterTitle": "The Home of the Saved",
+      "chapterTitle": "Chapter 32—The Home of the Saved",
+      "prevChapter": {
+        "number": 32,
+        "title": "Chapter 31—A Day of Judgment"
+      },
       "paragraphs": [
         {
           "pageRef": "183.1",
@@ -5706,11 +5699,7 @@
             "Revelation 14:5"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 32,
-        "title": "Chapter 31—A Day of Judgment"
-      }
+      ]
     }
   ]
 }
