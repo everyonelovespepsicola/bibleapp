@@ -66,3 +66,35 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **The Spirit of Prophecy, Vol. 2 (`2sp`, 1877)** — 33 chapters (+ Preface), 872 paragraphs, 110,032 words
 - [x] **Early Writings (`ew`, 1882)** — 6 sections (+ Preface), 790 paragraphs, 92 inline sub-headings, 101,179 words
 - [x] **Sketches from the Life of Paul (`lp`, 1883)** — 32 chapters (+ Preface), 791 paragraphs, 91,568 words
+- [x] **Christian Temperance and Bible Hygiene (`ctbh`, 1890)** — 19 chapters (+ Preface), 454 paragraphs, 3 inline sub-headings, 51,822 words
+
+---
+
+## 4. Remaining Books (27)
+
+- [ ] **Healthful Living (`hl`, 1897)**
+- [ ] **Historical Sketches of Foreign Missions (`hs`, 1886)**
+- [ ] **Christian Education (`ce`, 1893)**
+- [ ] **Spiritual Gifts, Vol. 3 (`3sg`, 1864)**
+- [ ] **Spiritual Gifts, Vol. 2 (`2sg`, 1860)**
+- [ ] **Life Sketches of James and Ellen White (1888) (`ls88`, 1888)**
+- [ ] **Special Testimonies on Education (`spted`, 1897)**
+- [ ] **Christian Experience and Teachings of Ellen G. White (`cet`, 1922)**
+- [ ] **Life Sketches of James and Ellen White (1880) (`ls80`, 1880)**
+- [ ] **Spiritual Gifts, Vol. 4b (`4bsg`, 1864)**
+- [ ] **Spiritual Gifts, Vol. 4a (`4asg`, 1864)**
+- [ ] **Spiritual Gifts, Vol. 1 (`1sg`, 1858)**
+- [ ] **The Story of Jesus (`sj`, 1896)**
+- [ ] **The Southern Work (`sw`, 1898)**
+- [ ] **The Impending Conflict (`ic`, 1888)**
+- [ ] **Testimonies on Sabbath-School Work (`tssw`, 1900)**
+- [ ] **The Colporteur Evangelist (`cev`, 1920)**
+- [ ] **A Solemn Appeal (`sa`, 1870)**
+- [ ] **Christian Experience and Views (1851) (`exv`, 1851)**
+- [ ] **The Sanctified Life (`sl`, 1889)**
+- [ ] **Manual for Canvassers (`mc`, 1902)**
+- [ ] **A Call to Medical Evangelism (`cme`, 1910)**
+- [ ] **Supplement to Experience and Views (1854) (`exv54`, 1854)**
+- [ ] **An Appeal to the Youth (`ay`, 1864)**
+- [ ] **An Appeal to Mothers (`am`, 1864)**
+- [ ] **A Word to the Little Flock (`wlf`, 1847)**

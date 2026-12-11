@@ -6,67 +6,24 @@
   "chapters": [
     {
       "chapterNumber": 1,
-      "chapterTitle": "Christian Temperance and Bible Hygiene",
-      "paragraphs": [
-        {
-          "pageRef": "iii.1",
-          "text": "Nearly thirty years ago there appeared in print the first of a series of remarkable and important articles on the subject of health, by Mrs. E. G. White. These articles at once commanded earnest consideration by those who were acquainted with Mrs. White’s previous writings and labors. Thousands were led to change life-long habits, and to renounce practices thoroughly fixed by heredity as well as by long indulgence. So great a revolution could not be wrought in a body of people without the aid of some powerful incentive, which in this case was undoubtedly the belief that the writings referred to not only bore the stamp of truth, but were indorsed as such by a higher than human authority. This is not the proper place for the consideration of the grounds upon which this belief was based, but the reader’s attention is invited to a few facts of interest in this connection:",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.2",
-          "text": "1. At the time the writings referred to first appeared, the subject of health was almost wholly ignored, not only by the people to whom they were addressed, but by the world at large.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.3",
-          "text": "2. The few advocating the necessity of a reform in physical habits, propagated in connection with the advocacy of genuine reformatory principles the most patent and in some instances disgusting errors.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.4",
-          "text": "3. Nowhere, and by no one, was there presented a systematic and harmonious body of hygienic truths, free from patent errors, and consistent with the Bible and the principles of the Christian religion.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.5",
-          "text": "Under these circumstances, the writings referred to made their appearance. The principles taught were not enforced by scientific authority, but were presented in a simple, straightforward manner by one who makes no pretense to scientific knowledge, but claims to write by the aid and authority of the divine enlightenment.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iii.6",
-          "text": "How have the principles presented under such peculiar circumstances and with such remarkable claims stood the test of time and experience? Is a question which may very properly be asked. Its answer is to be found in facts which are capable of the amplest verification. The principles presented have been put to the test of practical experience by thousands; and whenever intelligently and consistently carried out, the result has been found in the highest degree satisfactory. Thousands have testified to physical, mental, and moral benefits received. Many of the principles taught have come to be so generally adopted and practiced that they are no longer recognized as reforms, and may, in fact, be regarded as prevalent customs among the more intelligent classes. The principles which a quarter of a century ago were either entirely ignored or made the butt of ridicule, have quietly won their way into public confidence and esteem, until the world has quite forgotten that they have not always been thus accepted. New discoveries in science and new interpretations of old facts have continually added confirmatory evidence, until at the present time every one of the principles advocated more than a quarter of a century ago is fortified in the strongest possible manner by scientific evidence.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.1",
-          "text": "Finally, the reformatory movement based upon the principles advocated so long ago has lived and prospered until the present time, and the institutions developed by it have grown to be the most extensive and the most prosperous establishments of the sort in the world; while other efforts, looking somewhat in the same direction, but contaminated by error, have either abandoned the principles of truth, and been given over to error, or have fallen into obscurity. It certainly must be regarded as a thing remarkable, and evincing unmistakable evidence of divine insight and direction, that in the midst of confused and conflicting teachings, claiming the authority of science and experience, but warped by ultra notions and rendered impotent for good by the great admixture of error,—it must be admitted to be something extraordinary, that a person making no claims to scientific knowledge or erudition should have been able to organize, from the confused and error-tainted mass of ideas advanced by a few writers and thinkers on health subjects, a body of hygienic principles so harmonious, so consistent, and so genuine that the discussions, the researches, the discoveries, and the experience of a quarter of a century have not resulted in the overthrow of a single principle, but have only served to establish the doctrines taught.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.2",
-          "text": "The guidance of infinite wisdom is as much needed in discerning between truth and error as in the evolution of new truths. Novelty is by no means a distinguishing characteristic of true principles, and the principle holds good as regards the truths of hygienic reform, as well as those of other reformatory movements. The greatest and most important reformatory movements of modern times have not been those which presented new facts and principles, but those which revived truths and principles long forgotten, and which have led the way back to the paths trodden by men of by-gone ages, before the world had wandered so far away from physical and moral rectitude.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.3",
-          "text": "This book is not a new presentation of the principles referred to in the above paragraphs, but is simply a compilation, and in some sense an abstract, of the various writings of Mrs. White upon this subject, to which have been added several articles, by Elder James White, elucidating the same principles, and the personal experience of Elders J. N. Andrews and Joseph Bates, two of the pioneers in the health movement among Seventh-day Adventists. The work of compilation has been done under the supervision of Mrs. White, by a committee appointed by her for the purpose, and the manuscript has been carefully examined by her.",
-          "targetVerses": []
-        },
-        {
-          "pageRef": "iv.4",
-          "text": "The purpose in the preparation of this volume has been to gather together, in a condensed form, writings which were scattered through various volumes, and some that have never before appeared in print, so that the teachings of Mrs. White upon this subject might reach as large a number as possible of those for whom they were specially intended; and it is confidently believed that the work will receive a cordial reception, and the earnest consideration which its importance demands.",
-          "targetVerses": []
-        }
-      ],
+      "chapterTitle": "Preface",
       "nextChapter": {
         "number": 2,
         "title": "Chapter 1—Christian Temperance General Principles"
-      }
+      },
+      "paragraphs": []
     },
     {
       "chapterNumber": 2,
-      "chapterTitle": "Christian Temperance General Principles",
+      "chapterTitle": "Chapter 1—Christian Temperance General Principles",
+      "prevChapter": {
+        "number": 1,
+        "title": "Preface"
+      },
+      "nextChapter": {
+        "number": 3,
+        "title": "Chapter 2—Our Reasonable Service"
+      },
       "paragraphs": [
         {
           "pageRef": "7.1",
@@ -186,19 +143,19 @@
             "1 Timothy 4:8"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 1,
-        "title": "Christian Temperance and Bible Hygiene"
-      },
-      "nextChapter": {
-        "number": 3,
-        "title": "Chapter 2—Our Reasonable Service"
-      }
+      ]
     },
     {
       "chapterNumber": 3,
-      "chapterTitle": "Our Reasonable Service",
+      "chapterTitle": "Chapter 2—Our Reasonable Service",
+      "prevChapter": {
+        "number": 2,
+        "title": "Chapter 1—Christian Temperance General Principles"
+      },
+      "nextChapter": {
+        "number": 4,
+        "title": "Chapter 3—Effects of Stimulants"
+      },
       "paragraphs": [
         {
           "pageRef": "15.1",
@@ -360,19 +317,19 @@
           "text": "We want a share in the eternal inheritance. We want a place in the city of God, free from every impurity. All heaven is watching to see how we are fighting the battle against temptation. Let all who profess the name of Christ so walk before the world that they may teach by example as well as precept the principles of true living. “I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, which is your reasonable service.”",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 2,
-        "title": "Chapter 1—Christian Temperance General Principles"
-      },
-      "nextChapter": {
-        "number": 4,
-        "title": "Chapter 3—Effects of Stimulants"
-      }
+      ]
     },
     {
       "chapterNumber": 4,
-      "chapterTitle": "Effects of Stimulants",
+      "chapterTitle": "Chapter 3—Effects of Stimulants",
+      "prevChapter": {
+        "number": 3,
+        "title": "Chapter 2—Our Reasonable Service"
+      },
+      "nextChapter": {
+        "number": 5,
+        "title": "Chapter 4—Relation of Diet to Health and Morals"
+      },
       "paragraphs": [
         {
           "pageRef": "25.1",
@@ -681,19 +638,19 @@
             "Revelation 3:21"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 3,
-        "title": "Chapter 2—Our Reasonable Service"
-      },
-      "nextChapter": {
-        "number": 5,
-        "title": "Chapter 4—Relation of Diet to Health and Morals"
-      }
+      ]
     },
     {
       "chapterNumber": 5,
-      "chapterTitle": "Relation of Diet to Health and Morals",
+      "chapterTitle": "Chapter 4—Relation of Diet to Health and Morals",
+      "prevChapter": {
+        "number": 4,
+        "title": "Chapter 3—Effects of Stimulants"
+      },
+      "nextChapter": {
+        "number": 6,
+        "title": "Chapter 5—Extremes in Diet"
+      },
       "paragraphs": [
         {
           "pageRef": "41.1",
@@ -918,19 +875,19 @@
           "text": "The strength of the temptation to indulge appetite can be measured only by the inexpressible anguish of our Redeemer in that long fast in the wilderness. He knew that the indulgence of perverted appetite would so deaden man’s perceptions that sacred things could not be discerned. Adam fell by the indulgence of appetite; Christ overcame by the denial of appetite. And our only hope of regaining Eden is through firm self-control. If the power of indulged appetite was so strong upon the race, that, in order to break its hold, the divine Son of God, in man’s behalf, had to endure a fast of nearly six weeks, what a work is before the Christian! Yet, however great the struggle, he may overcome. By the help of that divine power which withstood the fiercest temptations that Satan could invent, he too may be entirely successful in his warfare with evil, and at last may wear the victor’s crown in the kingdom of God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 4,
-        "title": "Chapter 3—Effects of Stimulants"
-      },
-      "nextChapter": {
-        "number": 6,
-        "title": "Chapter 5—Extremes in Diet"
-      }
+      ]
     },
     {
       "chapterNumber": 6,
-      "chapterTitle": "Extremes in Diet",
+      "chapterTitle": "Chapter 5—Extremes in Diet",
+      "prevChapter": {
+        "number": 5,
+        "title": "Chapter 4—Relation of Diet to Health and Morals"
+      },
+      "nextChapter": {
+        "number": 7,
+        "title": "Chapter 6—Home Education"
+      },
       "paragraphs": [
         {
           "pageRef": "55.1",
@@ -1012,19 +969,19 @@
           "text": "Health reform means something to us, and we must not belittle it by narrow views and practices. We must be true to our convictions of right. Daniel was blessed because he was steadfast in doing what he knew to be right, and we shall be blessed if we seek to honor God with full purpose of heart.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 5,
-        "title": "Chapter 4—Relation of Diet to Health and Morals"
-      },
-      "nextChapter": {
-        "number": 7,
-        "title": "Chapter 6—Home Education"
-      }
+      ]
     },
     {
       "chapterNumber": 7,
-      "chapterTitle": "Home Education",
+      "chapterTitle": "Chapter 6—Home Education",
+      "prevChapter": {
+        "number": 6,
+        "title": "Chapter 5—Extremes in Diet"
+      },
+      "nextChapter": {
+        "number": 8,
+        "title": "Chapter 7—Overburdened Housekeepers"
+      },
       "paragraphs": [
         {
           "pageRef": "60.1",
@@ -1200,19 +1157,19 @@
           "text": "In whatever else we may fail, let us be thorough in the work for our children. If they go forth from the home-training pure and virtuous, if they fill the least and lowest place in God’s great plan of good for the world, our life-work can never be called a failure.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 6,
-        "title": "Chapter 5—Extremes in Diet"
-      },
-      "nextChapter": {
-        "number": 8,
-        "title": "Chapter 7—Overburdened Housekeepers"
-      }
+      ]
     },
     {
       "chapterNumber": 8,
-      "chapterTitle": "Overburdened Housekeepers",
+      "chapterTitle": "Chapter 7—Overburdened Housekeepers",
+      "prevChapter": {
+        "number": 7,
+        "title": "Chapter 6—Home Education"
+      },
+      "nextChapter": {
+        "number": 9,
+        "title": "Chapter 8—Parental Responsibility"
+      },
       "paragraphs": [
         {
           "pageRef": "73.1",
@@ -1258,19 +1215,19 @@
             "Matthew 11:28"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 7,
-        "title": "Chapter 6—Home Education"
-      },
-      "nextChapter": {
-        "number": 9,
-        "title": "Chapter 8—Parental Responsibility"
-      }
+      ]
     },
     {
       "chapterNumber": 9,
-      "chapterTitle": "Parental Responsibility",
+      "chapterTitle": "Chapter 8—Parental Responsibility",
+      "prevChapter": {
+        "number": 8,
+        "title": "Chapter 7—Overburdened Housekeepers"
+      },
+      "nextChapter": {
+        "number": 10,
+        "title": "Chapter 9—Education and Health"
+      },
       "paragraphs": [
         {
           "pageRef": "75.1",
@@ -1376,19 +1333,19 @@
           "text": "Every true Christian will have control of his appetites and passions. Unless he is free from the bondage of appetite, he cannot be a true, obedient servant of Christ. The indulgence of appetite and passion blunts the effect of truth upon the heart. It is impossible for the spirit and power of the truth to sanctify a man, soul, body, and spirit, when he is controlled by sensual desires.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 8,
-        "title": "Chapter 7—Overburdened Housekeepers"
-      },
-      "nextChapter": {
-        "number": 10,
-        "title": "Chapter 9—Education and Health"
-      }
+      ]
     },
     {
       "chapterNumber": 10,
-      "chapterTitle": "Education and Health",
+      "chapterTitle": "Chapter 9—Education and Health",
+      "prevChapter": {
+        "number": 9,
+        "title": "Chapter 8—Parental Responsibility"
+      },
+      "nextChapter": {
+        "number": 11,
+        "title": "Chapter 10—Dress"
+      },
       "paragraphs": [
         {
           "pageRef": "81.1",
@@ -1435,19 +1392,19 @@
           "text": "Our institutions of learning should be provided with every facility for instruction regarding the mechanism of the human system. Students should be taught how to breathe, how to read and speak so that the strain will not come on the throat and lungs, but on the abdominal muscles. Teachers need to educate themselves in this direction. Our students should have a thorough training, that they may enter upon active life with an intelligent knowledge of the habitation which God has given them. Teach them that they must be learners as long as they live. And while you are teaching them, remember that they will teach others. Your lessons will be repeated for the benefit of many more than sit before you day by day.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 9,
-        "title": "Chapter 8—Parental Responsibility"
-      },
-      "nextChapter": {
-        "number": 11,
-        "title": "Chapter 10—Dress"
-      }
+      ]
     },
     {
       "chapterNumber": 11,
-      "chapterTitle": "Dress",
+      "chapterTitle": "Chapter 10—Dress",
+      "prevChapter": {
+        "number": 10,
+        "title": "Chapter 9—Education and Health"
+      },
+      "nextChapter": {
+        "number": 12,
+        "title": "Chapter 11—General Hygiene"
+      },
       "paragraphs": [
         {
           "pageRef": "85.1",
@@ -1602,19 +1559,19 @@
           "text": "Then, mothers, teach your children, line upon line and precept upon precept, that the righteousness of Christ is the only dress in which they can be admitted into heaven, and that robed in this apparel they will be constantly doing duties in this life which will glorify God.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 10,
-        "title": "Chapter 9—Education and Health"
-      },
-      "nextChapter": {
-        "number": 12,
-        "title": "Chapter 11—General Hygiene"
-      }
+      ]
     },
     {
       "chapterNumber": 12,
-      "chapterTitle": "General Hygiene",
+      "chapterTitle": "Chapter 11—General Hygiene",
+      "prevChapter": {
+        "number": 11,
+        "title": "Chapter 10—Dress"
+      },
+      "nextChapter": {
+        "number": 13,
+        "title": "Chapter 12—False Impressions Concerning Experience"
+      },
       "paragraphs": [
         {
           "pageRef": "96.1",
@@ -1712,7 +1669,8 @@
         {
           "pageRef": "102.1",
           "text": "The Lord has shown me that many who are always complaining, and are apparently feeble, are not in so bad a condition as they think. Some of them have a powerful will, which, if exercised in the right direction, would control the imagination, and be a potent means of resisting disease; but it is too frequently the case that the will is on the wrong side, and stubbornly refuses to yield to reason. That will has settled the matter: invalids they are, and the attention given to invalids they will have, irrespective of the judgment of others.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Mental Influence"
         },
         {
           "pageRef": "102.2",
@@ -1732,7 +1690,8 @@
         {
           "pageRef": "103.1",
           "text": "Some invalids refuse to be convinced of the great importance of having a constant supply of pure air. For fear of taking cold, they willfully persist in living from year to year in an atmosphere almost destitute of vitality. It is impossible for such to have a healthy circulation. The skin is debilitated, and they become sensitive to any change in the atmosphere. The first suggestion of cold brings out additional clothing, and the heat of the room is increased. The next day they require a little more heat, and a little more clothing, in order to feel perfectly warm, and thus they humor every changing feeling until they have but little vitality left. If those who can, would engage in some active employment, instead of adding to their clothing or raising the temperature of an already overheated room, they would generally forget their chilly sensations, and would receive no harm. For feeble lungs, an overheated atmosphere is very injurious.",
-          "targetVerses": []
+          "targetVerses": [],
+          "subHeading": "Importance of Pure Air"
         },
         {
           "pageRef": "103.2",
@@ -1759,7 +1718,8 @@
           "text": "One of the most prolific sources of disease is the transgression of the laws of life in regard to personal habits. Order and cleanliness are laws of heaven. The directions given to Moses when the Lord was about to declare his law upon Mount Sinai, were very strict in this respect. “And the Lord said unto Moses, Go unto the people, and sanctify them today and tomorrow, and let them wash their clothes.” [Exodus 19:10.] They were directed to do this lest there should be impurity about them as they should come before him. He is a God of order, and he requires order and cleanliness in his people.",
           "targetVerses": [
             "Exodus 19:10"
-          ]
+          ],
+          "subHeading": "Home Hygiene"
         },
         {
           "pageRef": "105.2",
@@ -1801,19 +1761,19 @@
           "text": "The Lord has shown me that Sabbath-keepers as a rule labor too hard, without allowing themselves change or periods of rest. Recreation is needful to those who engage in physical labor, and is still more essential for those whose work is principally mental. It is not essential to our salvation nor for the glory of God to keep the mind laboring constantly and excessively, even upon religious themes. There are amusements, such as card-playing, dancing, theater-going, etc., which we cannot approve, because Heaven condemns them. They open the door to great evils. By their exciting tendency they produce in some minds a passion for gambling and dissipation. All such amusements should be condemned by Christians, and something perfectly harmless should be substituted in their place. There are modes of recreation which are highly beneficial to both mind and body. An enlightened, discriminating mind will find abundant means for entertainment and diversion from sources not only innocent, but instructive. Recreation in the open air, and the contemplation of the works of God in nature, will be of the highest benefit.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 11,
-        "title": "Chapter 10—Dress"
-      },
-      "nextChapter": {
-        "number": 13,
-        "title": "Chapter 12—False Impressions Concerning Experience"
-      }
+      ]
     },
     {
       "chapterNumber": 13,
-      "chapterTitle": "False Impressions Concerning Experience",
+      "chapterTitle": "Chapter 12—False Impressions Concerning Experience",
+      "prevChapter": {
+        "number": 12,
+        "title": "Chapter 11—General Hygiene"
+      },
+      "nextChapter": {
+        "number": 14,
+        "title": "Chapter 13—Consulting Spiritualist Physicians"
+      },
       "paragraphs": [
         {
           "pageRef": "109.1",
@@ -1845,19 +1805,19 @@
           "text": "Many examples might be given to show how people have been deceived by relying upon what they supposed to be their experience.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 12,
-        "title": "Chapter 11—General Hygiene"
-      },
-      "nextChapter": {
-        "number": 14,
-        "title": "Chapter 13—Consulting Spiritualist Physicians"
-      }
+      ]
     },
     {
       "chapterNumber": 14,
-      "chapterTitle": "Consulting Spiritualist Physicians",
+      "chapterTitle": "Chapter 13—Consulting Spiritualist Physicians",
+      "prevChapter": {
+        "number": 13,
+        "title": "Chapter 12—False Impressions Concerning Experience"
+      },
+      "nextChapter": {
+        "number": 15,
+        "title": "Chapter 14—Our Present Work"
+      },
       "paragraphs": [
         {
           "pageRef": "111.1",
@@ -1941,19 +1901,19 @@
             "Isaiah 8:20"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 13,
-        "title": "Chapter 12—False Impressions Concerning Experience"
-      },
-      "nextChapter": {
-        "number": 15,
-        "title": "Chapter 14—Our Present Work"
-      }
+      ]
     },
     {
       "chapterNumber": 15,
-      "chapterTitle": "Our Present Work",
+      "chapterTitle": "Chapter 14—Our Present Work",
+      "prevChapter": {
+        "number": 14,
+        "title": "Chapter 13—Consulting Spiritualist Physicians"
+      },
+      "nextChapter": {
+        "number": 16,
+        "title": "Chapter 15—Mental Inebriates"
+      },
       "paragraphs": [
         {
           "pageRef": "117.1",
@@ -2032,19 +1992,19 @@
             "Isaiah 42:4"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 14,
-        "title": "Chapter 13—Consulting Spiritualist Physicians"
-      },
-      "nextChapter": {
-        "number": 16,
-        "title": "Chapter 15—Mental Inebriates"
-      }
+      ]
     },
     {
       "chapterNumber": 16,
-      "chapterTitle": "Mental Inebriates",
+      "chapterTitle": "Chapter 15—Mental Inebriates",
+      "prevChapter": {
+        "number": 15,
+        "title": "Chapter 14—Our Present Work"
+      },
+      "nextChapter": {
+        "number": 17,
+        "title": "Chapter 16—Social Purity"
+      },
       "paragraphs": [
         {
           "pageRef": "123.1",
@@ -2091,19 +2051,19 @@
           "text": "God would have us avail ourselves of every means of cultivating and strengthening our intellectual powers. We were created for a higher, nobler existence than the life that now is. This time is one of preparation for the future, immortal life. Where can be found grander themes for contemplation, a more interesting subject for thought, than the sublime truths unfolded in the Bible? These truths will do a mighty work for man, if he will but follow what they teach. But how little the Bible is studied! Every unimportant thing is dwelt upon in preference to its themes. If the Bible were read more, if its truths were better understood, we should be a far more enlightened and intelligent people. Energy is imparted to the soul by searching its pages. Angels from the world of light stand by the side of the earnest seeker after truth, to impress and illuminate his mind. He who is dark of understanding may find light through an acquaintance with the Scriptures.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 15,
-        "title": "Chapter 14—Our Present Work"
-      },
-      "nextChapter": {
-        "number": 17,
-        "title": "Chapter 16—Social Purity"
-      }
+      ]
     },
     {
       "chapterNumber": 17,
-      "chapterTitle": "Social Purity",
+      "chapterTitle": "Chapter 16—Social Purity",
+      "prevChapter": {
+        "number": 16,
+        "title": "Chapter 15—Mental Inebriates"
+      },
+      "nextChapter": {
+        "number": 18,
+        "title": "Chapter 17—Cleanliness an Aid to Purity"
+      },
       "paragraphs": [
         {
           "pageRef": "127.1",
@@ -2315,19 +2275,19 @@
           "text": "Ample provision has been made for all who sincerely, earnestly, and thoughtfully set about the work of perfecting holiness in the fear of God. Strength and grace have been provided through Christ, to be brought by ministering angels to the heirs of salvation. None are so low, so corrupt and vile, that they cannot find in Jesus, who died for them, strength and purity and righteousness, if they will put away their sins, turn from their course of iniquity, and with full purpose of heart seek the living God. He is waiting to take away their stained garments, polluted by sin, and to put upon them the pure robe of his righteousness, to bid them live and not die. In him, as branches of the Living Vine, they may flourish. Their boughs will not wither nor be fruitless. If they abide in him, they can draw nourishment from him, be imbued with his spirit, walk as he walked, overcome as he overcame, and be exalted to his own right hand.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 16,
-        "title": "Chapter 15—Mental Inebriates"
-      },
-      "nextChapter": {
-        "number": 18,
-        "title": "Chapter 17—Cleanliness an Aid to Purity"
-      }
+      ]
     },
     {
       "chapterNumber": 18,
-      "chapterTitle": "Cleanliness an Aid to Purity",
+      "chapterTitle": "Chapter 17—Cleanliness an Aid to Purity",
+      "prevChapter": {
+        "number": 17,
+        "title": "Chapter 16—Social Purity"
+      },
+      "nextChapter": {
+        "number": 19,
+        "title": "Chapter 18—Hope for the Tempted"
+      },
       "paragraphs": [
         {
           "pageRef": "141.1",
@@ -2405,19 +2365,19 @@
           "text": "The Christian life is one of constant self-denial and self-control. These are the lessons to be taught to the children from their infancy. Teach them that they must practice temperance, purity in thought and heart and act; that they belong to God, because they have been bought with a price, even the precious blood of his dear Son.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 17,
-        "title": "Chapter 16—Social Purity"
-      },
-      "nextChapter": {
-        "number": 19,
-        "title": "Chapter 18—Hope for the Tempted"
-      }
+      ]
     },
     {
       "chapterNumber": 19,
-      "chapterTitle": "Hope for the Tempted",
+      "chapterTitle": "Chapter 18—Hope for the Tempted",
+      "prevChapter": {
+        "number": 18,
+        "title": "Chapter 17—Cleanliness an Aid to Purity"
+      },
+      "nextChapter": {
+        "number": 20,
+        "title": "Chapter 19—Fragments"
+      },
       "paragraphs": [
         {
           "pageRef": "146.1",
@@ -2490,19 +2450,15 @@
           "text": "One who is weakened, and even degraded by sinful indulgence, may become a son of God. It is in his power to be constantly doing good to others, and helping them to overcome temptation; and in so doing he will reap benefit to himself. He may be a bright and shining light in the world, and at last hear the benediction, “Well done, good and faithful servant,” from the lips of the King of Glory.",
           "targetVerses": []
         }
-      ],
-      "prevChapter": {
-        "number": 18,
-        "title": "Chapter 17—Cleanliness an Aid to Purity"
-      },
-      "nextChapter": {
-        "number": 20,
-        "title": "Chapter 19—Fragments"
-      }
+      ]
     },
     {
       "chapterNumber": 20,
-      "chapterTitle": "Fragments",
+      "chapterTitle": "Chapter 19—Fragments",
+      "prevChapter": {
+        "number": 19,
+        "title": "Chapter 18—Hope for the Tempted"
+      },
       "paragraphs": [
         {
           "pageRef": "150.1",
@@ -2710,11 +2666,7 @@
             "Matthew 6:33"
           ]
         }
-      ],
-      "prevChapter": {
-        "number": 19,
-        "title": "Chapter 18—Hope for the Tempted"
-      }
+      ]
     }
   ]
 }
