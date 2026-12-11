@@ -51,3 +51,5 @@ The White Estate website splits chapters into separate sub-heading pages (e.g., 
 - [x] **Testimonies for the Church, Vol. 5 (`5t`, 1889)** — 91 chapters (+ intro), 2,171 paragraphs, 33 inline sub-headings, 264,329 words
 - [x] **Testimonies for the Church, Vol. 6 (`6t`, 1900)** — 67 chapters (+ intro), 1,635 paragraphs, 115 inline sub-headings, 147,518 words
 - [x] **Testimonies for the Church, Vol. 7 (`7t`, 1902)** — 64 chapters (+ intro), 979 paragraphs, 59 inline sub-headings, 85,238 words
+- [x] **Testimonies for the Church, Vol. 8 (`8t`, 1904)** — 54 chapters (+ intro), 1,264 paragraphs, 144 inline sub-headings, 99,188 words
+- [x] **Testimonies for the Church, Vol. 9 (`9t`, 1909)** — 45 chapters (+ intro), 916 paragraphs, 96 inline sub-headings, 81,714 words

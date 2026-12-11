@@ -361,7 +361,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               <BookOpen className="w-4 h-4" />
               <span>{chapterData.bookTitle}</span>
               {meta?.year && <span className="text-slate-400">• {meta.year}</span>}
-              {!/^chapter\s+\d+/i.test(chapterData.chapterTitle) && (
+              {!/^(chapter|section)\s+\d+/i.test(chapterData.chapterTitle) && (
                 <span className="text-slate-400">• Chapter {chapterData.chapterNumber}</span>
               )}
             </div>
@@ -389,13 +389,15 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                   )}
                   <div
                     id={`egw-reader-p-${p.pageRef}`}
-                    className={`p-4 sm:p-5 rounded-2xl transition relative group ${
-                      isQuotedParagraph
-                        ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-lg text-amber-50'
-                        : 'hover:bg-slate-900/60'
+                    className={`rounded-2xl transition relative group ${
+                      !p.pageRef
+                        ? 'px-4 sm:px-5 py-0.5 !mt-1 text-slate-300 italic'
+                        : isQuotedParagraph
+                        ? 'p-4 sm:p-5 bg-amber-500/15 border-l-4 border-amber-400 shadow-lg text-amber-50'
+                        : 'p-4 sm:p-5 hover:bg-slate-900/60'
                     }`}
                   >
-                    <p className="indent-6 sm:indent-10 text-justify whitespace-pre-line">
+                    <p className={`${p.pageRef ? 'indent-6 sm:indent-10 text-justify' : 'indent-0'} whitespace-pre-line`}>
                       {renderEgwTextWithScriptures(p.text, highlightQuery)}
                       {p.pageRef && (
                         <span className="ml-2.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
