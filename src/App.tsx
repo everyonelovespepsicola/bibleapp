@@ -1155,7 +1155,7 @@ export function App() {
             </button>
           )}
         </div>
-        <button
+        {/* <button
           onClick={async () => {
             try {
               localStorage.clear();
@@ -1189,7 +1189,7 @@ export function App() {
           title="Clear all caches (localStorage, sessionStorage, Cache Storage, IndexedDB) and reload"
         >
           Debug: Clear Cache
-        </button>
+        </button> */}
       </header>
 
       {/* Main Content Area (Unified 1 / 2 / 3-Way Split Screen) */}
