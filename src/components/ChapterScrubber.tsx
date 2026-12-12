@@ -1,0 +1,130 @@
+import React, { useState, useEffect } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
+
+interface ChapterScrubberProps {
+  currentChapter: number;
+  totalChapters: number;
+  onSelectChapter: (chapter: number) => void;
+  onPrevChapter?: () => void;
+  onNextChapter?: () => void;
+  hasPrev?: boolean;
+  hasNext?: boolean;
+  labelPrefix?: string;
+}
+
+export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
+  currentChapter,
+  totalChapters,
+  onSelectChapter,
+  onPrevChapter,
+  onNextChapter,
+  hasPrev = false,
+  hasNext = false,
+  labelPrefix = 'Ch.',
+}) => {
+  const [draftChapter, setDraftChapter] = useState<number>(currentChapter);
+  const [isDragging, setIsDragging] = useState(false);
+
+  useEffect(() => {
+    if (!isDragging) {
+      setDraftChapter(currentChapter);
+    }
+  }, [currentChapter, isDragging]);
+
+  if (totalChapters <= 1 && !hasPrev && !hasNext) {
+    return null;
+  }
+
+  const displayChapter = isDragging ? draftChapter : currentChapter;
+  const percent = totalChapters > 1
+    ? ((displayChapter - 1) / (totalChapters - 1)) * 100
+    : 0;
+
+  const commitChapter = () => {
+    setIsDragging(false);
+    if (draftChapter !== currentChapter) {
+      onSelectChapter(draftChapter);
+    }
+  };
+
+  return (
+    <div className="flex items-center gap-2 sm:gap-3 w-full select-none">
+      {/* Previous Chapter Arrow */}
+      <button
+        type="button"
+        onClick={onPrevChapter}
+        disabled={!hasPrev}
+        aria-label="Previous chapter"
+        title="Previous chapter"
+        className="shrink-0 w-7 h-6 flex items-center justify-center rounded-full bg-slate-900/90 border border-slate-700/80 text-amber-400 hover:bg-slate-800 hover:border-amber-500/50 disabled:opacity-30 disabled:pointer-events-none transition cursor-pointer"
+      >
+        <ChevronLeft className="w-4 h-4" />
+      </button>
+
+      {/* Track + Bubble Thumb */}
+      <div className="relative flex-1 h-6 flex items-center">
+        {/* Base Track */}
+        <div className="w-full h-[2px] bg-slate-800 rounded-full relative">
+          {/* Active Fill */}
+          <div
+            className="absolute left-0 top-0 h-full bg-amber-500/50 rounded-full"
+            style={{ width: `${percent}%` }}
+          />
+        </div>
+
+        {/* Bubble Thumb */}
+        {totalChapters > 1 && (
+          <div
+            className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 pointer-events-none transition-transform duration-75"
+            style={{ left: `${percent}%` }}
+          >
+            {/* Floating Chapter Preview Pill while dragging */}
+            {isDragging && (
+              <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-0.5 rounded-md bg-slate-900 border border-amber-500/50 text-amber-300 text-xs font-semibold whitespace-nowrap shadow-lg">
+                {labelPrefix} {displayChapter}
+              </div>
+            )}
+            <div
+              className={`w-4 h-4 rounded-full bg-amber-500 shadow-md ring-2 ring-amber-400/30 transition-transform ${
+                isDragging ? 'scale-125 ring-amber-400/60' : ''
+              }`}
+            />
+          </div>
+        )}
+
+        {/* Native Range Input Overlay for smooth mouse & touch scrubbing */}
+        {totalChapters > 1 && (
+          <input
+            type="range"
+            min={1}
+            max={totalChapters}
+            value={displayChapter}
+            aria-label="Chapter scrubber"
+            onPointerDown={() => setIsDragging(true)}
+            onTouchStart={() => setIsDragging(true)}
+            onChange={(e) => {
+              const val = Number(e.target.value);
+              setDraftChapter(val);
+            }}
+            onPointerUp={commitChapter}
+            onTouchEnd={commitChapter}
+            onKeyUp={commitChapter}
+            className="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10 m-0"
+          />
+        )}
+      </div>
+
+      {/* Next Chapter Arrow */}
+      <button
+        type="button"
+        onClick={onNextChapter}
+        disabled={!hasNext}
+        aria-label="Next chapter"
+        title="Next chapter"
+        className="shrink-0 w-7 h-6 flex items-center justify-center rounded-full bg-slate-900/90 border border-slate-700/80 text-amber-400 hover:bg-slate-800 hover:border-amber-500/50 disabled:opacity-30 disabled:pointer-events-none transition cursor-pointer"
+      >
+        <ChevronRight className="w-4 h-4" />
+      </button>
+    </div>
+  );
+};

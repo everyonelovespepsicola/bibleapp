@@ -2,14 +2,17 @@ import React from 'react';
 import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X } from 'lucide-react';
 import type { Verse, BibleTranslation } from '../types/bible';
 import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
+import { ChapterScrubber } from './ChapterScrubber';
 
 interface ChapterReaderProps {
   bookName: string;
   chapterNumber: number;
+  totalChapters?: number;
   verses: Verse[];
   highlightRange?: { start?: number; end?: number };
   onPrevChapter?: () => void;
   onNextChapter?: () => void;
+  onSelectChapter?: (chapter: number) => void;
   hasPrev?: boolean;
   hasNext?: boolean;
   isStudyMode?: boolean;
@@ -25,10 +28,12 @@ interface ChapterReaderProps {
 export const ChapterReader: React.FC<ChapterReaderProps> = ({
   bookName,
   chapterNumber,
+  totalChapters = 1,
   verses,
   highlightRange,
   onPrevChapter,
   onNextChapter,
+  onSelectChapter,
   hasPrev,
   hasNext,
   isStudyMode,
@@ -209,18 +214,32 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}>
       {/* Compact Sticky Book/Chapter Bar on Mobile (appears only when main header scrolls out of view) */}
       {isHeaderOutOfView && (
-        <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 py-2 border-b border-slate-800/80 flex items-center justify-between">
-          <span className="text-sm font-serif font-bold text-slate-100">
-            {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
-          </span>
-          <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-500/90">
-            {isStudyMode ? 'Study Mode' : 'Scripture'}
-          </span>
+        <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
+          <div className="flex items-center justify-between">
+            <span className="text-sm font-serif font-bold text-slate-100">
+              {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
+            </span>
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-500/90">
+              {isStudyMode ? 'Study Mode' : 'Scripture'}
+            </span>
+          </div>
+          {onSelectChapter && (
+            <ChapterScrubber
+              currentChapter={chapterNumber}
+              totalChapters={totalChapters}
+              onSelectChapter={onSelectChapter}
+              onPrevChapter={onPrevChapter}
+              onNextChapter={onNextChapter}
+              hasPrev={hasPrev}
+              hasNext={hasNext}
+            />
+          )}
         </div>
       )}
 
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
-      <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md flex flex-col sm:flex-row sm:items-center justify-between pt-4 pb-4 -mx-4 px-4 sm:-mx-6 sm:px-6 border-b border-slate-800 mb-6 gap-3">
+      <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3">
         <div>
           <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
             {isStudyMode ? 'Interlinear Study Mode' : 'Holy Scripture'}
@@ -230,12 +249,14 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
           </h1>
         </div>
 
-        {/* Center Compare Button & Dropdown */}
-        {translations.length > 1 && onSelectCompareTranslation && (
-          <div className="relative" ref={compareMenuRef}>
-            <button
-              onClick={() => setIsCompareMenuOpen((prev) => !prev)}
-              className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl border text-xs font-medium transition cursor-pointer ${
+        {/* Controls Row: Single line on mobile, spread on desktop */}
+        <div className="flex items-center gap-1.5 sm:contents overflow-x-auto no-scrollbar">
+          {/* Center Compare Button & Dropdown */}
+          {translations.length > 1 && onSelectCompareTranslation && (
+            <div className="relative shrink-0" ref={compareMenuRef}>
+              <button
+                onClick={() => setIsCompareMenuOpen((prev) => !prev)}
+                className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 rounded-xl border text-[11px] sm:text-xs font-medium transition cursor-pointer whitespace-nowrap ${
                 isComparing
                   ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
                   : 'bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border-slate-700/60'
@@ -300,44 +321,59 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
           </div>
         )}
 
-        <div className="flex items-center space-x-2 self-start sm:self-auto">
+        <div className="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
           {/* Paragraph vs Verse View Toggle */}
-          <div className="flex bg-slate-800/90 p-0.5 rounded-xl border border-slate-700/80 text-xs">
+          <div className="flex bg-slate-800/90 p-0.5 rounded-xl border border-slate-700/80 text-[11px] sm:text-xs">
             <button
               onClick={() => setLayoutMode('paragraph')}
-              className={`flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg transition font-medium ${
+              className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-lg transition font-medium whitespace-nowrap ${
                 layoutMode === 'paragraph'
                   ? 'bg-amber-500 text-slate-950 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200'
               }`}
               title="Paragraph narrative view"
             >
-              <AlignLeft className="w-3.5 h-3.5" />
+              <AlignLeft className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>Paragraphs</span>
             </button>
             <button
               onClick={() => setLayoutMode('verse')}
-              className={`flex items-center space-x-1.5 px-2.5 py-1.5 rounded-lg transition font-medium ${
+              className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-lg transition font-medium whitespace-nowrap ${
                 layoutMode === 'verse'
                   ? 'bg-amber-500 text-slate-950 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200'
               }`}
               title="Verse-by-verse list view"
             >
-              <List className="w-3.5 h-3.5" />
+              <List className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
               <span>Verses</span>
             </button>
           </div>
 
           <button
             onClick={copyWholePassage}
-            className="text-xs flex items-center space-x-1.5 px-3 py-2 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 rounded-xl transition border border-slate-700/60"
+            className="text-[11px] sm:text-xs flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 sm:py-2 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 rounded-xl transition border border-slate-700/60 whitespace-nowrap shrink-0"
             title="Copy Chapter for PowerPoint/Word"
           >
-            <Copy className="w-3.5 h-3.5 text-amber-400" />
+            <Copy className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400" />
             <span>Copy All</span>
           </button>
         </div>
+        </div>
+        </div>
+        {onSelectChapter ? (
+          <ChapterScrubber
+            currentChapter={chapterNumber}
+            totalChapters={totalChapters}
+            onSelectChapter={onSelectChapter}
+            onPrevChapter={onPrevChapter}
+            onNextChapter={onNextChapter}
+            hasPrev={hasPrev}
+            hasNext={hasNext}
+          />
+        ) : (
+          <div className="border-b border-slate-800" />
+        )}
       </div>
 
       {/* Render: Side-by-Side Comparison Mode */}

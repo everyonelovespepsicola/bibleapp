@@ -12,6 +12,7 @@ import {
   X,
 } from 'lucide-react';
 import egwBookMetaRaw from '../utils/egwBookMeta.json';
+import { ChapterScrubber } from './ChapterScrubber';
 
 import { renderFormattedText } from '../utils/clipboard';
 
@@ -206,19 +207,61 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   return (
     <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
       {/* Compact Sticky Strip (appears on both mobile & desktop when main header scrolls out) */}
-      {isHeaderOutOfView && (
-        <div className="sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 border-b border-slate-800/80 flex items-center justify-between gap-2">
-          <span className="text-sm font-serif font-bold text-slate-100 truncate">
-            {bookAbbrev.toUpperCase()}
-          </span>
-          <span className="text-xs font-semibold text-amber-400 shrink-0">
-            Ch. {currentChapterNum}
-          </span>
-        </div>
-      )}
+      {isHeaderOutOfView && (() => {
+        const idx = chapters.findIndex((c) => c.number === currentChapterNum);
+        const currentPos = idx >= 0 ? idx + 1 : 1;
+        const prevCh = idx > 0 ? chapters[idx - 1] : undefined;
+        const nextCh = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : undefined;
+        return (
+          <div className="sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 sm:-mx-6 px-4 sm:px-6 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-sm font-serif font-bold text-slate-100 truncate">
+                {bookAbbrev.toUpperCase()}
+              </span>
+              <span className="text-xs font-semibold text-amber-400 shrink-0">
+                Ch. {currentChapterNum}
+              </span>
+            </div>
+            {chapters.length > 1 && (
+              <ChapterScrubber
+                currentChapter={currentPos}
+                totalChapters={chapters.length}
+                onSelectChapter={(pos) => {
+                  const target = chapters[pos - 1];
+                  if (target) {
+                    setScrollTarget('top');
+                    setCurrentChapterNum(target.number);
+                    setActivePageRef(undefined);
+                    setIsChapterPickerOpen(false);
+                  }
+                }}
+                onPrevChapter={() => {
+                  if (prevCh) {
+                    setScrollTarget('top');
+                    setCurrentChapterNum(prevCh.number);
+                    setActivePageRef(undefined);
+                    setIsChapterPickerOpen(false);
+                  }
+                }}
+                onNextChapter={() => {
+                  if (nextCh) {
+                    setScrollTarget('top');
+                    setCurrentChapterNum(nextCh.number);
+                    setActivePageRef(undefined);
+                    setIsChapterPickerOpen(false);
+                  }
+                }}
+                hasPrev={!!prevCh}
+                hasNext={!!nextCh}
+              />
+            )}
+          </div>
+        );
+      })()}
 
       {/* Top Header Navigation Strip */}
-      <div ref={egwHeaderRef} className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800">
+      <div ref={egwHeaderRef} className="flex flex-col gap-3 pb-2">
+        <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center space-x-2">
           <button
             onClick={onOpenLibrary}
@@ -230,30 +273,9 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
           </button>
         </div>
 
-        {/* Book & Chapter Lookup with Prev/Next */}
-        {(() => {
-          const idx = chapters.findIndex((c) => c.number === currentChapterNum);
-          const prevCh = idx > 0 ? chapters[idx - 1] : undefined;
-          const nextCh = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : undefined;
-          return (
-            <div className="flex items-center gap-1.5" ref={pickerRef}>
-              <button
-                disabled={!prevCh}
-                onClick={() => {
-                  if (prevCh) {
-                    setScrollTarget('top');
-                    setCurrentChapterNum(prevCh.number);
-                    setActivePageRef(undefined);
-                    setIsChapterPickerOpen(false);
-                  }
-                }}
-                className="p-1 rounded-full text-yellow-400 hover:bg-amber-950/60 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-not-allowed"
-                title={prevCh ? `Previous: ${prevCh.title}` : 'First chapter'}
-              >
-                <ChevronLeft className="w-4 h-4" strokeWidth={2.5} />
-              </button>
-
-              <div className="relative">
+        {/* Book & Chapter Lookup */}
+        <div className="flex items-center gap-1.5" ref={pickerRef}>
+          <div className="relative">
                 <button
                   onClick={() => {
                     setIsChapterPickerOpen((prev) => !prev);
@@ -327,24 +349,50 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               </div>
             </div>
           )}
-              </div>
+          </div>
+        </div>
+        </div>
 
-              <button
-                disabled={!nextCh}
-                onClick={() => {
-                  if (nextCh) {
-                    setScrollTarget('top');
-                    setCurrentChapterNum(nextCh.number);
-                    setActivePageRef(undefined);
-                    setIsChapterPickerOpen(false);
-                  }
-                }}
-                className="p-1 rounded-full text-yellow-400 hover:bg-amber-950/60 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-not-allowed"
-                title={nextCh ? `Next: ${nextCh.title}` : 'Last chapter'}
-              >
-                <ChevronRight className="w-4 h-4" strokeWidth={2.5} />
-              </button>
-            </div>
+        {/* Integrated Chapter Scrubber */}
+        {(() => {
+          const idx = chapters.findIndex((c) => c.number === currentChapterNum);
+          const currentPos = idx >= 0 ? idx + 1 : 1;
+          const prevCh = idx > 0 ? chapters[idx - 1] : undefined;
+          const nextCh = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : undefined;
+          return chapters.length > 1 ? (
+            <ChapterScrubber
+              currentChapter={currentPos}
+              totalChapters={chapters.length}
+              onSelectChapter={(pos) => {
+                const target = chapters[pos - 1];
+                if (target) {
+                  setScrollTarget('top');
+                  setCurrentChapterNum(target.number);
+                  setActivePageRef(undefined);
+                  setIsChapterPickerOpen(false);
+                }
+              }}
+              onPrevChapter={() => {
+                if (prevCh) {
+                  setScrollTarget('top');
+                  setCurrentChapterNum(prevCh.number);
+                  setActivePageRef(undefined);
+                  setIsChapterPickerOpen(false);
+                }
+              }}
+              onNextChapter={() => {
+                if (nextCh) {
+                  setScrollTarget('top');
+                  setCurrentChapterNum(nextCh.number);
+                  setActivePageRef(undefined);
+                  setIsChapterPickerOpen(false);
+                }
+              }}
+              hasPrev={!!prevCh}
+              hasNext={!!nextCh}
+            />
+          ) : (
+            <div className="border-b border-slate-800" />
           );
         })()}
       </div>
@@ -399,9 +447,12 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                     <p className={`${p.pageRef ? 'indent-6 sm:indent-10 text-justify' : 'indent-0'} whitespace-pre-line`}>
                       {renderEgwTextWithScriptures(p.text, highlightQuery)}
                       {p.pageRef && (
-                        <span className="ml-2.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
-                          {chapterData.bookAbbrev} {p.pageRef}
-                        </span>
+                        <>
+                          {'\u00A0'}
+                          <span className="ml-1.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
+                            {chapterData.bookAbbrev} {p.pageRef}
+                          </span>
+                        </>
                       )}
                     </p>
 

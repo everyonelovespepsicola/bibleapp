@@ -1155,7 +1155,7 @@ export function App() {
             </button>
           )}
         </div>
-        {/* <button
+        <button
           onClick={async () => {
             try {
               localStorage.clear();
@@ -1189,7 +1189,7 @@ export function App() {
           title="Clear all caches (localStorage, sessionStorage, Cache Storage, IndexedDB) and reload"
         >
           Debug: Clear Cache
-        </button> */}
+        </button>
       </header>
 
       {/* Main Content Area (Unified 1 / 2 / 3-Way Split Screen) */}
@@ -1233,10 +1233,12 @@ export function App() {
               <ChapterReader
                 bookName={currentBook?.name || 'Genesis'}
                 chapterNumber={currentChapter}
+                totalChapters={currentBook?.chapters.length || 1}
                 verses={currentChapterObj?.verses || []}
                 highlightRange={highlightRange}
                 onPrevChapter={handlePrevChapter}
                 onNextChapter={handleNextChapter}
+                onSelectChapter={(ch) => setCurrentChapter(ch)}
                 hasPrev={currentBookIndex > 0 || currentChapter > 1}
                 hasNext={
                   currentBookIndex < (activeTranslation?.books.length || 0) - 1 ||
