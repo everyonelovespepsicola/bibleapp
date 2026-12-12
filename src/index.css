@@ -11,10 +11,85 @@ body,
 }
 
 body {
-  background-color: #020617;
-  color: #f8fafc;
+  background-color: var(--color-slate-950, #020617);
+  color: var(--color-slate-100, #f1f5f9);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Smooth GPU-composited scrolling on Android WebView & mobile browsers */
+.overflow-y-auto {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  will-change: scroll-position;
+  contain: layout style;
+}
+
+/* Modern (Neutral Dark) */
+[data-theme="modern"] {
+  --color-slate-950: #121212;
+  --color-slate-900: #181818;
+  --color-slate-800: #222222;
+  --color-slate-700: #303030;
+  --color-slate-600: #484848;
+  --color-slate-500: #686868;
+  --color-slate-400: #a0a0a0;
+  --color-slate-300: #cccccc;
+  --color-slate-200: #e5e5e5;
+  --color-slate-100: #f5f5f5;
+}
+
+/* Warm Sepia (Dark) */
+[data-theme="sepia"] {
+  --color-slate-950: #1a1410;
+  --color-slate-900: #241c16;
+  --color-slate-800: #332820;
+  --color-slate-700: #4a3b30;
+  --color-slate-600: #6b5647;
+  --color-slate-500: #8c7361;
+  --color-slate-400: #b09784;
+  --color-slate-300: #d1bfb0;
+  --color-slate-200: #e8ddd3;
+  --color-slate-100: #f5efe9;
+  --color-amber-500: #d97706;
+  --color-amber-400: #f59e0b;
+  --color-amber-300: #fbbf24;
+}
+
+/* Deep Forest */
+[data-theme="forest"] {
+  --color-slate-950: #07130f;
+  --color-slate-900: #0d1f18;
+  --color-slate-800: #163026;
+  --color-slate-700: #224739;
+  --color-slate-600: #356654;
+  --color-slate-500: #528773;
+  --color-slate-400: #7eb09d;
+  --color-slate-300: #b2d4c7;
+  --color-slate-200: #d9ebe4;
+  --color-slate-100: #eef7f3;
+  --color-amber-500: #10b981;
+  --color-amber-400: #34d399;
+  --color-amber-300: #6ee7b7;
+}
+
+/* Parchment Light */
+[data-theme="parchment"] {
+  --color-slate-950: #faf6ee;
+  --color-slate-900: #f3ecdf;
+  --color-slate-800: #e6dcc8;
+  --color-slate-700: #d4c6ab;
+  --color-slate-600: #a89678;
+  --color-slate-500: #786850;
+  --color-slate-400: #594b38;
+  --color-slate-300: #3d3325;
+  --color-slate-200: #261f16;
+  --color-slate-100: #17120c;
+  --color-amber-500: #b45309;
+  --color-amber-400: #d97706;
+  --color-amber-300: #92400e;
+  --color-amber-200: #451a03;
+  --color-amber-100: #291002;
 }
 

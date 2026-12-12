@@ -52,7 +52,7 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   return (
     <div className="h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl">
       {/* Header */}
-      <div className="sticky top-0 z-10 bg-slate-900/95 backdrop-blur-md px-5 py-4 border-b border-slate-800 flex items-center justify-between">
+      <div className="sticky top-0 z-10 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-5 py-4 border-b border-slate-800 flex items-center justify-between">
         <div>
           <div className="flex items-center space-x-2">
             <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${

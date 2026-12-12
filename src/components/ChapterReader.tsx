@@ -256,7 +256,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     >
       {/* Compact Sticky Book/Chapter Bar on Mobile (appears only when main header scrolls out of view) */}
       {isHeaderOutOfView && (
-        <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
+        <div className="sm:hidden sticky top-0 z-20 bg-slate-950 -mx-4 px-4 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
           <div className="flex items-center justify-between">
             <span className="text-sm font-serif font-bold text-slate-100">
               {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>

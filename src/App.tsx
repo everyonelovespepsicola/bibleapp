@@ -141,6 +141,22 @@ export function App() {
   const mobileCarouselRef = React.useRef<HTMLDivElement>(null);
   const [mobileSlideIndex, setMobileSlideIndex] = useState<0 | 1>(0);
 
+  // On mobile, when an EGW book is opened, briefly show the Bible then smoothly slide to the EGW book
+  useEffect(() => {
+    if (!activeEgwBook) {
+      setMobileSlideIndex(0);
+      return;
+    }
+    const timer = setTimeout(() => {
+      const el = mobileCarouselRef.current;
+      if (el && el.clientWidth > 0) {
+        el.scrollTo({ left: el.clientWidth, behavior: 'smooth' });
+        setMobileSlideIndex(1);
+      }
+    }, 200);
+    return () => clearTimeout(timer);
+  }, [activeEgwBook?.bookAbbrev, activeEgwBook?.chapterNumber, activeEgwBook?.pageRef]);
+
   interface RecentLookupItem {
     id: string;
     label: string;
@@ -236,6 +252,18 @@ export function App() {
       chapterNumber: number;
       pageRef?: string;
     } | null;
+    studyMode?: boolean;
+    lexicon?: {
+      isOpen: boolean;
+      word: string;
+      strongsNumber?: string;
+    } | null;
+    primaryFocus?: 'bible' | 'egw';
+    studyLayoutOrientation?: 'scripture-first' | 'concordance-first';
+    columnOrder?: ('bible' | 'egw' | 'lexicon')[];
+    studyDrawerTab?: StudyDrawerTab;
+    bibleScrollRatio?: number;
+    egwScrollRatio?: number;
     createdAt: number;
   }
 
@@ -250,6 +278,46 @@ export function App() {
   });
   const [isBookmarkMenuOpen, setIsBookmarkMenuOpen] = useState<boolean>(false);
   const bookmarkMenuRef = useRef<HTMLDivElement>(null);
+
+  const THEMES = [
+    { id: 'midnight', label: 'Midnight (Default)', swatch: '#020617', accent: '#f59e0b' },
+    { id: 'modern', label: 'Modern', swatch: '#181818', accent: '#f59e0b' },
+    { id: 'sepia', label: 'Warm Sepia', swatch: '#1a1410', accent: '#d97706' },
+    { id: 'forest', label: 'Deep Forest', swatch: '#07130f', accent: '#10b981' },
+    { id: 'parchment', label: 'Parchment Light', swatch: '#faf6ee', accent: '#b45309' },
+  ] as const;
+
+  const [theme, setTheme] = useState<string>(() => {
+    try {
+      return localStorage.getItem('scriptureflow_theme') || 'midnight';
+    } catch {
+      return 'midnight';
+    }
+  });
+  const [previewTheme, setPreviewTheme] = useState<string | null>(null);
+  const [isThemeMenuOpen, setIsThemeMenuOpen] = useState<boolean>(false);
+  const themeMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const active = previewTheme || theme;
+    if (active === 'midnight') {
+      delete document.documentElement.dataset.theme;
+    } else {
+      document.documentElement.dataset.theme = active;
+    }
+  }, [theme, previewTheme]);
+
+  useEffect(() => {
+    if (!isThemeMenuOpen) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (themeMenuRef.current && !themeMenuRef.current.contains(e.target as Node)) {
+        setPreviewTheme(null);
+        setIsThemeMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, [isThemeMenuOpen]);
 
   useEffect(() => {
     try {
@@ -549,6 +617,20 @@ export function App() {
     setIsStudyDrawerOpen(true);
   };
 
+  const findScrollable = (id: 'bible' | 'egw') => {
+    const el = document.querySelector<HTMLElement>(`[data-scroll-container="${id}"]`);
+    if (!el) return null;
+    if (el.scrollHeight > el.clientHeight) return el;
+    return el.querySelector<HTMLElement>('.overflow-y-auto') || el;
+  };
+
+  const getScrollRatio = (id: 'bible' | 'egw') => {
+    const el = findScrollable(id);
+    if (!el) return undefined;
+    const maxScroll = el.scrollHeight - el.clientHeight;
+    return maxScroll > 0 ? el.scrollTop / maxScroll : 0;
+  };
+
   const handleSaveBookmark = () => {
     const bookName = currentBook?.name || `Book ${currentBookIndex + 1}`;
     const bibleLabel = `${bookName} ${currentChapter}`;
@@ -564,6 +646,20 @@ export function App() {
         translationId: activeTranslationId,
       },
       egw: activeEgwBook ? { ...activeEgwBook } : null,
+      studyMode: isStudyMode,
+      lexicon: isStudyDrawerOpen
+        ? {
+            isOpen: true,
+            word: selectedWord,
+            strongsNumber: selectedStrongsEntry?.number,
+          }
+        : null,
+      primaryFocus,
+      studyLayoutOrientation,
+      columnOrder: [...columnOrder],
+      studyDrawerTab,
+      bibleScrollRatio: getScrollRatio('bible'),
+      egwScrollRatio: activeEgwBook ? getScrollRatio('egw') : undefined,
       createdAt: Date.now(),
     };
     setBookmarks((prev) => [newBookmark, ...prev]);
@@ -572,7 +668,7 @@ export function App() {
   const handleRestoreBookmark = (bookmark: BookmarkItem) => {
     setSearchResult(null);
     setViewMode('reader');
-    setPrimaryFocus('bible');
+    setPrimaryFocus(bookmark.primaryFocus || 'bible');
     setCurrentBookIndex(bookmark.bible.bookIndex);
     setCurrentChapter(bookmark.bible.chapter);
     if (bookmark.bible.translationId) {
@@ -581,7 +677,51 @@ export function App() {
     if (bookmark.egw?.bookAbbrev) {
       setActiveEgwBook(bookmark.egw);
     }
+    if (bookmark.studyMode !== undefined) {
+      setIsStudyMode(bookmark.studyMode);
+    }
+    if (bookmark.studyLayoutOrientation) {
+      setStudyLayoutOrientation(bookmark.studyLayoutOrientation);
+    }
+    if (bookmark.columnOrder && bookmark.columnOrder.length === 3) {
+      setColumnOrder(bookmark.columnOrder);
+    }
+    if (bookmark.studyDrawerTab) {
+      setStudyDrawerTab(bookmark.studyDrawerTab);
+    }
+    if (bookmark.lexicon?.isOpen) {
+      setIsStudyDrawerOpen(true);
+      setSelectedWord(bookmark.lexicon.word || '');
+      if (bookmark.lexicon.strongsNumber && strongsLexicon) {
+        const entry = strongsLexicon[bookmark.lexicon.strongsNumber] || null;
+        setSelectedStrongsEntry(entry);
+      }
+    } else if (bookmark.lexicon === null) {
+      setIsStudyDrawerOpen(false);
+    }
     setIsBookmarkMenuOpen(false);
+
+    if (bookmark.bibleScrollRatio !== undefined || bookmark.egwScrollRatio !== undefined) {
+      const applyScroll = (id: 'bible' | 'egw', ratio: number) => {
+        const el = findScrollable(id);
+        if (el && el.scrollHeight > el.clientHeight) {
+          el.scrollTop = ratio * (el.scrollHeight - el.clientHeight);
+          return true;
+        }
+        return false;
+      };
+
+      [150, 450, 900].forEach((delay) => {
+        setTimeout(() => {
+          if (bookmark.bibleScrollRatio !== undefined) {
+            applyScroll('bible', bookmark.bibleScrollRatio);
+          }
+          if (bookmark.egwScrollRatio !== undefined) {
+            applyScroll('egw', bookmark.egwScrollRatio);
+          }
+        }, delay);
+      });
+    }
   };
 
   const handleDeleteBookmark = (id: string, e: React.MouseEvent) => {
@@ -784,17 +924,81 @@ export function App() {
   return (
     <div className="fixed inset-0 w-full overflow-hidden bg-slate-950 text-slate-100 flex flex-col selection:bg-amber-400 selection:text-slate-950">
       {/* Top Navigation Bar */}
-      <header className="flex-shrink-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
+      <header className="flex-shrink-0 z-40 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md border-b border-slate-800">
         <div className="max-w-[1800px] mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
           {/* Logo & Current Book Button */}
           <div className="flex flex-nowrap items-center gap-1.5 sm:gap-3 w-full sm:w-auto justify-between sm:justify-start overflow-x-auto">
-            <div className="hidden sm:flex items-center space-x-2">
-              <div className="p-2 bg-gradient-to-tr from-amber-600 to-amber-400 rounded-xl shadow-md shadow-amber-500/20 text-slate-950 font-bold">
+            <div className="relative flex items-center space-x-2" ref={themeMenuRef}>
+              <button
+                type="button"
+                onClick={() => {
+                  setPreviewTheme(null);
+                  setIsThemeMenuOpen((prev) => !prev);
+                }}
+                className="p-2 bg-gradient-to-tr from-amber-600 to-amber-400 rounded-xl shadow-md shadow-amber-500/20 text-slate-950 font-bold cursor-pointer hover:scale-105 transition-transform"
+                title="Change Theme"
+              >
                 <Library className="w-5 h-5" />
-              </div>
-              <span className="font-serif font-bold text-lg tracking-tight text-white hidden md:inline">
+              </button>
+              <span className="font-serif font-bold text-lg tracking-tight text-slate-100 hidden md:inline">
                 ScriptureFlow
               </span>
+
+              {isThemeMenuOpen && (() => {
+                const rect = themeMenuRef.current?.getBoundingClientRect();
+                const style: React.CSSProperties = rect
+                  ? {
+                      position: 'fixed',
+                      top: `${rect.bottom + 8}px`,
+                      left: `${Math.max(8, Math.min(rect.left, window.innerWidth - 216))}px`,
+                    }
+                  : {};
+                return (
+                <div
+                  style={style}
+                  onMouseLeave={() => setPreviewTheme(null)}
+                  className="fixed w-52 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl z-50 overflow-hidden py-1"
+                >
+                  <div className="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-400 border-b border-slate-800">
+                    Theme (hover to preview)
+                  </div>
+                  {THEMES.map((t) => {
+                    const isSelected = theme === t.id;
+                    return (
+                      <button
+                        key={t.id}
+                        type="button"
+                        onMouseEnter={() => setPreviewTheme(t.id)}
+                        onClick={() => {
+                          setTheme(t.id);
+                          setPreviewTheme(null);
+                          setIsThemeMenuOpen(false);
+                          try {
+                            localStorage.setItem('scriptureflow_theme', t.id);
+                          } catch {
+                            // Ignore storage errors
+                          }
+                        }}
+                        className={`w-full flex items-center justify-between px-3 py-2 text-xs font-medium transition cursor-pointer ${
+                          isSelected
+                            ? 'bg-amber-500/15 text-amber-300'
+                            : 'text-slate-200 hover:bg-slate-800'
+                        }`}
+                      >
+                        <span className="flex items-center gap-2">
+                          <span
+                            className="w-3.5 h-3.5 rounded-full border border-slate-600 shrink-0"
+                            style={{ background: `linear-gradient(135deg, ${t.swatch} 55%, ${t.accent} 55%)` }}
+                          />
+                          <span>{t.label}</span>
+                        </span>
+                        {isSelected && <span className="text-amber-400 text-[10px] font-bold">Active</span>}
+                      </button>
+                    );
+                  })}
+                </div>
+                );
+              })()}
             </div>
 
             {/* Back / Forward History Buttons (Desktop) */}
@@ -836,8 +1040,20 @@ export function App() {
                 <Bookmark className="w-4 h-4" />
               </button>
 
-              {isBookmarkMenuOpen && (
-                <div className="absolute right-0 mt-2 w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-xl z-50 overflow-hidden">
+              {isBookmarkMenuOpen && (() => {
+                const rect = bookmarkMenuRef.current?.getBoundingClientRect();
+                const style: React.CSSProperties = rect
+                  ? {
+                      position: 'fixed',
+                      top: `${rect.bottom + 8}px`,
+                      left: `${Math.max(8, Math.min(rect.left, window.innerWidth - 264))}px`,
+                    }
+                  : {};
+                return (
+                <div
+                  style={style}
+                  className="fixed w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-xl z-50 overflow-hidden"
+                >
                   <button
                     onClick={handleSaveBookmark}
                     className="w-full flex items-center space-x-2 px-3 py-2.5 text-sm font-medium text-amber-400 hover:bg-slate-800 border-b border-slate-800 transition cursor-pointer"
@@ -871,7 +1087,8 @@ export function App() {
                     </div>
                   )}
                 </div>
-              )}
+                );
+              })()}
             </div>
 
             {/* Book & Chapter Picker Pill */}
@@ -896,8 +1113,20 @@ export function App() {
                 <ChevronDown className="w-3 h-3 text-slate-400" />
               </button>
 
-              {isTranslationMenuOpen && (
-                <div className="absolute left-0 sm:right-0 sm:left-auto mt-2 w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl py-2 z-50">
+              {isTranslationMenuOpen && (() => {
+                const rect = translationMenuRef.current?.getBoundingClientRect();
+                const style: React.CSSProperties = rect
+                  ? {
+                      position: 'fixed',
+                      top: `${rect.bottom + 8}px`,
+                      left: `${Math.max(8, Math.min(rect.left, window.innerWidth - 264))}px`,
+                    }
+                  : {};
+                return (
+                <div
+                  style={style}
+                  className="fixed w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl py-2 z-50"
+                >
                   <div className="px-3 py-1.5 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
                     Available Translations
                   </div>
@@ -960,7 +1189,8 @@ export function App() {
                     </button>
                   </div>
                 </div>
-              )}
+                );
+              })()}
             </div>
 
             {/* Library / Reader Mode Selector Button */}
@@ -1323,6 +1553,7 @@ export function App() {
                 egwComments={currentEgwComments}
                 otherWordEntries={otherWordEntries}
                 onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
+                  setPrimaryFocus('egw');
                   setActiveEgwBook({
                     bookAbbrev,
                     chapterNumber,
@@ -1397,6 +1628,7 @@ export function App() {
                   const cardElement = isCenterSlot ? (
                     <main
                       key={cardId}
+                      data-scroll-container={cardId}
                       className={`flex-1 h-full min-h-0 overflow-y-auto pb-16 transition-all duration-300 ${
                         isStudyMode && isStudyDrawerOpen ? 'lg:pr-4' : ''
                       }`}
@@ -1410,6 +1642,7 @@ export function App() {
                   ) : (
                     <aside
                       key={cardId}
+                      data-scroll-container={cardId}
                       className={`hidden ${
                         cardId === 'lexicon' ? 'md:flex md:w-[380px] lg:flex-1' : 'xl:flex xl:flex-col flex-1'
                       } min-w-[380px] max-w-2xl flex-shrink-0 h-full min-h-0 ${
@@ -1522,6 +1755,7 @@ export function App() {
             directEgwChapterTarget={directEgwTarget}
             onClearDirectEgwChapterTarget={() => setDirectEgwTarget(null)}
             onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
+              setPrimaryFocus('egw');
               setActiveEgwBook({
                 bookAbbrev,
                 chapterNumber,
@@ -1554,6 +1788,7 @@ export function App() {
         isOpen={isLibraryOpen}
         onClose={() => setIsLibraryOpen(false)}
         onSelectEgwBook={(abbrev, chapterNumber = 1) => {
+          setPrimaryFocus('egw');
           setActiveEgwBook({
             bookAbbrev: abbrev,
             chapterNumber: chapterNumber,

@@ -147,7 +147,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   return (
     <div className="h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl overflow-y-auto">
       {/* Top Bar: Navigation / Close */}
-      <div className="sticky top-0 z-20 bg-slate-900/95 backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
+      <div className="sticky top-0 z-20 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center space-x-2">
           {activeTab === 'strongs' && (
             <div className="flex items-center space-x-1 mr-1">

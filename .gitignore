@@ -12,6 +12,17 @@ dist
 dist-ssr
 *.local
 
+# Tauri / Android / Publish build outputs
+src-tauri/target/
+android/.gradle/
+android/build/
+android/app/build/
+publish/
+*.exe
+*.msi
+*.apk
+*.zip
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

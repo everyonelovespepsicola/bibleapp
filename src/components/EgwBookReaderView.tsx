@@ -213,7 +213,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
         const prevCh = idx > 0 ? chapters[idx - 1] : undefined;
         const nextCh = idx >= 0 && idx < chapters.length - 1 ? chapters[idx + 1] : undefined;
         return (
-          <div className="sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 sm:-mx-6 px-4 sm:px-6 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
+          <div className="sticky top-0 z-20 bg-slate-950 sm:bg-slate-950/95 sm:backdrop-blur-md -mx-4 sm:-mx-6 px-4 sm:px-6 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
             <div className="flex items-center justify-between gap-2">
               <span className="text-sm font-serif font-bold text-slate-100 truncate">
                 {bookAbbrev.toUpperCase()}
