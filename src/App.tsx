@@ -441,7 +441,8 @@ export function App() {
             if (respDaily.ok) {
               const dailyData = await respDaily.json();
               if (Array.isArray(dailyData?.references) && dailyData.references.length > 0) {
-                startupRef = dailyData.references[0];
+                startupRef =
+                  dailyData.references[Math.floor(Math.random() * dailyData.references.length)];
               }
             }
           } catch {
@@ -1155,10 +1156,11 @@ export function App() {
             </button>
           )}
         </div>
-        <button
-          onClick={async () => {
-            try {
-              localStorage.clear();
+        {import.meta.env.DEV && (
+          <button
+            onClick={async () => {
+              try {
+                localStorage.clear();
               sessionStorage.clear();
               if ('caches' in window) {
                 const keys = await caches.keys();
@@ -1189,7 +1191,8 @@ export function App() {
           title="Clear all caches (localStorage, sessionStorage, Cache Storage, IndexedDB) and reload"
         >
           Debug: Clear Cache
-        </button>
+          </button>
+        )}
       </header>
 
       {/* Main Content Area (Unified 1 / 2 / 3-Way Split Screen) */}

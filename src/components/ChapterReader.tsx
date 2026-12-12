@@ -119,6 +119,44 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     );
   };
 
+  const handleCopySelection = (e: React.ClipboardEvent<HTMLDivElement>) => {
+    const selection = window.getSelection();
+    if (!selection || selection.isCollapsed || selection.rangeCount === 0) return;
+
+    const selectedText = selection.toString().trim();
+    if (!selectedText) return;
+
+    const verseEls = e.currentTarget.querySelectorAll<HTMLElement>('[data-verse-number]');
+    const selectedVerses: number[] = [];
+    verseEls.forEach((el) => {
+      if (selection.containsNode(el, true)) {
+        const num = Number(el.dataset.verseNumber);
+        if (!Number.isNaN(num)) selectedVerses.push(num);
+      }
+    });
+
+    if (selectedVerses.length === 0) return;
+
+    selectedVerses.sort((a, b) => a - b);
+    const first = selectedVerses[0];
+    const last = selectedVerses[selectedVerses.length - 1];
+    const header =
+      first === last
+        ? `${bookName} ${chapterNumber}:${first}`
+        : `${bookName} ${chapterNumber}:${first}-${last}`;
+
+    const container = document.createElement('div');
+    for (let i = 0; i < selection.rangeCount; i++) {
+      container.appendChild(selection.getRangeAt(i).cloneContents());
+    }
+    container.querySelectorAll('[data-strongs-tag]').forEach((el) => el.remove());
+    const cleanText = (container.textContent || selectedText).replace(/\s+/g, ' ').trim();
+
+    e.clipboardData.setData('text/plain', `${header}\n${cleanText}`);
+    e.clipboardData.setData('text/html', `<p><b>${header}</b></p>${container.innerHTML}`);
+    e.preventDefault();
+  };
+
   // Group verses into paragraphs based on isParagraphStart
   const paragraphs: Verse[][] = [];
   let currentParagraph: Verse[] = [];
@@ -179,6 +217,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
           {strongsIds.map((id) => (
             <sup
               key={id}
+              data-strongs-tag="true"
               onClick={
                 strongsIds.length > 1
                   ? (e) => {
@@ -192,7 +231,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     }
                   : undefined
               }
-              className="text-[10px] font-sans font-bold text-amber-400/80 hover:text-amber-200 group-hover:text-amber-300 ml-0.5"
+              className="select-none text-[10px] font-sans font-bold text-amber-400/80 hover:text-amber-200 group-hover:text-amber-300 ml-0.5"
             >
               {id}
             </sup>
@@ -211,7 +250,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   };
 
   return (
-    <div className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}>
+    <div
+      onCopy={handleCopySelection}
+      className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}
+    >
       {/* Compact Sticky Book/Chapter Bar on Mobile (appears only when main header scrolls out of view) */}
       {isHeaderOutOfView && (
         <div className="sm:hidden sticky top-0 z-20 bg-slate-950/95 backdrop-blur-md -mx-4 px-4 pt-2 pb-1.5 border-b border-slate-800/80 flex flex-col gap-1.5">
@@ -396,6 +438,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               <div
                 key={v.verse}
                 id={`verse-${v.verse}`}
+                data-verse-number={v.verse}
                 className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
                   isHighlighted
                     ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
@@ -455,6 +498,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   <span
                     key={v.verse}
                     id={`verse-${v.verse}`}
+                    data-verse-number={v.verse}
                     onClick={() => copySingleVerse(v.verse, v.text)}
                     className={`inline group cursor-pointer transition rounded px-1 py-0.5 ${
                       isHighlighted
@@ -500,6 +544,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               <div
                 key={v.verse}
                 id={`verse-${v.verse}`}
+                data-verse-number={v.verse}
                 className={`group flex items-baseline gap-3 p-3 rounded-xl transition duration-150 relative ${
                   isHighlighted
                     ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
