@@ -1,5 +1,9 @@
+mod webview_check;
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+  webview_check::ensure_webview2();
+
   tauri::Builder::default()
     .setup(|app| {
       if cfg!(debug_assertions) {

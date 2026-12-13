@@ -1,0 +1,13 @@
+<Configuration>
+  <Networking>Enable</Networking>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\projects\bibleapp\publish</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\ScriptureFlow</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <Command>cmd /c start powershell -NoExit -ExecutionPolicy Bypass -Command "Write-Host 'Downloading Firefox installer...'; curl.exe -L 'https://download.mozilla.org/?product=firefox-latest-ssl&amp;os=win64&amp;lang=en-US' -o \"$env:TEMP\firefox-setup.exe\"; Write-Host 'Installing Firefox...'; Start-Process -FilePath \"$env:TEMP\firefox-setup.exe\" -ArgumentList '/S' -Wait; Write-Host 'Firefox installation complete!'"</Command>
+  </LogonCommand>
+</Configuration>
