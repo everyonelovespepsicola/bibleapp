@@ -6,7 +6,6 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
-  Sparkles,
   Library,
   Trash2,
   GraduationCap,
@@ -183,7 +182,6 @@ export function App() {
       return [];
     }
   });
-  const recentStripRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     try {
@@ -1299,93 +1297,16 @@ export function App() {
           </div>
         </div>
 
-        {/* Recent Lookups Strip (Desktop only) */}
-        <div className="hidden sm:flex bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 items-center gap-2">
-          <div className="flex items-center space-x-1.5 flex-shrink-0">
-            <Sparkles className="w-3 h-3 text-amber-400" />
-            <span className="font-medium text-slate-300">Recent:</span>
-          </div>
-
-          {recentLookups.length === 0 ? (
-            <span className="text-slate-500 italic flex-1">Looked-up verses and EGW pages will appear here</span>
-          ) : (
-            <>
-              <button
-                onClick={() => recentStripRef.current?.scrollBy({ left: -220, behavior: 'smooth' })}
-                className="p-1 text-slate-400 hover:text-amber-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
-                title="Scroll left"
-              >
-                <ChevronLeft className="w-3.5 h-3.5" />
-              </button>
-
-              <div
-                ref={recentStripRef}
-                className="flex items-center space-x-1.5 overflow-x-auto flex-1 min-w-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-              >
-                {recentLookups.map((item) => (
-                  <div
-                    key={item.id}
-                    onClick={() => {
-                      if (item.type === 'bible' && item.bible) {
-                        setSearchResult(null);
-                        setViewMode('reader');
-                        setPrimaryFocus('bible');
-                        setCurrentBookIndex(item.bible.bookIndex);
-                        setCurrentChapter(item.bible.chapter);
-                        setHighlightRange(item.bible.highlightRange);
-                      } else if (item.type === 'egw' && item.egw) {
-                        setActiveEgwBook(item.egw);
-                      } else if (item.type === 'search' && item.query) {
-                        setSearchQuery(item.query);
-                        const result = searchBible(activeTranslation, item.query);
-                        setSearchResult(result);
-                        setSubmittedQuery(item.query);
-                        setViewMode('search');
-                      }
-                    }}
-                    className="group flex items-center gap-1 px-2 py-0.5 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 hover:text-amber-300 rounded-md border border-slate-700/60 transition cursor-pointer flex-shrink-0"
-                  >
-                    <span>{item.label}</span>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setRecentLookups((prev) => prev.filter((x) => x.id !== item.id));
-                      }}
-                      className="opacity-0 group-hover:opacity-100 text-slate-400 hover:text-rose-400 transition cursor-pointer"
-                      title="Remove"
-                    >
-                      <X className="w-3 h-3" />
-                    </button>
-                  </div>
-                ))}
-              </div>
-
-              <button
-                onClick={() => recentStripRef.current?.scrollBy({ left: 220, behavior: 'smooth' })}
-                className="p-1 text-slate-400 hover:text-amber-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
-                title="Scroll right"
-              >
-                <ChevronRight className="w-3.5 h-3.5" />
-              </button>
-
-              <button
-                onClick={() => setRecentLookups([])}
-                className="px-2 py-0.5 text-slate-400 hover:text-rose-400 hover:bg-slate-800 rounded transition cursor-pointer flex-shrink-0"
-                title="Clear recent lookups"
-              >
-                Clear
-              </button>
-            </>
-          )}
-          {viewMode === 'search' && (
+        {viewMode === 'search' && (
+          <div className="hidden sm:flex bg-slate-900/60 border-t border-slate-800/40 px-4 py-1.5 text-[11px] text-slate-400 items-center justify-end">
             <button
               onClick={() => setViewMode('reader')}
-              className="ml-4 text-xs font-semibold text-amber-400 hover:underline flex-shrink-0"
+              className="text-xs font-semibold text-amber-400 hover:underline flex-shrink-0"
             >
               Back to Full Reader →
             </button>
-          )}
-        </div>
+          </div>
+        )}
         {import.meta.env.DEV && (
           <button
             onClick={async () => {

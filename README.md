@@ -1,6 +1,6 @@
 # ScriptureFlow Bible App
 
-A high-performance modern Bible web application built with **React**, **TypeScript**, **Tailwind CSS**, and **IndexedDB** for offline reading. Designed to handle versatile JSON formats, complex verse range queries (such as `john 3:4-10` or `john 3 4-10`), full-text keyword searches, rich paragraph/narrative reading modes, and an exhaustive original Greek/Hebrew Strong's concordance.
+A high-performance modern Bible study application built with **React 19**, **TypeScript**, **Tailwind CSS**, **IndexedDB**, and **Tauri** (Windows Desktop) / **Capacitor** (Android). Designed for offline reading with 13+ bundled public domain translations, an exhaustive Greek/Hebrew Strong's concordance, public domain Christian books, multi-reference & shorthand search, and rich paragraph/narrative reading modes.
 
 <div align="center" style="margin: 24px 0;">
   <table>
@@ -27,56 +27,57 @@ A high-performance modern Bible web application built with **React**, **TypeScri
 
 ---
 
-## Bundled Public Domain Translations & Sources
+## Bundled Public Domain Translations
 
-All preloaded translations in ScriptureFlow are in the **Public Domain**, free of copyright restrictions, and enriched with **canonical paragraph break markers**:
+All preloaded translations in ScriptureFlow are in the **Public Domain** and cached locally in **IndexedDB** for instant offline access:
 
-| Translation | Abbr | Description | Source & Attribution |
+| Translation | Abbr | Language | Notes |
 | :--- | :--- | :--- | :--- |
-| **King James Version** (1611/1769) | **KJV** | The historic Authorized Version in traditional English, enriched with 4,250+ canonical pilcrow paragraph break markers. | • Base text: [thiagobodruk/bible](https://github.com/thiagobodruk/bible)<br>• Paragraph Markers: [renniemaharaj/kjv-bible](https://github.com/renniemaharaj/kjv-bible) |
-| **World English Bible** | **WEB** | Modern English public domain translation by Rainbow Missions / eBible.org, formatted with natural narrative paragraphs & poetry stanzas. | • Source: [eBible.org](https://ebible.org/web/)<br>• Structured USFM-to-JSON: [TehShrike/world-english-bible](https://github.com/TehShrike/world-english-bible) |
+| **King James Version** (1611/1769) | **KJV** | English | 31,102 verses with canonical paragraph breaks, translator italics, and 781,600+ Strong's concordance mappings |
+| **World English Bible** | **WEB** | English | Modern English public domain translation with natural paragraphs & poetry stanzas |
+| **American Standard Version** (1901) | **ASV** | English | Classic literal American translation based on the 1881 Revised Version |
+| **Bible in Basic English** | **BBE** | English | Clear, simplified English translation |
+| **Literal Standard Version** | **LSV** | English | Modern literal translation |
+| **Open English Bible** | **OEB** | English | Open-source modern English translation |
+| **Revised Version** (1885) | **RV** | English | British 19th-century revision of the KJV |
+| **Webster Bible** (1833) | **WBT** | English | Noah Webster's revision of the KJV |
+| **Wycliffe Bible** (1382 & 1395) | **WYC** | Middle English | Historic John Wycliffe translations (`wycliffe.json`, `wycliffe1395.json`) |
+| **Latin Vulgate** | **VUL** | Latin | Classic Latin translation |
+| **Westminster Leningrad Codex** | **WLC** | Hebrew (OT) | Original Hebrew/Aramaic Old Testament text |
+| **Byzantine Majority Text** | **BYZ** | Greek (NT) | Koine Greek New Testament (Byzantine text-type) |
+| **Textus Receptus** | **TR** | Greek (NT) | Koine Greek New Testament (Received Text) |
 
 ---
 
-## Other Notable Public Domain Bibles with Paragraph / Format Data
+## Bundled Public Domain Books
 
-If you wish to import additional public domain translations via the **"Import JSON"** button, here are high-quality open repositories:
-
-1. **American Standard Version (1901) - ASV**
-   - The classic literal American translation based on the 1881 Revised Version.
-   - Sources:
-     - [Bolls Life Translation API & Static Dumps](https://bolls.life/static/translations/ASV.json)
-     - [eBible.org ASV USFM Sources](https://ebible.org/asv/)
-2. **Young's Literal Translation (1862/1898) - YLT**
-   - Extremely strict word-for-word translation reflecting original Hebrew and Greek tenses.
-   - Sources:
-     - [Bolls Life YLT Data](https://bolls.life/static/translations/YLT.json)
-     - [Scrollmapper Bible Databases](https://github.com/scrollmapper/bible_databases)
-3. **Cambridge Paragraph Bible (Scrivener 1873)**
-   - The definitive 19th-century critical arrangement of the KJV text into natural paragraphs, poetry lines, and prose blocks.
-   - Source: [DannyCarlton/xmlBible.org](https://github.com/DannyCarlton/xmlBible.org)
-4. **Enhanced World English Bible (WEB Enhanced)**
-   - Includes Strong's concordance numbers and cross-references.
-   - Source: [DaveWyborn/scripture-scribbles](https://github.com/DaveWyborn/scripture-scribbles)
+ScriptureFlow also includes a dedicated **Book Reader** (`egw_books_public_domain.json`) with chapter navigation, custom book covers, and study notes.
 
 ---
 
 ## Features
 
-1. **Smart Verse Range Search**:
-   - Parses colon syntax: `John 3:4-10`, `Gen 1:1-5`, `1 John 1:9`
-   - Parses space syntax: `John 3 4-10`, `John 3 16`
-   - Whole chapter queries: `Psalm 23`, `Romans 8`
-2. **Full-Text Keyword Search**:
-   - Search phrases across the entire Bible (e.g. `light world`, `faith hope love`).
-3. **Paragraph vs. Verse-by-Verse Layout Toggle**:
-   - **Paragraph Mode (Default)**: Renders scripture in natural indented reading paragraphs with subtle superscript verse numbers.
-   - **Verses Mode**: Clean line-by-line format for studying and comparing individual verses.
-4. **Universal JSON Importer ("Absorb JSON")**:
-   - Drag and drop or browse any Bible JSON file.
-   - Auto-detects hierarchical schemas (`{ books: [...] }`), array schemas (`[ { name, chapters: [...] } ]`), flat verse lists, and pilcrow paragraph markers (`¶`).
-5. **Instant Local Storage (Offline Ready)**:
-   - Uses browser **IndexedDB** so translations and preferences persist locally without requiring any external server.
+1. **Exhaustive Strong's Concordance & Lexicon**:
+   - Interactive Strong's word chips in KJV with strict OT Hebrew (`H1`–`H8674` + prefixes `H8711`–`H8714`) and NT Greek (`G1`–`G5624`) separation.
+   - **Study Drawer**, **Concordance Card View**, and **Verses Stream Drawer** to inspect lemmas, phonetics, definitions, family roots, and every Bible occurrence.
+2. **Smart Multi-Reference & Shorthand Search**:
+   - Colon syntax: `John 3:16`, `Gen 1:1-5`, `1 John 1:9`
+   - Space & fused shorthand: `John 3 16`, `mat 13 12`, `joh 113`
+   - Multi-reference queries separated by `;` or newlines: `Gen 1:1; John 3:16; Rom 8:28`
+   - Direct Strong's lookup (`H7965`, `G26`) and full-text keyword search.
+3. **Paragraph vs. Verse-by-Verse Layout**:
+   - **Paragraph Mode (Default)**: Natural reading paragraphs with subtle superscript verse numbers and translator-added italics.
+   - **Verses Mode**: Clean line-by-line format for study and comparison.
+4. **PowerPoint / Word / Slides-Ready Clipboard**:
+   - Copies dual-format HTML + plain text preserving translator-added italics (`<i>word</i>`).
+5. **Multiple Themes**:
+   - Includes **Slate**, **Modern** (Neutral Dark), **Warm Sepia**, **Deep Forest**, and more.
+6. **Universal JSON Importer ("Absorb JSON")**:
+   - Drag and drop or browse any Bible JSON file; auto-detects hierarchical, array, and flat verse schemas.
+7. **Cross-Platform (Web, Windows Desktop, Android)**:
+   - **Web / PWA**: Offline-ready via IndexedDB and automated GitHub Pages deployment.
+   - **Windows Desktop (Tauri)**: Native executable with a themed WebView2 setup prompt and fallback installer (`direct` → `winget` → `choco`).
+   - **Android**: Native Android project in `android/`.
 
 ---
 
@@ -88,11 +89,21 @@ npm install
 npm run dev
 ```
 
-### Build & Publish
-Automated dependency inspection, winget installation, and production bundling:
+### Run tests & production build
+```bash
+npx vitest run
+npm run build
+```
+
+### Build Windows Desktop (Tauri)
+```bash
+npm run tauri build
+```
+
+### Publish (Windows)
 ```powershell
 .\publish.ps1
 ```
 
 ### Automated GitHub Pages Deployment
-Every push to `main` automatically runs [.github/workflows/deploy.yml](.github/workflows/deploy.yml) and publishes the site to GitHub Pages.
+Every push to `main` automatically runs [.github/workflows/deploy.yml](.github/workflows/deploy.yml) and publishes the web app to GitHub Pages.

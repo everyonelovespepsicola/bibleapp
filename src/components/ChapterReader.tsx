@@ -1,6 +1,7 @@
 import React from 'react';
-import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X } from 'lucide-react';
+import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen } from 'lucide-react';
 import type { Verse, BibleTranslation } from '../types/bible';
+import { findBookMeta } from '../utils/books';
 import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
 import { ChapterScrubber } from './ChapterScrubber';
 
@@ -100,6 +101,41 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     ? translations.find((t) => t.id === activeTranslationId)
     : undefined;
   const isComparing = Boolean(compareTranslation && compareVerses);
+
+  const primaryHasText = React.useMemo(
+    () => verses.some((v) => v.text && v.text.trim().length > 0),
+    [verses]
+  );
+  const compareHasText = React.useMemo(
+    () => Boolean(compareVerses?.some((v) => v.text && v.text.trim().length > 0)),
+    [compareVerses]
+  );
+
+  const getMissingTextMessage = (translation?: BibleTranslation) => {
+    const label = translation?.abbreviation || 'This Bible version';
+    const testament = findBookMeta(bookName)?.testament;
+    if (testament === 'OT') {
+      const hasAnyOt = translation?.books.some(
+        (b) =>
+          findBookMeta(b.name)?.testament === 'OT' &&
+          b.chapters.some((c) => c.verses.some((v) => v.text && v.text.trim().length > 0))
+      );
+      return hasAnyOt
+        ? `${label} does not include ${bookName}.`
+        : `${label} does not have an Old Testament.`;
+    }
+    if (testament === 'NT') {
+      const hasAnyNt = translation?.books.some(
+        (b) =>
+          findBookMeta(b.name)?.testament === 'NT' &&
+          b.chapters.some((c) => c.verses.some((v) => v.text && v.text.trim().length > 0))
+      );
+      return hasAnyNt
+        ? `${label} does not include ${bookName}.`
+        : `${label} does not have a New Testament.`;
+    }
+    return `${label} does not include ${bookName}.`;
+  };
 
   const copySingleVerse = async (verseNum: number, text: string) => {
     await copyRichScripture(`${bookName} ${chapterNumber}:${verseNum}`, [
@@ -427,62 +463,140 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             <div>{compareTranslation?.abbreviation} — {compareTranslation?.name}</div>
           </div>
 
-          {verses.map((v) => {
-            const isHighlighted =
-              highlightRange?.start !== undefined &&
-              v.verse >= highlightRange.start &&
-              v.verse <= (highlightRange.end ?? highlightRange.start);
-            const comparedVerse = compareVerses?.find((cv) => cv.verse === v.verse);
-
-            return (
-              <div
-                key={v.verse}
-                id={`verse-${v.verse}`}
-                data-verse-number={v.verse}
-                className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
-                  isHighlighted
-                    ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
-                    : 'hover:bg-slate-800/40'
-                }`}
-              >
-                {/* Left Column: Active Translation */}
-                <div className="flex items-baseline gap-3 md:border-r md:border-slate-800/80 md:pr-5">
-                  <span
-                    onClick={(e) => {
-                      if (onVerseSelect) {
-                        e.stopPropagation();
-                        onVerseSelect({
-                          bookName,
-                          chapter: chapterNumber,
-                          verse: v.verse,
-                          text: v.text,
-                        });
-                      }
-                    }}
-                    className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
-                    title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
-                  >
-                    {v.verse}
-                  </span>{' '}
-                  <div className="flex-1 selection:bg-amber-400 selection:text-slate-950">
-                    {renderVerseContent(v)}
+          {!primaryHasText || !compareHasText ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {/* Left Column */}
+              <div className="md:border-r md:border-slate-800/80 md:pr-5 space-y-4">
+                {primaryHasText ? (
+                  verses.map((v) => (
+                    <div
+                      key={v.verse}
+                      id={`verse-${v.verse}`}
+                      data-verse-number={v.verse}
+                      className="flex items-baseline gap-3 p-3 rounded-xl hover:bg-slate-800/40 transition"
+                    >
+                      <span
+                        onClick={(e) => {
+                          if (onVerseSelect) {
+                            e.stopPropagation();
+                            onVerseSelect({
+                              bookName,
+                              chapter: chapterNumber,
+                              verse: v.verse,
+                              text: v.text,
+                            });
+                          }
+                        }}
+                        className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
+                      >
+                        {v.verse}
+                      </span>{' '}
+                      <div className="flex-1 selection:bg-amber-400 selection:text-slate-950">
+                        {renderVerseContent(v)}
+                      </div>
+                    </div>
+                  ))
+                ) : (
+                  <div className="flex flex-col items-center justify-center p-10 text-center rounded-2xl bg-slate-900/50 border border-slate-800/80 font-sans">
+                    <BookOpen className="w-8 h-8 text-slate-600 mb-3" />
+                    <p className="text-slate-300 text-sm font-medium">
+                      {getMissingTextMessage(activeTranslation)}
+                    </p>
                   </div>
-                </div>
-
-                {/* Right Column: Compared Translation */}
-                <div className="flex items-baseline gap-3 pt-2 md:pt-0 border-t border-slate-800/60 md:border-t-0">
-                  <span className="md:hidden text-[10px] font-sans font-bold uppercase tracking-wider text-amber-400/80 w-10 text-right flex-shrink-0">
-                    {compareTranslation?.abbreviation}
-                  </span>
-                  <div className="flex-1 text-slate-200 selection:bg-amber-400 selection:text-slate-950">
-                    {comparedVerse ? renderFormattedText(comparedVerse.text) : (
-                      <span className="text-slate-500 italic text-sm">—</span>
-                    )}
-                  </div>
-                </div>
+                )}
               </div>
-            );
-          })}
+
+              {/* Right Column */}
+              <div className="space-y-4">
+                {compareHasText ? (
+                  (compareVerses || []).map((cv) => (
+                    <div
+                      key={cv.verse}
+                      className="flex items-baseline gap-3 p-3 rounded-xl hover:bg-slate-800/40 transition"
+                    >
+                      <span className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 w-7 text-right flex-shrink-0">
+                        {cv.verse}
+                      </span>{' '}
+                      <div className="flex-1 text-slate-200 selection:bg-amber-400 selection:text-slate-950">
+                        {renderFormattedText(cv.text)}
+                      </div>
+                    </div>
+                  ))
+                ) : (
+                  <div className="flex flex-col items-center justify-center p-10 text-center rounded-2xl bg-slate-900/50 border border-slate-800/80 font-sans">
+                    <BookOpen className="w-8 h-8 text-slate-600 mb-3" />
+                    <p className="text-slate-300 text-sm font-medium">
+                      {getMissingTextMessage(compareTranslation)}
+                    </p>
+                  </div>
+                )}
+              </div>
+            </div>
+          ) : (
+            verses.map((v) => {
+              const isHighlighted =
+                highlightRange?.start !== undefined &&
+                v.verse >= highlightRange.start &&
+                v.verse <= (highlightRange.end ?? highlightRange.start);
+              const comparedVerse = compareVerses?.find((cv) => cv.verse === v.verse);
+
+              return (
+                <div
+                  key={v.verse}
+                  id={`verse-${v.verse}`}
+                  data-verse-number={v.verse}
+                  className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
+                    isHighlighted
+                      ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
+                      : 'hover:bg-slate-800/40'
+                  }`}
+                >
+                  {/* Left Column: Active Translation */}
+                  <div className="flex items-baseline gap-3 md:border-r md:border-slate-800/80 md:pr-5">
+                    <span
+                      onClick={(e) => {
+                        if (onVerseSelect) {
+                          e.stopPropagation();
+                          onVerseSelect({
+                            bookName,
+                            chapter: chapterNumber,
+                            verse: v.verse,
+                            text: v.text,
+                          });
+                        }
+                      }}
+                      className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
+                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
+                    >
+                      {v.verse}
+                    </span>{' '}
+                    <div className="flex-1 selection:bg-amber-400 selection:text-slate-950">
+                      {renderVerseContent(v)}
+                    </div>
+                  </div>
+
+                  {/* Right Column: Compared Translation */}
+                  <div className="flex items-baseline gap-3 pt-2 md:pt-0 border-t border-slate-800/60 md:border-t-0">
+                    <span className="md:hidden text-[10px] font-sans font-bold uppercase tracking-wider text-amber-400/80 w-10 text-right flex-shrink-0">
+                      {compareTranslation?.abbreviation}
+                    </span>
+                    <div className="flex-1 text-slate-200 selection:bg-amber-400 selection:text-slate-950">
+                      {comparedVerse && comparedVerse.text.trim().length > 0 ? renderFormattedText(comparedVerse.text) : (
+                        <span className="text-slate-500 italic text-sm">—</span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              );
+            })
+          )}
+        </div>
+      ) : !primaryHasText ? (
+        <div className="flex flex-col items-center justify-center p-12 text-center rounded-2xl bg-slate-900/50 border border-slate-800/80 my-6">
+          <BookOpen className="w-9 h-9 text-slate-600 mb-3" />
+          <p className="text-slate-300 text-base font-medium">
+            {getMissingTextMessage(activeTranslation)}
+          </p>
         </div>
       ) : layoutMode === 'paragraph' ? (
         <div className="space-y-7 font-serif text-[1.28rem] sm:text-[1.38rem] leading-[2.3] text-slate-100">
