@@ -38,6 +38,10 @@ interface SearchResultsViewProps {
   strongsLexicon?: Record<string, StrongsEntry>;
   onSelectStrongsRoot?: (strongsId: string) => void;
   onOpenEgwComment?: (comment: EgwComment) => void;
+  currentPage?: number;
+  onPageChange?: (page: number) => void;
+  selectedRootFilter?: string | null;
+  onSelectRootFilter?: (rootId: string | null) => void;
 }
 
 const PAGE_SIZE = 250; // Verses per page
@@ -51,9 +55,35 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   strongsLexicon,
   onSelectStrongsRoot,
   onOpenEgwComment,
+  currentPage: controlledPage,
+  onPageChange,
+  selectedRootFilter: controlledRootFilter,
+  onSelectRootFilter,
 }) => {
-  const [currentPage, setCurrentPage] = useState(1);
-  const [selectedRootFilter, setSelectedRootFilter] = useState<string | null>(null);
+  const [internalPage, setInternalPage] = useState(1);
+  const [internalRootFilter, setInternalRootFilter] = useState<string | null>(null);
+  const isPageControlled = controlledPage !== undefined;
+  const isRootFilterControlled = controlledRootFilter !== undefined;
+  const rawCurrentPage = isPageControlled ? controlledPage : internalPage;
+  const selectedRootFilter = isRootFilterControlled ? controlledRootFilter : internalRootFilter;
+
+  const updatePage = (page: number) => {
+    if (onPageChange) {
+      onPageChange(page);
+    }
+    if (!isPageControlled) {
+      setInternalPage(page);
+    }
+  };
+
+  const updateRootFilter = (rootId: string | null) => {
+    if (onSelectRootFilter) {
+      onSelectRootFilter(rootId);
+    }
+    if (!isRootFilterControlled) {
+      setInternalRootFilter(rootId);
+    }
+  };
   const [isRootsExpanded, setIsRootsExpanded] = useState(false);
   const [isEgwExpanded, setIsEgwExpanded] = useState(false);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -128,11 +158,15 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
       .sort((a, b) => b.count - a.count);
   }, [result.verses, result.type, rawQuery, strongsLexicon]);
 
-  // Reset page and root filter whenever query changes
+  // Reset page and root filter whenever query changes (uncontrolled mode only)
   useEffect(() => {
-    setCurrentPage(1);
-    setSelectedRootFilter(null);
-  }, [result.title, result.count]);
+    if (!isPageControlled) {
+      setInternalPage(1);
+    }
+    if (!isRootFilterControlled) {
+      setInternalRootFilter(null);
+    }
+  }, [result.title, result.count, isPageControlled, isRootFilterControlled]);
 
   // Filtered verses based on selected root filter
   const displayedVerses = useMemo(() => {
@@ -145,6 +179,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
 
   const totalVerses = displayedVerses.length;
   const totalPages = Math.max(1, Math.ceil(totalVerses / PAGE_SIZE));
+  const currentPage = Math.max(1, Math.min(totalPages, rawCurrentPage));
 
   const paginatedVerses = useMemo(() => {
     const start = (currentPage - 1) * PAGE_SIZE;
@@ -190,7 +225,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   const handlePageChange = (page: number) => {
     const target = Math.max(1, Math.min(totalPages, page));
     if (target !== currentPage) {
-      setCurrentPage(target);
+      updatePage(target);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
@@ -356,10 +391,10 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                           type="button"
                           onClick={(e) => {
                             e.stopPropagation();
-                            setSelectedRootFilter((prev) =>
-                              prev === item.strongsId ? null : item.strongsId
+                            updateRootFilter(
+                              selectedRootFilter === item.strongsId ? null : item.strongsId
                             );
-                            setCurrentPage(1);
+                            updatePage(1);
                           }}
                           className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition border ${
                             isSelected
@@ -403,8 +438,8 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
               <button
                 type="button"
                 onClick={() => {
-                  setSelectedRootFilter(null);
-                  setCurrentPage(1);
+                  updateRootFilter(null);
+                  updatePage(1);
                 }}
                 className="underline hover:text-white font-semibold cursor-pointer"
               >
