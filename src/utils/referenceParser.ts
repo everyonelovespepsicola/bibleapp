@@ -42,8 +42,27 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
     }
   }
 
-  // 2. Compact fused pattern without spaces: e.g. "joh 113" -> John 1:13 or "gen 11"
-  // Try matching letters followed by contiguous digits
+  // 2. Chapter-only pattern: e.g. "john 3", "john 14", "psalm 23", "psalm 119"
+  // Checked before fused shorthand so valid chapter numbers (>= 10) are not misparsed as chapter:verse.
+  const chapterOnlyRegex = /^\s*([0-9]?\s*[a-zA-Z\s]+?)\s*(\d+)\s*$/i;
+  const matchChapter = trimmed.match(chapterOnlyRegex);
+  if (matchChapter) {
+    const rawBook = matchChapter[1].trim();
+    const chapter = parseInt(matchChapter[2], 10);
+    const bookMeta = findBookMeta(rawBook);
+    if (bookMeta && chapter > 0 && chapter <= bookMeta.chapterCount) {
+      return {
+        bookName: bookMeta.name,
+        matchedBookIndex: bookMeta.index,
+        chapter,
+        startVerse: undefined,
+        endVerse: undefined,
+      };
+    }
+  }
+
+  // 3. Compact fused pattern without spaces: e.g. "joh 113" -> John 1:13 or "john 316" -> John 3:16
+  // Try matching letters followed by contiguous digits when the number exceeds the book's chapter count
   const fusedRegex = /^\s*([0-9]?\s*[a-zA-Z]+)\s*(\d{2,4})\s*$/i;
   const matchFused = trimmed.match(fusedRegex);
   if (matchFused) {
@@ -65,24 +84,6 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
           };
         }
       }
-    }
-  }
-
-  // 3. Chapter-only pattern: e.g. "john 3" or "psalm 23"
-  const chapterOnlyRegex = /^\s*([0-9]?\s*[a-zA-Z\s]+?)\s*(\d+)\s*$/i;
-  const matchChapter = trimmed.match(chapterOnlyRegex);
-  if (matchChapter) {
-    const rawBook = matchChapter[1].trim();
-    const chapter = parseInt(matchChapter[2], 10);
-    const bookMeta = findBookMeta(rawBook);
-    if (bookMeta && chapter > 0 && chapter <= bookMeta.chapterCount) {
-      return {
-        bookName: bookMeta.name,
-        matchedBookIndex: bookMeta.index,
-        chapter,
-        startVerse: undefined,
-        endVerse: undefined,
-      };
     }
   }
 

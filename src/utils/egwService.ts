@@ -139,8 +139,12 @@ export const SAMPLE_EGW_COMMENTS: EgwComment[] = [
 let memoryVerseIndex: Record<string, EgwComment[]> | null = null;
 const memoryBookCache = new Map<string, any>();
 
-function normalizeRef(ref: string): string {
-  return ref.trim().toLowerCase().replace(/\s+/g, ' ');
+export function normalizeRef(ref: string): string {
+  return ref
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .replace(/^psalms\b/, 'psalm');
 }
 
 /**
@@ -285,17 +289,19 @@ function matchesVerseOrRange(indexKeyNorm: string, targetNorm: string): boolean 
 }
 
 /**
- * Returns EGW commentary paragraphs for a scripture reference.
- * Synchronous version checks in-memory cache then falls back to SAMPLE_EGW_COMMENTS.
+ * Pure lookup helper for EGW commentary paragraphs matching a scripture reference.
  */
-export function getEgwCommentsForVerse(reference: string): EgwComment[] {
+export function getEgwCommentsForVerseInIndex(
+  index: Record<string, any[]> | null,
+  reference: string
+): EgwComment[] {
   const norm = normalizeRef(reference);
 
-  if (memoryVerseIndex) {
+  if (index) {
     const matchedComments: EgwComment[] = [];
     const seenIds = new Set<string>();
 
-    for (const [key, entries] of Object.entries(memoryVerseIndex)) {
+    for (const [key, entries] of Object.entries(index)) {
       if (matchesVerseOrRange(normalizeRef(key), norm)) {
         for (let idx = 0; idx < (entries || []).length; idx++) {
           const item: any = entries[idx];
@@ -336,6 +342,14 @@ export function getEgwCommentsForVerse(reference: string): EgwComment[] {
   return SAMPLE_EGW_COMMENTS.filter((c) =>
     c.targetVerses.some((v) => matchesVerseOrRange(normalizeRef(v), norm))
   );
+}
+
+/**
+ * Returns EGW commentary paragraphs for a scripture reference.
+ * Synchronous version checks in-memory cache then falls back to SAMPLE_EGW_COMMENTS.
+ */
+export function getEgwCommentsForVerse(reference: string): EgwComment[] {
+  return getEgwCommentsForVerseInIndex(memoryVerseIndex, reference);
 }
 
 /**

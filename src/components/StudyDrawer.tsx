@@ -1,11 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import type { StrongsEntry } from '../types/bible';
+import type { FlatVerse, StrongsEntry } from '../types/bible';
 import type { EgwComment, EgwChapterData, StudyDrawerTab } from '../types/egw';
+import type { SearchResult } from '../utils/searchEngine';
 import { getEgwChapter, getEgwChapterAsync } from '../utils/egwService';
-import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft } from 'lucide-react';
+import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft, Maximize2 } from 'lucide-react';
 import { LexiconBody } from './LexiconBody';
 import { EgwNotesBody } from './EgwNotesBody';
 import { EgwChapterReader } from './EgwChapterReader';
+import { SearchResultsView } from './SearchResultsView';
 
 interface StudyDrawerProps {
   entry: StrongsEntry | null;
@@ -31,6 +33,17 @@ interface StudyDrawerProps {
   onClearDirectEgwChapterTarget?: () => void;
   onOpenFullBookReader?: (bookAbbrev: string, chapterNumber: number, pageRef?: string) => void;
   otherWordEntries?: StrongsEntry[];
+
+  // Docked Search tab props
+  searchResult?: SearchResult | null;
+  searchRawQuery?: string;
+  searchPage?: number;
+  onSearchPageChange?: (page: number) => void;
+  searchRootFilter?: string | null;
+  onSearchRootFilterChange?: (rootId: string | null) => void;
+  strongsLexicon?: Record<string, StrongsEntry>;
+  onSelectVerseFromSearch?: (verse: FlatVerse) => void;
+  onExpandSearchToMain?: () => void;
 }
 
 export const StudyDrawer: React.FC<StudyDrawerProps> = ({
@@ -53,6 +66,15 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   onClearDirectEgwChapterTarget,
   onOpenFullBookReader,
   otherWordEntries = [],
+  searchResult = null,
+  searchRawQuery = '',
+  searchPage = 1,
+  onSearchPageChange,
+  searchRootFilter = null,
+  onSearchRootFilterChange,
+  strongsLexicon,
+  onSelectVerseFromSearch,
+  onExpandSearchToMain,
 }) => {
   // Reading chapter state for EGW books
   const [showAllOtherEntries, setShowAllOtherEntries] = useState<boolean>(false);
@@ -181,23 +203,37 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             </div>
           )}
 
-          {activeTab === 'strongs' && entry ? (
-            <>
-              <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${
-                isHebrew
-                  ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-                  : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
-              }`}>
-                {entry.number}
+          {activeTab === 'strongs' ? (
+            entry ? (
+              <>
+                <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${
+                  isHebrew
+                    ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
+                    : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+                }`}>
+                  {entry.number}
+                </span>
+                <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
+                  isHebrew
+                    ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
+                    : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+                }`}>
+                  {langLabel}
+                </span>
+              </>
+            ) : (
+              <div className="flex items-center gap-1.5 text-xs font-bold text-amber-400 uppercase tracking-wider">
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>Lexicon</span>
+              </div>
+            )
+          ) : activeTab === 'search' ? (
+            <div className="flex items-center gap-1.5 text-xs font-bold text-amber-400 uppercase tracking-wider min-w-0">
+              <Search className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">
+                {searchRawQuery ? `"${searchRawQuery}"` : 'Search Results'}
               </span>
-              <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
-                isHebrew
-                  ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-                  : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
-              }`}>
-                {langLabel}
-              </span>
-            </>
+            </div>
           ) : (
             <div className="flex items-center gap-2 text-xs font-bold text-amber-400 uppercase tracking-wider">
               {readingChapterTarget && (
@@ -234,6 +270,17 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             </button>
           )}
 
+          {activeTab === 'search' && searchResult && onExpandSearchToMain && (
+            <button
+              onClick={onExpandSearchToMain}
+              className="flex items-center space-x-1.5 px-2.5 py-1 text-xs bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 rounded-lg transition border border-slate-700 cursor-pointer shadow-xs mr-1"
+              title="Expand search results to main view"
+            >
+              <Maximize2 className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Expand</span>
+            </button>
+          )}
+
           <button
             onClick={onClose}
             className="hidden md:inline-flex text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition"
@@ -244,34 +291,48 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
         </div>
       </div>
 
-      {/* Segmented Option 1 Tab Switcher (Strong's Lexicon vs. EGW Notes) */}
+      {/* Segmented 3-Tab Switcher (Lexicon | EGW Notes | Search) */}
       <div className="px-3 sm:px-4 pt-1.5 pb-1.5 border-b border-slate-800/80 bg-slate-900/90">
-        <div className="grid grid-cols-2 p-1 bg-slate-950/80 rounded-xl border border-slate-800">
+        <div className="grid grid-cols-3 p-1 bg-slate-950/80 rounded-xl border border-slate-800 gap-0.5">
           <button
             onClick={() => {
               setReadingChapterTarget(null);
               onTabChange?.('strongs');
             }}
-            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2.5 rounded-lg text-xs font-bold transition ${
+            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2 rounded-lg text-xs font-bold transition cursor-pointer ${
               activeTab === 'strongs'
                 ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
                 : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
             }`}
           >
-            <BookOpen className="w-3.5 h-3.5" />
-            <span>Strong's Lexicon</span>
+            <BookOpen className="w-3.5 h-3.5 shrink-0" />
+            <span className="truncate">Lexicon</span>
           </button>
 
           <button
             onClick={() => onTabChange?.('egw')}
-            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2.5 rounded-lg text-xs font-bold transition ${
+            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2 rounded-lg text-xs font-bold transition cursor-pointer ${
               activeTab === 'egw'
                 ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
                 : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
             }`}
           >
-            <Feather className="w-3.5 h-3.5" />
-            <span>EGW Notes {egwComments.length > 0 && `(${egwComments.length})`}</span>
+            <Feather className="w-3.5 h-3.5 shrink-0" />
+            <span className="truncate">EGW{egwComments.length > 0 ? ` (${egwComments.length})` : ''}</span>
+          </button>
+
+          <button
+            onClick={() => onTabChange?.('search')}
+            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2 rounded-lg text-xs font-bold transition cursor-pointer ${
+              activeTab === 'search'
+                ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
+                : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
+            }`}
+          >
+            <Search className="w-3.5 h-3.5 shrink-0" />
+            <span className="truncate">
+              Search{searchResult && searchResult.count > 0 ? ` (${searchResult.count})` : ''}
+            </span>
           </button>
         </div>
       </div>
@@ -397,6 +458,35 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                 </div>
               )}
             </>
+          )
+        ) : activeTab === 'search' ? (
+          searchResult && onSelectVerseFromSearch ? (
+            <SearchResultsView
+              result={searchResult}
+              rawQuery={searchRawQuery}
+              onSelectVerse={onSelectVerseFromSearch}
+              currentPage={searchPage}
+              onPageChange={onSearchPageChange}
+              selectedRootFilter={searchRootFilter}
+              onSelectRootFilter={onSearchRootFilterChange}
+              strongsLexicon={strongsLexicon}
+              onSelectStrongsRoot={(rootId) => {
+                onSelectRelatedStrongs(rootId);
+                onTabChange?.('strongs');
+              }}
+              onOpenEgwComment={handleOpenChapter}
+              compact
+            />
+          ) : (
+            <div className="h-full flex flex-col items-center justify-center p-8 text-center bg-slate-900/40">
+              <div className="p-3 bg-amber-500/10 rounded-2xl mb-4 text-amber-400">
+                <Search className="w-8 h-8" />
+              </div>
+              <h3 className="text-lg font-serif font-bold text-slate-200">Docked Search Results</h3>
+              <p className="text-xs text-slate-400 mt-2 max-w-xs leading-relaxed">
+                Search for a word, verse, or Strong's number in the top bar. When you click a verse to read, your search results will stay docked right here beside the Bible.
+              </p>
+            </div>
           )
         ) : readingChapterTarget && activeEgwChapterData ? (
           /* Ellen G. White Full Chapter View */

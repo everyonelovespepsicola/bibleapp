@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'fs';
 import path from 'path';
-import { searchEgwCommentsInIndex } from '../src/utils/egwService';
+import { searchEgwCommentsInIndex, getEgwCommentsForVerseInIndex } from '../src/utils/egwService';
 
 describe('searchEgwCommentsInIndex', () => {
   it('resolves real book abbreviations, titles, and chapter numbers for "love world" in egw_verse_index.json', () => {
@@ -49,5 +49,16 @@ describe('searchEgwCommentsInIndex', () => {
     expect(matches[0].sourceBook).toBe('The Desire of Ages');
     expect(matches[0].pageRef).toBe('22.1');
     expect(matches[0].chapterNumber).toBe(1);
+  });
+
+  it('matches plural "Psalms" verse references against singular "Psalm" keys in egw_verse_index.json', () => {
+    const indexPath = path.resolve(process.cwd(), 'public/egw/egw_verse_index.json');
+    const raw = JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as Record<string, any[]>;
+
+    const psalm33 = getEgwCommentsForVerseInIndex(raw, 'Psalms 33:6');
+    expect(psalm33.length).toBeGreaterThan(0);
+
+    const psalm23 = getEgwCommentsForVerseInIndex(raw, 'Psalms 23:1');
+    expect(psalm23.length).toBeGreaterThan(0);
   });
 });

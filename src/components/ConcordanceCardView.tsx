@@ -35,6 +35,13 @@ export const ConcordanceCardView: React.FC<ConcordanceCardViewProps> = ({
   onHistoryBack,
   onHistoryForward,
 }) => {
+  const rootMatches = useMemo(() => {
+    if (!entry) return [];
+    return Array.from(
+      new Set(entry.description.match(/[HG]\d{1,5}/gi) || [])
+    ).filter((m) => m.toUpperCase() !== entry.number.toUpperCase());
+  }, [entry]);
+
   if (!entry) {
     return (
       <div className="max-w-4xl mx-auto py-16 px-4 text-center">
@@ -49,12 +56,6 @@ export const ConcordanceCardView: React.FC<ConcordanceCardViewProps> = ({
 
   const isHebrew = entry.number.startsWith('H');
   const langLabel = isHebrew ? 'Ancient Hebrew Lexicon' : 'Koine Greek Lexicon';
-
-  const rootMatches = useMemo(() => {
-    return Array.from(
-      new Set(entry.description.match(/[HG]\d{1,5}/gi) || [])
-    ).filter((m) => m.toUpperCase() !== entry.number.toUpperCase());
-  }, [entry]);
 
   const copyConcordanceSummary = async () => {
     const text = `${entry.number} - ${entry.lemma} (${entry.xlit} /${entry.pronounce}/)\n${entry.description}\n\nOccurrences in Bible: ${concordanceVerses.length} verses`;

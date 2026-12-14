@@ -27,4 +27,4 @@ export interface EgwChapterData {
   nextChapter?: { number: number; title: string };
 }
 
-export type StudyDrawerTab = 'strongs' | 'egw';
+export type StudyDrawerTab = 'strongs' | 'egw' | 'search';

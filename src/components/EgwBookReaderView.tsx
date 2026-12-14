@@ -75,6 +75,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   const [isChapterPickerOpen, setIsChapterPickerOpen] = useState<boolean>(false);
   const [chapterSearch, setChapterSearch] = useState<string>('');
   const pickerRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   const [scrollTarget, setScrollTarget] = useState<'top' | 'bottom' | null>(null);
@@ -82,9 +83,19 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   const meta = (egwBookMetaRaw as any)[bookAbbrev.toLowerCase()];
   const displayTitle = meta?.title || bookAbbrev.toUpperCase();
 
+  // Sync internal chapter & pageRef whenever incoming props change (e.g., opening a new book or comment)
+  useEffect(() => {
+    setCurrentChapterNum(initialChapterNumber);
+    setActivePageRef(initialPageRef);
+    setScrollTarget(null);
+    setIsChapterPickerOpen(false);
+    setChapterSearch('');
+  }, [bookAbbrev, initialChapterNumber, initialPageRef]);
+
   // Load full chapter list for quick chapter lookup
   useEffect(() => {
     let active = true;
+    setChapters([]);
     loadEgwBook(bookAbbrev).then((book) => {
       if (active && book && Array.isArray(book.chapters)) {
         const mapped: Array<{ number: number; title: string; hasParas: boolean }> = book.chapters
@@ -123,7 +134,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [isChapterPickerOpen]);
 
-  // Load chapter data whenever currentChapterNum changes
+  // Load chapter data whenever bookAbbrev, currentChapterNum, or activePageRef changes
   useEffect(() => {
     setIsLoading(true);
     let mounted = true;
@@ -133,34 +144,37 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
     if (syncData) {
       setChapterData(syncData);
       setIsLoading(false);
+    } else {
+      setChapterData(null);
     }
 
     // 2. Full async fetch
     getEgwChapterAsync(bookAbbrev, currentChapterNum, activePageRef).then((data) => {
       if (!mounted) return;
-      if (data) {
-        setChapterData(data);
-      }
+      setChapterData(data || null);
       setIsLoading(false);
     });
 
     return () => {
       mounted = false;
     };
-  }, [bookAbbrev, currentChapterNum]);
+  }, [bookAbbrev, currentChapterNum, activePageRef]);
 
   // Handle scroll position after content renders
   useEffect(() => {
     if (isLoading || !chapterData) return;
 
     if (activePageRef) {
-      // Smooth scroll to quoted paragraph if specifically referenced
+      // Smooth scroll to quoted paragraph within THIS visible EgwBookReaderView instance
       const timer = setTimeout(() => {
-        const el = document.getElementById(`egw-reader-p-${activePageRef}`);
-        if (el) {
+        const escaped = activePageRef.replace(/"/g, '\\"');
+        const el = containerRef.current?.querySelector<HTMLElement>(
+          `[data-egw-page-ref="${escaped}"]`
+        );
+        if (el && el.offsetParent !== null) {
           el.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
-      }, 100);
+      }, 120);
       return () => clearTimeout(timer);
     }
 
@@ -188,7 +202,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
       }, 50);
       return () => clearTimeout(timer);
     }
-  }, [currentChapterNum, isLoading, scrollTarget, activePageRef]);
+  }, [currentChapterNum, isLoading, scrollTarget, activePageRef, chapterData]);
 
   const [isHeaderOutOfView, setIsHeaderOutOfView] = useState<boolean>(false);
   const egwHeaderRef = useRef<HTMLDivElement>(null);
@@ -205,7 +219,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   }, [bookAbbrev, currentChapterNum]);
 
   return (
-    <div className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <div ref={containerRef} className="max-w-4xl lg:max-w-5xl xl:max-w-6xl mx-auto px-4 sm:px-6 py-6 space-y-6">
       {/* Compact Sticky Strip (appears on both mobile & desktop when main header scrolls out) */}
       {isHeaderOutOfView && (() => {
         const idx = chapters.findIndex((c) => c.number === currentChapterNum);
@@ -436,6 +450,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                   )}
                   <div
                     id={`egw-reader-p-${p.pageRef}`}
+                    data-egw-page-ref={p.pageRef || undefined}
                     className={`rounded-2xl transition relative group ${
                       !p.pageRef
                         ? 'px-4 sm:px-5 py-0.5 !mt-1 text-slate-300 italic'

@@ -55,4 +55,52 @@ describe('parseMultipleReferences', () => {
       endVerse: 8,
     });
   });
+
+  it('parses chapter-only references >= 10 without hijacking them as fused chapter:verse', () => {
+    expect(parseVerseReference('Psalm 23')).toMatchObject({
+      bookName: 'Psalms',
+      chapter: 23,
+      startVerse: undefined,
+      endVerse: undefined,
+    });
+    expect(parseVerseReference('Psalm 119')).toMatchObject({
+      bookName: 'Psalms',
+      chapter: 119,
+      startVerse: undefined,
+      endVerse: undefined,
+    });
+    expect(parseVerseReference('John 14')).toMatchObject({
+      bookName: 'John',
+      chapter: 14,
+      startVerse: undefined,
+      endVerse: undefined,
+    });
+    expect(parseVerseReference('Isaiah 53')).toMatchObject({
+      bookName: 'Isaiah',
+      chapter: 53,
+      startVerse: undefined,
+      endVerse: undefined,
+    });
+    expect(parseVerseReference('1 Corinthians 13')).toMatchObject({
+      bookName: '1 Corinthians',
+      chapter: 13,
+      startVerse: undefined,
+      endVerse: undefined,
+    });
+  });
+
+  it('still parses fused shorthand when digits exceed the book chapter count', () => {
+    expect(parseVerseReference('joh 113')).toMatchObject({
+      bookName: 'John',
+      chapter: 1,
+      startVerse: 13,
+      endVerse: 13,
+    });
+    expect(parseVerseReference('john 316')).toMatchObject({
+      bookName: 'John',
+      chapter: 3,
+      startVerse: 16,
+      endVerse: 16,
+    });
+  });
 });

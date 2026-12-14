@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import type { FlatVerse } from '../types/bible';
 import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
 import {
@@ -26,10 +26,15 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   onSelectVerse,
   onFlipBackToScriptureFirst,
 }) => {
-  const [currentPage, setCurrentPage] = useState(1);
+  const [rawCurrentPage, setCurrentPage] = useState(1);
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [strongsId, verses]);
 
   const totalVerses = verses.length;
   const totalPages = Math.max(1, Math.ceil(totalVerses / PAGE_SIZE));
+  const currentPage = Math.max(1, Math.min(totalPages, rawCurrentPage));
 
   const paginatedVerses = useMemo(() => {
     const start = (currentPage - 1) * PAGE_SIZE;

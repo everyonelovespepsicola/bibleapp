@@ -1,0 +1,187 @@
+ScriptureFlow Bug Fix Checklist
+Generated: 2026-12-13
+Status Legend: [ ] To Fix | [~] In Progress | [x] Fixed & Tested
+
+======================================================================
+HIGH SEVERITY (Crashes, Broken Core Flows & Data Mismatches)
+======================================================================
+
+[x] 1. Runtime crash — Rules of Hooks violation in ConcordanceCardView
+    File: src/components/ConcordanceCardView.tsx:38-57
+    Details: `if (!entry) return (...)` runs before `useMemo` (line 53). Transitioning `entry` between `null` and a StrongsEntry crashes React with a hook-count mismatch.
+
+[x] 2. Chapter-only searches (chapter >= 10) hijacked as chapter:verse
+    File: src/utils/referenceParser.ts:47-87
+    Details: `fusedRegex` runs before `chapterOnlyRegex`, misparsing `"Psalm 23"` -> Psalms 2:3, `"Psalm 119"` -> Psalms 1:19 (0 results), `"John 14"` -> John 1:4, `"Isaiah 53"` -> Isaiah 5:3.
+
+[x] 3. All Psalms verses return 0 EGW commentary notes ("Psalms" vs "Psalm")
+    File: src/utils/egwService.ts:142-144, 270-339
+    Details: `kjv.json`/`books.ts` use plural `"Psalms"`, while all 370 Psalm keys in `public/egw/egw_verse_index.json` (and `SAMPLE_EGW_COMMENTS`) use singular `"Psalm"`. `normalizeRef` does not normalize plural/singular.
+
+[x] 4. Crash & book/chapter desync when switching to partial-canon (WLC/TR/BYZ) or failed lazy translations
+    File: src/App.tsx:636-637, 978-988, 1232-1245
+    Details: Switching from Revelation 1 (idx 65) to OT-only WLC (39 books) leaves `currentBookIndex = 65` -> Prev Chapter crashes (`books[64]` is undefined). Switching from Genesis 50 to NT-only TR/BYZ shows "Matthew 50" with Matthew 1's verses. Failed lazy-loads activate empty `books: []` placeholders.
+
+[x] 5. Stale chapter, pageRef, and content in EgwBookReaderView when switching books/chapters
+    File: src/components/EgwBookReaderView.tsx:71-73, 127-150
+    Details: `currentChapterNum` and `activePageRef` are initialized via `useState` and never synced when props change (`App.tsx` renders it without a `key`). Opening a second EGW book or clicking "Read Chapter" on another comment leaves the old chapter/pageRef stuck, and `chapterData` isn't cleared on load failure.
+
+[x] 6. EGW drawer silently fails to open on Daily Devotional, Random Devotional, and verse clicks when Study Mode is off
+    File: src/App.tsx:415, 616-617, 686-691, 858-859, 1444, 1739
+    Details: Desktop and mobile drawers gate visibility on `isStudyMode && isStudyDrawerOpen`, but those triggers only set `isStudyDrawerOpen(true)` without enabling `isStudyMode`.
+
+[x] 7. Blank VersesStreamDrawer with unreachable pagination when switching Strong's roots
+    File: src/components/VersesStreamDrawer.tsx:29-37, 95-141
+    Details: `currentPage` never resets or clamps when `strongsId`/`verses` changes. Navigating to page 5 on a common root and then clicking a root with < 50 verses slices `[]` while hiding pagination (`totalPages === 1`), leaving the drawer blank.
+
+[ ] 8. No close button on EGW panel in default 2-pane desktop layout + dead onBackToBible prop
+    File: src/App.tsx:1442-1446, 1531-1534, 1650-1692; src/components/EgwBookReaderView.tsx:59, 68
+    Details: In 2-pane desktop mode (`['egw', 'bible']`), EGW renders in `<main>` with no close button (only `<aside>` has one). `onBackToBible` is ignored (`_onBackToBible`) in `EgwBookReaderView`, and in `App.tsx` it never calls `setActiveEgwBook(null)`.
+
+[ ] 9. Importing or deleting a custom translation drops all 13 lazy built-in translations until reload
+    File: src/App.tsx:959-976
+    Details: `handleImportSuccess` and `handleDeleteCustomTranslation` overwrite `translations` directly with `getAllTranslations()` instead of merging `LAZY_TRANSLATIONS` and sorting by `TRANSLATION_ORDER`. Deleting also fails to clear `compareTranslationId`.
+
+[ ] 10. Responsive breakpoint bugs (768px-1279px): column swap hides Bible; EGW makes Study Mode unreachable
+    File: src/App.tsx:1595, 1648, 1672-1676, 1718, 1738
+    Details: Swapping `['bible', 'lexicon']` to `['lexicon', 'bible']` moves Bible into `<aside className="hidden xl:flex">`, hiding it on md/lg. When EGW is open at 768px-1279px, desktop split screen is `hidden xl:flex`, mobile carousel has no lexicon, and bottom sheet is `md:hidden`.
+
+[ ] 11. Unescaped HTML in clipboard rich-text output
+    File: src/utils/clipboard.tsx:83-85, 101-131
+    Details: `referenceTitle` (including raw search queries) and imported `v.text` are interpolated into `text/html` without escaping `&`, `<`, `>`, `"`.
+
+======================================================================
+MEDIUM SEVERITY
+======================================================================
+
+[ ] 12. Spaced numbered-book abbreviations & dotted abbreviations fail parsing
+    File: src/utils/books.ts:19-96; src/utils/referenceParser.ts:24-72
+    Details: `"1 Jn 4:8"`, `"1 Kgs 18:21"`, `"2 Chr 7:14"`, `"Gen. 1:1"`, `"Matt. 5:3"`, `"1 Cor. 13:4"` all return `null`.
+
+[ ] 13. getEgwCommentsForVerse skips EGW_BOOK_META title/year enrichment for 2,436 index entries
+    File: src/utils/egwService.ts:301-320
+    Details: Short-circuits when `item.paragraphText` exists, showing raw abbreviations (`"1SG"`, `"2T"`) and placeholder `1900` instead of full book titles/years.
+
+[ ] 14. Compare mode displays wrong book for OT-only / NT-only translations
+    File: src/App.tsx:1504-1519
+    Details: Falls back to `compTrans.books[currentBookIndex]` when book name lookup fails, showing Matthew 1 beside Genesis 1 for TR/BYZ. Also sets `compareTranslationId` even when lazy load fails.
+
+[ ] 15. Lexicon history `historyIndex` desyncs on duplicate consecutive word clicks
+    File: src/App.tsx:652-669
+    Details: Increments `historyIndex` unconditionally even when `setHistoryStack` returns `prev` unchanged on duplicate entry.
+
+[ ] 16. Header "Move Lexicon panel to left/right" button is a no-op
+    File: src/App.tsx:78, 1363-1369
+    Details: Toggles `lexiconSide`, which is never read anywhere in rendering (column layout uses `columnOrder`).
+
+[ ] 17. Bookmark restoration doesn't load lazy translations or clear stale EGW/highlight state
+    File: src/App.tsx:750-785
+    Details: Sets `activeTranslationId` without `ensureTranslationLoaded()`, never closes an open EGW book when restoring a `egw: null` bookmark, and leaves `highlightRange` set.
+
+[ ] 18. Navigation history omits activeEgwBook & handleRandomDevotional doesn't reset viewMode
+    File: src/utils/navHistory.ts:3-53; src/App.tsx:850-860, 1390
+    Details: Back/Forward doesn't track/restore `activeEgwBook`; Random Devotional clicked from Search leaves `viewMode === 'search'` and the "Back to Full Reader" banner stuck visible.
+
+[ ] 19. IndexedDB v2 -> v3 upgrade never clears egw_books / egw_index
+    File: src/services/db.ts:29-44
+    Details: Accesses `(db as any).transaction.objectStore(...)` (throws TypeError, silently caught) instead of using the 4th `transaction` parameter of `upgrade()`.
+
+[ ] 20. Copy All in SearchResultsView ignores active Strong's root filter
+    File: src/components/SearchResultsView.tsx:195-216, 308-315
+    Details: Button shows filtered count (`displayedVerses.length`) but copies unfiltered `result.verses`.
+
+[ ] 21. Strong's roots breakdown drops stacked tags & splits apostrophe/hyphenated words
+    File: src/components/SearchResultsView.tsx:111
+    Details: Regex only captures the first `[H/G]` tag per word and splits on punctuation.
+
+[ ] 22. Chapter scrubber gets stuck if pointer released outside track & blocks keyboard input
+    File: src/components/ChapterScrubber.tsx:28-32, 96-114
+    Details: No pointer capture / window pointerup / pointercancel; ArrowLeft/ArrowRight changes are overwritten by `useEffect`.
+
+[ ] 23. Page-jump <input type="number"> cannot be backspaced/cleared to type a new page
+    File: src/components/SearchResultsView.tsx:581-591; src/components/VersesStreamDrawer.tsx:157-169
+    Details: Direct numeric binding ignores `NaN` on empty input, snapping the old digit back immediately.
+
+[ ] 24. Unused onClose prop in VersesStreamDrawer (no close button in Concordance-First mode)
+    File: src/components/VersesStreamDrawer.tsx:17-28
+    Details: `onClose` is passed from `App.tsx` but never destructured or rendered.
+
+[ ] 25. Paragraph mode onClick overwrites clipboard when dragging to select text
+    File: src/components/ChapterReader.tsx:702-713
+    Details: Clicking/dragging to highlight text fires `copySingleVerse` without checking `window.getSelection()?.toString()`.
+
+[ ] 26. Stale state in JsonImporterModal persists after closing/importing
+    File: src/components/JsonImporterModal.tsx:18-29, 81-90
+    Details: `previewInfo`, `customName`, `error`, and file input value are never reset on close or confirm.
+
+[ ] 27. Un-cancelled async EGW chapter fetch & stale directEgwChapterTarget in StudyDrawer
+    File: src/components/StudyDrawer.tsx:83-107, 203-254
+    Details: No cancellation flag on `getEgwChapterAsync`; header "Back to Notes" and tab switch don't call `onClearDirectEgwChapterTarget`.
+
+[ ] 28. jsonImporter.ts drops strongsText/isParagraphStart, accepts { "k": null }, collapses non-numeric keys
+    File: src/utils/jsonImporter.ts:54-116, 165-196
+    Details: `normalizeStandardBooks` strips `strongsText` and `isParagraphStart`; null-value objects pass type check; prefixed keys like `"chapter_1"` collapse to `1`.
+
+[ ] 29. Hebrew lexicon entries with < 3 KJV usage terms fail to extract kjvUsage/kjvChips
+    File: src/utils/lexiconParser.ts:78-91
+    Details: `commaCount >= 2` misses real entries like H2, H3, H5, H7, H8.
+
+======================================================================
+LOW SEVERITY
+======================================================================
+
+[ ] 30. Unused/dead state & props cleanup
+    - `recentLookups` persisted to localStorage but never rendered (src/App.tsx:251-313)
+    - `effectiveVerses`/`effectiveCompareVerses` computed but never rendered (src/components/ChapterReader.tsx:152-179)
+    - `onSelectVerse` required in `ConcordanceCardViewProps` but unused (src/components/ConcordanceCardView.tsx:19-37)
+
+[ ] 31. Chapter scrubber onSelectChapter doesn't clear highlightRange
+    File: src/App.tsx:1492
+
+[ ] 32. Switching translation in Search view leaves stale search results from previous translation
+    File: src/App.tsx:1232-1245
+
+[x] 33. Missing activeTranslation null guard in handleSearchStrongs
+    File: src/App.tsx:909-911
+
+[x] 34. StudyDrawer shows EGW Notes header when Strong's tab is active with entry === null
+    File: src/components/StudyDrawer.tsx:184-222
+
+[ ] 35. SwipeableBottomSheet doesn't reset translateY on upward drag or onTouchCancel
+    File: src/components/SwipeableBottomSheet.tsx:33-74
+
+[ ] 36. EgwChapterReader renders id="egw-p-undefined" and empty badge when pageRef is missing
+    File: src/components/EgwChapterReader.tsx:74-85
+
+[ ] 37. LexiconBody outline subpoints wrap around h. -> a. after 8 items
+    File: src/components/LexiconBody.tsx:112-220
+
+[ ] 38. BookNavigator derives chapter numbers from array index (cIdx + 1) instead of c.chapter
+    File: src/components/BookNavigator.tsx:29-35
+
+[ ] 39. One-sided Compare mode ignores highlightRange
+    File: src/components/ChapterReader.tsx:560-588
+
+[ ] 40. Minor referenceParser edge cases
+    File: src/utils/referenceParser.ts:24-132
+    Details: `verseRangeRegex` skips chapter bounds check; `"Genesis 1; 2:1"` drops `2:1`; `"Matthew 7:13 8:1"` doesn't split.
+
+[ ] 41. Minor searchEngine metadata edge cases
+    File: src/utils/searchEngine.ts:56-163
+    Details: Multi-ref titles include unmatched refs; reference results omit `strongsText`; `bookIndex` uses canonical index instead of translation index.
+
+[ ] 42. Minor egwService edge cases
+    File: src/utils/egwService.ts:188, 504-542
+    Details: Sync `getEgwChapter` omits `basedOn`/`subHeading`; transient fetch error permanently caches `SAMPLE_EGW_COMMENTS` fallback.
+
+[ ] 43. Minor lexiconParser edge cases
+    File: src/utils/lexiconParser.ts:39-43, 137
+    Details: `initLexiconWordMaps({})` permanently locks empty maps; `.replace(/[+X]/g, '')` strips literal capital `X` inside words.
+
+[ ] 44. Minor jsonImporter edge cases
+    File: src/utils/jsonImporter.ts:49, 59, 218-224
+    Details: `/^[¶â¶\s]+/` strips leading `'â'`; `slugify` produces `""` for non-ASCII filenames.
+
+[ ] 45. Minor clipboard highlighting edge cases
+    File: src/utils/clipboard.tsx:25, 43
+    Details: `extractSearchTerms` strips non-ASCII chars; `highlightTermsInChunk` doesn't sort terms longest-first.

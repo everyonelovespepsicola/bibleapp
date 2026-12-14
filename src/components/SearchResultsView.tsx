@@ -42,6 +42,7 @@ interface SearchResultsViewProps {
   onPageChange?: (page: number) => void;
   selectedRootFilter?: string | null;
   onSelectRootFilter?: (rootId: string | null) => void;
+  compact?: boolean;
 }
 
 const PAGE_SIZE = 250; // Verses per page
@@ -59,6 +60,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   onPageChange,
   selectedRootFilter: controlledRootFilter,
   onSelectRootFilter,
+  compact = false,
 }) => {
   const [internalPage, setInternalPage] = useState(1);
   const [internalRootFilter, setInternalRootFilter] = useState<string | null>(null);
@@ -250,7 +252,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   }, [totalPages]);
 
   return (
-    <div className="max-w-4xl mx-auto py-6 px-4 sm:px-6">
+    <div className={compact ? 'w-full py-1 px-0' : 'max-w-4xl mx-auto py-6 px-4 sm:px-6'}>
       {/* Return to Scripture Banner Button */}
       {onBackToReader && (
         <div className="mb-4">
@@ -282,7 +284,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
               {totalVerses.toLocaleString()} {totalVerses === 1 ? 'verse' : 'verses'} found
             </span>
           </div>
-          <h2 className="text-2xl font-serif font-bold text-slate-100 mt-1">
+          <h2 className={`${compact ? 'text-lg' : 'text-2xl'} font-serif font-bold text-slate-100 mt-1`}>
             {result.title}
           </h2>
           {totalPages > 1 && (
