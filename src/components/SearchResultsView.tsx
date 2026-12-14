@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import type { SearchResult } from '../utils/searchEngine';
 import type { FlatVerse, StrongsEntry } from '../types/bible';
 import type { EgwComment } from '../types/egw';
@@ -7,18 +7,14 @@ import strongsKjvMap from '../utils/strongsKjvMap.json';
 import {
   Copy,
   BookOpen,
-  ChevronLeft,
-  ChevronRight,
-  ChevronsLeft,
-  ChevronsRight,
   ArrowLeft,
-  Sparkles,
   Layers,
   Feather,
   ChevronDown,
   ChevronUp,
 } from 'lucide-react';
 import { renderFormattedText, copyRichScripture, copyGroupedScriptures } from '../utils/clipboard';
+import { ChapterScrubber } from './ChapterScrubber';
 
 interface RootBreakdownItem {
   strongsId: string;
@@ -88,7 +84,6 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   };
   const [isRootsExpanded, setIsRootsExpanded] = useState(false);
   const [isEgwExpanded, setIsEgwExpanded] = useState(false);
-  const trackRef = useRef<HTMLDivElement>(null);
 
   // Compute EGW matching comments for keyword searches (no cap: returns all matching comments)
   const egwMatches = useMemo(() => {
@@ -110,15 +105,16 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
     if (searchTerms.length === 0) return [];
 
     const rootCounts: Record<string, number> = {};
-    const regex = /([a-zA-Z*]+)\[([HG]\d{1,5})\]/g;
+    const regex = /([a-zA-Z'’*\-]+)((?:\[[HG]\d{1,5}\])+)/g;
+    const tagRegex = /\[([HG]\d{1,5})\]/gi;
 
     for (const v of result.verses) {
       if (!v.strongsText) continue;
       let m: RegExpExecArray | null;
       regex.lastIndex = 0;
       while ((m = regex.exec(v.strongsText)) !== null) {
-        const rawWord = m[1].replace(/[*]/g, '').toLowerCase();
-        const sid = m[2].toUpperCase();
+        const rawWord = m[1].replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+        if (!rawWord) continue;
 
         // Check if this tagged word matches any of our search query terms
         const isMatch = searchTerms.some((term) => {
@@ -129,7 +125,12 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
         });
 
         if (isMatch) {
-          rootCounts[sid] = (rootCounts[sid] || 0) + 1;
+          let tagMatch: RegExpExecArray | null;
+          tagRegex.lastIndex = 0;
+          while ((tagMatch = tagRegex.exec(m[2])) !== null) {
+            const sid = tagMatch[1].toUpperCase();
+            rootCounts[sid] = (rootCounts[sid] || 0) + 1;
+          }
         }
       }
     }
@@ -182,6 +183,11 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   const totalVerses = displayedVerses.length;
   const totalPages = Math.max(1, Math.ceil(totalVerses / PAGE_SIZE));
   const currentPage = Math.max(1, Math.min(totalPages, rawCurrentPage));
+  const [pageInput, setPageInput] = useState<string>(String(currentPage));
+
+  useEffect(() => {
+    setPageInput(String(currentPage));
+  }, [currentPage]);
 
   const paginatedVerses = useMemo(() => {
     const start = (currentPage - 1) * PAGE_SIZE;
@@ -209,25 +215,6 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
-
-  // Percentage along track for the floating indicator (0% to 100%)
-  const progressPercent = totalPages > 1
-    ? ((currentPage - 1) / (totalPages - 1)) * 100
-    : 0;
-
-  // Selected landmark pages (e.g., 1, 25%, 50%, 75%, 100%)
-  const landmarkPages = useMemo(() => {
-    if (totalPages <= 7) {
-      return Array.from({ length: totalPages }, (_, i) => i + 1);
-    }
-    const step = Math.floor(totalPages / 6) || 1;
-    const marks: number[] = [1];
-    for (let p = step; p < totalPages; p += step) {
-      if (!marks.includes(p)) marks.push(p);
-    }
-    if (!marks.includes(totalPages)) marks.push(totalPages);
-    return marks;
-  }, [totalPages]);
 
   return (
     <div className={compact ? 'w-full py-1 px-0' : 'max-w-4xl mx-auto py-6 px-4 sm:px-6'}>
@@ -354,13 +341,19 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                       </td>
                       <td className="py-3 px-4">
                         <span
-                          className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider ${
+                          className={`inline-flex items-center whitespace-nowrap px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider ${
                             isHebrew
                               ? 'bg-amber-950/40 text-yellow-400 border border-yellow-600/50'
                               : 'bg-sky-950/40 text-sky-400 border border-sky-600/50'
                           }`}
                         >
-                          {isHebrew ? 'Ancient Hebrew' : 'Koine Greek'}
+                          {compact
+                            ? isHebrew
+                              ? 'Hebrew'
+                              : 'Greek'
+                            : isHebrew
+                            ? 'Ancient Hebrew'
+                            : 'Koine Greek'}
                         </span>
                       </td>
                       <td className="py-3 px-4 text-center font-semibold text-slate-200">
@@ -544,154 +537,65 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
             </div>
           ))}
 
-          {/* Unified Sleek Integrated Slider & Track-Riding Number Rail */}
+          {/* Pagination Controls with Blended Fast-Scrub Slider */}
           {totalPages > 1 && (
-            <div className="pt-10 pb-14 max-w-2xl mx-auto w-full px-2">
-              <div className="bg-gradient-to-b from-slate-900/90 to-slate-950/95 border border-slate-800/90 rounded-3xl p-5 sm:p-6 shadow-2xl backdrop-blur-md space-y-5">
-                
-                {/* Header of Rail Controller */}
-                <div className="flex items-center justify-between text-xs">
-                  <div className="flex items-center space-x-2 text-slate-300 font-medium">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
-                    <span>Concordance Navigator</span>
-                  </div>
+            <div className="mt-6 p-3.5 bg-slate-950/90 border border-slate-800 rounded-2xl space-y-2">
+              <ChapterScrubber
+                currentChapter={currentPage}
+                totalChapters={totalPages}
+                onSelectChapter={handlePageChange}
+                onPrevChapter={() => handlePageChange(currentPage - 1)}
+                onNextChapter={() => handlePageChange(currentPage + 1)}
+                hasPrev={currentPage > 1}
+                hasNext={currentPage < totalPages}
+                labelPrefix="p."
+              />
 
-                  <div className="flex items-center space-x-2">
-                    <span className="text-[11px] text-slate-400">Jump to:</span>
-                    <input
-                      type="number"
-                      min={1}
-                      max={totalPages}
-                      value={currentPage}
-                      onChange={(e) => {
-                        const val = parseInt(e.target.value, 10);
-                        if (!isNaN(val)) handlePageChange(val);
-                      }}
-                      className="w-14 px-2 py-1 bg-slate-800/90 border border-slate-700 rounded-lg text-xs font-bold text-amber-400 text-center focus:outline-none focus:ring-1 focus:ring-amber-500"
-                    />
-                    <span className="text-slate-500 text-xs font-semibold">of {totalPages.toLocaleString()}</span>
-                  </div>
-                </div>
-
-                {/* The Integrated Rail with Live Floating Badge Riding on Top */}
-                <div className="relative pt-7 pb-2 px-3" ref={trackRef}>
-                  {/* Floating Thumb Badge that directly rides the rail */}
-                  <div
-                    className="absolute top-0 -translate-x-1/2 transition-all duration-75 pointer-events-none z-20 flex flex-col items-center"
-                    style={{ left: `calc(${progressPercent}% + ${12 - progressPercent * 0.24}px)` }}
-                  >
-                    <div className="px-2.5 py-1 bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-extrabold text-xs rounded-full shadow-lg shadow-amber-500/30 whitespace-nowrap border border-amber-300 flex items-center gap-1 scale-105">
-                      <span>p.{currentPage}</span>
-                    </div>
-                    {/* Tiny downward arrow indicator */}
-                    <div className="w-0 h-0 border-l-[4px] border-l-transparent border-r-[4px] border-r-transparent border-t-[5px] border-t-amber-500 -mt-0.5" />
-                  </div>
-
-                  {/* Track Bar Container */}
-                  <div className="relative w-full h-3 bg-slate-800/90 rounded-full border border-slate-700/60 overflow-hidden flex items-center">
-                    {/* Active Golden Progress Fill */}
-                    <div
-                      className="h-full bg-gradient-to-r from-amber-500/80 to-amber-400 rounded-full transition-all duration-75"
-                      style={{ width: `${progressPercent}%` }}
-                    />
-                  </div>
-
-                  {/* HTML Range Input Overlay for 100% Native Touch and Drag Dragging */}
+              <div className="flex items-center justify-center text-xs text-slate-400">
+                <div className="flex items-center space-x-1">
+                  <span>Page</span>
                   <input
-                    type="range"
-                    min={1}
-                    max={totalPages}
-                    value={currentPage}
-                    onChange={(e) => handlePageChange(parseInt(e.target.value, 10))}
-                    className="absolute top-7 left-3 right-3 w-[calc(100%-24px)] h-3 opacity-0 cursor-pointer z-30"
-                    title={`Slide anywhere from page 1 to ${totalPages}`}
+                    type="text"
+                    inputMode="numeric"
+                    aria-label="Jump to page"
+                    value={pageInput}
+                    onChange={(e) => {
+                      const raw = e.target.value.replace(/[^0-9]/g, '');
+                      setPageInput(raw);
+                      if (raw) {
+                        const val = parseInt(raw, 10);
+                        if (!isNaN(val) && val >= 1 && val <= totalPages) {
+                          handlePageChange(val);
+                        }
+                      }
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        const val = parseInt(pageInput, 10);
+                        if (!isNaN(val)) {
+                          const clamped = Math.max(1, Math.min(totalPages, val));
+                          handlePageChange(clamped);
+                          setPageInput(String(clamped));
+                        } else {
+                          setPageInput(String(currentPage));
+                        }
+                        e.currentTarget.blur();
+                      }
+                    }}
+                    onBlur={() => {
+                      const val = parseInt(pageInput, 10);
+                      if (!isNaN(val)) {
+                        const clamped = Math.max(1, Math.min(totalPages, val));
+                        if (clamped !== currentPage) handlePageChange(clamped);
+                        setPageInput(String(clamped));
+                      } else {
+                        setPageInput(String(currentPage));
+                      }
+                    }}
+                    className="w-12 px-1 py-0.5 bg-slate-800 border border-slate-700 rounded text-center text-amber-400 font-bold text-xs"
                   />
-
-                  {/* Landmark Numbers Stationed Along the Rail */}
-                  <div className="flex justify-between items-center text-[10px] text-slate-500 font-mono mt-2.5 px-0.5 select-none">
-                    {landmarkPages.map((pageNum) => (
-                      <button
-                        key={pageNum}
-                        onClick={() => handlePageChange(pageNum)}
-                        className={`hover:text-amber-400 transition cursor-pointer font-semibold ${
-                          pageNum === currentPage ? 'text-amber-400 font-bold scale-110' : ''
-                        }`}
-                        title={`Jump to page ${pageNum}`}
-                      >
-                        {pageNum}
-                      </button>
-                    ))}
-                  </div>
+                  <span>of <strong className="text-slate-200">{totalPages.toLocaleString()}</strong></span>
                 </div>
-
-                {/* Controls Bar: First, Prev, Step, Next, Last */}
-                <div className="flex items-center justify-between pt-1 border-t border-slate-800/80">
-                  <div className="flex items-center space-x-1.5">
-                    <button
-                      onClick={() => handlePageChange(1)}
-                      disabled={currentPage === 1}
-                      className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold transition border border-slate-800 ${
-                        currentPage === 1
-                          ? 'text-slate-600 border-transparent cursor-not-allowed'
-                          : 'text-slate-300 hover:bg-slate-800 hover:text-amber-400 cursor-pointer'
-                      }`}
-                      title="First Page"
-                    >
-                      <ChevronsLeft className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">First</span>
-                    </button>
-
-                    <button
-                      onClick={() => handlePageChange(currentPage - 1)}
-                      disabled={currentPage === 1}
-                      className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition border border-slate-800 ${
-                        currentPage === 1
-                          ? 'text-slate-600 border-transparent cursor-not-allowed'
-                          : 'text-slate-300 hover:bg-slate-800 hover:text-amber-400 cursor-pointer'
-                      }`}
-                      title="Previous Page"
-                    >
-                      <ChevronLeft className="w-3.5 h-3.5" />
-                      <span>Prev</span>
-                    </button>
-                  </div>
-
-                  <div className="text-xs text-slate-400 font-medium">
-                    Showing <strong className="text-slate-200">{((currentPage - 1) * PAGE_SIZE + 1).toLocaleString()}</strong> -{' '}
-                    <strong className="text-slate-200">{Math.min(currentPage * PAGE_SIZE, totalVerses).toLocaleString()}</strong>
-                  </div>
-
-                  <div className="flex items-center space-x-1.5">
-                    <button
-                      onClick={() => handlePageChange(currentPage + 1)}
-                      disabled={currentPage === totalPages}
-                      className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition border border-slate-800 ${
-                        currentPage === totalPages
-                          ? 'text-slate-600 border-transparent cursor-not-allowed'
-                          : 'text-slate-300 hover:bg-slate-800 hover:text-amber-400 cursor-pointer'
-                      }`}
-                      title="Next Page"
-                    >
-                      <span>Next</span>
-                      <ChevronRight className="w-3.5 h-3.5" />
-                    </button>
-
-                    <button
-                      onClick={() => handlePageChange(totalPages)}
-                      disabled={currentPage === totalPages}
-                      className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold transition border border-slate-800 ${
-                        currentPage === totalPages
-                          ? 'text-slate-600 border-transparent cursor-not-allowed'
-                          : 'text-slate-300 hover:bg-slate-800 hover:text-amber-400 cursor-pointer'
-                      }`}
-                      title="Last Page"
-                    >
-                      <span className="hidden sm:inline">Last</span>
-                      <ChevronsRight className="w-3.5 h-3.5" />
-                    </button>
-                  </div>
-                </div>
-
               </div>
             </div>
           )}

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 interface ChapterScrubberProps {
@@ -24,12 +24,37 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
 }) => {
   const [draftChapter, setDraftChapter] = useState<number>(currentChapter);
   const [isDragging, setIsDragging] = useState(false);
+  const draftChapterRef = useRef<number>(currentChapter);
 
   useEffect(() => {
     if (!isDragging) {
       setDraftChapter(currentChapter);
+      draftChapterRef.current = currentChapter;
     }
   }, [currentChapter, isDragging]);
+
+  const commitChapter = useCallback(() => {
+    setIsDragging(false);
+    if (draftChapterRef.current !== currentChapter) {
+      onSelectChapter(draftChapterRef.current);
+    }
+  }, [currentChapter, onSelectChapter]);
+
+  // Ensure pointer/touch release outside the 24px track always commits and resets isDragging
+  useEffect(() => {
+    if (!isDragging) return;
+    const handleGlobalRelease = () => commitChapter();
+    window.addEventListener('pointerup', handleGlobalRelease);
+    window.addEventListener('pointercancel', handleGlobalRelease);
+    window.addEventListener('touchend', handleGlobalRelease);
+    window.addEventListener('touchcancel', handleGlobalRelease);
+    return () => {
+      window.removeEventListener('pointerup', handleGlobalRelease);
+      window.removeEventListener('pointercancel', handleGlobalRelease);
+      window.removeEventListener('touchend', handleGlobalRelease);
+      window.removeEventListener('touchcancel', handleGlobalRelease);
+    };
+  }, [isDragging, commitChapter]);
 
   if (totalChapters <= 1 && !hasPrev && !hasNext) {
     return null;
@@ -39,13 +64,6 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
   const percent = totalChapters > 1
     ? ((displayChapter - 1) / (totalChapters - 1)) * 100
     : 0;
-
-  const commitChapter = () => {
-    setIsDragging(false);
-    if (draftChapter !== currentChapter) {
-      onSelectChapter(draftChapter);
-    }
-  };
 
   return (
     <div className="flex items-center gap-2 sm:gap-3 w-full select-none">
@@ -105,10 +123,19 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
             onChange={(e) => {
               const val = Number(e.target.value);
               setDraftChapter(val);
+              draftChapterRef.current = val;
+              // Keyboard arrows / accessibility changes happen without pointer drag -> commit immediately
+              if (!isDragging && val !== currentChapter) {
+                onSelectChapter(val);
+              }
             }}
             onPointerUp={commitChapter}
+            onPointerCancel={commitChapter}
             onTouchEnd={commitChapter}
-            onKeyUp={commitChapter}
+            onTouchCancel={commitChapter}
+            onBlur={() => {
+              if (isDragging) commitChapter();
+            }}
             className="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10 m-0"
           />
         )}

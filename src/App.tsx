@@ -40,7 +40,6 @@ import { BookNavigator } from './components/BookNavigator';
 import { LibraryModal } from './components/LibraryModal';
 import { JsonImporterModal } from './components/JsonImporterModal';
 import { StudyDrawer } from './components/StudyDrawer';
-import { VersesStreamDrawer } from './components/VersesStreamDrawer';
 import { SwipeableBottomSheet } from './components/SwipeableBottomSheet';
 import {
   getAllTranslations,
@@ -1602,55 +1601,52 @@ export function App() {
               />
             ) : null;
 
-          const renderLexiconContent = () =>
-            studyLayoutOrientation === 'concordance-first' ? (
-              <VersesStreamDrawer
-                strongsId={selectedStrongsEntry?.number || ''}
-                selectedWord={selectedWord}
-                verses={currentStrongsVerses}
-                onSelectVerse={(v) => handleSelectVerseFromSearch(v, false)}
-                onFlipBackToScriptureFirst={() => setStudyLayoutOrientation('scripture-first')}
-                onClose={() => setIsStudyDrawerOpen(false)}
-              />
-            ) : (
-              <StudyDrawer
-                entry={selectedStrongsEntry}
-                selectedWord={selectedWord}
-                onClose={() => setIsStudyDrawerOpen(false)}
-                onSearchStrongs={handleSearchStrongs}
-                onSelectRelatedStrongs={handleSelectRelatedStrongs}
-                onFlipToConcordanceFirst={() => setStudyLayoutOrientation('concordance-first')}
-                canGoBack={historyIndex > 0}
-                canGoForward={historyIndex < historyStack.length - 1}
-                onHistoryBack={handleLexiconHistoryBack}
-                onHistoryForward={handleLexiconHistoryForward}
-                activeTab={studyDrawerTab}
-                onTabChange={setStudyDrawerTab}
-                currentVerseReference={selectedVerseRef}
-                currentVerseText={selectedVerseText}
-                egwComments={currentEgwComments}
-                otherWordEntries={otherWordEntries}
-                searchResult={searchResult}
-                searchRawQuery={submittedQuery}
-                searchPage={searchPage}
-                onSearchPageChange={(page) => {
-                  setSearchPage(page);
-                  pendingSearchScrollTopRef.current = 0;
-                }}
-                searchRootFilter={searchRootFilter}
-                onSearchRootFilterChange={setSearchRootFilter}
-                strongsLexicon={strongsLexicon}
-                onSelectVerseFromSearch={(v) => handleSelectVerseFromSearch(v, true)}
-                onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
-                  setPrimaryFocus('egw');
-                  setActiveEgwBook({
-                    bookAbbrev,
-                    chapterNumber,
-                    pageRef,
-                  });
-                }}
-              />
-            );
+          const renderLexiconContent = () => (
+            <StudyDrawer
+              entry={selectedStrongsEntry}
+              selectedWord={selectedWord}
+              onClose={() => setIsStudyDrawerOpen(false)}
+              onSearchStrongs={handleSearchStrongs}
+              onSelectRelatedStrongs={handleSelectRelatedStrongs}
+              isConcordanceView={studyLayoutOrientation === 'concordance-first'}
+              onToggleConcordanceView={() =>
+                setStudyLayoutOrientation((prev) =>
+                  prev === 'concordance-first' ? 'scripture-first' : 'concordance-first'
+                )
+              }
+              concordanceVerses={currentStrongsVerses}
+              onSelectVerseFromConcordance={(v) => handleSelectVerseFromSearch(v, false)}
+              canGoBack={historyIndex > 0}
+              canGoForward={historyIndex < historyStack.length - 1}
+              onHistoryBack={handleLexiconHistoryBack}
+              onHistoryForward={handleLexiconHistoryForward}
+              activeTab={studyDrawerTab}
+              onTabChange={setStudyDrawerTab}
+              currentVerseReference={selectedVerseRef}
+              currentVerseText={selectedVerseText}
+              egwComments={currentEgwComments}
+              otherWordEntries={otherWordEntries}
+              searchResult={searchResult}
+              searchRawQuery={submittedQuery}
+              searchPage={searchPage}
+              onSearchPageChange={(page) => {
+                setSearchPage(page);
+                pendingSearchScrollTopRef.current = 0;
+              }}
+              searchRootFilter={searchRootFilter}
+              onSearchRootFilterChange={setSearchRootFilter}
+              strongsLexicon={strongsLexicon}
+              onSelectVerseFromSearch={(v) => handleSelectVerseFromSearch(v, true)}
+              onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
+                setPrimaryFocus('egw');
+                setActiveEgwBook({
+                  bookAbbrev,
+                  chapterNumber,
+                  pageRef,
+                });
+              }}
+            />
+          );
 
           return (
             <>
@@ -1828,67 +1824,63 @@ export function App() {
         hideAbove={activeEgwBook ? 'xl' : 'md'}
         onClose={() => setIsStudyDrawerOpen(false)}
       >
-        {studyLayoutOrientation === 'concordance-first' ? (
-          <VersesStreamDrawer
-            strongsId={selectedStrongsEntry?.number || ''}
-            selectedWord={selectedWord}
-            verses={currentStrongsVerses}
-            onSelectVerse={(v) => {
-              handleSelectVerseFromSearch(v, false);
-              setIsStudyDrawerOpen(false);
-            }}
-            onFlipBackToScriptureFirst={() => setStudyLayoutOrientation('scripture-first')}
-            onClose={() => setIsStudyDrawerOpen(false)}
-          />
-        ) : (
-          <StudyDrawer
-            entry={selectedStrongsEntry}
-            selectedWord={selectedWord}
-            onClose={() => setIsStudyDrawerOpen(false)}
-            onSearchStrongs={(id) => {
-              handleSearchStrongs(id);
-              setIsStudyDrawerOpen(false);
-            }}
-            onSelectRelatedStrongs={handleSelectRelatedStrongs}
-            onFlipToConcordanceFirst={() => setStudyLayoutOrientation('concordance-first')}
-            canGoBack={historyIndex > 0}
-            canGoForward={historyIndex < historyStack.length - 1}
-            onHistoryBack={handleLexiconHistoryBack}
-            onHistoryForward={handleLexiconHistoryForward}
-            activeTab={studyDrawerTab}
-            onTabChange={setStudyDrawerTab}
-            currentVerseReference={selectedVerseRef}
-            currentVerseText={selectedVerseText}
-            egwComments={currentEgwComments}
-            otherWordEntries={otherWordEntries}
-            directEgwChapterTarget={directEgwTarget}
-            onClearDirectEgwChapterTarget={() => setDirectEgwTarget(null)}
-            searchResult={searchResult}
-            searchRawQuery={submittedQuery}
-            searchPage={searchPage}
-            onSearchPageChange={(page) => {
-              setSearchPage(page);
-              pendingSearchScrollTopRef.current = 0;
-            }}
-            searchRootFilter={searchRootFilter}
-            onSearchRootFilterChange={setSearchRootFilter}
-            strongsLexicon={strongsLexicon}
-            onSelectVerseFromSearch={(v) => {
-              handleSelectVerseFromSearch(v, false);
-              setIsStudyDrawerOpen(false);
-            }}
-            onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
-              setPrimaryFocus('egw');
-              setActiveEgwBook({
-                bookAbbrev,
-                chapterNumber,
-                pageRef,
-              });
-              setViewMode('egw-book');
-              setIsStudyDrawerOpen(false);
-            }}
-          />
-        )}
+        <StudyDrawer
+          entry={selectedStrongsEntry}
+          selectedWord={selectedWord}
+          onClose={() => setIsStudyDrawerOpen(false)}
+          onSearchStrongs={(id) => {
+            handleSearchStrongs(id);
+            setIsStudyDrawerOpen(false);
+          }}
+          onSelectRelatedStrongs={handleSelectRelatedStrongs}
+          isConcordanceView={studyLayoutOrientation === 'concordance-first'}
+          onToggleConcordanceView={() =>
+            setStudyLayoutOrientation((prev) =>
+              prev === 'concordance-first' ? 'scripture-first' : 'concordance-first'
+            )
+          }
+          concordanceVerses={currentStrongsVerses}
+          onSelectVerseFromConcordance={(v) => {
+            handleSelectVerseFromSearch(v, false);
+            setIsStudyDrawerOpen(false);
+          }}
+          canGoBack={historyIndex > 0}
+          canGoForward={historyIndex < historyStack.length - 1}
+          onHistoryBack={handleLexiconHistoryBack}
+          onHistoryForward={handleLexiconHistoryForward}
+          activeTab={studyDrawerTab}
+          onTabChange={setStudyDrawerTab}
+          currentVerseReference={selectedVerseRef}
+          currentVerseText={selectedVerseText}
+          egwComments={currentEgwComments}
+          otherWordEntries={otherWordEntries}
+          directEgwChapterTarget={directEgwTarget}
+          onClearDirectEgwChapterTarget={() => setDirectEgwTarget(null)}
+          searchResult={searchResult}
+          searchRawQuery={submittedQuery}
+          searchPage={searchPage}
+          onSearchPageChange={(page) => {
+            setSearchPage(page);
+            pendingSearchScrollTopRef.current = 0;
+          }}
+          searchRootFilter={searchRootFilter}
+          onSearchRootFilterChange={setSearchRootFilter}
+          strongsLexicon={strongsLexicon}
+          onSelectVerseFromSearch={(v) => {
+            handleSelectVerseFromSearch(v, false);
+            setIsStudyDrawerOpen(false);
+          }}
+          onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
+            setPrimaryFocus('egw');
+            setActiveEgwBook({
+              bookAbbrev,
+              chapterNumber,
+              pageRef,
+            });
+            setViewMode('egw-book');
+            setIsStudyDrawerOpen(false);
+          }}
+        />
       </SwipeableBottomSheet>
 
       {/* Book & Chapter Modal Navigator */}

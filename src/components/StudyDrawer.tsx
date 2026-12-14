@@ -8,6 +8,7 @@ import { LexiconBody } from './LexiconBody';
 import { EgwNotesBody } from './EgwNotesBody';
 import { EgwChapterReader } from './EgwChapterReader';
 import { SearchResultsView } from './SearchResultsView';
+import { VersesStreamDrawer } from './VersesStreamDrawer';
 
 interface StudyDrawerProps {
   entry: StrongsEntry | null;
@@ -15,7 +16,10 @@ interface StudyDrawerProps {
   onClose: () => void;
   onSearchStrongs: (strongsId: string) => void;
   onSelectRelatedStrongs: (strongsId: string) => void;
-  onFlipToConcordanceFirst?: () => void;
+  isConcordanceView?: boolean;
+  onToggleConcordanceView?: () => void;
+  concordanceVerses?: FlatVerse[];
+  onSelectVerseFromConcordance?: (verse: FlatVerse) => void;
   canGoBack?: boolean;
   canGoForward?: boolean;
   onHistoryBack?: () => void;
@@ -51,7 +55,10 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   onClose,
   onSearchStrongs,
   onSelectRelatedStrongs,
-  onFlipToConcordanceFirst,
+  isConcordanceView = false,
+  onToggleConcordanceView,
+  concordanceVerses = [],
+  onSelectVerseFromConcordance,
   canGoBack = false,
   canGoForward = false,
   onHistoryBack,
@@ -257,20 +264,9 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
         </div>
 
         <div className="flex items-center space-x-2">
-          {activeTab === 'strongs' && onFlipToConcordanceFirst && (
-            <button
-              onClick={onFlipToConcordanceFirst}
-              className="flex items-center space-x-1.5 px-2.5 py-1 text-xs bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 rounded-lg transition border border-slate-700 cursor-pointer shadow-xs mr-1"
-              title="Flip layout: Concordance on Left, Verses on Right"
-            >
-              <ArrowRightLeft className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Flip to Concordance</span>
-            </button>
-          )}
-
           <button
             onClick={onClose}
-            className="hidden md:inline-flex text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition"
+            className="hidden md:inline-flex text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition cursor-pointer"
             title="Close panel"
           >
             <X className="w-5 h-5" />
@@ -278,23 +274,72 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
         </div>
       </div>
 
-      {/* Segmented 3-Tab Switcher (Lexicon | EGW Notes | Search) */}
+      {/* Segmented 3-Tab Switcher (Lexicon [split w/ Concordance] | EGW Notes | Search) */}
       <div className="px-3 sm:px-4 pt-1.5 pb-1.5 border-b border-slate-800/80 bg-slate-900/90">
         <div className="grid grid-cols-3 p-1 bg-slate-950/80 rounded-xl border border-slate-800 gap-0.5">
-          <button
-            onClick={() => {
-              setReadingChapterTarget(null);
-              onTabChange?.('strongs');
-            }}
-            className={`flex items-center justify-center space-x-1.5 py-1.5 px-2 rounded-lg text-xs font-bold transition cursor-pointer ${
+          <div
+            className={`flex items-stretch rounded-lg overflow-hidden transition ${
               activeTab === 'strongs'
-                ? 'bg-amber-500 text-slate-950 shadow-md font-extrabold'
-                : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/40'
+                ? 'bg-amber-500 text-slate-950 shadow-md'
+                : 'text-slate-400 hover:bg-slate-800/40'
             }`}
           >
-            <BookOpen className="w-3.5 h-3.5 shrink-0" />
-            <span className="truncate">Lexicon</span>
-          </button>
+            <button
+              onClick={() => {
+                setReadingChapterTarget(null);
+                onTabChange?.('strongs');
+                if (isConcordanceView) {
+                  onToggleConcordanceView?.();
+                }
+              }}
+              className={`flex-1 flex items-center justify-center space-x-1.5 py-1.5 px-2 text-xs transition cursor-pointer min-w-0 ${
+                activeTab === 'strongs'
+                  ? !isConcordanceView
+                    ? 'font-extrabold'
+                    : 'font-bold opacity-80 hover:opacity-100'
+                  : 'font-bold hover:text-slate-200'
+              }`}
+              title="Strong's Lexicon definition"
+            >
+              <BookOpen className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">Lexicon</span>
+            </button>
+            {onToggleConcordanceView && (
+              <>
+                <div
+                  className={`w-px my-1 ${
+                    activeTab === 'strongs' ? 'bg-slate-950/25' : 'bg-slate-700/80'
+                  }`}
+                />
+                <button
+                  onClick={() => {
+                    setReadingChapterTarget(null);
+                    if (activeTab !== 'strongs') {
+                      onTabChange?.('strongs');
+                      if (!isConcordanceView) onToggleConcordanceView();
+                    } else {
+                      onToggleConcordanceView();
+                    }
+                  }}
+                  className={`px-2 flex items-center justify-center transition cursor-pointer shrink-0 ${
+                    activeTab === 'strongs' && isConcordanceView
+                      ? 'bg-amber-300 text-slate-950'
+                      : activeTab === 'strongs'
+                      ? 'bg-amber-400/50 hover:bg-amber-300 text-slate-950'
+                      : 'hover:bg-slate-700/70 hover:text-amber-300'
+                  }`}
+                  title={
+                    isConcordanceView
+                      ? 'Switch back to Lexicon definition'
+                      : 'Flip to Concordance verses'
+                  }
+                  aria-label="Toggle Concordance verses"
+                >
+                  <ArrowRightLeft className="w-3.5 h-3.5" />
+                </button>
+              </>
+            )}
+          </div>
 
           <button
             onClick={() => onTabChange?.('egw')}
@@ -337,6 +382,14 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                 Click on any tagged word in the Scripture to dive into its original Hebrew/Greek root, pronunciation, Strong's definition, and occurrences.
               </p>
             </div>
+          ) : isConcordanceView ? (
+            <VersesStreamDrawer
+              strongsId={entry.number}
+              selectedWord={selectedWord}
+              verses={concordanceVerses}
+              onSelectVerse={(v) => onSelectVerseFromConcordance?.(v)}
+              embedded
+            />
           ) : (
             <>
               {/* Main Lexicon Card with Touch Bible Table Structure */}

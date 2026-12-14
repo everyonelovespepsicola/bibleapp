@@ -5,6 +5,7 @@ import {
   Copy,
   BookOpen,
   ArrowRightLeft,
+  X,
 } from 'lucide-react';
 import { ChapterScrubber } from './ChapterScrubber';
 
@@ -13,8 +14,9 @@ interface VersesStreamDrawerProps {
   selectedWord: string;
   verses: FlatVerse[];
   onSelectVerse: (verse: FlatVerse) => void;
-  onFlipBackToScriptureFirst: () => void;
+  onFlipBackToScriptureFirst?: () => void;
   onClose?: () => void;
+  embedded?: boolean;
 }
 
 const PAGE_SIZE = 50; // Snappy side-drawer pagination
@@ -25,6 +27,8 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   verses,
   onSelectVerse,
   onFlipBackToScriptureFirst,
+  onClose,
+  embedded = false,
 }) => {
   const [rawCurrentPage, setCurrentPage] = useState(1);
 
@@ -35,6 +39,11 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   const totalVerses = verses.length;
   const totalPages = Math.max(1, Math.ceil(totalVerses / PAGE_SIZE));
   const currentPage = Math.max(1, Math.min(totalPages, rawCurrentPage));
+  const [pageInput, setPageInput] = useState<string>(String(currentPage));
+
+  useEffect(() => {
+    setPageInput(String(currentPage));
+  }, [currentPage]);
 
   const paginatedVerses = useMemo(() => {
     const start = (currentPage - 1) * PAGE_SIZE;
@@ -52,9 +61,15 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   };
 
   return (
-    <div className="h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl">
+    <div className={embedded ? 'flex flex-col space-y-3' : 'h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl'}>
       {/* Header */}
-      <div className="sticky top-0 z-10 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-5 py-4 border-b border-slate-800 flex items-center justify-between">
+      <div
+        className={
+          embedded
+            ? 'px-1 pb-2 border-b border-slate-800/80 flex items-center justify-between'
+            : 'sticky top-0 z-10 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-5 py-4 border-b border-slate-800 flex items-center justify-between'
+        }
+      >
         <div>
           <div className="flex items-center space-x-2">
             <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${
@@ -81,19 +96,31 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
           >
             <Copy className="w-4 h-4" />
           </button>
-          <button
-            onClick={onFlipBackToScriptureFirst}
-            className="flex items-center space-x-1 px-2.5 py-1 text-xs bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 rounded-lg transition border border-slate-700"
-            title="Flip back to Scripture on Left, Lexicon on Right"
-          >
-            <ArrowRightLeft className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Flip Back</span>
-          </button>
+          {!embedded && onFlipBackToScriptureFirst && (
+            <button
+              onClick={onFlipBackToScriptureFirst}
+              className="flex items-center space-x-1 px-2.5 py-1 text-xs bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 rounded-lg transition border border-slate-700 cursor-pointer"
+              title="Flip back to Scripture on Left, Lexicon on Right"
+            >
+              <ArrowRightLeft className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Flip Back</span>
+            </button>
+          )}
+          {!embedded && onClose && (
+            <button
+              onClick={onClose}
+              className="hidden md:inline-flex text-slate-400 hover:text-slate-200 p-1.5 rounded-lg hover:bg-slate-800 transition cursor-pointer"
+              title="Close panel"
+              aria-label="Close panel"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          )}
         </div>
       </div>
 
       {/* Verses Scroll Stream */}
-      <div className="flex-1 overflow-y-auto p-4 space-y-3">
+      <div className={embedded ? 'space-y-3' : 'flex-1 overflow-y-auto p-4 space-y-3'}>
         {totalVerses === 0 ? (
           <div className="text-center py-12 text-slate-500 text-xs">
             <BookOpen className="w-8 h-8 mx-auto mb-2 opacity-50" />
@@ -141,7 +168,13 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
 
       {/* Pagination Controls with Blended Fast-Scrub Slider */}
       {totalPages > 1 && (
-        <div className="p-3.5 bg-slate-950/90 border-t border-slate-800 space-y-2">
+        <div
+          className={
+            embedded
+              ? 'p-3.5 bg-slate-950/90 border border-slate-800 rounded-2xl space-y-2'
+              : 'p-3.5 bg-slate-950/90 border-t border-slate-800 space-y-2'
+          }
+        >
           <ChapterScrubber
             currentChapter={currentPage}
             totalChapters={totalPages}
@@ -157,14 +190,41 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
             <div className="flex items-center space-x-1">
               <span>Page</span>
               <input
-                type="number"
-                min={1}
-                max={totalPages}
-                value={currentPage}
+                type="text"
+                inputMode="numeric"
+                aria-label="Jump to page"
+                value={pageInput}
                 onChange={(e) => {
-                  const val = parseInt(e.target.value, 10);
+                  const raw = e.target.value.replace(/[^0-9]/g, '');
+                  setPageInput(raw);
+                  if (raw) {
+                    const val = parseInt(raw, 10);
+                    if (!isNaN(val) && val >= 1 && val <= totalPages) {
+                      setCurrentPage(val);
+                    }
+                  }
+                }}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    const val = parseInt(pageInput, 10);
+                    if (!isNaN(val)) {
+                      const clamped = Math.max(1, Math.min(totalPages, val));
+                      setCurrentPage(clamped);
+                      setPageInput(String(clamped));
+                    } else {
+                      setPageInput(String(currentPage));
+                    }
+                    e.currentTarget.blur();
+                  }
+                }}
+                onBlur={() => {
+                  const val = parseInt(pageInput, 10);
                   if (!isNaN(val)) {
-                    setCurrentPage(Math.max(1, Math.min(totalPages, val)));
+                    const clamped = Math.max(1, Math.min(totalPages, val));
+                    setCurrentPage(clamped);
+                    setPageInput(String(clamped));
+                  } else {
+                    setPageInput(String(currentPage));
                   }
                 }}
                 className="w-12 px-1 py-0.5 bg-slate-800 border border-slate-700 rounded text-center text-amber-400 font-bold text-xs"

@@ -90,19 +90,19 @@ MEDIUM SEVERITY
     File: src/components/SearchResultsView.tsx:195-216, 308-315
     Details: Button shows filtered count (`displayedVerses.length`) but copies unfiltered `result.verses`.
 
-[ ] 21. Strong's roots breakdown drops stacked tags & splits apostrophe/hyphenated words
+[x] 21. Strong's roots breakdown drops stacked tags & splits apostrophe/hyphenated words
     File: src/components/SearchResultsView.tsx:111
     Details: Regex only captures the first `[H/G]` tag per word and splits on punctuation.
 
-[ ] 22. Chapter scrubber gets stuck if pointer released outside track & blocks keyboard input
+[x] 22. Chapter scrubber gets stuck if pointer released outside track & blocks keyboard input
     File: src/components/ChapterScrubber.tsx:28-32, 96-114
     Details: No pointer capture / window pointerup / pointercancel; ArrowLeft/ArrowRight changes are overwritten by `useEffect`.
 
-[ ] 23. Page-jump <input type="number"> cannot be backspaced/cleared to type a new page
+[x] 23. Page-jump <input type="number"> cannot be backspaced/cleared to type a new page
     File: src/components/SearchResultsView.tsx:581-591; src/components/VersesStreamDrawer.tsx:157-169
     Details: Direct numeric binding ignores `NaN` on empty input, snapping the old digit back immediately.
 
-[ ] 24. Unused onClose prop in VersesStreamDrawer (no close button in Concordance-First mode)
+[x] 24. Unused onClose prop in VersesStreamDrawer (no close button in Concordance-First mode)
     File: src/components/VersesStreamDrawer.tsx:17-28
     Details: `onClose` is passed from `App.tsx` but never destructured or rendered.
 
