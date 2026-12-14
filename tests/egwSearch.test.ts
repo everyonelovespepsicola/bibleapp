@@ -60,5 +60,12 @@ describe('searchEgwCommentsInIndex', () => {
 
     const psalm23 = getEgwCommentsForVerseInIndex(raw, 'Psalms 23:1');
     expect(psalm23.length).toBeGreaterThan(0);
+
+    // Enriches raw abbreviation sourceBook ("1SG") and placeholder year (1900) from egwBookMeta.json
+    const mark16 = getEgwCommentsForVerseInIndex(raw, 'Mark 16:15');
+    const sg1 = mark16.find((c) => c.sourceAbbrev === '1SG');
+    expect(sg1).toBeDefined();
+    expect(sg1?.sourceBook).toBe('Spiritual Gifts, Vol. 1');
+    expect(sg1?.year).toBe(1858);
   });
 });

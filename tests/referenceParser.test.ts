@@ -103,4 +103,43 @@ describe('parseMultipleReferences', () => {
       endVerse: 16,
     });
   });
+
+  it('parses spaced numbered-book abbreviations and dotted abbreviations', () => {
+    expect(parseVerseReference('1 Jn 4:8')).toMatchObject({
+      bookName: '1 John',
+      chapter: 4,
+      startVerse: 8,
+      endVerse: 8,
+    });
+    expect(parseVerseReference('1 Kgs 18:21')).toMatchObject({
+      bookName: '1 Kings',
+      chapter: 18,
+      startVerse: 21,
+      endVerse: 21,
+    });
+    expect(parseVerseReference('2 Chr 7:14')).toMatchObject({
+      bookName: '2 Chronicles',
+      chapter: 7,
+      startVerse: 14,
+      endVerse: 14,
+    });
+    expect(parseVerseReference('Gen. 1:1')).toMatchObject({
+      bookName: 'Genesis',
+      chapter: 1,
+      startVerse: 1,
+      endVerse: 1,
+    });
+    expect(parseVerseReference('Matt. 5:3')).toMatchObject({
+      bookName: 'Matthew',
+      chapter: 5,
+      startVerse: 3,
+      endVerse: 3,
+    });
+    expect(parseVerseReference('1 Cor. 13:4')).toMatchObject({
+      bookName: '1 Corinthians',
+      chapter: 13,
+      startVerse: 4,
+      endVerse: 4,
+    });
+  });
 });

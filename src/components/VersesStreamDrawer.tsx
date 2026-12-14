@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import type { FlatVerse } from '../types/bible';
-import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
+import { renderFormattedText, copyRichScripture, copyGroupedScriptures } from '../utils/clipboard';
 import {
   Copy,
   BookOpen,
@@ -48,10 +48,7 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   };
 
   const copyAll = async () => {
-    await copyRichScripture(
-      `All Verses with Strong's ${strongsId} (${selectedWord})`,
-      verses.map((v) => ({ verse: v.verse, text: v.text }))
-    );
+    await copyGroupedScriptures(verses);
   };
 
   return (

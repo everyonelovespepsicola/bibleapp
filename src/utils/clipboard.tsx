@@ -157,3 +157,85 @@ export async function copyRichScripture(
     await navigator.clipboard.writeText(plain);
   }
 }
+
+export interface GroupedVerseInput {
+  bookName: string;
+  chapter: number;
+  verse: number;
+  text: string;
+}
+
+/**
+ * Groups consecutive verses from the same book and chapter together and formats
+ * each group with its own reference header (e.g. "Mark 1:1-4" or "1 John 4:8").
+ */
+export function buildGroupedScriptureClipboard(
+  verses: GroupedVerseInput[]
+): { html: string; plain: string } {
+  const groups: GroupedVerseInput[][] = [];
+
+  for (const v of verses) {
+    const currentGroup = groups[groups.length - 1];
+    const prev = currentGroup?.[currentGroup.length - 1];
+    if (
+      prev &&
+      prev.bookName === v.bookName &&
+      prev.chapter === v.chapter &&
+      v.verse === prev.verse + 1
+    ) {
+      currentGroup.push(v);
+    } else {
+      groups.push([v]);
+    }
+  }
+
+  let html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;">`;
+  const plainBlocks: string[] = [];
+
+  for (const group of groups) {
+    const first = group[0];
+    const last = group[group.length - 1];
+    const header =
+      group.length === 1
+        ? `${first.bookName} ${first.chapter}:${first.verse}`
+        : `${first.bookName} ${first.chapter}:${first.verse}-${last.verse}`;
+
+    const groupHtml = group
+      .map(
+        (v) =>
+          `<sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${toHtmlFormatted(v.text)}`
+      )
+      .join(' ');
+    const groupPlain = group
+      .map((v) => `${v.verse} ${toCleanPlainText(v.text)}`)
+      .join(' ');
+
+    html += `<p style="margin-bottom: 10pt;"><b style="color: #b45309;">${escapeHtml(header)}</b> ${groupHtml}</p>`;
+    plainBlocks.push(`${header} ${groupPlain}`);
+  }
+
+  html += `</div>`;
+  return { html, plain: plainBlocks.join('\n\n') };
+}
+
+export async function copyGroupedScriptures(verses: GroupedVerseInput[]): Promise<void> {
+  if (verses.length === 0) return;
+  const { html, plain } = buildGroupedScriptureClipboard(verses);
+
+  try {
+    if (navigator.clipboard && window.ClipboardItem) {
+      const blobHtml = new Blob([html], { type: 'text/html' });
+      const blobText = new Blob([plain], { type: 'text/plain' });
+      const item = new ClipboardItem({
+        'text/html': blobHtml,
+        'text/plain': blobText,
+      });
+      await navigator.clipboard.write([item]);
+    } else {
+      await navigator.clipboard.writeText(plain);
+    }
+  } catch (err) {
+    console.warn('ClipboardItem not supported or denied, falling back to writeText:', err);
+    await navigator.clipboard.writeText(plain);
+  }
+}

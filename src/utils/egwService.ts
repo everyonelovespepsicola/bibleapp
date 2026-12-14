@@ -305,25 +305,33 @@ export function getEgwCommentsForVerseInIndex(
       if (matchesVerseOrRange(normalizeRef(key), norm)) {
         for (let idx = 0; idx < (entries || []).length; idx++) {
           const item: any = entries[idx];
-          const comment: EgwComment = item.paragraphText
-            ? (item as EgwComment)
-            : (() => {
-                const meta = EGW_BOOK_META[item.book?.toLowerCase()] || {
-                  title: item.book?.toUpperCase() || 'Ellen G. White',
-                  abbrev: item.book?.toUpperCase() || 'EGW',
-                  year: 1890,
-                };
-                return {
-                  id: `${item.book}-${item.refcode || idx}`,
-                  sourceBook: meta.title,
-                  sourceAbbrev: meta.abbrev,
-                  year: meta.year,
-                  pageRef: item.refcode || '',
-                  paragraphText: item.text || item.excerpt || '',
-                  targetVerses: [reference],
-                  chapterNumber: 1, // Fallback, resolved accurately by pageRef
-                };
-              })();
+          const rawBookKey = String(item.sourceAbbrev || item.book || '').trim();
+          const meta = EGW_BOOK_META[rawBookKey.toLowerCase()];
+          const sourceAbbrev = meta?.abbrev || rawBookKey.toUpperCase() || 'EGW';
+          const sourceBook =
+            meta?.title ||
+            (item.sourceBook && item.sourceBook !== sourceAbbrev ? item.sourceBook : undefined) ||
+            item.sourceBook ||
+            sourceAbbrev ||
+            'Ellen G. White';
+          const year = meta?.year ?? item.year ?? 1890;
+          const comment: EgwComment = {
+            id: item.id || `${rawBookKey.toLowerCase()}-${item.pageRef || item.refcode || idx}`,
+            sourceBook,
+            sourceAbbrev,
+            year,
+            pageRef: String(item.pageRef || item.refcode || '').trim(),
+            paragraphText: item.paragraphText || item.text || item.excerpt || '',
+            targetVerses:
+              Array.isArray(item.targetVerses) && item.targetVerses.length > 0
+                ? item.targetVerses
+                : [reference],
+            chapterNumber:
+              typeof item.chapterNumber === 'number' && item.chapterNumber > 0
+                ? item.chapterNumber
+                : 1,
+            chapterTitle: item.chapterTitle,
+          };
 
           if (!seenIds.has(comment.id)) {
             seenIds.add(comment.id);

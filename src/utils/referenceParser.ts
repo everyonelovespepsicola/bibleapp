@@ -21,7 +21,7 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
 
   // 1. Standard pattern: Book name followed by chapter : or space verse (- verse)
   // e.g. "mat 13 12", "mat 13:12", "1 cor 13 4-8"
-  const verseRangeRegex = /^\s*([0-9]?\s*[a-zA-Z\s]+?)\s*(\d+)[\s:]+(\d+)(?:\s*[-–—]\s*(\d+))?\s*$/i;
+  const verseRangeRegex = /^\s*([0-9]?\s*[a-zA-Z.\s]+?)\s*(\d+)[\s:]+(\d+)(?:\s*[-–—]\s*(\d+))?\s*$/i;
   const match = trimmed.match(verseRangeRegex);
 
   if (match) {
@@ -44,7 +44,7 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
 
   // 2. Chapter-only pattern: e.g. "john 3", "john 14", "psalm 23", "psalm 119"
   // Checked before fused shorthand so valid chapter numbers (>= 10) are not misparsed as chapter:verse.
-  const chapterOnlyRegex = /^\s*([0-9]?\s*[a-zA-Z\s]+?)\s*(\d+)\s*$/i;
+  const chapterOnlyRegex = /^\s*([0-9]?\s*[a-zA-Z.\s]+?)\s*(\d+)\s*$/i;
   const matchChapter = trimmed.match(chapterOnlyRegex);
   if (matchChapter) {
     const rawBook = matchChapter[1].trim();
@@ -63,7 +63,7 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
 
   // 3. Compact fused pattern without spaces: e.g. "joh 113" -> John 1:13 or "john 316" -> John 3:16
   // Try matching letters followed by contiguous digits when the number exceeds the book's chapter count
-  const fusedRegex = /^\s*([0-9]?\s*[a-zA-Z]+)\s*(\d{2,4})\s*$/i;
+  const fusedRegex = /^\s*([0-9]?\s*[a-zA-Z.]+)\s*(\d{2,4})\s*$/i;
   const matchFused = trimmed.match(fusedRegex);
   if (matchFused) {
     const rawBook = matchFused[1].trim();

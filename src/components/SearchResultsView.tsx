@@ -18,7 +18,7 @@ import {
   ChevronDown,
   ChevronUp,
 } from 'lucide-react';
-import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
+import { renderFormattedText, copyRichScripture, copyGroupedScriptures } from '../utils/clipboard';
 
 interface RootBreakdownItem {
   strongsId: string;
@@ -195,33 +195,11 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   };
 
   const copyAllResults = async () => {
-    let copyTitle = result.title;
-    if (result.type === 'reference' && result.verses.length > 1) {
-      const first = result.verses[0];
-      const isConsecutive = result.verses.every(
-        (v, idx) =>
-          v.bookIndex === first.bookIndex &&
-          v.chapter === first.chapter &&
-          (idx === 0 || v.verse === result.verses[idx - 1].verse + 1)
-      );
-      if (isConsecutive) {
-        const last = result.verses[result.verses.length - 1];
-        const sep = result.verses.length === 2 ? ',' : '-';
-        copyTitle = `${first.bookName} ${first.chapter}:${first.verse}${sep}${last.verse}`;
-      }
-    }
-
-    await copyRichScripture(
-      copyTitle,
-      result.verses.map((v) => ({ verse: v.verse, text: v.text }))
-    );
+    await copyGroupedScriptures(displayedVerses);
   };
 
   const copyCurrentPageResults = async () => {
-    await copyRichScripture(
-      `${result.title} (Page ${currentPage} of ${totalPages})`,
-      paginatedVerses.map((v) => ({ verse: v.verse, text: v.text }))
-    );
+    await copyGroupedScriptures(paginatedVerses);
   };
 
   const handlePageChange = (page: number) => {

@@ -1,5 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { escapeHtml, toHtmlFormatted, toCleanPlainText } from '../src/utils/clipboard';
+import {
+  escapeHtml,
+  toHtmlFormatted,
+  toCleanPlainText,
+  buildGroupedScriptureClipboard,
+} from '../src/utils/clipboard';
 
 describe('clipboard HTML escaping and italics formatting', () => {
   it('escapes HTML special characters in titles and verse text', () => {
@@ -16,5 +21,24 @@ describe('clipboard HTML escaping and italics formatting', () => {
     expect(toCleanPlainText(input)).toBe(
       'And darkness was upon <the> face & it was good.'
     );
+  });
+
+  it('groups consecutive verses into ranges and prefixes each group with its own reference header', () => {
+    const { html, plain } = buildGroupedScriptureClipboard([
+      { bookName: 'Mark', chapter: 1, verse: 1, text: 'The beginning of the gospel.' },
+      { bookName: 'Mark', chapter: 1, verse: 2, text: 'As it *is* written.' },
+      { bookName: '1 John', chapter: 4, verse: 8, text: 'God is love.' },
+      { bookName: 'Genesis', chapter: 1, verse: 1, text: 'In the beginning.' },
+    ]);
+
+    expect(plain).toBe(
+      'Mark 1:1-2 1 The beginning of the gospel. 2 As it is written.\n\n' +
+        '1 John 4:8 8 God is love.\n\n' +
+        'Genesis 1:1 1 In the beginning.'
+    );
+    expect(html).toContain('<b style="color: #b45309;">Mark 1:1-2</b>');
+    expect(html).toContain('<i style="font-style: italic;">is</i>');
+    expect(html).toContain('<b style="color: #b45309;">1 John 4:8</b>');
+    expect(html).toContain('<b style="color: #b45309;">Genesis 1:1</b>');
   });
 });

@@ -79,17 +79,28 @@ export const CANONICAL_BOOKS: BookMeta[] = [
 ];
 
 export function findBookMeta(query: string): BookMeta | null {
-  const clean = query.trim().toLowerCase().replace(/\./g, '');
+  const clean = query.trim().toLowerCase().replace(/\./g, '').replace(/\s+/g, ' ');
   if (!clean) return null;
+  const compact = clean.replace(/\s+/g, '');
 
   for (const book of CANONICAL_BOOKS) {
-    if (book.name.toLowerCase() === clean) return book;
-    if (book.aliases.includes(clean)) return book;
+    const bookLower = book.name.toLowerCase();
+    if (bookLower === clean || bookLower.replace(/\s+/g, '') === compact) return book;
+    if (
+      book.aliases.some(
+        (a) => a === clean || a.replace(/\s+/g, '') === compact
+      )
+    ) {
+      return book;
+    }
   }
 
-  // Prefix match (e.g. "gen" matching "genesis")
+  // Prefix match (e.g. "gen" matching "genesis", "1 cor" matching "1 corinthians")
   for (const book of CANONICAL_BOOKS) {
-    if (book.name.toLowerCase().startsWith(clean)) return book;
+    const bookLower = book.name.toLowerCase();
+    if (bookLower.startsWith(clean) || bookLower.replace(/\s+/g, '').startsWith(compact)) {
+      return book;
+    }
   }
 
   return null;

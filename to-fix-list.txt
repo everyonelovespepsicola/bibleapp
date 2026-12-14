@@ -54,11 +54,11 @@ HIGH SEVERITY (Crashes, Broken Core Flows & Data Mismatches)
 MEDIUM SEVERITY
 ======================================================================
 
-[ ] 12. Spaced numbered-book abbreviations & dotted abbreviations fail parsing
+[x] 12. Spaced numbered-book abbreviations & dotted abbreviations fail parsing
     File: src/utils/books.ts:19-96; src/utils/referenceParser.ts:24-72
     Details: `"1 Jn 4:8"`, `"1 Kgs 18:21"`, `"2 Chr 7:14"`, `"Gen. 1:1"`, `"Matt. 5:3"`, `"1 Cor. 13:4"` all return `null`.
 
-[ ] 13. getEgwCommentsForVerse skips EGW_BOOK_META title/year enrichment for 2,436 index entries
+[x] 13. getEgwCommentsForVerse skips EGW_BOOK_META title/year enrichment for 2,436 index entries
     File: src/utils/egwService.ts:301-320
     Details: Short-circuits when `item.paragraphText` exists, showing raw abbreviations (`"1SG"`, `"2T"`) and placeholder `1900` instead of full book titles/years.
 
@@ -86,7 +86,7 @@ MEDIUM SEVERITY
     File: src/services/db.ts:29-44
     Details: Accesses `(db as any).transaction.objectStore(...)` (throws TypeError, silently caught) instead of using the 4th `transaction` parameter of `upgrade()`.
 
-[ ] 20. Copy All in SearchResultsView ignores active Strong's root filter
+[x] 20. Copy All in SearchResultsView ignores active Strong's root filter
     File: src/components/SearchResultsView.tsx:195-216, 308-315
     Details: Button shows filtered count (`displayedVerses.length`) but copies unfiltered `result.verses`.
 
