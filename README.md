@@ -24,6 +24,7 @@ A high-performance modern Bible study application built with **React 19**, **Typ
 </div>
 
 - **GitHub Repository:** [https://github.com/everyonelovespepsicola/bibleapp](https://github.com/everyonelovespepsicola/bibleapp)
+- **What's New (v0.2.0):** [WHATS_NEW.md](WHATS_NEW.md)
 
 ---
 
@@ -57,19 +58,19 @@ ScriptureFlow also includes a dedicated **Book Reader** (`egw_books_public_domai
 
 ## Features
 
-1. **Exhaustive Strong's Concordance & Lexicon**:
+1. **Exhaustive Strong's Concordance & 3-Tab Companion Panel (`Lexicon | EGW | Search`)**:
    - Interactive Strong's word chips in KJV with strict OT Hebrew (`H1`–`H8674` + prefixes `H8711`–`H8714`) and NT Greek (`G1`–`G5624`) separation.
-   - **Study Drawer**, **Concordance Card View**, and **Verses Stream Drawer** to inspect lemmas, phonetics, definitions, family roots, and every Bible occurrence.
+   - Split header **Lexicon / Panel** button lets you toggle KJV Strong's tags independently from opening the companion panel.
+   - Split **Lexicon (`Lexicon | ⇄`)** tab flips between definitions and Bible occurrences without hiding your **EGW** or **Search** tabs.
 2. **Smart Multi-Reference & Shorthand Search**:
-   - Colon syntax: `John 3:16`, `Gen 1:1-5`, `1 John 1:9`
-   - Space & fused shorthand: `John 3 16`, `mat 13 12`, `joh 113`
-   - Multi-reference queries separated by `;` or newlines: `Gen 1:1; John 3:16; Rom 8:28`
-   - Direct Strong's lookup (`H7965`, `G26`) and full-text keyword search.
+   - Colon, space, dotted, and fused shorthand: `John 3:16`, `Gen. 1:1-5`, `1 Jn 4:8`, `mat 13 12`, `joh 113`, `Psalm 23`.
+   - Multi-reference queries separated by `;`, `,`, spaces, or newlines: `Gen. 1:1; 1 Cor. 13:4-7; Rev. 21:1-4, 22:20`.
+   - Direct Strong's lookup (`H7965`, `G26`) and full-text keyword search docked beside the Bible with Back/Forward history.
 3. **Paragraph vs. Verse-by-Verse Layout**:
    - **Paragraph Mode (Default)**: Natural reading paragraphs with subtle superscript verse numbers and translator-added italics.
-   - **Verses Mode**: Clean line-by-line format for study and comparison.
+   - **Verses Mode**: Clean line-by-line format for study and side-by-side translation comparison.
 4. **PowerPoint / Word / Slides-Ready Clipboard**:
-   - Copies dual-format HTML + plain text preserving translator-added italics (`<i>word</i>`).
+   - Copies dual-format HTML + plain text preserving translator-added italics (`<i>word</i>`) and automatically grouping consecutive verses with per-passage bold headers on **Copy All**.
 5. **Multiple Themes**:
    - Includes **Slate**, **Modern** (Neutral Dark), **Warm Sepia**, **Deep Forest**, and more.
 6. **Universal JSON Importer ("Absorb JSON")**:
