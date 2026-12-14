@@ -16,7 +16,7 @@ interface ConcordanceCardViewProps {
   selectedWord: string;
   concordanceVerses: FlatVerse[];
   onSelectRelatedStrongs: (strongsId: string) => void;
-  onSelectVerse: (verse: FlatVerse) => void;
+  onSelectVerse?: (verse: FlatVerse) => void;
   onFlipBackToScriptureFirst: () => void;
   canGoBack?: boolean;
   canGoForward?: boolean;

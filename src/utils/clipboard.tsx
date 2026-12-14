@@ -22,8 +22,9 @@ export function extractSearchTerms(query: string): string[] {
   return query
     .toLowerCase()
     .split(/\s+/)
-    .map((term) => term.replace(/[^a-zA-Z0-9]/g, ''))
-    .filter((term) => term.length >= 2);
+    .map((term) => term.replace(/[^\p{L}\p{N}]/gu, ''))
+    .filter((term) => term.length >= 2)
+    .sort((a, b) => b.length - a.length);
 }
 
 /**

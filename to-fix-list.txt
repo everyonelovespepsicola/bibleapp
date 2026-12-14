@@ -130,7 +130,7 @@ MEDIUM SEVERITY
 LOW SEVERITY
 ======================================================================
 
-[ ] 30. Unused/dead state & props cleanup
+[x] 30. Unused/dead state & props cleanup
     - `recentLookups` persisted to localStorage but never rendered (src/App.tsx:251-313)
     - `effectiveVerses`/`effectiveCompareVerses` computed but never rendered (src/components/ChapterReader.tsx:152-179)
     - `onSelectVerse` required in `ConcordanceCardViewProps` but unused (src/components/ConcordanceCardView.tsx:19-37)
@@ -162,26 +162,26 @@ LOW SEVERITY
 [x] 39. One-sided Compare mode ignores highlightRange
     File: src/components/ChapterReader.tsx:560-588
 
-[ ] 40. Minor referenceParser edge cases
+[x] 40. Minor referenceParser edge cases
     File: src/utils/referenceParser.ts:24-132
     Details: `verseRangeRegex` skips chapter bounds check; `"Genesis 1; 2:1"` drops `2:1`; `"Matthew 7:13 8:1"` doesn't split.
 
-[ ] 41. Minor searchEngine metadata edge cases
+[x] 41. Minor searchEngine metadata edge cases
     File: src/utils/searchEngine.ts:56-163
     Details: Multi-ref titles include unmatched refs; reference results omit `strongsText`; `bookIndex` uses canonical index instead of translation index.
 
-[ ] 42. Minor egwService edge cases
+[x] 42. Minor egwService edge cases
     File: src/utils/egwService.ts:188, 504-542
     Details: Sync `getEgwChapter` omits `basedOn`/`subHeading`; transient fetch error permanently caches `SAMPLE_EGW_COMMENTS` fallback.
 
-[ ] 43. Minor lexiconParser edge cases
+[x] 43. Minor lexiconParser edge cases
     File: src/utils/lexiconParser.ts:39-43, 137
     Details: `initLexiconWordMaps({})` permanently locks empty maps; `.replace(/[+X]/g, '')` strips literal capital `X` inside words.
 
-[ ] 44. Minor jsonImporter edge cases
+[x] 44. Minor jsonImporter edge cases
     File: src/utils/jsonImporter.ts:49, 59, 218-224
     Details: `/^[¶â¶\s]+/` strips leading `'â'`; `slugify` produces `""` for non-ASCII filenames.
 
-[ ] 45. Minor clipboard highlighting edge cases
+[x] 45. Minor clipboard highlighting edge cases
     File: src/utils/clipboard.tsx:25, 43
     Details: `extractSearchTerms` strips non-ASCII chars; `highlightTermsInChunk` doesn't sort terms longest-first.

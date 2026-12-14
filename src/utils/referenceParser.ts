@@ -31,7 +31,7 @@ export function parseVerseReference(input: string): VerseReferenceQuery | null {
     const endVerse = match[4] ? parseInt(match[4], 10) : startVerse;
 
     const bookMeta = findBookMeta(rawBook);
-    if (bookMeta) {
+    if (bookMeta && chapter > 0 && chapter <= bookMeta.chapterCount) {
       return {
         bookName: bookMeta.name,
         matchedBookIndex: bookMeta.index,
@@ -111,7 +111,9 @@ export function parseMultipleReferences(input: string): VerseReferenceQuery[] {
       continue;
     }
     const subParts = rawPart
-      .split(/(?<=\d)\s+(?=\d+(?:\s*[-–—]\s*\d+)?(?:\s|$))|(?<=\d)\s+(?=(?:[1-3]\s+)?[a-zA-Z]+\s+\d+)/)
+      .split(
+        /(?<=\d)\s+(?=\d+(?::\d+)?(?:\s*[-–—]\s*\d+)?(?:\s|$))|(?<=\d)\s+(?=(?:[1-3]\s*)?[a-zA-Z.]+\s+\d+)/
+      )
       .map((p) => p.trim())
       .filter(Boolean);
     parts.push(...subParts);
@@ -130,22 +132,24 @@ export function parseMultipleReferences(input: string): VerseReferenceQuery[] {
       continue;
     }
 
-    if (lastParsed && lastParsed.startVerse !== undefined) {
+    if (lastParsed) {
       // Continuation verse or verse range in the same book & chapter: e.g. "14" or "14-16"
-      const verseContMatch = part.match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
-      if (verseContMatch) {
-        const startVerse = parseInt(verseContMatch[1], 10);
-        const endVerse = verseContMatch[2] ? parseInt(verseContMatch[2], 10) : startVerse;
-        const contRef: VerseReferenceQuery = {
-          bookName: lastParsed.bookName,
-          matchedBookIndex: lastParsed.matchedBookIndex,
-          chapter: lastParsed.chapter,
-          startVerse: Math.min(startVerse, endVerse),
-          endVerse: Math.max(startVerse, endVerse),
-        };
-        parsedList.push(contRef);
-        lastParsed = contRef;
-        continue;
+      if (lastParsed.startVerse !== undefined) {
+        const verseContMatch = part.match(/^(\d+)(?:\s*[-–—]\s*(\d+))?$/);
+        if (verseContMatch) {
+          const startVerse = parseInt(verseContMatch[1], 10);
+          const endVerse = verseContMatch[2] ? parseInt(verseContMatch[2], 10) : startVerse;
+          const contRef: VerseReferenceQuery = {
+            bookName: lastParsed.bookName,
+            matchedBookIndex: lastParsed.matchedBookIndex,
+            chapter: lastParsed.chapter,
+            startVerse: Math.min(startVerse, endVerse),
+            endVerse: Math.max(startVerse, endVerse),
+          };
+          parsedList.push(contRef);
+          lastParsed = contRef;
+          continue;
+        }
       }
 
       // Continuation chapter:verse(-verse) in the same book: e.g. "8:1" or "8:1-3"

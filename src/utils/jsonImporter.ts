@@ -46,7 +46,7 @@ export function absorbBibleJson(
             const hasPilcrow = cleanText.startsWith('¶') || cleanText.startsWith('â¶');
             verses.push({
               verse: vIdx + 1,
-              text: cleanText.replace(/^[¶â¶\s]+/, ''),
+              text: cleanText.replace(/^(?:¶|â¶|\s)+/, ''),
               isParagraphStart: vIdx === 0 || hasPilcrow,
             });
           });
@@ -56,7 +56,7 @@ export function absorbBibleJson(
             const hasPilcrow = cleanText.startsWith('¶') || cleanText.startsWith('â¶');
             verses.push({
               verse: vObj.verse || vIdx + 1,
-              text: cleanText.replace(/^[¶â¶\s]+/, ''),
+              text: cleanText.replace(/^(?:¶|â¶|\s)+/, ''),
               strongsText: typeof vObj.strongsText === 'string' ? vObj.strongsText : undefined,
               isParagraphStart: vObj.isParagraphStart ?? (vIdx === 0 || hasPilcrow),
             });
@@ -238,9 +238,15 @@ function alignBooksWithCanonical(books: Book[]): Book[] {
 }
 
 function slugify(text: string): string {
-  return text
+  const slug = text
     .toLowerCase()
     .replace(/[^\w\s-]/g, '')
     .trim()
     .replace(/[-\s]+/g, '_');
+  if (slug) return slug;
+  let hash = 0;
+  for (let i = 0; i < text.length; i++) {
+    hash = ((hash << 5) - hash + text.charCodeAt(i)) | 0;
+  }
+  return `custom_${Math.abs(hash).toString(36)}`;
 }

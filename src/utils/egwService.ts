@@ -181,7 +181,7 @@ export async function loadMasterVerseIndex(): Promise<Record<string, EgwComment[
     console.warn('[EGW] Could not fetch static egw_verse_index.json:', err);
   }
 
-  // Fallback to SAMPLE_EGW_COMMENTS converted to dictionary
+  // Fallback to SAMPLE_EGW_COMMENTS converted to dictionary (without permanently locking memoryVerseIndex)
   const fallback: Record<string, EgwComment[]> = {};
   for (const comment of SAMPLE_EGW_COMMENTS) {
     for (const v of comment.targetVerses) {
@@ -189,7 +189,6 @@ export async function loadMasterVerseIndex(): Promise<Record<string, EgwComment[
       fallback[v].push(comment);
     }
   }
-  memoryVerseIndex = fallback;
   return fallback;
 }
 
@@ -548,11 +547,13 @@ export function getEgwChapter(
         bookAbbrev: bookData.abbrev || bookAbbrev,
         chapterNumber: chapter.chapterNumber,
         chapterTitle: chapter.chapterTitle,
+        basedOn: chapter.basedOn,
         prevChapter: chapter.prevChapter,
         nextChapter: chapter.nextChapter,
         paragraphs: chapter.paragraphs.map((p: any) => ({
           pageRef: p.pageRef,
           text: p.text,
+          ...(p.subHeading ? { subHeading: p.subHeading } : {}),
         })),
       };
     }

@@ -27,7 +27,7 @@ export function searchBible(
     const titles: string[] = [];
 
     for (const refQuery of multiRefs) {
-      const book = translation.books.find((b) => {
+      const bookIdx = translation.books.findIndex((b) => {
         const meta = findBookMeta(b.name);
         return (
           meta?.index === refQuery.matchedBookIndex ||
@@ -35,6 +35,7 @@ export function searchBible(
           (b.abbrev && b.abbrev.toLowerCase() === refQuery.bookName.toLowerCase())
         );
       });
+      const book = bookIdx !== -1 ? translation.books[bookIdx] : undefined;
 
       if (book) {
         const chapter = book.chapters.find((c) => c.chapter === refQuery.chapter);
@@ -46,22 +47,25 @@ export function searchBible(
             matchedVerses = chapter.verses.filter((v) => v.verse >= start && v.verse <= end);
           }
 
-          let itemTitle = `${book.name} ${chapter.chapter}`;
-          if (refQuery.startVerse !== undefined) {
-            itemTitle += `:${refQuery.startVerse}`;
-            if (refQuery.endVerse && refQuery.endVerse !== refQuery.startVerse) {
-              itemTitle += `-${refQuery.endVerse}`;
+          if (matchedVerses.length > 0) {
+            let itemTitle = `${book.name} ${chapter.chapter}`;
+            if (refQuery.startVerse !== undefined) {
+              itemTitle += `:${refQuery.startVerse}`;
+              if (refQuery.endVerse && refQuery.endVerse !== refQuery.startVerse) {
+                itemTitle += `-${refQuery.endVerse}`;
+              }
             }
+            titles.push(itemTitle);
           }
-          titles.push(itemTitle);
 
           for (const v of matchedVerses) {
             collectedVerses.push({
-              bookIndex: refQuery.matchedBookIndex,
+              bookIndex: bookIdx,
               bookName: book.name,
               chapter: chapter.chapter,
               verse: v.verse,
               text: v.text,
+              strongsText: v.strongsText,
               reference: `${book.name} ${chapter.chapter}:${v.verse}`,
             });
           }
@@ -82,7 +86,7 @@ export function searchBible(
   // 2. Try Single Reference Parser
   const refQuery = parseVerseReference(trimmed);
   if (refQuery) {
-    const book = translation.books.find((b) => {
+    const bookIdx = translation.books.findIndex((b) => {
       const meta = findBookMeta(b.name);
       return (
         meta?.index === refQuery.matchedBookIndex ||
@@ -90,6 +94,7 @@ export function searchBible(
         (b.abbrev && b.abbrev.toLowerCase() === refQuery.bookName.toLowerCase())
       );
     });
+    const book = bookIdx !== -1 ? translation.books[bookIdx] : undefined;
 
     if (book) {
       const chapter = book.chapters.find((c) => c.chapter === refQuery.chapter);
@@ -102,11 +107,12 @@ export function searchBible(
         }
 
         const flatResults: FlatVerse[] = matchedVerses.map((v) => ({
-          bookIndex: refQuery.matchedBookIndex,
+          bookIndex: bookIdx,
           bookName: book.name,
           chapter: chapter.chapter,
           verse: v.verse,
           text: v.text,
+          strongsText: v.strongsText,
           reference: `${book.name} ${chapter.chapter}:${v.verse}`,
         }));
 
@@ -160,7 +166,7 @@ export function searchBible(
 
         if (matchesAll) {
           results.push({
-            bookIndex: canonicalMeta ? canonicalMeta.index : bIdx,
+            bookIndex: bIdx,
             bookName: book.name,
             chapter: chap.chapter,
             verse: v.verse,

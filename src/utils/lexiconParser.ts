@@ -37,7 +37,13 @@ function normalizeHebrew(text: string): string {
  * Initialize word-to-Strong's lookup maps for Greek and Hebrew
  */
 export function initLexiconWordMaps(lexicon: Record<string, { lemma: string }>) {
-  if (greekLemmaMap && hebrewLemmaMap) return;
+  if (
+    greekLemmaMap &&
+    hebrewLemmaMap &&
+    (greekLemmaMap.size > 0 || hebrewLemmaMap.size > 0)
+  ) {
+    return;
+  }
 
   greekLemmaMap = new Map();
   hebrewLemmaMap = new Map();
@@ -137,7 +143,8 @@ export function parseLexiconDescription(description: string): ParsedLexicon {
     const tokens = cleanStr.split(/,\s*/);
     for (const t of tokens) {
       let clean = t
-        .replace(/[+X]/g, '')
+        .replace(/\+/g, '')
+        .replace(/\bX\b/g, '')
         .replace(/\s+/g, ' ')
         .replace(/\.+$/, '')
         .trim();
