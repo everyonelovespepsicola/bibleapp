@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import { Upload, FileText, CheckCircle2, AlertCircle, X } from 'lucide-react';
 import { absorbBibleJson } from '../utils/jsonImporter';
 import type { BibleTranslation } from '../types/bible';
@@ -25,6 +25,23 @@ export const JsonImporterModal: React.FC<JsonImporterModalProps> = ({
     sampleVerse: string;
     translation: BibleTranslation;
   } | null>(null);
+
+  const resetModalState = () => {
+    setIsDragging(false);
+    setCustomName('');
+    setError(null);
+    setIsProcessing(false);
+    setPreviewInfo(null);
+    if (fileInputRef.current) {
+      fileInputRef.current.value = '';
+    }
+  };
+
+  useEffect(() => {
+    if (!isOpen) {
+      resetModalState();
+    }
+  }, [isOpen]);
 
   if (!isOpen) return null;
 
@@ -75,6 +92,7 @@ export const JsonImporterModal: React.FC<JsonImporterModalProps> = ({
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     if (e.target.files && e.target.files.length > 0) {
       processFile(e.target.files[0]);
+      e.target.value = '';
     }
   };
 
@@ -85,6 +103,7 @@ export const JsonImporterModal: React.FC<JsonImporterModalProps> = ({
         name: customName.trim() || previewInfo.translation.name,
       };
       onImportSuccess(finalTranslation);
+      resetModalState();
       onClose();
     }
   };

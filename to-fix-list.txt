@@ -106,23 +106,23 @@ MEDIUM SEVERITY
     File: src/components/VersesStreamDrawer.tsx:17-28
     Details: `onClose` is passed from `App.tsx` but never destructured or rendered.
 
-[ ] 25. Paragraph mode onClick overwrites clipboard when dragging to select text
+[x] 25. Paragraph mode onClick overwrites clipboard when dragging to select text
     File: src/components/ChapterReader.tsx:702-713
     Details: Clicking/dragging to highlight text fires `copySingleVerse` without checking `window.getSelection()?.toString()`.
 
-[ ] 26. Stale state in JsonImporterModal persists after closing/importing
+[x] 26. Stale state in JsonImporterModal persists after closing/importing
     File: src/components/JsonImporterModal.tsx:18-29, 81-90
     Details: `previewInfo`, `customName`, `error`, and file input value are never reset on close or confirm.
 
-[ ] 27. Un-cancelled async EGW chapter fetch & stale directEgwChapterTarget in StudyDrawer
+[x] 27. Un-cancelled async EGW chapter fetch & stale directEgwChapterTarget in StudyDrawer
     File: src/components/StudyDrawer.tsx:83-107, 203-254
     Details: No cancellation flag on `getEgwChapterAsync`; header "Back to Notes" and tab switch don't call `onClearDirectEgwChapterTarget`.
 
-[ ] 28. jsonImporter.ts drops strongsText/isParagraphStart, accepts { "k": null }, collapses non-numeric keys
+[x] 28. jsonImporter.ts drops strongsText/isParagraphStart, accepts { "k": null }, collapses non-numeric keys
     File: src/utils/jsonImporter.ts:54-116, 165-196
     Details: `normalizeStandardBooks` strips `strongsText` and `isParagraphStart`; null-value objects pass type check; prefixed keys like `"chapter_1"` collapse to `1`.
 
-[ ] 29. Hebrew lexicon entries with < 3 KJV usage terms fail to extract kjvUsage/kjvChips
+[x] 29. Hebrew lexicon entries with < 3 KJV usage terms fail to extract kjvUsage/kjvChips
     File: src/utils/lexiconParser.ts:78-91
     Details: `commaCount >= 2` misses real entries like H2, H3, H5, H7, H8.
 

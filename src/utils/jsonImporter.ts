@@ -57,6 +57,7 @@ export function absorbBibleJson(
             verses.push({
               verse: vObj.verse || vIdx + 1,
               text: cleanText.replace(/^[¶â¶\s]+/, ''),
+              strongsText: typeof vObj.strongsText === 'string' ? vObj.strongsText : undefined,
               isParagraphStart: vObj.isParagraphStart ?? (vIdx === 0 || hasPilcrow),
             });
           });
@@ -93,7 +94,7 @@ export function absorbBibleJson(
   }
 
   const keys = Object.keys(jsonData);
-  if (keys.length > 0 && typeof jsonData[keys[0]] === 'object') {
+  if (keys.length > 0 && jsonData[keys[0]] !== null && typeof jsonData[keys[0]] === 'object') {
     return parseNestedDictionary(jsonData, fileNameFallback);
   }
 
@@ -110,6 +111,12 @@ function normalizeStandardBooks(rawBooks: any[]): Book[] {
       verses: (c.verses || []).map((v: any, vIdx: number) => ({
         verse: v.verse || vIdx + 1,
         text: typeof v === 'string' ? v : String(v.text || ''),
+        ...(typeof v === 'object' && v !== null && typeof v.strongsText === 'string'
+          ? { strongsText: v.strongsText }
+          : {}),
+        ...(typeof v === 'object' && v !== null && typeof v.isParagraphStart === 'boolean'
+          ? { isParagraphStart: v.isParagraphStart }
+          : {}),
       })),
     })),
   }));
@@ -162,6 +169,17 @@ function parseFlatVerseList(versesList: any[], nameFallback: string): BibleTrans
   };
 }
 
+function extractNumericKey(key: string, fallback: number): number {
+  const direct = parseInt(key, 10);
+  if (!Number.isNaN(direct) && direct > 0) return direct;
+  const match = key.match(/\d+/);
+  if (match) {
+    const num = parseInt(match[0], 10);
+    if (!Number.isNaN(num) && num > 0) return num;
+  }
+  return fallback;
+}
+
 function parseNestedDictionary(dict: Record<string, any>, nameFallback: string): BibleTranslation {
   const books: Book[] = [];
   let bNum = 1;
@@ -169,8 +187,9 @@ function parseNestedDictionary(dict: Record<string, any>, nameFallback: string):
   for (const [bookKey, chapObj] of Object.entries(dict)) {
     const chapters: Chapter[] = [];
     if (typeof chapObj === 'object' && chapObj !== null) {
+      let cFallback = 1;
       for (const [chapKey, verseObj] of Object.entries(chapObj)) {
-        const cNum = parseInt(chapKey, 10) || 1;
+        const cNum = extractNumericKey(chapKey, cFallback++);
         const verses: Verse[] = [];
         if (typeof verseObj === 'object' && verseObj !== null) {
           if (Array.isArray(verseObj)) {
@@ -178,8 +197,9 @@ function parseNestedDictionary(dict: Record<string, any>, nameFallback: string):
               verses.push({ verse: idx + 1, text: String(vText) });
             });
           } else {
+            let vFallback = 1;
             for (const [vKey, vText] of Object.entries(verseObj)) {
-              verses.push({ verse: parseInt(vKey, 10) || 1, text: String(vText) });
+              verses.push({ verse: extractNumericKey(vKey, vFallback++), text: String(vText) });
             }
           }
         }
@@ -200,6 +220,8 @@ function parseNestedDictionary(dict: Record<string, any>, nameFallback: string):
     id: slugify(translationName),
     name: translationName,
     abbreviation: translationName.substring(0, 4).toUpperCase(),
+    language: 'en',
+    description: `Imported translation (${books.length} books)`,
     isCustom: true,
     books: alignBooksWithCanonical(books),
   };

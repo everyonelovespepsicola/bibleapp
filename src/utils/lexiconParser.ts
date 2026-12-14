@@ -75,15 +75,18 @@ export function parseLexiconDescription(description: string): ParsedLexicon {
     defPart = explicitSplit[0].trim();
     usagePart = explicitSplit.slice(1).join('; ').trim();
   } else {
-    // In Hebrew entries without ':--', translation lists often appear as the final clause of comma-separated words
+    // In Hebrew entries without ':--', translation lists appear as the final clause
     const clauses = desc.split(';').map((c) => c.trim()).filter(Boolean);
     if (clauses.length > 1) {
       const last = clauses[clauses.length - 1];
       const commaCount = (last.match(/,/g) || []).length;
-      if (
-        commaCount >= 2 &&
-        !/^(from\s+|plural\s+|feminine\s+|properly\s+|by\s+|apparently\s+)/i.test(last)
-      ) {
+      const looksLikeDefinitionClause =
+        /^(from\s+|plural\s+|feminine\s+|masculine\s+|properly\b|by\s+|apparently\s+|compare\s+|i\.e\.\s+|concrete\b|abstract\b|a\s+primitive|a\s+primary|of\s+uncertain|of\s+foreign|\{|\()/i.test(
+          last
+        );
+      const isShortUsageList =
+        clauses.length >= 3 && !looksLikeDefinitionClause && last.length <= 160;
+      if ((commaCount >= 2 || isShortUsageList) && !looksLikeDefinitionClause) {
         defPart = clauses.slice(0, -1).join('; ').trim();
         usagePart = last;
       }
@@ -136,6 +139,7 @@ export function parseLexiconDescription(description: string): ParsedLexicon {
       let clean = t
         .replace(/[+X]/g, '')
         .replace(/\s+/g, ' ')
+        .replace(/\.+$/, '')
         .trim();
 
       // Clean dangling unclosed parentheses

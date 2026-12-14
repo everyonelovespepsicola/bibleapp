@@ -112,6 +112,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       setActiveEgwChapterData(null);
       return;
     }
+    let cancelled = false;
     // First try synchronous lookup from memory cache
     const cached = getEgwChapter(
       readingChapterTarget.bookAbbrev,
@@ -127,10 +128,13 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       readingChapterTarget.chapterNumber,
       readingChapterTarget.activePageRef
     ).then((data) => {
-      if (data) {
+      if (!cancelled && data) {
         setActiveEgwChapterData(data);
       }
     });
+    return () => {
+      cancelled = true;
+    };
   }, [readingChapterTarget]);
 
   const isHebrew = entry ? entry.number.startsWith('H') : false;
@@ -172,9 +176,9 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   };
 
   return (
-    <div className="h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl overflow-y-auto">
+    <div className="h-full flex flex-col bg-slate-900 border-l border-slate-800 shadow-2xl overflow-hidden">
       {/* Top Bar: Navigation / Close */}
-      <div className="sticky top-0 z-20 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
+      <div className="shrink-0 z-20 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center space-x-2">
           {activeTab === 'strongs' && (
             <div className="flex items-center space-x-1 mr-1">
@@ -243,7 +247,10 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             <div className="flex items-center gap-2 text-xs font-bold text-amber-400 uppercase tracking-wider">
               {readingChapterTarget && (
                 <button
-                  onClick={() => setReadingChapterTarget(null)}
+                  onClick={() => {
+                    setReadingChapterTarget(null);
+                    onClearDirectEgwChapterTarget?.();
+                  }}
                   className="flex items-center space-x-1.5 px-2.5 py-1 text-xs font-semibold text-amber-300 hover:text-amber-200 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 rounded-lg transition cursor-pointer shadow-xs active:scale-95 normal-case"
                   title="Return to verse notes list"
                 >
@@ -275,7 +282,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       </div>
 
       {/* Segmented 3-Tab Switcher (Lexicon [split w/ Concordance] | EGW Notes | Search) */}
-      <div className="px-3 sm:px-4 pt-1.5 pb-1.5 border-b border-slate-800/80 bg-slate-900/90">
+      <div className="shrink-0 px-3 sm:px-4 pt-1.5 pb-1.5 border-b border-slate-800/80 bg-slate-900/95 z-10">
         <div className="grid grid-cols-3 p-1 bg-slate-950/80 rounded-xl border border-slate-800 gap-0.5">
           <div
             className={`flex items-stretch rounded-lg overflow-hidden transition ${
@@ -287,6 +294,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             <button
               onClick={() => {
                 setReadingChapterTarget(null);
+                onClearDirectEgwChapterTarget?.();
                 onTabChange?.('strongs');
                 if (isConcordanceView) {
                   onToggleConcordanceView?.();
@@ -369,8 +377,8 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
         </div>
       </div>
 
-      {/* Body Content */}
-      <div className="p-3 space-y-4 flex-1">
+      {/* Body Content (independently scrollable below static header + tabs) */}
+      <div className="p-3 space-y-4 flex-1 min-h-0 overflow-y-auto">
         {activeTab === 'strongs' ? (
           !entry ? (
             <div className="h-full flex flex-col items-center justify-center p-8 text-center bg-slate-900/40 border-l border-slate-800">

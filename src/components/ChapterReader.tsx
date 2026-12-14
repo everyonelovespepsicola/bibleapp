@@ -721,7 +721,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     key={v.verse}
                     id={`verse-${v.verse}`}
                     data-verse-number={v.verse}
-                    onClick={() => copySingleVerse(v.verse, v.text)}
+                    onClick={() => {
+                      if (window.getSelection()?.toString().trim()) return;
+                      copySingleVerse(v.verse, v.text);
+                    }}
                     className={`inline group cursor-pointer transition rounded px-1 py-0.5 ${
                       isHighlighted
                         ? 'bg-amber-500/20 text-amber-200 font-medium ring-1 ring-amber-400/40'
