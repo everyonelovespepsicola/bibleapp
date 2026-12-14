@@ -175,4 +175,41 @@ describe('navHistory with search state & scroll preservation', () => {
     expect(branched.entries[2].bookIndex).toBe(42);
     expect(stepNavForward(branched).entry).toBeNull();
   });
+
+  it('tracks activeEgwBook changes across back/forward navigation', () => {
+    let state = createInitialNavHistory();
+
+    // Open DA Ch. 1
+    state = recordNavHistory(state, {
+      viewMode: 'reader',
+      bookIndex: 0,
+      chapter: 1,
+      primaryFocus: 'egw',
+      activeEgwBook: { bookAbbrev: 'DA', chapterNumber: 1, pageRef: '19.1' },
+    });
+
+    // Open GC Ch. 2
+    state = recordNavHistory(state, {
+      viewMode: 'reader',
+      bookIndex: 0,
+      chapter: 1,
+      primaryFocus: 'egw',
+      activeEgwBook: { bookAbbrev: 'GC', chapterNumber: 2, pageRef: '45.2' },
+    });
+
+    expect(state.index).toBe(2);
+
+    const backToDa = stepNavBack(state);
+    expect(backToDa.entry?.activeEgwBook).toEqual({
+      bookAbbrev: 'DA',
+      chapterNumber: 1,
+      pageRef: '19.1',
+    });
+
+    const backToBibleOnly = stepNavBack(backToDa.state);
+    expect(backToBibleOnly.entry?.activeEgwBook).toBeNull();
+
+    const forwardToDa = stepNavForward(backToBibleOnly.state);
+    expect(forwardToDa.entry?.activeEgwBook?.bookAbbrev).toBe('DA');
+  });
 });

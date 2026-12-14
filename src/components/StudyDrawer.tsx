@@ -3,7 +3,7 @@ import type { FlatVerse, StrongsEntry } from '../types/bible';
 import type { EgwComment, EgwChapterData, StudyDrawerTab } from '../types/egw';
 import type { SearchResult } from '../utils/searchEngine';
 import { getEgwChapter, getEgwChapterAsync } from '../utils/egwService';
-import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft, Maximize2 } from 'lucide-react';
+import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft } from 'lucide-react';
 import { LexiconBody } from './LexiconBody';
 import { EgwNotesBody } from './EgwNotesBody';
 import { EgwChapterReader } from './EgwChapterReader';
@@ -43,7 +43,6 @@ interface StudyDrawerProps {
   onSearchRootFilterChange?: (rootId: string | null) => void;
   strongsLexicon?: Record<string, StrongsEntry>;
   onSelectVerseFromSearch?: (verse: FlatVerse) => void;
-  onExpandSearchToMain?: () => void;
 }
 
 export const StudyDrawer: React.FC<StudyDrawerProps> = ({
@@ -74,7 +73,6 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   onSearchRootFilterChange,
   strongsLexicon,
   onSelectVerseFromSearch,
-  onExpandSearchToMain,
 }) => {
   // Reading chapter state for EGW books
   const [showAllOtherEntries, setShowAllOtherEntries] = useState<boolean>(false);
@@ -267,17 +265,6 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             >
               <ArrowRightLeft className="w-3.5 h-3.5" />
               <span className="hidden sm:inline">Flip to Concordance</span>
-            </button>
-          )}
-
-          {activeTab === 'search' && searchResult && onExpandSearchToMain && (
-            <button
-              onClick={onExpandSearchToMain}
-              className="flex items-center space-x-1.5 px-2.5 py-1 text-xs bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 rounded-lg transition border border-slate-700 cursor-pointer shadow-xs mr-1"
-              title="Expand search results to main view"
-            >
-              <Maximize2 className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Expand</span>
             </button>
           )}
 

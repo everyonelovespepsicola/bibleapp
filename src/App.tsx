@@ -110,7 +110,6 @@ export function App() {
   const [currentChapter, setCurrentChapter] = useState<number>(1); // Chapter 1
   const [highlightRange, setHighlightRange] = useState<{ start?: number; end?: number } | undefined>(undefined);
   const [primaryFocus, setPrimaryFocus] = useState<'bible' | 'egw'>('bible');
-  const [lexiconSide, setLexiconSide] = useState<'left' | 'right'>('right');
   // Search & Reader Mode State
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [submittedQuery, setSubmittedQuery] = useState<string>('');
@@ -153,6 +152,7 @@ export function App() {
           chapter: currentChapter,
           highlightRange,
           primaryFocus,
+          activeEgwBook: activeEgwBook ? { ...activeEgwBook } : null,
           ...(viewMode === 'search'
             ? {
                 searchQuery,
@@ -168,7 +168,16 @@ export function App() {
         }
       )
     );
-  }, [viewMode, submittedQuery, currentBookIndex, currentChapter, primaryFocus]);
+  }, [
+    viewMode,
+    submittedQuery,
+    currentBookIndex,
+    currentChapter,
+    primaryFocus,
+    activeEgwBook?.bookAbbrev,
+    activeEgwBook?.chapterNumber,
+    activeEgwBook?.pageRef,
+  ]);
 
   useEffect(() => {
     if (viewMode !== 'search') return;
@@ -211,6 +220,7 @@ export function App() {
     setCurrentChapter(entry.chapter);
     setHighlightRange(entry.highlightRange);
     setPrimaryFocus(entry.primaryFocus);
+    setActiveEgwBook(entry.activeEgwBook ? { ...entry.activeEgwBook } : null);
     setViewMode(entry.viewMode);
 
     if (entry.viewMode === 'search') {
@@ -659,17 +669,14 @@ export function App() {
     setIsStudyDrawerOpen(true);
     setStudyDrawerTab('strongs');
 
-    setHistoryStack((prev) => {
-      // Truncate any forward history after current index, then push new entry
-      const nextStack = historyIndex >= 0 ? prev.slice(0, historyIndex + 1) : [];
-      // Avoid duplicate consecutive entries
-      const last = nextStack[nextStack.length - 1];
-      if (last && last.entry.number === entry.number && last.word === word) {
-        return prev;
-      }
-      return [...nextStack, { entry, word }];
-    });
-    setHistoryIndex((prev) => prev + 1);
+    const nextStack = historyIndex >= 0 ? historyStack.slice(0, historyIndex + 1) : [];
+    const last = nextStack[nextStack.length - 1];
+    if (last && last.entry.number === entry.number && last.word === word) {
+      return;
+    }
+    const updatedStack = [...nextStack, { entry, word }];
+    setHistoryStack(updatedStack);
+    setHistoryIndex(updatedStack.length - 1);
   };
 
   const handleWordClick = (
@@ -751,18 +758,19 @@ export function App() {
     setBookmarks((prev) => [newBookmark, ...prev]);
   };
 
-  const handleRestoreBookmark = (bookmark: BookmarkItem) => {
+  const handleRestoreBookmark = async (bookmark: BookmarkItem) => {
+    setIsBookmarkMenuOpen(false);
+    if (bookmark.bible.translationId) {
+      await ensureTranslationLoaded(bookmark.bible.translationId);
+      setActiveTranslationId(bookmark.bible.translationId);
+    }
     setSearchResult(null);
     setViewMode('reader');
     setPrimaryFocus(bookmark.primaryFocus || 'bible');
     setCurrentBookIndex(bookmark.bible.bookIndex);
     setCurrentChapter(bookmark.bible.chapter);
-    if (bookmark.bible.translationId) {
-      setActiveTranslationId(bookmark.bible.translationId);
-    }
-    if (bookmark.egw?.bookAbbrev) {
-      setActiveEgwBook(bookmark.egw);
-    }
+    setHighlightRange(undefined);
+    setActiveEgwBook(bookmark.egw?.bookAbbrev ? bookmark.egw : null);
     if (bookmark.studyMode !== undefined) {
       setIsStudyMode(bookmark.studyMode);
     }
@@ -853,6 +861,7 @@ export function App() {
     const vText = targetTrans.books[bIdx]?.chapters.find((c) => c.chapter === chNum)?.verses.find((v) => v.verse === vNum)?.text || '';
     isRandomJumpRef.current = true;
     setSearchResult(null);
+    setViewMode('reader');
     setActiveEgwBook(null);
     setCurrentBookIndex(bIdx);
     setCurrentChapter(chNum);
@@ -1406,11 +1415,19 @@ export function App() {
 
           {/* Actions: Import & Drawer Toggle */}
           <div className="hidden sm:flex items-center space-x-2">
-            {isStudyMode && (
+            {isStudyDrawerOpen && (
               <button
-                onClick={() => setLexiconSide((prev) => (prev === 'right' ? 'left' : 'right'))}
+                onClick={() => {
+                  setColumnOrder((prev) => {
+                    const withoutLexicon = prev.filter((c) => c !== 'lexicon');
+                    const lexOnLeft = prev.indexOf('lexicon') < prev.indexOf('bible');
+                    return lexOnLeft
+                      ? [...withoutLexicon, 'lexicon']
+                      : ['lexicon', ...withoutLexicon];
+                  });
+                }}
                 className="h-10 px-2.5 text-slate-400 hover:text-amber-400 rounded-xl hover:bg-slate-800 transition border border-slate-800 flex items-center justify-center cursor-pointer"
-                title={`Move Lexicon panel to ${lexiconSide === 'right' ? 'left' : 'right'}`}
+                title={`Move companion panel to ${columnOrder.indexOf('lexicon') < columnOrder.indexOf('bible') ? 'right' : 'left'}`}
               >
                 <ArrowRightLeft className="w-4 h-4" />
               </button>
@@ -1491,7 +1508,12 @@ export function App() {
                   result={searchResult}
                   rawQuery={submittedQuery}
                   onSelectVerse={handleSelectVerseFromSearch}
-                  onBackToReader={() => setViewMode('reader')}
+                  onBackToReader={() => {
+                    setViewMode('reader');
+                    setStudyLayoutOrientation('scripture-first');
+                    setStudyDrawerTab('search');
+                    setIsStudyDrawerOpen(true);
+                  }}
                   previousLocation={{
                     bookName: currentBook?.name || 'Scripture',
                     chapter: currentChapter,
@@ -1541,17 +1563,21 @@ export function App() {
                 activeTranslationId={activeTranslationId}
                 compareTranslationId={compareTranslationId}
                 onSelectCompareTranslation={async (id) => {
-                  if (id) await ensureTranslationLoaded(id);
+                  if (!id) {
+                    setCompareTranslationId(null);
+                    return;
+                  }
+                  const loaded = await ensureTranslationLoaded(id);
+                  if (!loaded || loaded.books.length === 0) return;
                   setCompareTranslationId(id);
                 }}
                 compareVerses={
                   compareTranslationId
                     ? (() => {
                         const compTrans = translations.find((t) => t.id === compareTranslationId);
-                        const compBook =
-                          compTrans?.books.find(
-                            (b) => b.name.toLowerCase() === (currentBook?.name || '').toLowerCase()
-                          ) || compTrans?.books[currentBookIndex];
+                        const compBook = compTrans?.books.find(
+                          (b) => b.name.toLowerCase() === (currentBook?.name || '').toLowerCase()
+                        );
                         return compBook?.chapters.find((c) => c.chapter === currentChapter)?.verses || [];
                       })()
                     : undefined
@@ -1615,10 +1641,6 @@ export function App() {
                 onSearchRootFilterChange={setSearchRootFilter}
                 strongsLexicon={strongsLexicon}
                 onSelectVerseFromSearch={(v) => handleSelectVerseFromSearch(v, true)}
-                onExpandSearchToMain={() => {
-                  setViewMode('search');
-                  setIsStudyDrawerOpen(false);
-                }}
                 onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
                   setPrimaryFocus('egw');
                   setActiveEgwBook({
@@ -1853,10 +1875,6 @@ export function App() {
             strongsLexicon={strongsLexicon}
             onSelectVerseFromSearch={(v) => {
               handleSelectVerseFromSearch(v, false);
-              setIsStudyDrawerOpen(false);
-            }}
-            onExpandSearchToMain={() => {
-              setViewMode('search');
               setIsStudyDrawerOpen(false);
             }}
             onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {

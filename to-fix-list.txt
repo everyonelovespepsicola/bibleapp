@@ -62,27 +62,27 @@ MEDIUM SEVERITY
     File: src/utils/egwService.ts:301-320
     Details: Short-circuits when `item.paragraphText` exists, showing raw abbreviations (`"1SG"`, `"2T"`) and placeholder `1900` instead of full book titles/years.
 
-[ ] 14. Compare mode displays wrong book for OT-only / NT-only translations
+[x] 14. Compare mode displays wrong book for OT-only / NT-only translations
     File: src/App.tsx:1504-1519
     Details: Falls back to `compTrans.books[currentBookIndex]` when book name lookup fails, showing Matthew 1 beside Genesis 1 for TR/BYZ. Also sets `compareTranslationId` even when lazy load fails.
 
-[ ] 15. Lexicon history `historyIndex` desyncs on duplicate consecutive word clicks
+[x] 15. Lexicon history `historyIndex` desyncs on duplicate consecutive word clicks
     File: src/App.tsx:652-669
     Details: Increments `historyIndex` unconditionally even when `setHistoryStack` returns `prev` unchanged on duplicate entry.
 
-[ ] 16. Header "Move Lexicon panel to left/right" button is a no-op
+[x] 16. Header "Move Lexicon panel to left/right" button is a no-op
     File: src/App.tsx:78, 1363-1369
     Details: Toggles `lexiconSide`, which is never read anywhere in rendering (column layout uses `columnOrder`).
 
-[ ] 17. Bookmark restoration doesn't load lazy translations or clear stale EGW/highlight state
+[x] 17. Bookmark restoration doesn't load lazy translations or clear stale EGW/highlight state
     File: src/App.tsx:750-785
     Details: Sets `activeTranslationId` without `ensureTranslationLoaded()`, never closes an open EGW book when restoring a `egw: null` bookmark, and leaves `highlightRange` set.
 
-[ ] 18. Navigation history omits activeEgwBook & handleRandomDevotional doesn't reset viewMode
+[x] 18. Navigation history omits activeEgwBook & handleRandomDevotional doesn't reset viewMode
     File: src/utils/navHistory.ts:3-53; src/App.tsx:850-860, 1390
     Details: Back/Forward doesn't track/restore `activeEgwBook`; Random Devotional clicked from Search leaves `viewMode === 'search'` and the "Back to Full Reader" banner stuck visible.
 
-[ ] 19. IndexedDB v2 -> v3 upgrade never clears egw_books / egw_index
+[x] 19. IndexedDB v2 -> v3 upgrade never clears egw_books / egw_index
     File: src/services/db.ts:29-44
     Details: Accesses `(db as any).transaction.objectStore(...)` (throws TypeError, silently caught) instead of using the 4th `transaction` parameter of `upgrade()`.
 

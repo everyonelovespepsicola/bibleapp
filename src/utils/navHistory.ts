@@ -1,11 +1,18 @@
 export type AppViewMode = 'reader' | 'search' | 'egw-book';
 
+export interface NavEgwBookState {
+  bookAbbrev: string;
+  chapterNumber: number;
+  pageRef?: string;
+}
+
 export interface NavHistoryEntry {
   viewMode: AppViewMode;
   bookIndex: number;
   chapter: number;
   highlightRange?: { start?: number; end?: number };
   primaryFocus: 'bible' | 'egw';
+  activeEgwBook?: NavEgwBookState | null;
   searchQuery?: string;
   submittedQuery?: string;
   searchPage?: number;
@@ -29,6 +36,7 @@ export function createInitialNavHistory(
         chapter: initial.chapter ?? 1,
         highlightRange: initial.highlightRange,
         primaryFocus: initial.primaryFocus ?? 'bible',
+        activeEgwBook: initial.activeEgwBook ?? null,
         searchQuery: initial.searchQuery,
         submittedQuery: initial.submittedQuery,
         searchPage: initial.searchPage,
@@ -40,6 +48,19 @@ export function createInitialNavHistory(
   };
 }
 
+function isSameEgwBook(
+  a?: NavEgwBookState | null,
+  b?: NavEgwBookState | null
+): boolean {
+  if (!a && !b) return true;
+  if (!a || !b) return false;
+  return (
+    a.bookAbbrev === b.bookAbbrev &&
+    a.chapterNumber === b.chapterNumber &&
+    (a.pageRef ?? '') === (b.pageRef ?? '')
+  );
+}
+
 function isSameNavLocation(a: NavHistoryEntry, b: NavHistoryEntry): boolean {
   if (a.viewMode !== b.viewMode) return false;
   if (a.viewMode === 'search') {
@@ -48,7 +69,8 @@ function isSameNavLocation(a: NavHistoryEntry, b: NavHistoryEntry): boolean {
   return (
     a.bookIndex === b.bookIndex &&
     a.chapter === b.chapter &&
-    a.primaryFocus === b.primaryFocus
+    a.primaryFocus === b.primaryFocus &&
+    isSameEgwBook(a.activeEgwBook, b.activeEgwBook)
   );
 }
 
