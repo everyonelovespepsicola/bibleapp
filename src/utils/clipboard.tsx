@@ -80,8 +80,17 @@ export function renderFormattedText(text: string, highlightQuery?: string): Reac
   });
 }
 
+export function escapeHtml(text: string): string {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 export function toHtmlFormatted(text: string): string {
-  return text.replace(/\*([^*]+)\*/g, '<i>$1</i>');
+  return escapeHtml(text).replace(/\*([^*]+)\*/g, '<i style="font-style: italic;">$1</i>');
 }
 
 export function toCleanPlainText(text: string): string {
@@ -99,13 +108,13 @@ export async function copyRichScripture(
 ): Promise<void> {
   // 1. Generate Rich HTML for PowerPoint / Word
   let html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;">`;
-  html += `<p style="font-size: 18pt; font-weight: bold; margin-bottom: 12pt; color: #b45309;">${referenceTitle}</p>`;
+  const titleHtml = `<b style="color: #b45309;">${escapeHtml(referenceTitle)}</b> `;
 
-  // Clean plain text version
-  let plain = `${referenceTitle}\n\n`;
+  // Clean plain text version (standard space after reference header, no extra blank line)
+  let plain = `${referenceTitle} `;
 
   if (paragraphs && paragraphs.length > 0) {
-    paragraphs.forEach((para) => {
+    paragraphs.forEach((para, pIdx) => {
       const paraHtml = para
         .map(
           (v) =>
@@ -116,16 +125,16 @@ export async function copyRichScripture(
         .map((v) => `${v.verse} ${toCleanPlainText(v.text)}`)
         .join(' ');
 
-      html += `<p style="margin-bottom: 12pt;">${paraHtml}</p>`;
-      plain += `${paraPlain}\n\n`;
+      html += `<p style="margin-bottom: 10pt;">${pIdx === 0 ? titleHtml : ''}${paraHtml}</p>`;
+      plain += `${paraPlain}${pIdx < paragraphs.length - 1 ? '\n\n' : ''}`;
     });
   } else {
-    verses.forEach((v) => {
+    verses.forEach((v, vIdx) => {
       const verseHtmlText = toHtmlFormatted(v.text);
       const versePlainText = toCleanPlainText(v.text);
 
-      html += `<p style="margin-bottom: 8pt;"><sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
-      plain += ` ${v.verse} ${versePlainText}\n`;
+      html += `<p style="margin-bottom: 6pt;">${vIdx === 0 ? titleHtml : ''}<sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
+      plain += `${vIdx > 0 ? '\n' : ''}${v.verse} ${versePlainText}`;
     });
   }
   html += `</div>`;

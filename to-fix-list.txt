@@ -34,19 +34,19 @@ HIGH SEVERITY (Crashes, Broken Core Flows & Data Mismatches)
     File: src/components/VersesStreamDrawer.tsx:29-37, 95-141
     Details: `currentPage` never resets or clamps when `strongsId`/`verses` changes. Navigating to page 5 on a common root and then clicking a root with < 50 verses slices `[]` while hiding pagination (`totalPages === 1`), leaving the drawer blank.
 
-[ ] 8. No close button on EGW panel in default 2-pane desktop layout + dead onBackToBible prop
+[x] 8. No close button on EGW panel in default 2-pane desktop layout + dead onBackToBible prop
     File: src/App.tsx:1442-1446, 1531-1534, 1650-1692; src/components/EgwBookReaderView.tsx:59, 68
     Details: In 2-pane desktop mode (`['egw', 'bible']`), EGW renders in `<main>` with no close button (only `<aside>` has one). `onBackToBible` is ignored (`_onBackToBible`) in `EgwBookReaderView`, and in `App.tsx` it never calls `setActiveEgwBook(null)`.
 
-[ ] 9. Importing or deleting a custom translation drops all 13 lazy built-in translations until reload
+[x] 9. Importing or deleting a custom translation drops all 13 lazy built-in translations until reload
     File: src/App.tsx:959-976
     Details: `handleImportSuccess` and `handleDeleteCustomTranslation` overwrite `translations` directly with `getAllTranslations()` instead of merging `LAZY_TRANSLATIONS` and sorting by `TRANSLATION_ORDER`. Deleting also fails to clear `compareTranslationId`.
 
-[ ] 10. Responsive breakpoint bugs (768px-1279px): column swap hides Bible; EGW makes Study Mode unreachable
+[x] 10. Responsive breakpoint bugs (768px-1279px): column swap hides Bible; EGW makes Study Mode unreachable
     File: src/App.tsx:1595, 1648, 1672-1676, 1718, 1738
     Details: Swapping `['bible', 'lexicon']` to `['lexicon', 'bible']` moves Bible into `<aside className="hidden xl:flex">`, hiding it on md/lg. When EGW is open at 768px-1279px, desktop split screen is `hidden xl:flex`, mobile carousel has no lexicon, and bottom sheet is `md:hidden`.
 
-[ ] 11. Unescaped HTML in clipboard rich-text output
+[x] 11. Unescaped HTML in clipboard rich-text output
     File: src/utils/clipboard.tsx:83-85, 101-131
     Details: `referenceTitle` (including raw search queries) and imported `v.text` are interpolated into `text/html` without escaping `&`, `<`, `>`, `"`.
 

@@ -65,7 +65,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   initialChapterNumber = 1,
   initialPageRef,
   highlightQuery,
-  onBackToBible: _onBackToBible,
+  onBackToBible,
   onOpenLibrary,
 }) => {
   const [currentChapterNum, setCurrentChapterNum] = useState<number>(initialChapterNumber);
@@ -232,9 +232,19 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               <span className="text-sm font-serif font-bold text-slate-100 truncate">
                 {bookAbbrev.toUpperCase()}
               </span>
-              <span className="text-xs font-semibold text-amber-400 shrink-0">
-                Ch. {currentChapterNum}
-              </span>
+              <div className="flex items-center gap-2 shrink-0">
+                <span className="text-xs font-semibold text-amber-400">
+                  Ch. {currentChapterNum}
+                </span>
+                <button
+                  onClick={onBackToBible}
+                  className="p-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 transition cursor-pointer"
+                  title="Close EGW book"
+                  aria-label="Close EGW book"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              </div>
             </div>
             {chapters.length > 1 && (
               <ChapterScrubber
@@ -284,6 +294,14 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
           >
             <Library className="w-3.5 h-3.5 text-amber-400" />
             <span>Library</span>
+          </button>
+          <button
+            onClick={onBackToBible}
+            className="flex items-center space-x-1 px-2.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-amber-300 border border-slate-700/80 text-xs font-medium transition cursor-pointer"
+            title="Close EGW book and return to Bible"
+          >
+            <X className="w-3.5 h-3.5" />
+            <span>Close</span>
           </button>
         </div>
 

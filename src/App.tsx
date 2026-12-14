@@ -64,6 +64,41 @@ const LAZY_TRANSLATIONS: Array<{ id: string; file: string; name: string; abbrevi
   { id: 'tr', file: 'tr.json', name: 'Textus Receptus (1550)', abbreviation: 'TR' },
 ];
 
+const TRANSLATION_ORDER: Record<string, number> = {
+  kjv: 0, // Always default and on top
+  wycliffe1395: 1395,
+  wbt: 1833,
+  rv: 1885,
+  asv: 1901,
+  bbe: 1949,
+  web: 2000,
+  wycliffe: 2010,
+  lsv: 2020,
+  oeb: 2023,
+  // Original & historical texts at the bottom, ordered by year
+  vulgate: 10405,
+  byz: 10500,
+  wlc: 11008,
+  tr: 11550,
+};
+
+function mergeAndSortTranslations(dbList: BibleTranslation[]): BibleTranslation[] {
+  const mergedList: BibleTranslation[] = [...dbList];
+  for (const meta of LAZY_TRANSLATIONS) {
+    if (!mergedList.some((t) => t.id === meta.id)) {
+      mergedList.push({
+        id: meta.id,
+        name: meta.name,
+        abbreviation: meta.abbreviation,
+        books: [],
+      });
+    }
+  }
+  return mergedList.sort(
+    (a, b) => (TRANSLATION_ORDER[a.id] ?? 9999) - (TRANSLATION_ORDER[b.id] ?? 9999)
+  );
+}
+
 export function App() {
   const [translations, setTranslations] = useState<BibleTranslation[]>([]);
   const [activeTranslationId, setActiveTranslationId] = useState<string>('kjv');
@@ -520,38 +555,7 @@ export function App() {
 
         // Only preload KJV on startup; all other translations lazy-load on demand
         const dbList = await getAllTranslations();
-        const mergedList: BibleTranslation[] = [...dbList];
-        for (const meta of LAZY_TRANSLATIONS) {
-          if (!mergedList.some((t) => t.id === meta.id)) {
-            mergedList.push({
-              id: meta.id,
-              name: meta.name,
-              abbreviation: meta.abbreviation,
-              books: [],
-            });
-          }
-        }
-
-        const TRANSLATION_ORDER: Record<string, number> = {
-          kjv: 0, // Always default and on top
-          wycliffe1395: 1395,
-          wbt: 1833,
-          rv: 1885,
-          asv: 1901,
-          bbe: 1949,
-          web: 2000,
-          wycliffe: 2010,
-          lsv: 2020,
-          oeb: 2023,
-          // Original & historical texts at the bottom, ordered by year
-          vulgate: 10405,
-          byz: 10500,
-          wlc: 11008,
-          tr: 11550,
-        };
-        const freshList = mergedList.sort(
-          (a, b) => (TRANSLATION_ORDER[a.id] ?? 9999) - (TRANSLATION_ORDER[b.id] ?? 9999)
-        );
+        const freshList = mergeAndSortTranslations(dbList);
         setTranslations(freshList);
 
         if (freshList.length > 0) {
@@ -970,7 +974,7 @@ export function App() {
 
   const handleImportSuccess = async (newTranslation: BibleTranslation) => {
     await saveTranslation(newTranslation);
-    const updated = await getAllTranslations();
+    const updated = mergeAndSortTranslations(await getAllTranslations());
     setTranslations(updated);
     setActiveTranslationId(newTranslation.id);
   };
@@ -979,10 +983,13 @@ export function App() {
     e.stopPropagation();
     if (confirm('Are you sure you want to delete this custom translation?')) {
       await deleteTranslation(id);
-      const updated = await getAllTranslations();
+      const updated = mergeAndSortTranslations(await getAllTranslations());
       setTranslations(updated);
       if (activeTranslationId === id) {
         setActiveTranslationId(updated[0]?.id || 'kjv');
+      }
+      if (compareTranslationId === id) {
+        setCompareTranslationId(null);
       }
     }
   };
@@ -1561,6 +1568,7 @@ export function App() {
                 initialPageRef={activeEgwBook.pageRef}
                 highlightQuery={submittedQuery}
                 onBackToBible={() => {
+                  setActiveEgwBook(null);
                   setViewMode('reader');
                   setPrimaryFocus('bible');
                 }}
@@ -1700,6 +1708,21 @@ export function App() {
                         isStudyDrawerOpen ? 'lg:pr-4' : ''
                       }`}
                     >
+                      {cardId === 'egw' && activeEgwBook && (
+                        <div className="sticky top-0 z-30 px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/95 backdrop-blur-md">
+                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
+                            <Library className="w-4 h-4" />
+                            <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
+                          </div>
+                          <button
+                            onClick={() => setActiveEgwBook(null)}
+                            className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
+                            title="Close EGW panel"
+                          >
+                            ✕
+                          </button>
+                        </div>
+                      )}
                       {cardId === 'bible'
                         ? renderBibleContent()
                         : cardId === 'egw'
@@ -1711,7 +1734,9 @@ export function App() {
                       key={cardId}
                       data-scroll-container={cardId}
                       className={`hidden ${
-                        cardId === 'lexicon' ? 'md:flex md:w-[380px] lg:flex-1' : 'xl:flex xl:flex-col flex-1'
+                        cardId === 'lexicon' || !activeEgwBook
+                          ? 'md:flex md:w-[380px] lg:flex-1'
+                          : 'xl:flex xl:flex-col flex-1'
                       } min-w-[380px] max-w-2xl flex-shrink-0 h-full min-h-0 ${
                         idx === 0 ? 'border-r border-slate-800' : 'border-l border-slate-800'
                       } bg-slate-900/40 overflow-hidden flex-col`}
@@ -1778,6 +1803,7 @@ export function App() {
       {/* Mobile Swipeable Bottom Sheet: Scripture text stays full-width underneath; inspector slides over lower half */}
       <SwipeableBottomSheet
         isOpen={isStudyDrawerOpen}
+        hideAbove={activeEgwBook ? 'xl' : 'md'}
         onClose={() => setIsStudyDrawerOpen(false)}
       >
         {studyLayoutOrientation === 'concordance-first' ? (

@@ -4,12 +4,14 @@ interface SwipeableBottomSheetProps {
   isOpen: boolean;
   onClose: () => void;
   children: React.ReactNode;
+  hideAbove?: 'md' | 'xl';
 }
 
 export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
   isOpen,
   onClose,
   children,
+  hideAbove = 'md',
 }) => {
   const [touchStartY, setTouchStartY] = useState<number | null>(null);
   const [translateY, setTranslateY] = useState<number>(0);
@@ -53,7 +55,7 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
   };
 
   return (
-    <div className="md:hidden fixed inset-0 z-50 pointer-events-none flex flex-col justify-end">
+    <div className={`${hideAbove === 'xl' ? 'xl:hidden' : 'md:hidden'} fixed inset-0 z-50 pointer-events-none flex flex-col justify-end`}>
       {/* Top Half Backdrop: pointer-events-none so touches pass directly through to scroll the Scripture! */}
       <div className="flex-1 pointer-events-none" />
 

@@ -1,9 +1,11 @@
 import React from 'react';
-import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen } from 'lucide-react';
+import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen, Languages } from 'lucide-react';
 import type { Verse, BibleTranslation } from '../types/bible';
 import { findBookMeta } from '../utils/books';
-import { renderFormattedText, copyRichScripture } from '../utils/clipboard';
+import { renderFormattedText, copyRichScripture, escapeHtml } from '../utils/clipboard';
 import { ChapterScrubber } from './ChapterScrubber';
+
+const TRANSLATABLE_BIBLE_IDS = new Set(['wlc', 'tr', 'byz', 'vulgate']);
 
 interface ChapterReaderProps {
   bookName: string;
@@ -50,7 +52,52 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
   const [isCompareMenuOpen, setIsCompareMenuOpen] = React.useState<boolean>(false);
   const [isHeaderOutOfView, setIsHeaderOutOfView] = React.useState<boolean>(false);
+  const [isLlmTranslated, setIsLlmTranslated] = React.useState<boolean>(false);
+  const [llmCache, setLlmCache] = React.useState<Record<string, BibleTranslation>>({});
+  const [_isLoadingLlm, setIsLoadingLlm] = React.useState<boolean>(false);
   const chapterHeaderRef = React.useRef<HTMLDivElement>(null);
+
+  const canTranslate =
+    (activeTranslationId ? TRANSLATABLE_BIBLE_IDS.has(activeTranslationId) : false) ||
+    (compareTranslationId ? TRANSLATABLE_BIBLE_IDS.has(compareTranslationId) : false);
+
+  React.useEffect(() => {
+    if (!isLlmTranslated || !canTranslate) return;
+    const idsToLoad = [activeTranslationId, compareTranslationId].filter(
+      (id): id is string => Boolean(id && TRANSLATABLE_BIBLE_IDS.has(id) && !llmCache[id])
+    );
+    if (idsToLoad.length === 0) return;
+
+    let cancelled = false;
+    setIsLoadingLlm(true);
+    Promise.all(
+      idsToLoad.map(async (id) => {
+        const res = await fetch(`${import.meta.env.BASE_URL}${id}_generated_EN.json`);
+        if (!res.ok) throw new Error(`Failed to load ${id}_generated_EN.json`);
+        const data = await res.json();
+        const books = Array.isArray(data) ? data : data.books;
+        return [id, { id, name: id.toUpperCase(), abbreviation: id.toUpperCase(), books } as BibleTranslation] as const;
+      })
+    )
+      .then((entries) => {
+        if (cancelled) return;
+        setLlmCache((prev) => {
+          const next = { ...prev };
+          for (const [id, tr] of entries) next[id] = tr;
+          return next;
+        });
+      })
+      .catch(() => {
+        if (!cancelled) setIsLlmTranslated(false);
+      })
+      .finally(() => {
+        if (!cancelled) setIsLoadingLlm(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isLlmTranslated, canTranslate, activeTranslationId, compareTranslationId, llmCache]);
 
   React.useEffect(() => {
     const el = chapterHeaderRef.current;
@@ -102,13 +149,33 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     : undefined;
   const isComparing = Boolean(compareTranslation && compareVerses);
 
+  const effectiveVerses = React.useMemo(() => {
+    if (!isLlmTranslated || !activeTranslationId || !TRANSLATABLE_BIBLE_IDS.has(activeTranslationId)) {
+      return verses;
+    }
+    const llmBook = llmCache[activeTranslationId]?.books.find(
+      (b) => b.name.toLowerCase() === bookName.toLowerCase()
+    );
+    return llmBook?.chapters[chapterNumber - 1]?.verses ?? verses;
+  }, [isLlmTranslated, activeTranslationId, llmCache, bookName, chapterNumber, verses]);
+
+  const effectiveCompareVerses = React.useMemo(() => {
+    if (!isLlmTranslated || !compareTranslationId || !TRANSLATABLE_BIBLE_IDS.has(compareTranslationId)) {
+      return compareVerses;
+    }
+    const llmBook = llmCache[compareTranslationId]?.books.find(
+      (b) => b.name.toLowerCase() === bookName.toLowerCase()
+    );
+    return llmBook?.chapters[chapterNumber - 1]?.verses ?? compareVerses;
+  }, [isLlmTranslated, compareTranslationId, llmCache, bookName, chapterNumber, compareVerses]);
+
   const primaryHasText = React.useMemo(
-    () => verses.some((v) => v.text && v.text.trim().length > 0),
-    [verses]
+    () => effectiveVerses.some((v) => v.text && v.text.trim().length > 0),
+    [effectiveVerses]
   );
   const compareHasText = React.useMemo(
-    () => Boolean(compareVerses?.some((v) => v.text && v.text.trim().length > 0)),
-    [compareVerses]
+    () => Boolean(effectiveCompareVerses?.some((v) => v.text && v.text.trim().length > 0)),
+    [effectiveCompareVerses]
   );
 
   const getMissingTextMessage = (translation?: BibleTranslation) => {
@@ -188,8 +255,26 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     container.querySelectorAll('[data-strongs-tag]').forEach((el) => el.remove());
     const cleanText = (container.textContent || selectedText).replace(/\s+/g, ' ').trim();
 
-    e.clipboardData.setData('text/plain', `${header}\n${cleanText}`);
-    e.clipboardData.setData('text/html', `<p><b>${header}</b></p>${container.innerHTML}`);
+    const serializeCleanHtml = (node: Node): string => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        return escapeHtml(node.textContent || '');
+      }
+      if (node.nodeType !== Node.ELEMENT_NODE) return '';
+      const el = node as HTMLElement;
+      const tag = el.tagName.toLowerCase();
+      const inner = Array.from(el.childNodes).map(serializeCleanHtml).join('');
+      if (tag === 'i' || tag === 'em') {
+        return `<i style="font-style: italic;">${inner}</i>`;
+      }
+      if (tag === 'sup') {
+        return `<sup>${inner}</sup>`;
+      }
+      return inner;
+    };
+    const cleanHtml = serializeCleanHtml(container).replace(/\s+/g, ' ').trim();
+
+    e.clipboardData.setData('text/plain', `${header} ${cleanText}`);
+    e.clipboardData.setData('text/html', `<span><b>${escapeHtml(header)}</b> ${cleanHtml}</span>`);
     e.preventDefault();
   };
 
@@ -325,12 +410,19 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
           <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1">
             {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
           </h1>
+          {isLlmTranslated && canTranslate && (
+            <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-[11px] font-medium text-amber-300">
+              <Languages className="w-3 h-3" />
+              <span>This chapter was transcribed/translated by LLM (Gemini Flash)</span>
+            </div>
+          )}
         </div>
 
         {/* Controls Row: Single line on mobile, spread on desktop */}
-        <div className="flex items-center gap-1.5 sm:contents overflow-x-auto no-scrollbar">
+          <div className="flex items-center gap-1.5 sm:contents overflow-x-auto no-scrollbar">
           {/* Center Compare Button & Dropdown */}
           {translations.length > 1 && onSelectCompareTranslation && (
+            <div className="flex items-center gap-1.5 shrink-0">
             <div className="relative shrink-0" ref={compareMenuRef}>
               <button
                 onClick={() => setIsCompareMenuOpen((prev) => !prev)}
@@ -396,6 +488,22 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 </div>
               </div>
             )}
+          </div>
+          {/* {canTranslate && (
+            <button
+              onClick={() => setIsLlmTranslated((prev) => !prev)}
+              disabled={isLoadingLlm}
+              className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 rounded-xl border text-[11px] sm:text-xs font-medium transition cursor-pointer whitespace-nowrap shrink-0 ${
+                isLlmTranslated
+                  ? 'bg-amber-500 text-slate-950 border-amber-400 shadow-sm'
+                  : 'bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border-slate-700/60'
+              }`}
+              title="Toggle LLM English translation"
+            >
+              <Languages className="w-3.5 h-3.5" />
+              <span>{isLoadingLlm ? 'Loading...' : isLlmTranslated ? 'Original' : 'Translate'}</span>
+            </button>
+          )} */}
           </div>
         )}
 
