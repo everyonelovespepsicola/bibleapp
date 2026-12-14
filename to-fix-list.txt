@@ -135,10 +135,10 @@ LOW SEVERITY
     - `effectiveVerses`/`effectiveCompareVerses` computed but never rendered (src/components/ChapterReader.tsx:152-179)
     - `onSelectVerse` required in `ConcordanceCardViewProps` but unused (src/components/ConcordanceCardView.tsx:19-37)
 
-[ ] 31. Chapter scrubber onSelectChapter doesn't clear highlightRange
+[x] 31. Chapter scrubber onSelectChapter doesn't clear highlightRange
     File: src/App.tsx:1492
 
-[ ] 32. Switching translation in Search view leaves stale search results from previous translation
+[x] 32. Switching translation in Search view leaves stale search results from previous translation
     File: src/App.tsx:1232-1245
 
 [x] 33. Missing activeTranslation null guard in handleSearchStrongs
@@ -147,19 +147,19 @@ LOW SEVERITY
 [x] 34. StudyDrawer shows EGW Notes header when Strong's tab is active with entry === null
     File: src/components/StudyDrawer.tsx:184-222
 
-[ ] 35. SwipeableBottomSheet doesn't reset translateY on upward drag or onTouchCancel
+[x] 35. SwipeableBottomSheet doesn't reset translateY on upward drag or onTouchCancel
     File: src/components/SwipeableBottomSheet.tsx:33-74
 
-[ ] 36. EgwChapterReader renders id="egw-p-undefined" and empty badge when pageRef is missing
+[x] 36. EgwChapterReader renders id="egw-p-undefined" and empty badge when pageRef is missing
     File: src/components/EgwChapterReader.tsx:74-85
 
-[ ] 37. LexiconBody outline subpoints wrap around h. -> a. after 8 items
+[x] 37. LexiconBody outline subpoints wrap around h. -> a. after 8 items
     File: src/components/LexiconBody.tsx:112-220
 
-[ ] 38. BookNavigator derives chapter numbers from array index (cIdx + 1) instead of c.chapter
+[x] 38. BookNavigator derives chapter numbers from array index (cIdx + 1) instead of c.chapter
     File: src/components/BookNavigator.tsx:29-35
 
-[ ] 39. One-sided Compare mode ignores highlightRange
+[x] 39. One-sided Compare mode ignores highlightRange
     File: src/components/ChapterReader.tsx:560-588
 
 [ ] 40. Minor referenceParser edge cases

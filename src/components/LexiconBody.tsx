@@ -109,7 +109,7 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
     }
   }
 
-  const alphaLabels = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'];
+  const alphaLabels = 'abcdefghijklmnopqrstuvwxyz'.split('');
 
   return (
     <div className={`space-y-6 ${className}`}>

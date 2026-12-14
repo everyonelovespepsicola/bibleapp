@@ -15,12 +15,14 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
 }) => {
   const [touchStartY, setTouchStartY] = useState<number | null>(null);
   const [translateY, setTranslateY] = useState<number>(0);
+  const translateYRef = useRef<number>(0);
   const [isDragging, setIsDragging] = useState<boolean>(false);
   const sheetRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (isOpen) {
       setTranslateY(0);
+      translateYRef.current = 0;
       setIsDragging(false);
     }
   }, [isOpen]);
@@ -29,25 +31,33 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
 
   const handleTouchStart = (e: React.TouchEvent) => {
     setTouchStartY(e.touches[0].clientY);
+    translateYRef.current = 0;
     setIsDragging(true);
   };
 
   const handleTouchMove = (e: React.TouchEvent) => {
     if (touchStartY === null) return;
     const currentY = e.touches[0].clientY;
-    const diff = currentY - touchStartY;
-    // Only allow dragging downwards (positive translateY)
-    if (diff > 0) {
-      setTranslateY(diff);
-    }
+    const diff = Math.max(0, currentY - touchStartY);
+    // Clamp to >= 0 so dragging back upward resets translateY cleanly
+    translateYRef.current = diff;
+    setTranslateY(diff);
+  };
+
+  const handleTouchCancel = () => {
+    translateYRef.current = 0;
+    setTranslateY(0);
+    setTouchStartY(null);
+    setIsDragging(false);
   };
 
   const handleTouchEnd = () => {
-    if (translateY > 100) {
+    if (translateYRef.current > 100) {
       // Swiped down sufficiently -> dismiss
       onClose();
     } else {
       // Snap back up
+      translateYRef.current = 0;
       setTranslateY(0);
     }
     setTouchStartY(null);
@@ -73,6 +83,7 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
+          onTouchCancel={handleTouchCancel}
           className="w-full flex items-center justify-center py-1.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none border-b border-slate-800/60"
         >
           {/* Pill grab bar */}

@@ -28,7 +28,7 @@ export const BookNavigator: React.FC<BookNavigatorProps> = ({
     books.forEach((b, idx) => {
       const availableChapters = b.chapters
         .map((c, cIdx) => ({
-          num: cIdx + 1,
+          num: c.chapter ?? cIdx + 1,
           hasText: c.verses.some((v) => v.text && v.text.trim().length > 0),
         }))
         .filter((c) => c.hasText)

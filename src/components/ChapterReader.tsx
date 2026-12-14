@@ -576,12 +576,21 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               {/* Left Column */}
               <div className="md:border-r md:border-slate-800/80 md:pr-5 space-y-4">
                 {primaryHasText ? (
-                  verses.map((v) => (
+                  verses.map((v) => {
+                    const isHighlighted =
+                      highlightRange?.start !== undefined &&
+                      v.verse >= highlightRange.start &&
+                      v.verse <= (highlightRange.end ?? highlightRange.start);
+                    return (
                     <div
                       key={v.verse}
                       id={`verse-${v.verse}`}
                       data-verse-number={v.verse}
-                      className="flex items-baseline gap-3 p-3 rounded-xl hover:bg-slate-800/40 transition"
+                      className={`flex items-baseline gap-3 p-3 rounded-xl transition ${
+                        isHighlighted
+                          ? 'bg-amber-500/15 text-amber-200 ring-1 ring-amber-400/40'
+                          : 'hover:bg-slate-800/40'
+                      }`}
                     >
                       <span
                         onClick={(e) => {
@@ -603,7 +612,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         {renderVerseContent(v)}
                       </div>
                     </div>
-                  ))
+                    );
+                  })
                 ) : (
                   <div className="flex flex-col items-center justify-center p-10 text-center rounded-2xl bg-slate-900/50 border border-slate-800/80 font-sans">
                     <BookOpen className="w-8 h-8 text-slate-600 mb-3" />

@@ -1288,6 +1288,9 @@ export function App() {
                           setHighlightRange(undefined);
                         }
                         setActiveTranslationId(t.id);
+                        if (submittedQuery.trim() && searchResult) {
+                          setSearchResult(searchBible(targetTrans, submittedQuery.trim()));
+                        }
                       }}
                       className={`px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 ${
                         activeTranslationId === t.id ? 'bg-amber-500/10 text-amber-300 font-semibold' : 'text-slate-300'
@@ -1549,7 +1552,10 @@ export function App() {
                 highlightRange={highlightRange}
                 onPrevChapter={handlePrevChapter}
                 onNextChapter={handleNextChapter}
-                onSelectChapter={(ch) => setCurrentChapter(ch)}
+                onSelectChapter={(ch) => {
+                  setCurrentChapter(ch);
+                  setHighlightRange(undefined);
+                }}
                 hasPrev={currentBookIndex > 0 || currentChapter > 1}
                 hasNext={
                   currentBookIndex < (activeTranslation?.books.length || 0) - 1 ||
