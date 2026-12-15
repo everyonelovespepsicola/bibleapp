@@ -1,5 +1,21 @@
 # What's New in ScriptureFlow
 
+## v0.3.0 — Reader Polish, EGW Enhancements & Cross-Platform Releases
+
+### Highlights & Improvements
+- **Parchment Theme & Reader Contrast**: Improved Parchment theme contrast and typography across `ChapterReader` and `EgwBookReaderView` for more comfortable long-form reading.
+- **EGW Reader & Library Polish**:
+  - Stabilized EGW book covers and optimized the EGW Library modal.
+  - Polished EGW reader header spacing, mobile/compact header layout, and bottom sheet pointer drag behavior.
+  - Added clickable scripture links inside EGW study notes so referenced verses open directly.
+- **Lexicon & Concordance**:
+  - Improved lexicon accent rendering and tagged **1 Timothy 3:16** Strong's mappings.
+  - Refactored UI components, reader layout, and translation/utility scripts for cleaner maintainability.
+- **Cross-Platform Builds**:
+  - Updated version to `0.3.0` across web, Windows (Tauri), and Android (Capacitor) targets.
+
+---
+
 ## v0.2.0 — Study Workspace Overhaul & Full-App Bug Fix Release
 
 ### Highlights & New Features

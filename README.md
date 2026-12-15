@@ -24,7 +24,7 @@ A high-performance modern Bible study application built with **React 19**, **Typ
 </div>
 
 - **GitHub Repository:** [https://github.com/everyonelovespepsicola/bibleapp](https://github.com/everyonelovespepsicola/bibleapp)
-- **What's New (v0.2.0):** [WHATS_NEW.md](WHATS_NEW.md)
+- **What's New (v0.3.0):** [WHATS_NEW.md](WHATS_NEW.md)
 
 ---
 

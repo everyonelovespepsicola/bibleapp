@@ -423,8 +423,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
       <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
-        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-3 pb-3">
-        <div className="shrink-0 flex items-start justify-between gap-2 w-full sm:w-auto">
+        <div className="flex flex-wrap items-end sm:items-center justify-between gap-3 pb-3">
+        <div className="shrink-0 flex items-start justify-between gap-2">
           <div>
             <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
               {isCompareCard && activeTranslation
@@ -464,7 +464,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             <div className="relative shrink-0" ref={compareMenuRef}>
               <button
                 onClick={() => setIsCompareMenuOpen((prev) => !prev)}
-                className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 rounded-xl border text-[11px] sm:text-xs font-medium transition cursor-pointer whitespace-nowrap ${
+                className={`flex items-center space-x-1 sm:space-x-1.5 px-2.5 sm:px-3 py-1.5 rounded-full border text-[11px] sm:text-xs font-medium transition cursor-pointer whitespace-nowrap ${
                 compareTranslationIds.length > 0 || isComparing
                   ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
                   : 'bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border-slate-700/60'
@@ -472,13 +472,13 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               title="Spawn side-by-side Bible comparison cards"
             >
               <Columns2 className="w-3.5 h-3.5 text-amber-400" />
-              <span>
-                {compareTranslationIds.length > 0
-                  ? `Compare (${compareTranslationIds.length})`
-                  : isComparing
-                  ? `vs. ${compareTranslation?.abbreviation}`
-                  : 'Compare'}
-              </span>
+              {(compareTranslationIds.length > 0 || isComparing) && (
+                <span>
+                  {compareTranslationIds.length > 0
+                    ? compareTranslationIds.length
+                    : compareTranslation?.abbreviation}
+                </span>
+              )}
               <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isCompareMenuOpen ? 'rotate-180' : ''}`} />
             </button>
 
@@ -564,40 +564,37 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
         <div className="flex items-center space-x-1.5 sm:space-x-2 shrink-0">
           {/* Paragraph vs Verse View Toggle */}
-          <div className="flex bg-slate-800/90 p-0.5 rounded-xl border border-slate-700/80 text-[11px] sm:text-xs">
+          <div className="flex bg-slate-800/90 p-0.5 rounded-full border border-slate-700/80 text-[11px] sm:text-xs">
             <button
               onClick={() => setLayoutMode('paragraph')}
-              className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-lg transition font-medium whitespace-nowrap ${
+              className={`flex items-center space-x-1 sm:space-x-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full transition font-medium whitespace-nowrap ${
                 layoutMode === 'paragraph'
                   ? 'bg-amber-500 text-slate-950 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200'
               }`}
               title="Paragraph narrative view"
             >
-              <AlignLeft className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-              <span>Paragraphs</span>
+              <AlignLeft className="w-3.5 h-3.5" />
             </button>
             <button
               onClick={() => setLayoutMode('verse')}
-              className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-lg transition font-medium whitespace-nowrap ${
+              className={`flex items-center space-x-1 sm:space-x-1.5 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full transition font-medium whitespace-nowrap ${
                 layoutMode === 'verse'
                   ? 'bg-amber-500 text-slate-950 shadow-sm'
                   : 'text-slate-400 hover:text-slate-200'
               }`}
               title="Verse-by-verse list view"
             >
-              <List className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
-              <span>Verses</span>
+              <List className="w-3.5 h-3.5" />
             </button>
           </div>
 
           <button
             onClick={copyWholePassage}
-            className="text-[11px] sm:text-xs flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 sm:py-2 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 rounded-xl transition border border-slate-700/60 whitespace-nowrap shrink-0"
+            className="flex items-center justify-center p-2 bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 rounded-full transition border border-slate-700/60 shrink-0 cursor-pointer"
             title="Copy Chapter for PowerPoint/Word"
           >
-            <Copy className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400" />
-            <span>Copy All</span>
+            <Copy className="w-3.5 h-3.5 text-amber-400" />
           </button>
 
           {isCompareCard && onCloseCompareCard && (

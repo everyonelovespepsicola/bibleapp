@@ -340,11 +340,10 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               </span>
               <button
                 onClick={onOpenLibrary}
-                className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border border-slate-700/60 text-xs font-medium transition cursor-pointer whitespace-nowrap shrink-0"
+                className="flex items-center justify-center p-2 rounded-full bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border border-slate-700/60 transition cursor-pointer shrink-0"
                 title="Browse other books in Library"
               >
                 <Library className="w-3.5 h-3.5 text-amber-400" />
-                <span className="hidden @[640px]:inline">Library</span>
               </button>
             </div>
 
@@ -430,19 +429,13 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
             <button
               onClick={handleCopyAll}
               disabled={!chapterData}
-              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 disabled:opacity-40 text-slate-300 border border-slate-700/60 text-xs font-medium transition cursor-pointer whitespace-nowrap shrink-0"
+              className="flex items-center justify-center p-2 rounded-full bg-slate-800/80 hover:bg-slate-700/80 disabled:opacity-40 text-slate-300 border border-slate-700/60 transition cursor-pointer shrink-0"
               title="Copy chapter for PowerPoint/Word"
             >
               {copiedAll ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-emerald-400" />
-                  <span className="hidden @[640px]:inline text-emerald-400">Copied</span>
-                </>
+                <Check className="w-3.5 h-3.5 text-emerald-400" />
               ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5 text-amber-400" />
-                  <span className="hidden @[640px]:inline">Copy All</span>
-                </>
+                <Copy className="w-3.5 h-3.5 text-amber-400" />
               )}
             </button>
           </div>
