@@ -54,7 +54,7 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
               e.stopPropagation();
               onSelectStrongsId(t.strongsId!);
             }}
-            className="inline-flex items-center px-1.5 py-0.5 mx-0.5 text-xs font-mono font-bold bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 hover:text-amber-200 border border-amber-500/40 rounded transition cursor-pointer align-baseline"
+            className="inline-flex items-center px-1.5 py-0.5 mx-0.5 text-xs font-mono font-bold bg-transparent text-amber-300 hover:text-amber-200 border border-amber-500/40 hover:border-amber-400 rounded transition cursor-pointer align-baseline"
             title={`Jump to root ${t.strongsId}`}
           >
             <span>{t.text}</span>
@@ -73,7 +73,7 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
               e.stopPropagation();
               onSelectStrongsId(t.strongsId!);
             }}
-            className="inline-flex items-center gap-1 px-1.5 py-0.5 mx-0.5 text-xs font-serif bg-sky-950/80 hover:bg-sky-900 text-sky-200 hover:text-sky-100 border border-sky-700/60 rounded-md transition cursor-pointer align-baseline shadow-2xs group"
+            className="inline-flex items-center gap-1 px-1.5 py-0.5 mx-0.5 text-xs font-serif bg-transparent text-sky-200 hover:text-sky-100 border border-sky-700/60 hover:border-sky-500 rounded-md transition cursor-pointer align-baseline shadow-2xs group"
             title={`Jump to ${t.strongsId}${englishWord ? ` (${englishWord})` : ''} (${t.text})`}
           >
             <span className="font-semibold" dir={isHeb ? 'rtl' : 'ltr'}>{t.text}</span>

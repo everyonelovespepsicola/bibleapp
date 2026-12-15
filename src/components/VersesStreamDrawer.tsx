@@ -72,10 +72,10 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
       >
         <div>
           <div className="flex items-center space-x-2">
-            <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${
+            <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border bg-transparent ${
               strongsId.startsWith('H')
-                ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-                : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+                ? 'text-yellow-400 border-yellow-600/50'
+                : 'text-sky-400 border-sky-600/50'
             }`}>
               {strongsId}
             </span>

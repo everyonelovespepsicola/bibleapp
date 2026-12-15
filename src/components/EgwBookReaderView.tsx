@@ -133,39 +133,42 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   useEffect(() => {
     if (isLoading || !chapterData) return;
 
+    const scrollParent = containerRef.current?.closest('.overflow-y-auto') as HTMLElement | null;
+
     if (activePageRef) {
-      // Smooth scroll to quoted paragraph within THIS visible EgwBookReaderView instance
+      // Smooth vertical scroll to quoted paragraph within THIS visible EgwBookReaderView instance
       const timer = setTimeout(() => {
+        if (!scrollParent || scrollParent.clientHeight === 0) return;
         const escaped = activePageRef.replace(/"/g, '\\"');
         const el = containerRef.current?.querySelector<HTMLElement>(
           `[data-egw-page-ref="${escaped}"]`
         );
-        if (el && el.offsetParent !== null) {
-          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (el) {
+          const parentRect = scrollParent.getBoundingClientRect();
+          const elRect = el.getBoundingClientRect();
+          const targetTop =
+            scrollParent.scrollTop +
+            (elRect.top - parentRect.top) -
+            scrollParent.clientHeight / 2 +
+            elRect.height / 2;
+          scrollParent.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
         }
       }, 120);
       return () => clearTimeout(timer);
     }
 
-    const scrollParent =
-      (egwHeaderRef.current?.closest('.overflow-y-auto') as HTMLElement | null) ||
-      document.querySelector('main');
     if (scrollTarget === 'bottom') {
       const timer = setTimeout(() => {
-        if (scrollParent) {
+        if (scrollParent && scrollParent.clientHeight > 0) {
           scrollParent.scrollTo({ top: scrollParent.scrollHeight, behavior: 'smooth' });
-        } else {
-          window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
         }
         setScrollTarget(null);
       }, 50);
       return () => clearTimeout(timer);
     } else if (scrollTarget === 'top') {
       const timer = setTimeout(() => {
-        if (scrollParent) {
+        if (scrollParent && scrollParent.clientHeight > 0) {
           scrollParent.scrollTo({ top: 0, behavior: 'smooth' });
-        } else {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
         }
         setScrollTarget(null);
       }, 50);
@@ -531,7 +534,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                       {p.pageRef && (
                         <>
                           {'\u00A0'}
-                          <span className="ml-1.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
+                          <span className="ml-1.5 inline-block indent-0 font-sans font-bold text-xs tracking-wide bg-transparent text-yellow-400 px-2.5 py-0.5 rounded-full border border-yellow-600/50">
                             {chapterData.bookAbbrev} {p.pageRef}
                           </span>
                         </>

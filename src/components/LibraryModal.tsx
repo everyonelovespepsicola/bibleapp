@@ -136,7 +136,7 @@ export const LibraryModal: React.FC<LibraryModalProps> = ({
             <div>
               <h2 className="text-lg font-bold text-slate-100 flex items-center gap-2">
                 <span>ScriptureFlow Library</span>
-                <span className="text-xs font-mono font-normal px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                <span className="text-xs font-mono font-normal px-2 py-0.5 rounded-full bg-transparent text-amber-400 border border-amber-500/20">
                   Reader Mode
                 </span>
               </h2>

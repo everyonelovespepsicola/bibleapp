@@ -85,7 +85,7 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
           onPointerMove={handlePointerMove}
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerCancel}
-          className="w-full flex items-center justify-center py-1.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none touch-none border-b border-slate-800/60"
+          className="w-full flex items-center justify-center py-2.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none touch-none border-b border-slate-800/60"
         >
           {/* Pill grab bar */}
           <div className="w-10 h-1 bg-slate-600 hover:bg-amber-400 rounded-full transition" />

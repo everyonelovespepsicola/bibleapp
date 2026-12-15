@@ -98,17 +98,17 @@ export const ConcordanceCardView: React.FC<ConcordanceCardViewProps> = ({
             </button>
           </div>
 
-          <span className={`px-3 py-1 rounded-full text-xs font-bold border ${
+          <span className={`px-3 py-1 rounded-full text-xs font-bold border bg-transparent ${
             isHebrew
-              ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-              : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+              ? 'text-yellow-400 border-yellow-600/50'
+              : 'text-sky-400 border-sky-600/50'
           }`}>
             {entry.number}
           </span>
-          <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
+          <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border bg-transparent ${
             isHebrew
-              ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-              : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+              ? 'text-yellow-400 border-yellow-600/50'
+              : 'text-sky-400 border-sky-600/50'
           }`}>
             {langLabel}
           </span>

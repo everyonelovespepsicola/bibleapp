@@ -23,6 +23,11 @@ interface ChapterReaderProps {
   onVerseSelect?: (verse: { bookName: string; chapter: number; verse: number; text: string }) => void;
   translations?: BibleTranslation[];
   activeTranslationId?: string;
+  compareTranslationIds?: string[];
+  onToggleCompareTranslation?: (id: string) => void;
+  onClearCompareTranslations?: () => void;
+  isCompareCard?: boolean;
+  onCloseCompareCard?: () => void;
   compareTranslationId?: string | null;
   onSelectCompareTranslation?: (id: string | null) => void;
   compareVerses?: Verse[];
@@ -44,6 +49,11 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   onVerseSelect,
   translations = [],
   activeTranslationId,
+  compareTranslationIds = [],
+  onToggleCompareTranslation,
+  onClearCompareTranslations,
+  isCompareCard = false,
+  onCloseCompareCard,
   compareTranslationId,
   onSelectCompareTranslation,
   compareVerses,
@@ -55,6 +65,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const [isLlmTranslated, setIsLlmTranslated] = React.useState<boolean>(false);
   const [llmCache, setLlmCache] = React.useState<Record<string, BibleTranslation>>({});
   const [_isLoadingLlm, setIsLoadingLlm] = React.useState<boolean>(false);
+  const containerRef = React.useRef<HTMLDivElement>(null);
   const chapterHeaderRef = React.useRef<HTMLDivElement>(null);
 
   const canTranslate =
@@ -112,10 +123,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
   React.useEffect(() => {
     if (highlightRange?.start !== undefined) return;
-    const scrollParent =
-      (chapterHeaderRef.current?.closest('.overflow-y-auto') as HTMLElement | null) ||
-      document.querySelector('main');
-    if (scrollParent) {
+    const scrollParent = containerRef.current?.closest('.overflow-y-auto') as HTMLElement | null;
+    if (scrollParent && scrollParent.clientHeight > 0) {
       scrollParent.scrollTo({ top: 0, behavior: 'smooth' });
     }
   }, [bookName, chapterNumber, highlightRange?.start]);
@@ -123,8 +132,19 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   React.useEffect(() => {
     if (highlightRange?.start === undefined) return;
     const timer = setTimeout(() => {
-      const el = document.getElementById(`verse-${highlightRange.start}`);
-      el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const container = containerRef.current;
+      const scrollParent = container?.closest('.overflow-y-auto') as HTMLElement | null;
+      if (!container || !scrollParent || scrollParent.clientHeight === 0) return;
+      const el = container.querySelector<HTMLElement>(`[data-verse-number="${highlightRange.start}"]`);
+      if (!el) return;
+      const parentRect = scrollParent.getBoundingClientRect();
+      const elRect = el.getBoundingClientRect();
+      const targetTop =
+        scrollParent.scrollTop +
+        (elRect.top - parentRect.top) -
+        scrollParent.clientHeight / 2 +
+        elRect.height / 2;
+      scrollParent.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
     }, 60);
     return () => clearTimeout(timer);
   }, [highlightRange?.start, bookName, chapterNumber]);
@@ -372,6 +392,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
   return (
     <div
+      ref={containerRef}
       onCopy={handleCopySelection}
       className={`${isComparing ? 'max-w-[1600px] px-4 sm:px-8 lg:px-12' : 'max-w-4xl lg:max-w-5xl xl:max-w-6xl px-4 sm:px-6'} mx-auto pb-6`}
     >
@@ -403,38 +424,61 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
       <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
         <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-3 pb-3">
-        <div className="shrink-0">
-          <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
-            {isStudyMode ? 'Interlinear Study Mode' : 'Holy Scripture'}
-          </span>
-          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1 whitespace-nowrap">
-            {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
-          </h1>
-          {isLlmTranslated && canTranslate && (
-            <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/30 text-[11px] font-medium text-amber-300">
-              <Languages className="w-3 h-3" />
-              <span>This chapter was transcribed/translated by LLM (Gemini Flash)</span>
-            </div>
+        <div className="shrink-0 flex items-start justify-between gap-2 w-full sm:w-auto">
+          <div>
+            <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
+              {isCompareCard && activeTranslation
+                ? `${activeTranslation.abbreviation} — ${activeTranslation.name}`
+                : isStudyMode
+                ? 'Interlinear Study Mode'
+                : 'Holy Scripture'}
+            </span>
+            <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1 whitespace-nowrap">
+              {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
+            </h1>
+            {isLlmTranslated && canTranslate && (
+              <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-transparent border border-amber-500/30 text-[11px] font-medium text-amber-300">
+                <Languages className="w-3 h-3" />
+                <span>This chapter was transcribed/translated by LLM (Gemini Flash)</span>
+              </div>
+            )}
+          </div>
+          {isCompareCard && onCloseCompareCard && (
+            <button
+              type="button"
+              onClick={onCloseCompareCard}
+              className="sm:hidden p-1.5 rounded-lg text-slate-400 hover:text-slate-100 hover:bg-slate-800 border border-slate-800 transition cursor-pointer"
+              title={`Close ${activeTranslation?.abbreviation || 'compare'} card`}
+              aria-label={`Close ${activeTranslation?.abbreviation || 'compare'} card`}
+            >
+              <X className="w-4 h-4" />
+            </button>
           )}
         </div>
 
         {/* Controls Row: Single line on mobile, spread on desktop */}
           <div className="flex items-center gap-1.5 sm:contents overflow-x-auto no-scrollbar">
           {/* Center Compare Button & Dropdown */}
-          {translations.length > 1 && onSelectCompareTranslation && (
+          {!isCompareCard && translations.length > 1 && (onToggleCompareTranslation || onSelectCompareTranslation) && (
             <div className="flex items-center gap-1.5 shrink-0">
             <div className="relative shrink-0" ref={compareMenuRef}>
               <button
                 onClick={() => setIsCompareMenuOpen((prev) => !prev)}
                 className={`flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-3 py-1.5 rounded-xl border text-[11px] sm:text-xs font-medium transition cursor-pointer whitespace-nowrap ${
-                isComparing
+                compareTranslationIds.length > 0 || isComparing
                   ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
                   : 'bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border-slate-700/60'
               }`}
-              title="Compare side-by-side with another Bible"
+              title="Spawn side-by-side Bible comparison cards"
             >
               <Columns2 className="w-3.5 h-3.5 text-amber-400" />
-              <span>{isComparing ? `vs. ${compareTranslation?.abbreviation}` : 'Compare'}</span>
+              <span>
+                {compareTranslationIds.length > 0
+                  ? `Compare (${compareTranslationIds.length})`
+                  : isComparing
+                  ? `vs. ${compareTranslation?.abbreviation}`
+                  : 'Compare'}
+              </span>
               <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isCompareMenuOpen ? 'rotate-180' : ''}`} />
             </button>
 
@@ -442,16 +486,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               <div className="absolute left-1/2 -translate-x-1/2 mt-2 w-72 bg-slate-900 border border-slate-700 rounded-2xl shadow-2xl z-50 py-2">
                 <div className="px-3 py-1.5 text-[11px] font-bold text-slate-500 uppercase tracking-wider flex items-center justify-between">
                   <span>Compare With</span>
-                  {isComparing && (
+                  {(compareTranslationIds.length > 0 || isComparing) && (
                     <button
                       onClick={() => {
-                        onSelectCompareTranslation(null);
+                        if (onClearCompareTranslations) {
+                          onClearCompareTranslations();
+                        } else if (onSelectCompareTranslation) {
+                          onSelectCompareTranslation(null);
+                        }
                         setIsCompareMenuOpen(false);
                       }}
                       className="text-amber-400 hover:text-amber-300 flex items-center gap-1 normal-case font-medium cursor-pointer"
                     >
                       <X className="w-3 h-3" />
-                      <span>Off</span>
+                      <span>Clear</span>
                     </button>
                   )}
                 </div>
@@ -465,13 +513,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         wycliffe: '2010',
                       };
                       const yearSuffix = !/\(\d{4}\)$/.test(t.name) && fallbackYear[t.id] ? ` (${fallbackYear[t.id]})` : '';
-                      const isSelected = compareTranslationId === t.id;
+                      const isSelected = onToggleCompareTranslation
+                        ? compareTranslationIds.includes(t.id)
+                        : compareTranslationId === t.id;
                       return (
                         <button
                           key={t.id}
                           onClick={() => {
-                            onSelectCompareTranslation(isSelected ? null : t.id);
-                            setIsCompareMenuOpen(false);
+                            if (onToggleCompareTranslation) {
+                              onToggleCompareTranslation(t.id);
+                              setIsCompareMenuOpen(false);
+                            } else if (onSelectCompareTranslation) {
+                              onSelectCompareTranslation(isSelected ? null : t.id);
+                              setIsCompareMenuOpen(false);
+                            }
                           }}
                           className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 ${
                             isSelected ? 'bg-amber-500/10 text-amber-300 font-semibold' : 'text-slate-300'
@@ -544,6 +599,18 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             <Copy className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-400" />
             <span>Copy All</span>
           </button>
+
+          {isCompareCard && onCloseCompareCard && (
+            <button
+              type="button"
+              onClick={onCloseCompareCard}
+              className="hidden sm:inline-flex items-center justify-center p-1.5 sm:p-2 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-slate-400 hover:text-slate-100 border border-slate-700/60 transition cursor-pointer shrink-0"
+              title={`Close ${activeTranslation?.abbreviation || 'compare'} card`}
+              aria-label={`Close ${activeTranslation?.abbreviation || 'compare'} card`}
+            >
+              <X className="w-3.5 h-3.5" />
+            </button>
+          )}
         </div>
         </div>
         </div>

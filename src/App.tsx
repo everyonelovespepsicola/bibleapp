@@ -106,7 +106,7 @@ function mergeAndSortTranslations(dbList: BibleTranslation[]): BibleTranslation[
 export function App() {
   const [translations, setTranslations] = useState<BibleTranslation[]>([]);
   const [activeTranslationId, setActiveTranslationId] = useState<string>('kjv');
-  const [compareTranslationId, setCompareTranslationId] = useState<string | null>(null);
+  const [compareTranslationIds, setCompareTranslationIds] = useState<string[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   // Navigation State
@@ -508,7 +508,8 @@ export function App() {
     } | null;
     primaryFocus?: 'bible' | 'egw';
     studyLayoutOrientation?: 'scripture-first' | 'concordance-first';
-    columnOrder?: ('bible' | 'egw' | 'lexicon')[];
+    columnOrder?: Array<'bible' | 'egw' | 'lexicon' | `compare:${string}`>;
+    compareTranslationIds?: string[];
     studyDrawerTab?: StudyDrawerTab;
     bibleScrollRatio?: number;
     egwScrollRatio?: number;
@@ -587,10 +588,11 @@ export function App() {
   }, [isBookmarkMenuOpen]);
 
   // Study Mode & Lexicon State
+  type CardId = 'egw' | 'bible' | 'lexicon' | `compare:${string}`;
   const [isStudyMode, setIsStudyMode] = useState<boolean>(false);
   const [studyLayoutOrientation, setStudyLayoutOrientation] = useState<'scripture-first' | 'concordance-first'>('scripture-first');
-  const [columnOrder, setColumnOrder] = useState<Array<'egw' | 'bible' | 'lexicon'>>(['egw', 'bible', 'lexicon']);
-  const swapCards = (cardA: 'egw' | 'bible' | 'lexicon', cardB: 'egw' | 'bible' | 'lexicon') => {
+  const [columnOrder, setColumnOrder] = useState<CardId[]>(['egw', 'bible', 'lexicon']);
+  const swapCards = (cardA: CardId, cardB: CardId) => {
     setColumnOrder((prev) => {
       const next = [...prev];
       const idxA = next.indexOf(cardA);
@@ -600,6 +602,33 @@ export function App() {
       }
       return next;
     });
+  };
+  const toggleCompareTranslation = async (id: string) => {
+    if (compareTranslationIds.includes(id)) {
+      setCompareTranslationIds((prev) => prev.filter((x) => x !== id));
+      setColumnOrder((prev) => prev.filter((c) => c !== (`compare:${id}` as CardId)));
+      return;
+    }
+    const loaded = await ensureTranslationLoaded(id);
+    if (!loaded || loaded.books.length === 0) return;
+    const cardKey = `compare:${id}` as CardId;
+    setCompareTranslationIds((prev) => (prev.includes(id) ? prev : [...prev, id]));
+    setColumnOrder((prev) => {
+      if (prev.includes(cardKey)) return prev;
+      const next = [...prev];
+      const bibleIdx = next.indexOf('bible');
+      if (bibleIdx === -1) return [...next, cardKey];
+      let insertIdx = bibleIdx + 1;
+      while (insertIdx < next.length && next[insertIdx].startsWith('compare:')) {
+        insertIdx++;
+      }
+      next.splice(insertIdx, 0, cardKey);
+      return next;
+    });
+  };
+  const clearCompareTranslations = () => {
+    setCompareTranslationIds([]);
+    setColumnOrder((prev) => prev.filter((c) => !c.startsWith('compare:')));
   };
   const [strongsLexicon, setStrongsLexicon] = useState<Record<string, StrongsEntry>>({});
   const [selectedStrongsEntry, setSelectedStrongsEntry] = useState<StrongsEntry | null>(null);
@@ -758,7 +787,6 @@ export function App() {
                   setSelectedVerseRef(startupRef);
                   setSelectedVerseText(vText);
                   setStudyDrawerTab('egw');
-                  setIsStudyDrawerOpen(true);
                 }
               }
             }
@@ -880,6 +908,7 @@ export function App() {
       primaryFocus,
       studyLayoutOrientation,
       columnOrder: [...columnOrder],
+      compareTranslationIds: [...compareTranslationIds],
       studyDrawerTab,
       bibleScrollRatio: getScrollRatio('bible'),
       egwScrollRatio: activeEgwBook ? getScrollRatio('egw') : undefined,
@@ -907,8 +936,14 @@ export function App() {
     if (bookmark.studyLayoutOrientation) {
       setStudyLayoutOrientation(bookmark.studyLayoutOrientation);
     }
-    if (bookmark.columnOrder && bookmark.columnOrder.length === 3) {
+    if (bookmark.columnOrder && bookmark.columnOrder.length >= 3) {
       setColumnOrder(bookmark.columnOrder);
+    }
+    if (bookmark.compareTranslationIds) {
+      for (const compId of bookmark.compareTranslationIds) {
+        await ensureTranslationLoaded(compId);
+      }
+      setCompareTranslationIds(bookmark.compareTranslationIds);
     }
     if (bookmark.studyDrawerTab) {
       setStudyDrawerTab(bookmark.studyDrawerTab);
@@ -1081,12 +1116,17 @@ export function App() {
   const scrollToVerseInVisibleBible = (verseNum: number) => {
     setTimeout(() => {
       const container = findScrollable('bible');
-      const el =
-        container?.querySelector<HTMLElement>(`[data-verse-number="${verseNum}"]`) ||
-        Array.from(document.querySelectorAll<HTMLElement>(`[data-verse-number="${verseNum}"]`)).find(
-          (node) => node.offsetParent !== null
-        );
-      el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (!container || container.clientHeight === 0) return;
+      const el = container.querySelector<HTMLElement>(`[data-verse-number="${verseNum}"]`);
+      if (!el) return;
+      const parentRect = container.getBoundingClientRect();
+      const elRect = el.getBoundingClientRect();
+      const targetTop =
+        container.scrollTop +
+        (elRect.top - parentRect.top) -
+        container.clientHeight / 2 +
+        elRect.height / 2;
+      container.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
     }, 150);
   };
 
@@ -1098,6 +1138,10 @@ export function App() {
       setCurrentChapter(verse.chapter);
       setHighlightRange({ start: verse.verse, end: verse.verse });
       setViewMode('reader');
+      setPrimaryFocus('bible');
+      if (mobileCarouselRef.current) {
+        mobileCarouselRef.current.scrollTo({ left: 0, behavior: 'smooth' });
+      }
       if (dockSearch && searchResult) {
         setStudyLayoutOrientation('scripture-first');
         setStudyDrawerTab('search');
@@ -1123,8 +1167,9 @@ export function App() {
       if (activeTranslationId === id) {
         setActiveTranslationId(updated[0]?.id || 'kjv');
       }
-      if (compareTranslationId === id) {
-        setCompareTranslationId(null);
+      if (compareTranslationIds.includes(id)) {
+        setCompareTranslationIds((prev) => prev.filter((x) => x !== id));
+        setColumnOrder((prev) => prev.filter((c) => c !== `compare:${id}`));
       }
     }
   };
@@ -1415,6 +1460,10 @@ export function App() {
                           setHighlightRange(undefined);
                         }
                         setActiveTranslationId(t.id);
+                        if (compareTranslationIds.includes(t.id)) {
+                          setCompareTranslationIds((prev) => prev.filter((x) => x !== t.id));
+                          setColumnOrder((prev) => prev.filter((c) => c !== `compare:${t.id}`));
+                        }
                         if (submittedQuery.trim() && searchResult) {
                           setSearchResult(searchBible(targetTrans, submittedQuery.trim()));
                         }
@@ -1692,8 +1741,48 @@ export function App() {
           const activeCards = columnOrder.filter((id) => {
             if (id === 'egw') return Boolean(activeEgwBook);
             if (id === 'lexicon') return isStudyDrawerOpen;
+            if (id.startsWith('compare:')) {
+              return compareTranslationIds.includes(id.slice(8));
+            }
             return true;
           });
+
+          const renderCompareBibleContent = (translationId: string) => {
+            const compTrans = translations.find((t) => t.id === translationId);
+            const compBook = compTrans?.books.find(
+              (b) => b.name.toLowerCase() === (currentBook?.name || '').toLowerCase()
+            );
+            const compVerses =
+              compBook?.chapters.find((c) => c.chapter === currentChapter)?.verses || [];
+
+            return (
+              <ChapterReader
+                bookName={currentBook?.name || 'Genesis'}
+                chapterNumber={currentChapter}
+                totalChapters={compBook?.chapters.length || currentBook?.chapters.length || 1}
+                verses={compVerses}
+                highlightRange={highlightRange}
+                onPrevChapter={handlePrevChapter}
+                onNextChapter={handleNextChapter}
+                onSelectChapter={(ch) => {
+                  setCurrentChapter(ch);
+                  setHighlightRange(undefined);
+                }}
+                hasPrev={currentBookIndex > 0 || currentChapter > 1}
+                hasNext={
+                  currentBookIndex < (activeTranslation?.books.length || 0) - 1 ||
+                  currentChapter < (currentBook?.chapters.length || 0)
+                }
+                isStudyMode={isStudyMode}
+                onWordClick={handleWordClick}
+                onVerseSelect={handleVerseSelect}
+                translations={translations}
+                activeTranslationId={translationId}
+                isCompareCard
+                onCloseCompareCard={() => toggleCompareTranslation(translationId)}
+              />
+            );
+          };
 
           const renderBibleContent = () => {
             if (viewMode === 'search' && searchResult) {
@@ -1758,27 +1847,9 @@ export function App() {
                 onVerseSelect={handleVerseSelect}
                 translations={translations}
                 activeTranslationId={activeTranslationId}
-                compareTranslationId={compareTranslationId}
-                onSelectCompareTranslation={async (id) => {
-                  if (!id) {
-                    setCompareTranslationId(null);
-                    return;
-                  }
-                  const loaded = await ensureTranslationLoaded(id);
-                  if (!loaded || loaded.books.length === 0) return;
-                  setCompareTranslationId(id);
-                }}
-                compareVerses={
-                  compareTranslationId
-                    ? (() => {
-                        const compTrans = translations.find((t) => t.id === compareTranslationId);
-                        const compBook = compTrans?.books.find(
-                          (b) => b.name.toLowerCase() === (currentBook?.name || '').toLowerCase()
-                        );
-                        return compBook?.chapters.find((c) => c.chapter === currentChapter)?.verses || [];
-                      })()
-                    : undefined
-                }
+                compareTranslationIds={compareTranslationIds}
+                onToggleCompareTranslation={toggleCompareTranslation}
+                onClearCompareTranslations={clearCompareTranslations}
               />
             );
           };
@@ -1872,124 +1943,156 @@ export function App() {
             />
           );
 
+          const hasMobileCarousel = Boolean(activeEgwBook) || compareTranslationIds.length > 0;
+          const mobileSlides = activeCards.filter((id) => id !== 'lexicon');
+          const egwSlideIdx = mobileSlides.indexOf('egw');
+
           return (
             <>
-              {/* Mobile Horizontal Swipe Carousel when EGW Book is open */}
-              {activeEgwBook && (
-                <div
-                  ref={mobileCarouselRef}
-                  onScroll={(e) => {
-                    const el = e.currentTarget;
-                    const idx = el.scrollLeft >= el.clientWidth / 2 ? 1 : 0;
-                    if (idx !== mobileSlideIndex) setMobileSlideIndex(idx);
-                  }}
-                  className="flex xl:hidden w-full h-full overflow-x-auto snap-x snap-mandatory scroll-smooth"
-                >
+              {/* Mobile Horizontal Swipe Carousel when EGW Book or Compare Bibles are open */}
+              {hasMobileCarousel && (
+                <>
                   <div
-                    data-scroll-container="bible"
-                    onScroll={handleBiblePaneScroll}
-                    className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative"
+                    ref={mobileCarouselRef}
+                    onScroll={(e) => {
+                      const el = e.currentTarget;
+                      if (el.clientWidth <= 0) return;
+                      const idx = Math.round(el.scrollLeft / el.clientWidth);
+                      const clamped: 0 | 1 = idx > 0 ? 1 : 0;
+                      if (clamped !== mobileSlideIndex) setMobileSlideIndex(clamped);
+                    }}
+                    className={`flex ${activeEgwBook ? 'xl:hidden' : 'md:hidden'} w-full h-full overflow-x-auto snap-x snap-mandatory`}
                   >
-                    {renderBibleContent()}
-                    {mobileSlideIndex === 0 && (
-                      <button
-                        onClick={() =>
-                          mobileCarouselRef.current?.scrollTo({
-                            left: mobileCarouselRef.current.clientWidth,
-                            behavior: 'smooth',
-                          })
-                        }
-                        className="fixed right-0 top-1/2 -translate-y-1/2 z-30 py-6 pl-1 pr-0.5 text-amber-400/80 hover:text-amber-300 transition cursor-pointer"
-                        title="Swipe to EGW Book"
-                        aria-label="Swipe to EGW Book"
+                    {mobileSlides.map((slideId) => (
+                      <div
+                        key={`mobile-${slideId}`}
+                        data-scroll-container={slideId === 'bible' || slideId === 'egw' ? slideId : undefined}
+                        onScroll={slideId === 'bible' ? handleBiblePaneScroll : undefined}
+                        className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative"
                       >
-                        <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
-                          <path d="M1 2L8 40L1 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </button>
-                    )}
+                        {slideId === 'bible'
+                          ? renderBibleContent()
+                          : slideId === 'egw'
+                          ? renderEgwContent()
+                          : renderCompareBibleContent(slideId.slice(8))}
+                      </div>
+                    ))}
                   </div>
-                  <div
-                    data-scroll-container="egw"
-                    className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative"
-                  >
-                    {renderEgwContent()}
-                    {mobileSlideIndex === 1 && (
-                      <button
-                        onClick={() =>
-                          mobileCarouselRef.current?.scrollTo({
-                            left: 0,
-                            behavior: 'smooth',
-                          })
-                        }
-                        className="fixed left-0 top-1/2 -translate-y-1/2 z-30 py-6 pr-1 pl-0.5 text-amber-400/80 hover:text-amber-300 transition cursor-pointer"
-                        title="Swipe back to Bible"
-                        aria-label="Swipe back to Bible"
-                      >
-                        <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
-                          <path d="M9 2L2 40L9 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                        </svg>
-                      </button>
-                    )}
-                  </div>
-                </div>
+                  {egwSlideIdx > 0 && mobileSlideIndex === 0 && (
+                    <button
+                      onClick={() =>
+                        mobileCarouselRef.current?.scrollTo({
+                          left: mobileCarouselRef.current.clientWidth * egwSlideIdx,
+                          behavior: 'smooth',
+                        })
+                      }
+                      className="xl:hidden fixed right-0 top-1/2 -translate-y-1/2 z-30 py-6 pl-2 pr-1 text-amber-400/90 hover:text-amber-300 transition cursor-pointer"
+                      title="Swipe to EGW Book"
+                      aria-label="Swipe to EGW Book"
+                    >
+                      <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
+                        <path d="M1 2L8 40L1 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </button>
+                  )}
+                  {egwSlideIdx > 0 && mobileSlideIndex === 1 && (
+                    <button
+                      onClick={() =>
+                        mobileCarouselRef.current?.scrollTo({
+                          left: 0,
+                          behavior: 'smooth',
+                        })
+                      }
+                      className="xl:hidden fixed left-0 top-1/2 -translate-y-1/2 z-30 py-6 pr-2 pl-1 text-amber-400/90 hover:text-amber-300 transition cursor-pointer"
+                      title="Swipe back to Bible"
+                      aria-label="Swipe back to Bible"
+                    >
+                      <svg width="10" height="80" viewBox="0 0 10 80" fill="none">
+                        <path d="M9 2L2 40L9 78" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </button>
+                  )}
+                </>
               )}
 
-              {/* Desktop 1 / 2 / 3-Way Split Screen (and Mobile when no EGW Book is open) */}
-              <div className={`${activeEgwBook ? 'hidden xl:flex' : 'flex'} w-full h-full min-h-0 overflow-hidden`}>
+              {/* Desktop 1 / 2 / 3 / 4+ Card Split Screen (and Mobile when single Bible) */}
+              <div
+                className={`${
+                  activeEgwBook
+                    ? 'hidden xl:flex'
+                    : compareTranslationIds.length > 0
+                    ? 'hidden md:flex'
+                    : 'flex'
+                } w-full h-full min-h-0 overflow-x-auto overflow-y-hidden`}
+              >
                 {activeCards.map((cardId, idx) => {
-                  const isCenterSlot = activeCards.length === 3 ? idx === 1 : idx === 0;
+                  const isCenterSlot =
+                    activeCards.length === 1 || (activeCards.length === 3 && idx === 1) || (activeCards.length === 2 && idx === 0);
                   const nextCardId = activeCards[idx + 1];
 
-                  const cardElement = isCenterSlot ? (
-                    <main
-                      key={cardId}
-                      data-scroll-container={cardId}
-                      onScroll={cardId === 'bible' ? handleBiblePaneScroll : undefined}
-                      className={`flex-1 h-full min-h-0 overflow-y-auto pb-16 transition-all duration-300 ${
-                        isStudyDrawerOpen ? 'lg:pr-4' : ''
-                      }`}
-                    >
-                      {cardId === 'bible'
-                        ? renderBibleContent()
-                        : cardId === 'egw'
-                        ? renderEgwContent()
-                        : renderLexiconContent()}
-                    </main>
-                  ) : (
-                    <aside
-                      key={cardId}
-                      data-scroll-container={cardId}
-                      className={`hidden ${
-                        cardId === 'lexicon' || !activeEgwBook
-                          ? 'md:flex md:w-[380px] lg:flex-1'
-                          : 'xl:flex xl:flex-col flex-1'
-                      } min-w-[380px] max-w-2xl flex-shrink-0 h-full min-h-0 ${
-                        idx === 0 ? 'border-r border-slate-800' : 'border-l border-slate-800'
-                      } bg-slate-900/40 overflow-hidden flex-col`}
-                    >
+                  const formatCardLabel = (id: CardId) =>
+                    id.startsWith('compare:') ? id.slice(8).toUpperCase() : id.toUpperCase();
+
+                  const cardClassName = (() => {
+                    const borderClass =
+                      activeCards.length === 1
+                        ? ''
+                        : idx === 0
+                        ? 'border-r border-slate-800'
+                        : 'border-l border-slate-800';
+
+                    if (activeCards.length === 1) {
+                      return `flex-1 min-w-0 h-full min-h-0 flex flex-col overflow-hidden transition-all duration-300`;
+                    }
+
+                    if (activeCards.length === 2) {
+                      if (cardId === 'lexicon') {
+                        return `hidden md:flex md:w-[380px] lg:w-auto lg:flex-1 lg:min-w-0 h-full min-h-0 ${borderClass} bg-slate-900/40 overflow-hidden flex-col`;
+                      }
+                      return `flex-1 min-w-0 h-full min-h-0 flex flex-col overflow-hidden ${
+                        idx === 1 ? `${borderClass} bg-slate-900/40` : ''
+                      }`;
+                    }
+
+                    // 3, 4, or more cards side-by-side
+                    if (cardId === 'lexicon' && activeCards.length === 3) {
+                      return `hidden md:flex md:w-[380px] xl:flex-1 xl:min-w-[340px] max-w-2xl flex-shrink-0 h-full min-h-0 ${borderClass} bg-slate-900/40 overflow-hidden flex-col`;
+                    }
+
+                    return `flex-1 min-w-[340px] h-full min-h-0 flex flex-col overflow-hidden ${
+                      cardId !== 'bible' ? 'bg-slate-900/40' : ''
+                    } ${borderClass}`;
+                  })();
+
+                  const cardElement = (
+                    <section key={cardId} className={cardClassName}>
                       <div
-                        className="flex-1 min-h-0 overflow-y-auto"
+                        data-scroll-container={cardId}
+                        className={`flex-1 min-h-0 overflow-y-auto ${
+                          isCenterSlot && cardId !== 'lexicon' ? 'pb-16' : ''
+                        }`}
                         onScroll={cardId === 'bible' ? handleBiblePaneScroll : undefined}
                       >
                         {cardId === 'bible'
                           ? renderBibleContent()
                           : cardId === 'egw'
                           ? renderEgwContent()
-                          : renderLexiconContent()}
+                          : cardId === 'lexicon'
+                          ? renderLexiconContent()
+                          : renderCompareBibleContent(cardId.slice(8))}
                       </div>
-                    </aside>
+                    </section>
                   );
 
                   return (
                     <React.Fragment key={`slot-${cardId}`}>
                       {cardElement}
                       {nextCardId && (
-                        <div className="hidden md:flex items-center justify-center relative w-0 z-20">
+                        <div className="hidden md:flex items-center justify-center relative w-0 z-20 shrink-0">
                           <button
                             onClick={() => swapCards(cardId, nextCardId)}
                             className="w-10 h-10 rounded-full bg-slate-800 hover:bg-amber-500 text-amber-300 hover:text-slate-950 border border-slate-700 hover:border-amber-400 shadow-lg flex items-center justify-center transition-all cursor-pointer"
-                            title={`Swap ${cardId.toUpperCase()} and ${nextCardId.toUpperCase()}`}
+                            title={`Swap ${formatCardLabel(cardId)} and ${formatCardLabel(nextCardId)}`}
                           >
                             <ArrowRightLeft className="w-5 h-5" />
                           </button>
@@ -2080,6 +2183,9 @@ export function App() {
             setViewMode('reader');
             setPrimaryFocus('bible');
             setIsStudyDrawerOpen(false);
+            if (mobileCarouselRef.current) {
+              mobileCarouselRef.current.scrollTo({ left: 0, behavior: 'smooth' });
+            }
             if (parsed.startVerse !== undefined) {
               scrollToVerseInVisibleBible(parsed.startVerse);
             }

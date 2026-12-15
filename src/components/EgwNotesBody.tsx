@@ -104,7 +104,7 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
                         e.stopPropagation();
                         onOpenChapter(c);
                       }}
-                      className="flex items-center space-x-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-950/40 hover:bg-amber-900/50 text-yellow-400 hover:text-yellow-300 border border-yellow-600/50 hover:border-yellow-500/70 transition cursor-pointer shadow-xs active:scale-95 flex-shrink-0"
+                      className="flex items-center space-x-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-transparent text-yellow-400 hover:text-yellow-300 border border-yellow-600/50 hover:border-yellow-500/70 transition cursor-pointer shadow-xs active:scale-95 flex-shrink-0"
                       title={`Read full chapter (${c.chapterTitle || `Ch. ${c.chapterNumber}`})`}
                     >
                       <BookOpen className="w-3.5 h-3.5" />
@@ -118,7 +118,7 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
                 <div className="font-serif text-[1.05rem] leading-[1.8] text-slate-200 border-l-2 border-amber-500/50 pl-3.5 py-0.5">
                   <span>{renderParagraphContent(c.paragraphText)}</span>
                   {/* Inline Ending Reference Code: Book, Page, Paragraph (e.g. Ed 134.2, COL 35.2) */}
-                  <span className="ml-2 inline-block font-sans font-bold text-yellow-400 text-xs tracking-wide bg-amber-950/40 px-2 py-0.5 rounded border border-yellow-600/50 selection:bg-yellow-400 selection:text-slate-950">
+                  <span className="ml-2 inline-block font-sans font-bold text-yellow-400 text-xs tracking-wide bg-transparent px-2 py-0.5 rounded border border-yellow-600/50 selection:bg-yellow-400 selection:text-slate-950">
                     — {citationCode}
                   </span>
                 </div>

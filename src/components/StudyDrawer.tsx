@@ -220,17 +220,17 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
           {activeTab === 'strongs' ? (
             entry ? (
               <>
-                <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border ${
+                <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold border bg-transparent ${
                   isHebrew
-                    ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-                    : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+                    ? 'text-yellow-400 border-yellow-600/50'
+                    : 'text-sky-400 border-sky-600/50'
                 }`}>
                   {entry.number}
                 </span>
-                <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border ${
+                <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider border bg-transparent ${
                   isHebrew
-                    ? 'bg-amber-950/40 text-yellow-400 border-yellow-600/50'
-                    : 'bg-sky-950/40 text-sky-400 border-sky-600/50'
+                    ? 'text-yellow-400 border-yellow-600/50'
+                    : 'text-sky-400 border-sky-600/50'
                 }`}>
                   {langLabel}
                 </span>
@@ -256,7 +256,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                     setReadingChapterTarget(null);
                     onClearDirectEgwChapterTarget?.();
                   }}
-                  className="flex items-center space-x-1.5 px-2.5 py-1 text-xs font-semibold text-amber-300 hover:text-amber-200 bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 rounded-lg transition cursor-pointer shadow-xs active:scale-95 normal-case"
+                  className="flex items-center space-x-1.5 px-2.5 py-1 text-xs font-semibold text-amber-300 hover:text-amber-200 bg-transparent border border-amber-500/40 hover:border-amber-400 rounded-lg transition cursor-pointer shadow-xs active:scale-95 normal-case"
                   title="Return to verse notes list"
                 >
                   <ArrowLeft className="w-3.5 h-3.5 text-amber-400" />
@@ -455,7 +455,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                       >
                         <div className="flex items-center justify-between gap-2">
                           <div className="flex items-center gap-2 min-w-0 flex-wrap">
-                            <span className="px-1.5 py-0.5 text-[11px] font-mono font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30 rounded">
+                            <span className="px-1.5 py-0.5 text-[11px] font-mono font-bold bg-transparent text-amber-400 border border-amber-500/30 rounded">
                               {other.number}
                             </span>
                             {primaryEnglish && (

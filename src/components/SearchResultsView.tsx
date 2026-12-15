@@ -237,10 +237,10 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
         <div>
           <div className="flex items-center space-x-2">
             <span
-              className={`text-xs px-2.5 py-0.5 rounded-full font-medium uppercase tracking-wider ${
+              className={`text-xs px-2.5 py-0.5 rounded-full font-medium uppercase tracking-wider bg-transparent ${
                 result.type === 'reference'
-                  ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30'
-                  : 'bg-sky-500/20 text-sky-300 border border-sky-500/30'
+                  ? 'text-amber-300 border border-amber-500/30'
+                  : 'text-sky-300 border border-sky-500/30'
               }`}
             >
               {result.type === 'reference' ? 'Passage / Range Match' : 'Concordance / Keyword Search'}
@@ -341,10 +341,10 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                       </td>
                       <td className="py-3 px-4">
                         <span
-                          className={`inline-flex items-center whitespace-nowrap px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider ${
+                          className={`inline-flex items-center whitespace-nowrap px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-transparent ${
                             isHebrew
-                              ? 'bg-amber-950/40 text-yellow-400 border border-yellow-600/50'
-                              : 'bg-sky-950/40 text-sky-400 border border-sky-600/50'
+                              ? 'text-yellow-400 border border-yellow-600/50'
+                              : 'text-sky-400 border border-sky-600/50'
                           }`}
                         >
                           {compact
@@ -452,7 +452,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onOpenEgwComment(c)}
-                      className="flex items-center space-x-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-950/40 hover:bg-amber-900/50 text-yellow-400 hover:text-yellow-300 border border-yellow-600/50 hover:border-yellow-500/70 transition cursor-pointer shadow-xs"
+                      className="flex items-center space-x-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-transparent text-yellow-400 hover:text-yellow-300 border border-yellow-600/50 hover:border-yellow-500/70 transition cursor-pointer shadow-xs"
                       title="Read full context chapter"
                     >
                       <BookOpen className="w-3.5 h-3.5" />
@@ -463,7 +463,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
 
                 <p className="font-serif text-sm text-slate-200 leading-relaxed border-l-2 border-amber-500/40 pl-3">
                   {renderFormattedText(c.paragraphText, rawQuery)}
-                  <span className="ml-2 inline-block font-sans font-bold text-xs tracking-wide bg-amber-950/40 text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50">
+                  <span className="ml-2 inline-block font-sans font-bold text-xs tracking-wide bg-transparent text-yellow-400 px-2 py-0.5 rounded border border-yellow-600/50">
                     — {c.sourceAbbrev} {c.pageRef}
                   </span>
                 </p>
