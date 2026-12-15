@@ -15,10 +15,10 @@ function getCoverTheme(abbrev: string, title: string) {
   // Conflict of the Ages Series (DA, GC, PP, PK, AA) -> Rich Regal Crimson & Gold
   if (['DA', 'GC', 'PP', 'PK', 'AA'].includes(up)) {
     return {
-      bgGradient: 'from-amber-950 via-red-950 to-stone-950',
-      border: 'border-amber-500/40',
+      bgGradient: 'from-orange-950 via-red-950 to-stone-950',
+      border: 'border-orange-500/40',
       accent: '#f59e0b',
-      spine: 'from-amber-700/30 to-amber-950/80',
+      spine: 'from-orange-700/30 to-orange-950/80',
       label: 'CONFLICT OF THE AGES',
     };
   }
@@ -26,7 +26,7 @@ function getCoverTheme(abbrev: string, title: string) {
   // Testimonies (1T-9T) -> Deep Emerald / Forest Green & Gold
   if (/^[1-9]T$/.test(up)) {
     return {
-      bgGradient: 'from-emerald-950 via-teal-950 to-slate-950',
+      bgGradient: 'from-emerald-950 via-teal-950 to-neutral-950',
       border: 'border-emerald-500/40',
       accent: '#34d399',
       spine: 'from-emerald-700/30 to-emerald-950/80',
@@ -37,7 +37,7 @@ function getCoverTheme(abbrev: string, title: string) {
   // Spiritual Gifts & Spirit of Prophecy (1SG-4bSG, 1SP-4SP, EW, ExV) -> Royal Navy / Deep Sapphire & Gold
   if (up.includes('SG') || up.includes('SP') || ['EW', 'EXV', 'EXV54', 'WLF'].includes(up)) {
     return {
-      bgGradient: 'from-indigo-950 via-slate-900 to-stone-950',
+      bgGradient: 'from-indigo-950 via-neutral-900 to-stone-950',
       border: 'border-indigo-400/40',
       accent: '#818cf8',
       spine: 'from-indigo-700/30 to-indigo-950/80',
@@ -48,20 +48,20 @@ function getCoverTheme(abbrev: string, title: string) {
   // Practical Christian Living / Health / Education (SC, MB, COL, Ed, MH, CT, CH) -> Rich Auburn / Saddle Leather & Gold
   if (['SC', 'MB', 'COL', 'ED', 'MH', 'CT', 'CH', 'HL', 'CTBH'].includes(up) || t.includes('health') || t.includes('education') || t.includes('christ')) {
     return {
-      bgGradient: 'from-stone-900 via-amber-950 to-slate-950',
-      border: 'border-amber-600/40',
+      bgGradient: 'from-stone-900 via-orange-950 to-neutral-950',
+      border: 'border-orange-600/40',
       accent: '#fbbf24',
-      spine: 'from-amber-800/30 to-stone-950/80',
+      spine: 'from-orange-800/30 to-stone-950/80',
       label: 'CHRISTIAN LIFE & MINISTRY',
     };
   }
 
   // Default Classic Morocco Leather
   return {
-    bgGradient: 'from-slate-900 via-stone-900 to-neutral-950',
-    border: 'border-slate-600/40',
+    bgGradient: 'from-neutral-900 via-stone-900 to-neutral-950',
+    border: 'border-neutral-600/40',
     accent: '#d4d4d8',
-    spine: 'from-slate-700/30 to-slate-950/80',
+    spine: 'from-neutral-700/30 to-neutral-950/80',
     label: 'HISTORICAL WORK',
   };
 }
@@ -181,7 +181,7 @@ export const EgwBookCover: React.FC<EgwBookCoverProps> = ({
 
         {/* Central Classical Diamond Emblem */}
         <div className="my-1 flex items-center justify-center">
-          <svg className="w-5 h-5 text-amber-400/80" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <svg className="w-5 h-5 text-orange-400/80" viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <polygon points="12,2 22,12 12,22 2,12" strokeWidth="1.2" strokeLinejoin="round" />
             <circle cx="12" cy="12" r="3" strokeWidth="1" fill="currentColor" fillOpacity="0.4" />
           </svg>
@@ -189,11 +189,11 @@ export const EgwBookCover: React.FC<EgwBookCoverProps> = ({
 
         {/* Book Title with Classical Typography */}
         <div className="mt-1 px-1 flex flex-col items-center">
-          <h3 className="font-serif font-bold text-amber-100 text-xs sm:text-sm leading-tight drop-shadow-md line-clamp-3">
+          <h3 className="font-serif font-bold text-orange-100 text-xs sm:text-sm leading-tight drop-shadow-md line-clamp-3">
             {mainTitle}
           </h3>
           {volumeNumber && (
-            <div className="font-serif font-bold text-amber-300 text-[11px] sm:text-xs tracking-wider uppercase mt-1 drop-shadow-sm">
+            <div className="font-serif font-bold text-orange-300 text-[11px] sm:text-xs tracking-wider uppercase mt-1 drop-shadow-sm">
               {volumeNumber}
             </div>
           )}
@@ -202,16 +202,16 @@ export const EgwBookCover: React.FC<EgwBookCoverProps> = ({
 
       {/* Bottom Author & Abbrev Strip */}
       <div className="relative z-10 pl-5 pr-3 pb-3.5 flex flex-col items-center text-center">
-        <div className="w-14 h-px bg-amber-400/30 mb-2" />
-        <div className="text-[10px] font-serif tracking-wider uppercase text-amber-200/90 font-medium">
+        <div className="w-14 h-px bg-orange-400/30 mb-2" />
+        <div className="text-[10px] font-serif tracking-wider uppercase text-orange-200/90 font-medium">
           Ellen G. White
         </div>
-        <div className="flex items-center space-x-1.5 mt-1.5 text-xs sm:text-[13px] font-mono text-slate-300 font-semibold">
-          <span className="font-bold text-amber-300 bg-black/60 px-1.5 py-0.5 rounded border border-amber-500/30 shadow-xs">
+        <div className="flex items-center space-x-1.5 mt-1.5 text-xs sm:text-[13px] font-mono text-neutral-300 font-semibold">
+          <span className="font-bold text-orange-300 bg-black/60 px-1.5 py-0.5 rounded border border-orange-500/30 shadow-xs">
             {abbrev}
           </span>
           {year && (
-            <span className="text-amber-200/90 tracking-wide font-sans font-bold">
+            <span className="text-orange-200/90 tracking-wide font-sans font-bold">
               • {year}
             </span>
           )}

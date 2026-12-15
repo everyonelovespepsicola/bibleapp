@@ -121,7 +121,7 @@ export const LibraryModal: React.FC<LibraryModalProps> = ({
   return (
     <div
       onClick={onClose}
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-md p-3 sm:p-6 overflow-hidden"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 sm:backdrop-blur-md p-3 sm:p-6 overflow-hidden"
     >
       <div
         onClick={(e) => e.stopPropagation()}
