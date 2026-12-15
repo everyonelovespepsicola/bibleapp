@@ -5,20 +5,25 @@ import {
   ChevronLeft,
   ChevronRight,
   ChevronDown,
-  BookOpen,
   Bookmark,
   Library,
   Search,
+  Copy,
+  Check,
   X,
 } from 'lucide-react';
 import egwBookMetaRaw from '../utils/egwBookMeta.json';
 import { ChapterScrubber } from './ChapterScrubber';
 
-import { renderFormattedText } from '../utils/clipboard';
+import { renderFormattedText, escapeHtml } from '../utils/clipboard';
 
 const SCRIPTURE_REF_REGEX = /\b((?:[1-3]\s+)?(?:Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|Samuel|Kings|Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Song of Solomon|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|Corinthians|Galatians|Ephesians|Philippians|Colossians|Thessalonians|Timothy|Titus|Philemon|Hebrews|James|Peter|Jude|Revelation)\s+\d+(?::\d+(?:[-–]\d+)?(?:\s*,\s*\d+(?:[-–]\d+)?)*)?)/gi;
 
-function renderEgwTextWithScriptures(text: string, highlightQuery?: string): React.ReactNode {
+function renderEgwTextWithScriptures(
+  text: string,
+  highlightQuery?: string,
+  onSelectScriptureRef?: (refString: string) => void
+): React.ReactNode {
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
@@ -32,10 +37,23 @@ function renderEgwTextWithScriptures(text: string, highlightQuery?: string): Rea
         </React.Fragment>
       );
     }
+    const refText = match[0];
     parts.push(
-      <span key={`s-${match.index}`} className="text-yellow-400">
-        {match[0]}
-      </span>
+      onSelectScriptureRef ? (
+        <button
+          key={`s-${match.index}`}
+          type="button"
+          onClick={() => onSelectScriptureRef(refText)}
+          className="text-yellow-400 hover:text-amber-300 underline decoration-yellow-500/40 hover:decoration-amber-300 underline-offset-2 cursor-pointer transition font-medium"
+          title={`Open ${refText} in Bible`}
+        >
+          {refText}
+        </button>
+      ) : (
+        <span key={`s-${match.index}`} className="text-yellow-400">
+          {refText}
+        </span>
+      )
     );
     lastIndex = match.index + match[0].length;
   }
@@ -58,6 +76,7 @@ interface EgwBookReaderViewProps {
   highlightQuery?: string;
   onBackToBible: () => void;
   onOpenLibrary: () => void;
+  onSelectScriptureRef?: (refString: string) => void;
 }
 
 export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
@@ -67,6 +86,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   highlightQuery,
   onBackToBible,
   onOpenLibrary,
+  onSelectScriptureRef,
 }) => {
   const [currentChapterNum, setCurrentChapterNum] = useState<number>(initialChapterNumber);
   const [activePageRef, setActivePageRef] = useState<string | undefined>(initialPageRef);
@@ -205,7 +225,50 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   }, [currentChapterNum, isLoading, scrollTarget, activePageRef, chapterData]);
 
   const [isHeaderOutOfView, setIsHeaderOutOfView] = useState<boolean>(false);
+  const [copiedAll, setCopiedAll] = useState<boolean>(false);
   const egwHeaderRef = useRef<HTMLDivElement>(null);
+
+  const handleCopyAll = async () => {
+    if (!chapterData) return;
+    const headerLine = `${chapterData.bookTitle} — ${chapterData.chapterTitle}`;
+    const plainParagraphs = chapterData.paragraphs
+      .map((p) => {
+        const clean = p.text.replace(/\*([^*]+)\*/g, '$1');
+        return p.pageRef ? `${clean} {${p.pageRef}}` : clean;
+      })
+      .join('\n\n');
+    const plain = `${headerLine}\n\n${plainParagraphs}`;
+
+    const htmlParagraphs = chapterData.paragraphs
+      .map((p) => {
+        const bodyHtml = escapeHtml(p.text).replace(/\*([^*]+)\*/g, '<i>$1</i>');
+        const refHtml = p.pageRef
+          ? ` <span style="font-size: 10pt; color: #b45309; font-weight: bold;">{${escapeHtml(p.pageRef)}}</span>`
+          : '';
+        return `<p style="margin-bottom: 10pt;">${bodyHtml}${refHtml}</p>`;
+      })
+      .join('');
+    const html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;"><p style="margin-bottom: 10pt;"><b style="color: #b45309;">${escapeHtml(headerLine)}</b></p>${htmlParagraphs}</div>`;
+
+    try {
+      if (navigator.clipboard && window.ClipboardItem) {
+        await navigator.clipboard.write([
+          new ClipboardItem({
+            'text/html': new Blob([html], { type: 'text/html' }),
+            'text/plain': new Blob([plain], { type: 'text/plain' }),
+          }),
+        ]);
+      } else {
+        await navigator.clipboard.writeText(plain);
+      }
+      setCopiedAll(true);
+      setTimeout(() => setCopiedAll(false), 1800);
+    } catch {
+      await navigator.clipboard.writeText(plain);
+      setCopiedAll(true);
+      setTimeout(() => setCopiedAll(false), 1800);
+    }
+  };
 
   useEffect(() => {
     const el = egwHeaderRef.current;
@@ -283,37 +346,40 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
         );
       })()}
 
-      {/* Top Header Navigation Strip */}
-      <div ref={egwHeaderRef} className="flex flex-col gap-3 pb-2">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center space-x-2">
-          <button
-            onClick={onOpenLibrary}
-            className="flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-300 border border-slate-700/80 text-xs font-medium transition cursor-pointer"
-            title="Browse other books in Library"
-          >
-            <Library className="w-3.5 h-3.5 text-amber-400" />
-            <span>Library</span>
-          </button>
-          <button
-            onClick={onBackToBible}
-            className="flex items-center space-x-1 px-2.5 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-amber-300 border border-slate-700/80 text-xs font-medium transition cursor-pointer"
-            title="Close EGW book and return to Bible"
-          >
-            <X className="w-3.5 h-3.5" />
-            <span>Close</span>
-          </button>
-        </div>
+      {/* Chapter Header & Controls */}
+      <div ref={egwHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-1 pb-2">
+        <div className="flex flex-col gap-2.5 pb-3">
+          <h1 className="text-2xl sm:text-3xl font-serif font-bold text-slate-100 tracking-tight leading-tight">
+            {chapterData?.chapterTitle || displayTitle}{' '}
+            {(!chapterData?.chapterTitle || chapterData.chapterTitle === displayTitle) && (
+              <span className="text-amber-400 font-normal">Ch. {currentChapterNum}</span>
+            )}
+          </h1>
 
-        {/* Book & Chapter Lookup */}
-        <div className="flex items-center gap-1.5" ref={pickerRef}>
-          <div className="relative">
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
+            <div className="flex items-center gap-2.5 flex-wrap">
+              <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
+                Ellen G. White{meta?.year ? ` • ${meta.year}` : ''}
+              </span>
+              <button
+                onClick={onOpenLibrary}
+                className="flex items-center space-x-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border border-slate-700/60 text-xs font-medium transition cursor-pointer whitespace-nowrap"
+                title="Browse other books in Library"
+              >
+                <Library className="w-3.5 h-3.5 text-amber-400" />
+                <span>Library</span>
+              </button>
+            </div>
+
+            {/* Book & Chapter Lookup */}
+            <div className="flex items-center gap-1.5" ref={pickerRef}>
+              <div className="relative">
                 <button
                   onClick={() => {
                     setIsChapterPickerOpen((prev) => !prev);
                     setChapterSearch('');
                   }}
-                  className="flex items-center space-x-1.5 text-xs font-mono font-bold text-yellow-400 bg-amber-950/40 hover:bg-amber-950/70 px-3 py-1 rounded-full border border-yellow-600/50 transition cursor-pointer"
+                  className="flex items-center space-x-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-amber-300 border border-slate-700/60 text-xs font-semibold transition cursor-pointer whitespace-nowrap"
                   title="Jump to chapter"
                 >
                   <span>
@@ -381,8 +447,39 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               </div>
             </div>
           )}
+              </div>
+            </div>
+
+            <div className="flex items-center gap-1.5 shrink-0">
+              <button
+                onClick={handleCopyAll}
+                disabled={!chapterData}
+                className="flex items-center space-x-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 disabled:opacity-40 text-slate-300 border border-slate-700/60 text-xs font-medium transition cursor-pointer whitespace-nowrap"
+                title="Copy chapter for PowerPoint/Word"
+              >
+                {copiedAll ? (
+                  <>
+                    <Check className="w-3.5 h-3.5 text-emerald-400" />
+                    <span className="text-emerald-400">Copied</span>
+                  </>
+                ) : (
+                  <>
+                    <Copy className="w-3.5 h-3.5 text-amber-400" />
+                    <span>Copy All</span>
+                  </>
+                )}
+              </button>
+
+              <button
+                onClick={onBackToBible}
+                className="flex items-center space-x-1 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 hover:text-amber-300 border border-slate-700/60 text-xs font-medium transition cursor-pointer whitespace-nowrap"
+                title="Close EGW book and return to Bible"
+              >
+                <X className="w-3.5 h-3.5" />
+                <span>Close</span>
+              </button>
+            </div>
           </div>
-        </div>
         </div>
 
         {/* Integrated Chapter Scrubber */}
@@ -437,22 +534,11 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
         </div>
       ) : chapterData ? (
         <article className="space-y-6">
-          {/* Chapter Title Banner */}
-          <div className="bg-gradient-to-r from-amber-950/40 via-slate-900 to-amber-900/30 border border-amber-500/30 rounded-2xl p-6 sm:p-8 shadow-xl">
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-bold uppercase tracking-wider text-amber-400 mb-2">
-              <BookOpen className="w-4 h-4" />
-              <span>{chapterData.bookTitle}</span>
-              {meta?.year && <span className="text-slate-400">• {meta.year}</span>}
-            </div>
-            <h1 className="text-2xl sm:text-3xl font-serif font-bold text-slate-100 tracking-tight leading-tight">
-              {chapterData.chapterTitle}
-            </h1>
-            {chapterData.basedOn && (
-              <p className="mt-2.5 text-sm italic text-amber-200/80 font-serif">
-                {renderEgwTextWithScriptures(chapterData.basedOn)}
-              </p>
-            )}
-          </div>
+          {chapterData.basedOn && (
+            <p className="text-sm italic text-amber-200/80 font-serif border-l-2 border-amber-500/40 pl-3">
+              {renderEgwTextWithScriptures(chapterData.basedOn, undefined, onSelectScriptureRef)}
+            </p>
+          )}
 
           {/* Paragraphs Stream */}
           <div className="space-y-6 font-serif text-[1.14rem] sm:text-[1.22rem] leading-[2.2] text-slate-200">
@@ -478,7 +564,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                     }`}
                   >
                     <p className={`${p.pageRef ? 'indent-6 sm:indent-10 text-justify' : 'indent-0'} whitespace-pre-line`}>
-                      {renderEgwTextWithScriptures(p.text, highlightQuery)}
+                      {renderEgwTextWithScriptures(p.text, highlightQuery, onSelectScriptureRef)}
                       {p.pageRef && (
                         <>
                           {'\u00A0'}

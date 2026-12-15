@@ -402,12 +402,12 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
       <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3">
-        <div>
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-3 pb-3">
+        <div className="shrink-0">
           <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
             {isStudyMode ? 'Interlinear Study Mode' : 'Holy Scripture'}
           </span>
-          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1">
+          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1 whitespace-nowrap">
             {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
           </h1>
           {isLlmTranslated && canTranslate && (

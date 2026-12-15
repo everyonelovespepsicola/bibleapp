@@ -13,7 +13,7 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
   children,
   hideAbove = 'md',
 }) => {
-  const [touchStartY, setTouchStartY] = useState<number | null>(null);
+  const [dragStartY, setDragStartY] = useState<number | null>(null);
   const [translateY, setTranslateY] = useState<number>(0);
   const translateYRef = useRef<number>(0);
   const [isDragging, setIsDragging] = useState<boolean>(false);
@@ -23,44 +23,45 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
     if (isOpen) {
       setTranslateY(0);
       translateYRef.current = 0;
+      setDragStartY(null);
       setIsDragging(false);
     }
   }, [isOpen]);
 
   if (!isOpen) return null;
 
-  const handleTouchStart = (e: React.TouchEvent) => {
-    setTouchStartY(e.touches[0].clientY);
+  const handlePointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
+    e.currentTarget.setPointerCapture(e.pointerId);
+    setDragStartY(e.clientY);
     translateYRef.current = 0;
     setIsDragging(true);
   };
 
-  const handleTouchMove = (e: React.TouchEvent) => {
-    if (touchStartY === null) return;
-    const currentY = e.touches[0].clientY;
-    const diff = Math.max(0, currentY - touchStartY);
+  const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (dragStartY === null) return;
+    const diff = Math.max(0, e.clientY - dragStartY);
     // Clamp to >= 0 so dragging back upward resets translateY cleanly
     translateYRef.current = diff;
     setTranslateY(diff);
   };
 
-  const handleTouchCancel = () => {
+  const handlePointerCancel = () => {
     translateYRef.current = 0;
     setTranslateY(0);
-    setTouchStartY(null);
+    setDragStartY(null);
     setIsDragging(false);
   };
 
-  const handleTouchEnd = () => {
+  const handlePointerUp = () => {
     if (translateYRef.current > 100) {
-      // Swiped down sufficiently -> dismiss
+      // Swiped/dragged down sufficiently -> dismiss
       onClose();
     } else {
       // Snap back up
       translateYRef.current = 0;
       setTranslateY(0);
     }
-    setTouchStartY(null);
+    setDragStartY(null);
     setIsDragging(false);
   };
 
@@ -80,11 +81,11 @@ export const SwipeableBottomSheet: React.FC<SwipeableBottomSheetProps> = ({
       >
         {/* Swipe Handle Header */}
         <div
-          onTouchStart={handleTouchStart}
-          onTouchMove={handleTouchMove}
-          onTouchEnd={handleTouchEnd}
-          onTouchCancel={handleTouchCancel}
-          className="w-full flex items-center justify-center py-1.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none border-b border-slate-800/60"
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerCancel}
+          className="w-full flex items-center justify-center py-1.5 cursor-grab active:cursor-grabbing bg-slate-900 select-none touch-none border-b border-slate-800/60"
         >
           {/* Pill grab bar */}
           <div className="w-10 h-1 bg-slate-600 hover:bg-amber-400 rounded-full transition" />

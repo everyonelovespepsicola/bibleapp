@@ -20,7 +20,7 @@ import {
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
 import { getEgwCommentsForVerse, loadMasterVerseIndex } from './utils/egwService';
-import { parseVerseReference } from './utils/referenceParser';
+import { parseVerseReference, parseMultipleReferences } from './utils/referenceParser';
 import { searchBible, type SearchResult } from './utils/searchEngine';
 import {
   createInitialNavHistory,
@@ -33,6 +33,7 @@ import {
   type NavHistoryState,
 } from './utils/navHistory';
 import { initLexiconWordMaps } from './utils/lexiconParser';
+import strongsKjvMap from './utils/strongsKjvMap.json';
 import { ChapterReader } from './components/ChapterReader';
 import { SearchResultsView } from './components/SearchResultsView';
 import { EgwBookReaderView } from './components/EgwBookReaderView';
@@ -888,9 +889,11 @@ export function App() {
   }, [selectedWord, selectedStrongsEntry, strongsLexicon]);
 
   const handleSelectRelatedStrongs = (relatedId: string) => {
-    const entry = strongsLexicon[relatedId.toUpperCase()];
+    const upperId = relatedId.toUpperCase();
+    const entry = strongsLexicon[upperId];
     if (entry) {
-      navigateToLexiconEntry(entry, entry.lemma);
+      const englishWord = (strongsKjvMap as Record<string, string>)[upperId] || entry.lemma;
+      navigateToLexiconEntry(entry, englishWord);
     }
   };
 
@@ -916,21 +919,6 @@ export function App() {
         setHistoryIndex(nextIdx);
       }
     }
-  };
-
-  const handleSearchStrongs = (strongsId: string) => {
-    if (!activeTranslation) return;
-    setSearchQuery(strongsId);
-    const result = searchBible(activeTranslation, strongsId);
-    setSearchResult(result);
-    setSubmittedQuery(strongsId);
-    setSearchPage(1);
-    setSearchRootFilter(null);
-    pendingSearchScrollTopRef.current = 0;
-    setViewMode('reader');
-    setStudyLayoutOrientation('scripture-first');
-    setStudyDrawerTab('search');
-    setIsStudyDrawerOpen(true);
   };
 
   const handleSearchSubmit = (e?: React.FormEvent) => {
@@ -960,6 +948,18 @@ export function App() {
     }
   };
 
+  const scrollToVerseInVisibleBible = (verseNum: number) => {
+    setTimeout(() => {
+      const container = findScrollable('bible');
+      const el =
+        container?.querySelector<HTMLElement>(`[data-verse-number="${verseNum}"]`) ||
+        Array.from(document.querySelectorAll<HTMLElement>(`[data-verse-number="${verseNum}"]`)).find(
+          (node) => node.offsetParent !== null
+        );
+      el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 150);
+  };
+
   const handleSelectVerseFromSearch = (verse: FlatVerse, dockSearch = true) => {
     if (!activeTranslation) return;
     const bIdx = activeTranslation.books.findIndex((b) => b.name === verse.bookName);
@@ -973,10 +973,7 @@ export function App() {
         setStudyDrawerTab('search');
         setIsStudyDrawerOpen(true);
       }
-      setTimeout(() => {
-        const el = document.getElementById(`verse-${verse.verse}`);
-        el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }, 150);
+      scrollToVerseInVisibleBible(verse.verse);
     }
   };
 
@@ -1044,9 +1041,9 @@ export function App() {
     <div className="fixed inset-0 w-full overflow-hidden bg-slate-950 text-slate-100 flex flex-col selection:bg-amber-400 selection:text-slate-950">
       {/* Top Navigation Bar */}
       <header className="flex-shrink-0 z-40 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md border-b border-slate-800">
-        <div className="max-w-[1800px] mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="max-w-[1800px] mx-auto px-4 sm:px-6 py-3 flex flex-col lg:flex-row items-center justify-between gap-3">
           {/* Logo & Current Book Button */}
-          <div className="flex flex-nowrap items-center gap-1.5 sm:gap-3 w-full sm:w-auto justify-between sm:justify-start overflow-x-auto">
+          <div className="flex flex-nowrap items-center gap-1.5 sm:gap-3 w-full lg:w-auto justify-between lg:justify-start overflow-x-auto">
             <div className="relative flex items-center space-x-2" ref={themeMenuRef}>
               <button
                 type="button"
@@ -1121,7 +1118,7 @@ export function App() {
             </div>
 
             {/* Back / Forward History Buttons (Desktop) */}
-            <div className="hidden sm:flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
+            <div className="hidden lg:flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
               <button
                 onClick={handleNavBack}
                 disabled={navHistoryIndex <= 0}
@@ -1372,8 +1369,8 @@ export function App() {
           </div>
 
           {/* Search Bar Row (with Back/Forward on Mobile) */}
-          <div className="w-full sm:flex-1 sm:min-w-[260px] sm:max-w-xl flex items-center gap-2">
-            <div className="flex sm:hidden items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
+          <div className="w-full lg:flex-1 lg:min-w-[260px] lg:max-w-xl flex items-center gap-2">
+            <div className="flex lg:hidden items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
               <button
                 onClick={handleNavBack}
                 disabled={navHistoryIndex <= 0}
@@ -1415,25 +1412,8 @@ export function App() {
           </form>
           </div>
 
-          {/* Actions: Import & Drawer Toggle */}
-          <div className="hidden sm:flex items-center space-x-2">
-            {isStudyDrawerOpen && (
-              <button
-                onClick={() => {
-                  setColumnOrder((prev) => {
-                    const withoutLexicon = prev.filter((c) => c !== 'lexicon');
-                    const lexOnLeft = prev.indexOf('lexicon') < prev.indexOf('bible');
-                    return lexOnLeft
-                      ? [...withoutLexicon, 'lexicon']
-                      : ['lexicon', ...withoutLexicon];
-                  });
-                }}
-                className="h-10 px-2.5 text-slate-400 hover:text-amber-400 rounded-xl hover:bg-slate-800 transition border border-slate-800 flex items-center justify-center cursor-pointer"
-                title={`Move companion panel to ${columnOrder.indexOf('lexicon') < columnOrder.indexOf('bible') ? 'right' : 'left'}`}
-              >
-                <ArrowRightLeft className="w-4 h-4" />
-              </button>
-            )}
+          {/* Actions: Import */}
+          <div className="hidden lg:flex items-center space-x-2">
             <button
               onClick={() => setIsImporterOpen(true)}
               className="h-10 flex items-center space-x-1.5 px-3.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700/80 rounded-xl text-xs font-medium transition cursor-pointer shadow-xs whitespace-nowrap shrink-0"
@@ -1604,6 +1584,30 @@ export function App() {
                   setPrimaryFocus('bible');
                 }}
                 onOpenLibrary={() => setIsLibraryOpen(true)}
+                onSelectScriptureRef={(refStr) => {
+                  const parsed =
+                    parseVerseReference(refStr) || parseMultipleReferences(refStr)[0];
+                  if (!parsed || !activeTranslation) return;
+                  const bIdx = activeTranslation.books.findIndex(
+                    (b) => b.name.toLowerCase() === parsed.bookName.toLowerCase()
+                  );
+                  if (bIdx === -1) return;
+                  setCurrentBookIndex(bIdx);
+                  setCurrentChapter(parsed.chapter);
+                  setHighlightRange(
+                    parsed.startVerse !== undefined
+                      ? { start: parsed.startVerse, end: parsed.endVerse ?? parsed.startVerse }
+                      : undefined
+                  );
+                  setViewMode('reader');
+                  setPrimaryFocus('bible');
+                  if (mobileCarouselRef.current) {
+                    mobileCarouselRef.current.scrollTo({ left: 0, behavior: 'smooth' });
+                  }
+                  if (parsed.startVerse !== undefined) {
+                    scrollToVerseInVisibleBible(parsed.startVerse);
+                  }
+                }}
               />
             ) : null;
 
@@ -1612,7 +1616,6 @@ export function App() {
               entry={selectedStrongsEntry}
               selectedWord={selectedWord}
               onClose={() => setIsStudyDrawerOpen(false)}
-              onSearchStrongs={handleSearchStrongs}
               onSelectRelatedStrongs={handleSelectRelatedStrongs}
               isConcordanceView={studyLayoutOrientation === 'concordance-first'}
               onToggleConcordanceView={() =>
@@ -1732,21 +1735,6 @@ export function App() {
                         isStudyDrawerOpen ? 'lg:pr-4' : ''
                       }`}
                     >
-                      {cardId === 'egw' && activeEgwBook && (
-                        <div className="sticky top-0 z-30 px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/95 backdrop-blur-md">
-                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
-                            <Library className="w-4 h-4" />
-                            <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
-                          </div>
-                          <button
-                            onClick={() => setActiveEgwBook(null)}
-                            className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
-                            title="Close EGW panel"
-                          >
-                            ✕
-                          </button>
-                        </div>
-                      )}
                       {cardId === 'bible'
                         ? renderBibleContent()
                         : cardId === 'egw'
@@ -1765,29 +1753,6 @@ export function App() {
                         idx === 0 ? 'border-r border-slate-800' : 'border-l border-slate-800'
                       } bg-slate-900/40 overflow-hidden flex-col`}
                     >
-                      {cardId === 'egw' && activeEgwBook && (
-                        <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
-                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
-                            <Library className="w-4 h-4" />
-                            <span>{activeEgwBook.bookAbbrev.toUpperCase()} • Ch. {activeEgwBook.chapterNumber}</span>
-                          </div>
-                          <button
-                            onClick={() => setActiveEgwBook(null)}
-                            className="px-2 py-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800 text-xs transition cursor-pointer"
-                            title="Close EGW panel"
-                          >
-                            ✕
-                          </button>
-                        </div>
-                      )}
-                      {cardId === 'bible' && (
-                        <div className="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-slate-900/80">
-                          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-amber-400">
-                            <BookOpen className="w-4 h-4" />
-                            <span>{currentBook?.name} {currentChapter}</span>
-                          </div>
-                        </div>
-                      )}
                       <div
                         className="flex-1 min-h-0 overflow-y-auto"
                         onScroll={cardId === 'bible' ? handleBiblePaneScroll : undefined}
@@ -1834,10 +1799,6 @@ export function App() {
           entry={selectedStrongsEntry}
           selectedWord={selectedWord}
           onClose={() => setIsStudyDrawerOpen(false)}
-          onSearchStrongs={(id) => {
-            handleSearchStrongs(id);
-            setIsStudyDrawerOpen(false);
-          }}
           onSelectRelatedStrongs={handleSelectRelatedStrongs}
           isConcordanceView={studyLayoutOrientation === 'concordance-first'}
           onToggleConcordanceView={() =>

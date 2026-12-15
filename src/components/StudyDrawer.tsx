@@ -1,8 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import type { FlatVerse, StrongsEntry } from '../types/bible';
 import type { EgwComment, EgwChapterData, StudyDrawerTab } from '../types/egw';
 import type { SearchResult } from '../utils/searchEngine';
 import { getEgwChapter, getEgwChapterAsync } from '../utils/egwService';
+import strongsKjvMap from '../utils/strongsKjvMap.json';
 import { X, Search, Link as LinkIcon, Compass, ArrowRightLeft, ChevronLeft, ChevronRight, ChevronDown, ChevronUp, BookOpen, Feather, ArrowLeft } from 'lucide-react';
 import { LexiconBody } from './LexiconBody';
 import { EgwNotesBody } from './EgwNotesBody';
@@ -14,7 +15,6 @@ interface StudyDrawerProps {
   entry: StrongsEntry | null;
   selectedWord: string;
   onClose: () => void;
-  onSearchStrongs: (strongsId: string) => void;
   onSelectRelatedStrongs: (strongsId: string) => void;
   isConcordanceView?: boolean;
   onToggleConcordanceView?: () => void;
@@ -53,7 +53,6 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   entry,
   selectedWord,
   onClose,
-  onSearchStrongs,
   onSelectRelatedStrongs,
   isConcordanceView = false,
   onToggleConcordanceView,
@@ -83,8 +82,12 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
 }) => {
   // Reading chapter state for EGW books
   const [showAllOtherEntries, setShowAllOtherEntries] = useState<boolean>(false);
+  const bodyRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     setShowAllOtherEntries(false);
+    if (bodyRef.current) {
+      bodyRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }, [entry?.number, selectedWord]);
 
   const [readingChapterTarget, setReadingChapterTarget] = useState<{
@@ -378,7 +381,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       </div>
 
       {/* Body Content (independently scrollable below static header + tabs) */}
-      <div className="p-3 space-y-4 flex-1 min-h-0 overflow-y-auto">
+      <div ref={bodyRef} className="p-3 space-y-4 flex-1 min-h-0 overflow-y-auto">
         {activeTab === 'strongs' ? (
           !entry ? (
             <div className="h-full flex flex-col items-center justify-center p-8 text-center bg-slate-900/40 border-l border-slate-800">
@@ -432,28 +435,16 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                 </div>
               )}
 
-              {/* Concordance Search Button */}
-              <div className="pt-2">
-                <button
-                  onClick={() => onSearchStrongs(entry.number)}
-                  className="w-full flex items-center justify-center space-x-2 px-4 py-3 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold rounded-xl text-sm transition shadow-lg shadow-amber-500/20 cursor-pointer"
-                >
-                  <Search className="w-4 h-4" />
-                  <span>Find All Verses with {entry.number} in Bible</span>
-                </button>
-                <p className="text-[11px] text-center text-slate-500 mt-2">
-                  Deep search scans the entire Old and New Testament for this root.
-                </p>
-              </div>
-
               {/* Other Strong's Entries for the same English word */}
               {otherWordEntries.length > 0 && (
                 <div className="space-y-2.5 pt-3 border-t border-slate-800/80">
-                  <div className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                  <div className="text-xs sm:text-[13px] font-extrabold uppercase tracking-wider text-amber-400">
                     Other Strong's entries for "{selectedWord}" ({otherWordEntries.length})
                   </div>
                   <div className="space-y-2">
-                    {(showAllOtherEntries ? otherWordEntries : otherWordEntries.slice(0, 20)).map((other) => (
+                    {(showAllOtherEntries ? otherWordEntries : otherWordEntries.slice(0, 20)).map((other) => {
+                      const primaryEnglish = (strongsKjvMap as Record<string, string>)[other.number];
+                      return (
                       <button
                         key={other.number}
                         type="button"
@@ -461,10 +452,15 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                         className="w-full text-left p-3 bg-slate-900/70 hover:bg-slate-800/90 border border-slate-800 hover:border-amber-500/40 rounded-xl transition cursor-pointer space-y-1"
                       >
                         <div className="flex items-center justify-between gap-2">
-                          <div className="flex items-center gap-2 min-w-0">
+                          <div className="flex items-center gap-2 min-w-0 flex-wrap">
                             <span className="px-1.5 py-0.5 text-[11px] font-mono font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30 rounded">
                               {other.number}
                             </span>
+                            {primaryEnglish && (
+                              <span className="text-xs font-bold uppercase tracking-wide text-amber-300 truncate">
+                                {primaryEnglish}
+                              </span>
+                            )}
                             <span className="text-base font-serif text-slate-100 truncate">
                               {other.lemma}
                             </span>
@@ -482,7 +478,8 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                           </p>
                         )}
                       </button>
-                    ))}
+                      );
+                    })}
                   </div>
                   {otherWordEntries.length > 20 && (
                     <button
