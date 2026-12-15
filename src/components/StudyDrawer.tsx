@@ -36,6 +36,7 @@ interface StudyDrawerProps {
   directEgwChapterTarget?: { bookAbbrev: string; chapterNumber: number; activePageRef?: string } | null;
   onClearDirectEgwChapterTarget?: () => void;
   onOpenFullBookReader?: (bookAbbrev: string, chapterNumber: number, pageRef?: string) => void;
+  onSelectScriptureRef?: (refString: string) => void;
   otherWordEntries?: StrongsEntry[];
 
   // Docked Search tab props
@@ -70,6 +71,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   directEgwChapterTarget = null,
   onClearDirectEgwChapterTarget,
   onOpenFullBookReader,
+  onSelectScriptureRef,
   otherWordEntries = [],
   searchResult = null,
   searchRawQuery = '',
@@ -551,6 +553,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
             comments={egwComments}
             verseText={currentVerseText}
             onOpenChapter={handleOpenChapter}
+            onSelectScriptureRef={onSelectScriptureRef}
           />
         )}
       </div>

@@ -16,10 +16,14 @@ import {
   Bookmark,
   Plus,
   X,
+  Bug,
+  Play,
+  Square,
 } from 'lucide-react';
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
-import { getEgwCommentsForVerse, loadMasterVerseIndex } from './utils/egwService';
+import { getEgwCommentsForVerse, loadEgwBook, loadMasterVerseIndex } from './utils/egwService';
+import egwBookMetaRaw from './utils/egwBookMeta.json';
 import { parseVerseReference, parseMultipleReferences } from './utils/referenceParser';
 import { searchBible, type SearchResult } from './utils/searchEngine';
 import {
@@ -137,6 +141,132 @@ export function App() {
   const latestSearchScrollTopRef = React.useRef<number>(0);
   const pendingSearchScrollTopRef = React.useRef<number | null>(null);
   const isRestoringSearchScrollRef = React.useRef<boolean>(false);
+
+  const [isDebugMenuOpen, setIsDebugMenuOpen] = useState<boolean>(false);
+  const [crawlStatus, setCrawlStatus] = useState<string | null>(null);
+  const [isCrawling, setIsCrawling] = useState<boolean>(false);
+  const [isCrawlPaused, setIsCrawlPaused] = useState<boolean>(false);
+  const crawlAbortRef = React.useRef<boolean>(false);
+  const crawlPausedRef = React.useRef<boolean>(false);
+  const debugMenuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!isDebugMenuOpen) return;
+    const handleOutside = (e: MouseEvent) => {
+      if (debugMenuRef.current && !debugMenuRef.current.contains(e.target as Node)) {
+        setIsDebugMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleOutside);
+    return () => document.removeEventListener('mousedown', handleOutside);
+  }, [isDebugMenuOpen]);
+
+  const togglePauseDebugCrawl = () => {
+    const next = !crawlPausedRef.current;
+    crawlPausedRef.current = next;
+    setIsCrawlPaused(next);
+  };
+
+  const cancelDebugCrawl = () => {
+    crawlAbortRef.current = true;
+    crawlPausedRef.current = false;
+    setIsCrawlPaused(false);
+    setIsCrawling(false);
+    setCrawlStatus('Cancelled');
+  };
+
+  const waitIfCrawlPaused = async () => {
+    while (crawlPausedRef.current && !crawlAbortRef.current) {
+      await new Promise((r) => setTimeout(r, 150));
+    }
+  };
+
+  const scrollVisibleContainerToBottom = (kind: 'bible' | 'egw') => {
+    const els = Array.from(document.querySelectorAll<HTMLElement>(`[data-scroll-container="${kind}"]`));
+    const target = els.find((el) => el.clientHeight > 0) || els[0];
+    if (target) {
+      target.scrollTo({ top: target.scrollHeight, behavior: 'smooth' });
+    }
+  };
+
+  const runEgwCrawl = async () => {
+    if (isCrawling) return;
+    crawlAbortRef.current = false;
+    crawlPausedRef.current = false;
+    setIsCrawlPaused(false);
+    setIsCrawling(true);
+    const books = Object.values(egwBookMetaRaw as Record<string, { title: string; abbrev: string; year?: number }>);
+    try {
+      for (let bIdx = 0; bIdx < books.length; bIdx++) {
+        await waitIfCrawlPaused();
+        if (crawlAbortRef.current) break;
+        const meta = books[bIdx];
+        setCrawlStatus(`Loading ${meta.abbrev} (${bIdx + 1}/${books.length})...`);
+        const bookData = await loadEgwBook(meta.abbrev);
+        const chapters: number[] = Array.isArray(bookData?.chapters)
+          ? bookData.chapters
+              .filter((c: { paragraphs?: unknown[] }) => !Array.isArray(c.paragraphs) || c.paragraphs.length > 0)
+              .map((c: { chapterNumber?: number; number?: number }, idx: number) => c.chapterNumber ?? c.number ?? idx + 1)
+          : [1];
+        for (let cIdx = 0; cIdx < chapters.length; cIdx++) {
+          await waitIfCrawlPaused();
+          if (crawlAbortRef.current) break;
+          const chNum = chapters[cIdx];
+          setActiveEgwBook({ bookAbbrev: meta.abbrev, chapterNumber: chNum });
+          setCrawlStatus(`EGW: ${meta.abbrev} Ch.${chNum} (${cIdx + 1}/${chapters.length}) • Book ${bIdx + 1}/${books.length}`);
+          await new Promise((r) => setTimeout(r, 350));
+          await waitIfCrawlPaused();
+          if (crawlAbortRef.current) break;
+          scrollVisibleContainerToBottom('egw');
+          await new Promise((r) => setTimeout(r, 450));
+        }
+      }
+      if (!crawlAbortRef.current) {
+        setCrawlStatus('EGW crawl complete!');
+      }
+    } finally {
+      crawlPausedRef.current = false;
+      setIsCrawlPaused(false);
+      setIsCrawling(false);
+    }
+  };
+
+  const runBibleCrawl = async () => {
+    if (isCrawling || !activeTranslation) return;
+    crawlAbortRef.current = false;
+    crawlPausedRef.current = false;
+    setIsCrawlPaused(false);
+    setIsCrawling(true);
+    setViewMode('reader');
+    const books = activeTranslation.books;
+    try {
+      for (let bIdx = 0; bIdx < books.length; bIdx++) {
+        await waitIfCrawlPaused();
+        if (crawlAbortRef.current) break;
+        const book = books[bIdx];
+        for (let cIdx = 0; cIdx < book.chapters.length; cIdx++) {
+          await waitIfCrawlPaused();
+          if (crawlAbortRef.current) break;
+          const chNum = book.chapters[cIdx].chapter;
+          setCurrentBookIndex(bIdx);
+          setCurrentChapter(chNum);
+          setCrawlStatus(`Bible: ${book.name} ${chNum}/${book.chapters.length} • Book ${bIdx + 1}/${books.length}`);
+          await new Promise((r) => setTimeout(r, 250));
+          await waitIfCrawlPaused();
+          if (crawlAbortRef.current) break;
+          scrollVisibleContainerToBottom('bible');
+          await new Promise((r) => setTimeout(r, 350));
+        }
+      }
+      if (!crawlAbortRef.current) {
+        setCrawlStatus('Bible crawl complete!');
+      }
+    } finally {
+      crawlPausedRef.current = false;
+      setIsCrawlPaused(false);
+      setIsCrawling(false);
+    }
+  };
 
   useEffect(() => {
     if (isNavigatingHistoryRef.current) {
@@ -1436,41 +1566,123 @@ export function App() {
           </div>
         )}
         {import.meta.env.DEV && (
-          <button
-            onClick={async () => {
-              try {
-                localStorage.clear();
-              sessionStorage.clear();
-              if ('caches' in window) {
-                const keys = await caches.keys();
-                await Promise.all(keys.map((k) => caches.delete(k)));
-              }
-              if ('indexedDB' in window && typeof indexedDB.databases === 'function') {
-                const dbs = await indexedDB.databases();
-                await Promise.all(
-                  dbs
-                    .map((db) => db.name)
-                    .filter((name): name is string => Boolean(name))
-                    .map(
-                      (name) =>
-                        new Promise<void>((resolve) => {
-                          const req = indexedDB.deleteDatabase(name);
-                          req.onsuccess = () => resolve();
-                          req.onerror = () => resolve();
-                          req.onblocked = () => resolve();
-                        })
-                    )
-                );
-              }
-            } finally {
-              window.location.reload();
-            }
-          }}
-          className="fixed top-2 right-2 z-50 px-2.5 py-1 rounded-lg bg-rose-950/90 hover:bg-rose-900 border border-rose-500/40 text-rose-200 text-[11px] font-semibold tracking-wide shadow-lg cursor-pointer transition"
-          title="Clear all caches (localStorage, sessionStorage, Cache Storage, IndexedDB) and reload"
-        >
-          Debug: Clear Cache
-          </button>
+          <div ref={debugMenuRef} className="fixed top-2 right-2 z-50">
+            <button
+              type="button"
+              onClick={() => setIsDebugMenuOpen((prev) => !prev)}
+              className={`w-7 h-7 flex items-center justify-center rounded-lg bg-rose-950/90 hover:bg-rose-900 border border-rose-500/40 text-rose-200 shadow-lg cursor-pointer transition relative ${
+                isCrawling ? 'ring-2 ring-amber-400/80' : ''
+              }`}
+              title="Debug Menu"
+              aria-label="Debug Menu"
+            >
+              <Bug className="w-3.5 h-3.5" />
+              {isCrawling && (
+                <span className="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400 animate-ping" />
+              )}
+            </button>
+
+            {isDebugMenuOpen && (
+              <div className="absolute right-0 mt-2 w-64 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl p-2 space-y-1.5 z-50">
+                <div className="px-2 py-1 text-[10px] font-bold uppercase tracking-wider text-rose-300 border-b border-slate-800">
+                  Debug Tools
+                </div>
+
+                <button
+                  type="button"
+                  onClick={async () => {
+                    try {
+                      localStorage.clear();
+                      sessionStorage.clear();
+                      if ('caches' in window) {
+                        const keys = await caches.keys();
+                        await Promise.all(keys.map((k) => caches.delete(k)));
+                      }
+                      if ('indexedDB' in window && typeof indexedDB.databases === 'function') {
+                        const dbs = await indexedDB.databases();
+                        await Promise.all(
+                          dbs
+                            .map((db) => db.name)
+                            .filter((name): name is string => Boolean(name))
+                            .map(
+                              (name) =>
+                                new Promise<void>((resolve) => {
+                                  const req = indexedDB.deleteDatabase(name);
+                                  req.onsuccess = () => resolve();
+                                  req.onerror = () => resolve();
+                                  req.onblocked = () => resolve();
+                                })
+                            )
+                        );
+                      }
+                    } finally {
+                      window.location.reload();
+                    }
+                  }}
+                  className="w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-xs font-medium text-rose-200 hover:bg-rose-950/80 transition cursor-pointer text-left"
+                >
+                  <Trash2 className="w-3.5 h-3.5 text-rose-400 shrink-0" />
+                  <span>Wipe Cache & Reload</span>
+                </button>
+
+                {isCrawling ? (
+                  <div className="flex items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={togglePauseDebugCrawl}
+                      className="flex-1 flex items-center gap-2 px-2.5 py-2 rounded-lg text-xs font-semibold text-amber-300 bg-amber-500/15 hover:bg-amber-500/25 transition cursor-pointer text-left"
+                    >
+                      {isCrawlPaused ? (
+                        <>
+                          <Play className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                          <span>Resume Crawl</span>
+                        </>
+                      ) : (
+                        <>
+                          <Square className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                          <span>Pause Crawl</span>
+                        </>
+                      )}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={cancelDebugCrawl}
+                      className="px-2 py-2 rounded-lg text-xs font-medium text-slate-400 hover:text-rose-300 hover:bg-slate-800 transition cursor-pointer"
+                      title="Cancel auto-crawl"
+                      aria-label="Cancel auto-crawl"
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                ) : (
+                  <>
+                    <button
+                      type="button"
+                      onClick={runEgwCrawl}
+                      className="w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-xs font-medium text-slate-200 hover:bg-slate-800 transition cursor-pointer text-left"
+                    >
+                      <Play className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+                      <span>Test: Crawl All EGW Books</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={runBibleCrawl}
+                      className="w-full flex items-center gap-2 px-2.5 py-2 rounded-lg text-xs font-medium text-slate-200 hover:bg-slate-800 transition cursor-pointer text-left"
+                    >
+                      <Play className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                      <span>Test: Crawl Whole Bible</span>
+                    </button>
+                  </>
+                )}
+
+                {crawlStatus && (
+                  <div className="px-2.5 py-1.5 rounded-lg bg-slate-950/80 border border-slate-800 text-[11px] font-mono text-amber-300 truncate" title={crawlStatus}>
+                    {crawlStatus}
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
         )}
       </header>
 
@@ -1571,6 +1783,31 @@ export function App() {
             );
           };
 
+          const handleSelectScriptureRef = (refStr: string) => {
+            const parsed =
+              parseVerseReference(refStr) || parseMultipleReferences(refStr)[0];
+            if (!parsed || !activeTranslation) return;
+            const bIdx = activeTranslation.books.findIndex(
+              (b) => b.name.toLowerCase() === parsed.bookName.toLowerCase()
+            );
+            if (bIdx === -1) return;
+            setCurrentBookIndex(bIdx);
+            setCurrentChapter(parsed.chapter);
+            setHighlightRange(
+              parsed.startVerse !== undefined
+                ? { start: parsed.startVerse, end: parsed.endVerse ?? parsed.startVerse }
+                : undefined
+            );
+            setViewMode('reader');
+            setPrimaryFocus('bible');
+            if (mobileCarouselRef.current) {
+              mobileCarouselRef.current.scrollTo({ left: 0, behavior: 'smooth' });
+            }
+            if (parsed.startVerse !== undefined) {
+              scrollToVerseInVisibleBible(parsed.startVerse);
+            }
+          };
+
           const renderEgwContent = () =>
             activeEgwBook ? (
               <EgwBookReaderView
@@ -1584,30 +1821,7 @@ export function App() {
                   setPrimaryFocus('bible');
                 }}
                 onOpenLibrary={() => setIsLibraryOpen(true)}
-                onSelectScriptureRef={(refStr) => {
-                  const parsed =
-                    parseVerseReference(refStr) || parseMultipleReferences(refStr)[0];
-                  if (!parsed || !activeTranslation) return;
-                  const bIdx = activeTranslation.books.findIndex(
-                    (b) => b.name.toLowerCase() === parsed.bookName.toLowerCase()
-                  );
-                  if (bIdx === -1) return;
-                  setCurrentBookIndex(bIdx);
-                  setCurrentChapter(parsed.chapter);
-                  setHighlightRange(
-                    parsed.startVerse !== undefined
-                      ? { start: parsed.startVerse, end: parsed.endVerse ?? parsed.startVerse }
-                      : undefined
-                  );
-                  setViewMode('reader');
-                  setPrimaryFocus('bible');
-                  if (mobileCarouselRef.current) {
-                    mobileCarouselRef.current.scrollTo({ left: 0, behavior: 'smooth' });
-                  }
-                  if (parsed.startVerse !== undefined) {
-                    scrollToVerseInVisibleBible(parsed.startVerse);
-                  }
-                }}
+                onSelectScriptureRef={handleSelectScriptureRef}
               />
             ) : null;
 
@@ -1631,6 +1845,7 @@ export function App() {
               onHistoryForward={handleLexiconHistoryForward}
               activeTab={studyDrawerTab}
               onTabChange={setStudyDrawerTab}
+              onSelectScriptureRef={handleSelectScriptureRef}
               currentVerseReference={selectedVerseRef}
               currentVerseText={selectedVerseText}
               egwComments={currentEgwComments}
@@ -1846,6 +2061,28 @@ export function App() {
             });
             setViewMode('egw-book');
             setIsStudyDrawerOpen(false);
+          }}
+          onSelectScriptureRef={(refStr) => {
+            const parsed =
+              parseVerseReference(refStr) || parseMultipleReferences(refStr)[0];
+            if (!parsed || !activeTranslation) return;
+            const bIdx = activeTranslation.books.findIndex(
+              (b) => b.name.toLowerCase() === parsed.bookName.toLowerCase()
+            );
+            if (bIdx === -1) return;
+            setCurrentBookIndex(bIdx);
+            setCurrentChapter(parsed.chapter);
+            setHighlightRange(
+              parsed.startVerse !== undefined
+                ? { start: parsed.startVerse, end: parsed.endVerse ?? parsed.startVerse }
+                : undefined
+            );
+            setViewMode('reader');
+            setPrimaryFocus('bible');
+            setIsStudyDrawerOpen(false);
+            if (parsed.startVerse !== undefined) {
+              scrollToVerseInVisibleBible(parsed.startVerse);
+            }
           }}
         />
       </SwipeableBottomSheet>

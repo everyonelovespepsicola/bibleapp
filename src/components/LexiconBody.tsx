@@ -64,6 +64,7 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
 
       if ((t.type === 'greek_word' || t.type === 'hebrew_word') && t.strongsId) {
         const isHeb = t.type === 'hebrew_word';
+        const englishWord = (strongsKjvMap as Record<string, string>)[t.strongsId.toUpperCase()];
         return (
           <button
             key={idx}
@@ -73,13 +74,17 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
               onSelectStrongsId(t.strongsId!);
             }}
             className="inline-flex items-center gap-1 px-1.5 py-0.5 mx-0.5 text-xs font-serif bg-sky-950/80 hover:bg-sky-900 text-sky-200 hover:text-sky-100 border border-sky-700/60 rounded-md transition cursor-pointer align-baseline shadow-2xs group"
-            title={`Jump to ${t.strongsId} (${t.text})`}
-            dir={isHeb ? 'rtl' : 'ltr'}
+            title={`Jump to ${t.strongsId}${englishWord ? ` (${englishWord})` : ''} (${t.text})`}
           >
-            <span className="font-semibold">{t.text}</span>
+            <span className="font-semibold" dir={isHeb ? 'rtl' : 'ltr'}>{t.text}</span>
             <span className="text-[10px] font-mono text-sky-400 group-hover:text-sky-300 border-l border-sky-700/50 pl-1">
               {t.strongsId}
             </span>
+            {englishWord && (
+              <span className="text-[10px] font-sans font-semibold text-amber-300/90 border-l border-sky-700/50 pl-1">
+                {englishWord}
+              </span>
+            )}
           </button>
         );
       }
@@ -240,8 +245,8 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
       {/* 4. KJV Translation Context Occurrences */}
       {parsed.kjvChips.length > 0 && (
         <div className="bg-slate-900/50 border border-slate-800 rounded-2xl p-5 space-y-3 shadow-md">
-          <div className="flex items-center space-x-2 text-xs font-bold uppercase tracking-wider text-slate-400">
-            <Layers className="w-4 h-4 text-emerald-400" />
+          <div className="flex items-center space-x-2 text-xs sm:text-[13px] font-extrabold uppercase tracking-wider text-amber-400">
+            <Layers className="w-4 h-4 text-amber-400" />
             <span>KJV Translation Context Occurrences</span>
           </div>
 
