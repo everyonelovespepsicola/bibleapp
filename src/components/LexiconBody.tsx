@@ -22,10 +22,13 @@ export const LexiconBody: React.FC<LexiconBodyProps> = ({
   const parsed = parseLexiconDescription(entry.description);
 
   // Determine displayed English word:
-  // If selectedWord is non-Latin (e.g. Hebrew or Greek lemma from a cross-link click), resolve to canonical KJV translation
-  const isSelectedNonLatin = selectedWord && /[\u0590-\u05FF\u0370-\u03FF\u1F00-\u1FFF]/.test(selectedWord);
+  // If selectedWord is non-Latin (e.g. Hebrew or Greek lemma from a cross-link click) or a stray possessive/punctuation token, resolve to canonical KJV translation
+  const isSelectedInvalid =
+    !selectedWord ||
+    /^['’]s$/i.test(selectedWord.trim()) ||
+    /[\u0590-\u05FF\u0370-\u03FF\u1F00-\u1FFF]/.test(selectedWord);
   const kjvLookup = (strongsKjvMap as Record<string, string>)[entry.number.toUpperCase()];
-  const displayWord = !selectedWord || isSelectedNonLatin
+  const displayWord = isSelectedInvalid
     ? kjvLookup || parsed.kjvChips[0] || entry.xlit || '—'
     : selectedWord;
 

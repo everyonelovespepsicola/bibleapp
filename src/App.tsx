@@ -649,6 +649,10 @@ export function App() {
   const [historyStack, setHistoryStack] = useState<Array<{ entry: StrongsEntry; word: string }>>([]);
   const [historyIndex, setHistoryIndex] = useState<number>(-1);
 
+  // History stack for navigating backwards/forwards through viewed EGW verse notes
+  const [egwHistoryStack, setEgwHistoryStack] = useState<Array<{ ref: string; text: string }>>([]);
+  const [egwHistoryIndex, setEgwHistoryIndex] = useState<number>(-1);
+
   // Modals & Panels
   const [isImporterOpen, setIsImporterOpen] = useState(false);
   const [isNavigatorOpen, setIsNavigatorOpen] = useState(false);
@@ -789,8 +793,7 @@ export function App() {
                   setCurrentBookIndex(bIdx);
                   setCurrentChapter(chNum);
                   setHighlightRange({ start: vNum, end: vNum });
-                  setSelectedVerseRef(startupRef);
-                  setSelectedVerseText(vText);
+                  selectEgwVerse(startupRef, vText);
                   setStudyDrawerTab('egw');
                 }
               }
@@ -842,14 +845,29 @@ export function App() {
     setHistoryIndex(updatedStack.length - 1);
   };
 
+  const selectEgwVerse = (ref: string, text: string) => {
+    setSelectedVerseRef(ref);
+    setSelectedVerseText(text);
+    const nextStack = egwHistoryIndex >= 0 ? egwHistoryStack.slice(0, egwHistoryIndex + 1) : [];
+    const last = nextStack[nextStack.length - 1];
+    if (last && last.ref === ref) {
+      return;
+    }
+    const updatedStack = [...nextStack, { ref, text }];
+    setEgwHistoryStack(updatedStack);
+    setEgwHistoryIndex(updatedStack.length - 1);
+  };
+
   const handleWordClick = (
     word: string,
     strongsId: string,
     verseContext?: { bookName: string; chapter: number; verse: number; text: string }
   ) => {
     if (verseContext) {
-      setSelectedVerseRef(`${verseContext.bookName} ${verseContext.chapter}:${verseContext.verse}`);
-      setSelectedVerseText(verseContext.text);
+      selectEgwVerse(
+        `${verseContext.bookName} ${verseContext.chapter}:${verseContext.verse}`,
+        verseContext.text
+      );
     }
     const entry = strongsLexicon[strongsId.toUpperCase()];
     if (entry) {
@@ -858,8 +876,7 @@ export function App() {
   };
 
   const handleVerseSelect = (verse: { bookName: string; chapter: number; verse: number; text: string }) => {
-    setSelectedVerseRef(`${verse.bookName} ${verse.chapter}:${verse.verse}`);
-    setSelectedVerseText(verse.text);
+    selectEgwVerse(`${verse.bookName} ${verse.chapter}:${verse.verse}`, verse.text);
     setStudyDrawerTab('egw');
     setIsStudyDrawerOpen(true);
   };
@@ -1036,8 +1053,7 @@ export function App() {
     setCurrentBookIndex(bIdx);
     setCurrentChapter(chNum);
     setHighlightRange({ start: vNum, end: vNum });
-    setSelectedVerseRef(pickedRef);
-    setSelectedVerseText(vText);
+    selectEgwVerse(pickedRef, vText);
     setStudyDrawerTab('egw');
     setIsStudyDrawerOpen(true);
   };
@@ -1087,6 +1103,30 @@ export function App() {
         setSelectedStrongsEntry(item.entry);
         setSelectedWord(item.word);
         setHistoryIndex(nextIdx);
+      }
+    }
+  };
+
+  const handleEgwHistoryBack = () => {
+    if (egwHistoryIndex > 0) {
+      const prevIdx = egwHistoryIndex - 1;
+      const item = egwHistoryStack[prevIdx];
+      if (item) {
+        setSelectedVerseRef(item.ref);
+        setSelectedVerseText(item.text);
+        setEgwHistoryIndex(prevIdx);
+      }
+    }
+  };
+
+  const handleEgwHistoryForward = () => {
+    if (egwHistoryIndex < egwHistoryStack.length - 1) {
+      const nextIdx = egwHistoryIndex + 1;
+      const item = egwHistoryStack[nextIdx];
+      if (item) {
+        setSelectedVerseRef(item.ref);
+        setSelectedVerseText(item.text);
+        setEgwHistoryIndex(nextIdx);
       }
     }
   };
@@ -2131,6 +2171,10 @@ export function App() {
               canGoForward={historyIndex < historyStack.length - 1}
               onHistoryBack={handleLexiconHistoryBack}
               onHistoryForward={handleLexiconHistoryForward}
+              canGoBackEgw={egwHistoryIndex > 0}
+              canGoForwardEgw={egwHistoryIndex < egwHistoryStack.length - 1}
+              onEgwHistoryBack={handleEgwHistoryBack}
+              onEgwHistoryForward={handleEgwHistoryForward}
               activeTab={studyDrawerTab}
               onTabChange={setStudyDrawerTab}
               onSelectScriptureRef={handleSelectScriptureRef}
@@ -2350,6 +2394,10 @@ export function App() {
           canGoForward={historyIndex < historyStack.length - 1}
           onHistoryBack={handleLexiconHistoryBack}
           onHistoryForward={handleLexiconHistoryForward}
+          canGoBackEgw={egwHistoryIndex > 0}
+          canGoForwardEgw={egwHistoryIndex < egwHistoryStack.length - 1}
+          onEgwHistoryBack={handleEgwHistoryBack}
+          onEgwHistoryForward={handleEgwHistoryForward}
           activeTab={studyDrawerTab}
           onTabChange={setStudyDrawerTab}
           currentVerseReference={selectedVerseRef}

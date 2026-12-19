@@ -24,6 +24,10 @@ interface StudyDrawerProps {
   canGoForward?: boolean;
   onHistoryBack?: () => void;
   onHistoryForward?: () => void;
+  canGoBackEgw?: boolean;
+  canGoForwardEgw?: boolean;
+  onEgwHistoryBack?: () => void;
+  onEgwHistoryForward?: () => void;
 
   // EGW Notes tab props
   activeTab?: StudyDrawerTab;
@@ -63,6 +67,10 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   canGoForward = false,
   onHistoryBack,
   onHistoryForward,
+  canGoBackEgw = false,
+  canGoForwardEgw = false,
+  onEgwHistoryBack,
+  onEgwHistoryForward,
   activeTab = 'strongs',
   onTabChange,
   currentVerseReference = '',
@@ -185,37 +193,46 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       {/* Top Bar: Navigation / Close */}
       <div className="shrink-0 z-20 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center space-x-2">
-          {activeTab === 'strongs' && (
-            <div className="flex items-center space-x-1 mr-1">
-              <button
-                onClick={onHistoryBack}
-                disabled={!canGoBack}
-                className={`p-1.5 rounded-lg border transition ${
-                  canGoBack
-                    ? 'bg-slate-800 hover:bg-slate-700 text-amber-300 border-slate-700 cursor-pointer shadow-xs active:scale-95'
-                    : 'bg-slate-900/60 text-slate-600 border-slate-800/80 cursor-not-allowed'
-                }`}
-                title="Previous Word (Back)"
-                aria-label="Previous Word"
-              >
-                <ChevronLeft className="w-4 h-4" />
-              </button>
+          {(activeTab === 'strongs' || (activeTab === 'egw' && !readingChapterTarget)) && (() => {
+            const isStrongsTab = activeTab === 'strongs';
+            const backEnabled = isStrongsTab ? canGoBack : canGoBackEgw;
+            const fwdEnabled = isStrongsTab ? canGoForward : canGoForwardEgw;
+            const handleBack = isStrongsTab ? onHistoryBack : onEgwHistoryBack;
+            const handleFwd = isStrongsTab ? onHistoryForward : onEgwHistoryForward;
+            const backTitle = isStrongsTab ? 'Previous Word (Back)' : 'Previous Verse Notes (Back)';
+            const fwdTitle = isStrongsTab ? 'Next Word (Forward)' : 'Next Verse Notes (Forward)';
+            return (
+              <div className="flex items-center space-x-1 mr-1">
+                <button
+                  onClick={handleBack}
+                  disabled={!backEnabled}
+                  className={`p-1.5 rounded-lg border transition ${
+                    backEnabled
+                      ? 'bg-slate-800 hover:bg-slate-700 text-amber-300 border-slate-700 cursor-pointer shadow-xs active:scale-95'
+                      : 'bg-slate-900/60 text-slate-600 border-slate-800/80 cursor-not-allowed'
+                  }`}
+                  title={backTitle}
+                  aria-label={backTitle}
+                >
+                  <ChevronLeft className="w-4 h-4" />
+                </button>
 
-              <button
-                onClick={onHistoryForward}
-                disabled={!canGoForward}
-                className={`p-1.5 rounded-lg border transition ${
-                  canGoForward
-                    ? 'bg-slate-800 hover:bg-slate-700 text-amber-300 border-slate-700 cursor-pointer shadow-xs active:scale-95'
-                    : 'bg-slate-900/60 text-slate-600 border-slate-800/80 cursor-not-allowed'
-                }`}
-                title="Next Word (Forward)"
-                aria-label="Next Word"
-              >
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
-          )}
+                <button
+                  onClick={handleFwd}
+                  disabled={!fwdEnabled}
+                  className={`p-1.5 rounded-lg border transition ${
+                    fwdEnabled
+                      ? 'bg-slate-800 hover:bg-slate-700 text-amber-300 border-slate-700 cursor-pointer shadow-xs active:scale-95'
+                      : 'bg-slate-900/60 text-slate-600 border-slate-800/80 cursor-not-allowed'
+                  }`}
+                  title={fwdTitle}
+                  aria-label={fwdTitle}
+                >
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+            );
+          })()}
 
           {activeTab === 'strongs' ? (
             entry ? (
