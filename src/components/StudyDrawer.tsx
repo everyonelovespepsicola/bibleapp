@@ -111,6 +111,9 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   // When user clicks a new verse in the scripture reader, automatically reset full-chapter reader back to Notes view
   useEffect(() => {
     setReadingChapterTarget(null);
+    if (activeTab === 'egw' && bodyRef.current) {
+      bodyRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }, [currentVerseReference]);
 
   // Handle external direct open from Library modal

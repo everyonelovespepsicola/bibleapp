@@ -22,7 +22,7 @@ import {
 } from 'lucide-react';
 import type { BibleTranslation, FlatVerse, StrongsEntry } from './types/bible';
 import type { StudyDrawerTab } from './types/egw';
-import { getEgwCommentsForVerse, loadEgwBook, loadMasterVerseIndex } from './utils/egwService';
+import { getEgwCommentsForChapter, loadEgwBook, loadMasterVerseIndex } from './utils/egwService';
 import egwBookMetaRaw from './utils/egwBookMeta.json';
 import { parseVerseReference, parseMultipleReferences } from './utils/referenceParser';
 import { searchBible, type SearchResult } from './utils/searchEngine';
@@ -825,7 +825,7 @@ export function App() {
 
   const currentEgwComments = React.useMemo(() => {
     if (!selectedVerseRef) return [];
-    return getEgwCommentsForVerse(selectedVerseRef);
+    return getEgwCommentsForChapter(selectedVerseRef);
   }, [selectedVerseRef]);
 
   // Strong's interaction & history stack navigation
