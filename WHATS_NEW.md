@@ -1,5 +1,18 @@
 # What's New in ScriptureFlow
 
+## v0.4.0 — Bug Fixes & Isolated Test Harness
+
+### Bug Fixes
+- **Zero-Padded & Case-Insensitive Strong's Search**: Fixed Strong's ID searches in `searchEngine.ts` so zero-padded and lowercase queries (e.g., `g0026`, `h07225`) normalize to `[g26]` / `[h7225]` and return full results instead of `0` matches.
+- **EGW Ellipsis Spacing**: Normalized missing spaces after ellipses (`...Word` → `... Word`) at render time in `egwScriptureLinks.tsx` across EGW chapters and study notes without altering source JSON files.
+- **Shared Translation-Switch Clamping**: Extracted `handleSelectTranslation` in `App.tsx` so switching to partial-canon translations (`WLC`, `TR`, `BYZ`) consistently loads and clamps book/chapter indices across both UI and programmatic navigation.
+- **Concordance-First Drawer Coupling**: Ensured switching to `concordance-first` orientation automatically opens the study drawer when needed.
+
+### Developer & Testing Tooling
+- **Isolated Windows Agent Test Build (`test-only.ps1`)**: Added compile-time isolated desktop test build (`bin/bibleapp-windows-test/ScriptureFlow.exe`) with an internal loopback HTTP bridge (`http://127.0.0.1:19877`) for live state, DOM, and log inspection without affecting production builds.
+
+---
+
 ## v0.3.0 — Reader Polish, EGW Enhancements & Cross-Platform Releases
 
 ### Highlights & Improvements
