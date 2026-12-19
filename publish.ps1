@@ -61,6 +61,13 @@ if ($newVersion -ne $currentVersion -or $pkg.version -eq "0.0.0") {
 }
 Write-Host ""
 
+# Commit any pending changes (or skip if already committed)
+$commitScript = Join-Path $PSScriptRoot "commit.ps1"
+if (Test-Path $commitScript) {
+    & $commitScript -Message "chore(release): v$newVersion"
+    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+}
+
 # 1. Build Vite Web Bundle
 Write-Host "[1/3] Building Vite production bundle (dist/)..." -ForegroundColor Green
 & npm run build

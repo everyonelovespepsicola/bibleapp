@@ -157,9 +157,11 @@ export function searchBible(
         // Strip markdown asterisks so search matches naturally regardless of italics
         const cleanVerseText = v.text.replace(/\*/g, '').toLowerCase();
         const matchesAll = terms.every((t) => {
-          // If searching by Strong's number e.g. "H7225" or "G3056"
-          if (/^[HG]\d+$/i.test(t)) {
-            return (v.strongsText || '').toLowerCase().includes(`[${t.toLowerCase()}]`);
+          // If searching by Strong's number e.g. "H7225", "G3056", or zero-padded "g0026"
+          const strongsMatch = t.match(/^([hg])0*(\d+)$/i);
+          if (strongsMatch) {
+            const normalized = `${strongsMatch[1].toLowerCase()}${strongsMatch[2]}`;
+            return (v.strongsText || '').toLowerCase().includes(`[${normalized}]`);
           }
           return cleanVerseText.includes(t);
         });

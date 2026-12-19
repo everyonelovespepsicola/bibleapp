@@ -24,14 +24,79 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
 }) => {
   const [draftChapter, setDraftChapter] = useState<number>(currentChapter);
   const [isDragging, setIsDragging] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isWheeling, setIsWheeling] = useState(false);
   const draftChapterRef = useRef<number>(currentChapter);
+  const latestChapterRef = useRef<number>(currentChapter);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const wheelAccumRef = useRef<number>(0);
+  const wheelResetTimerRef = useRef<number | null>(null);
+  const wheelPreviewTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
+    latestChapterRef.current = currentChapter;
     if (!isDragging) {
       setDraftChapter(currentChapter);
       draftChapterRef.current = currentChapter;
     }
   }, [currentChapter, isDragging]);
+
+  // Tight hover-scroll support on the slider track (passive: false to prevent page scroll)
+  useEffect(() => {
+    const el = trackRef.current;
+    if (!el || totalChapters <= 1) return;
+
+    const handleWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      e.stopPropagation();
+
+      const rawDelta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+      if (rawDelta === 0) return;
+
+      const multiplier = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1;
+      wheelAccumRef.current += rawDelta * multiplier;
+
+      if (wheelResetTimerRef.current !== null) {
+        window.clearTimeout(wheelResetTimerRef.current);
+      }
+      wheelResetTimerRef.current = window.setTimeout(() => {
+        wheelAccumRef.current = 0;
+      }, 150);
+
+      const threshold = 30;
+      if (Math.abs(wheelAccumRef.current) < threshold) return;
+
+      const step = wheelAccumRef.current > 0 ? 1 : -1;
+      wheelAccumRef.current = 0;
+
+      const next = Math.max(1, Math.min(totalChapters, latestChapterRef.current + step));
+      if (next !== latestChapterRef.current) {
+        latestChapterRef.current = next;
+        setDraftChapter(next);
+        draftChapterRef.current = next;
+        onSelectChapter(next);
+      }
+
+      setIsWheeling(true);
+      if (wheelPreviewTimerRef.current !== null) {
+        window.clearTimeout(wheelPreviewTimerRef.current);
+      }
+      wheelPreviewTimerRef.current = window.setTimeout(() => {
+        setIsWheeling(false);
+      }, 700);
+    };
+
+    el.addEventListener('wheel', handleWheel, { passive: false });
+    return () => {
+      el.removeEventListener('wheel', handleWheel);
+      if (wheelResetTimerRef.current !== null) {
+        window.clearTimeout(wheelResetTimerRef.current);
+      }
+      if (wheelPreviewTimerRef.current !== null) {
+        window.clearTimeout(wheelPreviewTimerRef.current);
+      }
+    };
+  }, [totalChapters, onSelectChapter]);
 
   const commitChapter = useCallback(() => {
     setIsDragging(false);
@@ -80,7 +145,16 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
       </button>
 
       {/* Track + Bubble Thumb */}
-      <div className="relative flex-1 h-6 flex items-center">
+      <div
+        ref={trackRef}
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => {
+          setIsHovered(false);
+          setIsWheeling(false);
+          wheelAccumRef.current = 0;
+        }}
+        className="relative flex-1 h-5 flex items-center"
+      >
         {/* Base Track */}
         <div className="w-full h-[2px] bg-slate-800 rounded-full relative">
           {/* Active Fill */}
@@ -96,15 +170,19 @@ export const ChapterScrubber: React.FC<ChapterScrubberProps> = ({
             className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 pointer-events-none transition-transform duration-75"
             style={{ left: `${percent}%` }}
           >
-            {/* Floating Chapter Preview Pill while dragging */}
-            {isDragging && (
+            {/* Floating Chapter Preview Pill while dragging or wheel-scrolling */}
+            {(isDragging || isWheeling) && (
               <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2 py-0.5 rounded-md bg-slate-900 border border-amber-500/50 text-amber-300 text-xs font-semibold whitespace-nowrap shadow-lg">
                 {labelPrefix} {displayChapter}
               </div>
             )}
             <div
               className={`w-4 h-4 rounded-full bg-amber-500 shadow-md ring-2 ring-amber-400/30 transition-transform ${
-                isDragging ? 'scale-125 ring-amber-400/60' : ''
+                isDragging
+                  ? 'scale-125 ring-amber-400/60'
+                  : isHovered
+                  ? 'scale-110 ring-amber-400/50'
+                  : ''
               }`}
             />
           </div>

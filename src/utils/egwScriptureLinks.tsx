@@ -11,16 +11,17 @@ export function renderEgwTextWithScriptures(
   highlightQuery?: string,
   onSelectScriptureRef?: (refString: string) => void
 ): React.ReactNode {
+  const normalizedText = text.replace(/\.{3}([A-Za-z])/g, '... $1');
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
   SCRIPTURE_REF_REGEX.lastIndex = 0;
 
-  while ((match = SCRIPTURE_REF_REGEX.exec(text)) !== null) {
+  while ((match = SCRIPTURE_REF_REGEX.exec(normalizedText)) !== null) {
     if (match.index > lastIndex) {
       parts.push(
         <React.Fragment key={`t-${lastIndex}`}>
-          {renderFormattedText(text.slice(lastIndex, match.index), highlightQuery)}
+          {renderFormattedText(normalizedText.slice(lastIndex, match.index), highlightQuery)}
         </React.Fragment>
       );
     }
@@ -48,10 +49,10 @@ export function renderEgwTextWithScriptures(
     lastIndex = match.index + match[0].length;
   }
 
-  if (lastIndex < text.length) {
+  if (lastIndex < normalizedText.length) {
     parts.push(
       <React.Fragment key={`t-${lastIndex}`}>
-        {renderFormattedText(text.slice(lastIndex), highlightQuery)}
+        {renderFormattedText(normalizedText.slice(lastIndex), highlightQuery)}
       </React.Fragment>
     );
   }

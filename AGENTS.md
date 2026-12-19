@@ -4,7 +4,17 @@ This document provides system instructions, architectural guidelines, operationa
 
 ---
 
-## 1. Project Overview & Architecture
+## 1. Deployment Workflow
+
+- Deployments are automated through GitHub Actions upon pushing to the `main` branch.
+- Windows deployment script: `publish.ps1` (verifies tools via `winget`, builds Vite project).
+- Always use `.\commit.ps1` (or `.\push.ps1`, which calls `commit.ps1` automatically) when committing and pushing changes:
+  - `.\commit.ps1 [-Message "..."]`: Skips if the working tree is clean; otherwise runs `npx vitest run` and `npm run build`, then stages and commits.
+  - `.\push.ps1 [-Message "..."]`: Runs `commit.ps1`, executes `git pull --rebase origin main` and `git push origin main` (the daily devotional Action commits `public/daily_verse.json` to `main`), then watches `Deploy to GitHub Pages` and automatically re-runs it if it hits a transient `actions/deploy-pages@v4` artifact metadata error.
+
+---
+
+## 2. Project Overview & Architecture
 
 **ScriptureFlow** is a modern, high-performance Bible study web application built with:
 - **Framework**: React 19 + TypeScript
@@ -71,8 +81,48 @@ When modifying concordance data, tags, or search features, agents must adhere to
 
 ---
 
-## 5. Deployment Workflow
+## 5. Isolated Agent Testing Build & Internal HTTP Bridge
 
-- Deployments are automated through GitHub Actions upon pushing to the `main` branch.
-- Windows deployment script: `publish.ps1` (verifies tools via `winget`, builds Vite project).
-- When committing changes, always run `git pull --rebase origin main` before pushing to `origin main` (the daily devotional Action commits `public/daily_verse.json` to `main`), then verify with `gh run list --repo everyonelovespepsicola/bibleapp --limit 1`. If the `Deploy to GitHub Pages` workflow fails (e.g., transient `actions/deploy-pages@v4` artifact metadata error), re-run it with `gh run rerun <run-id> --repo everyonelovespepsicola/bibleapp`.
+ScriptureFlow supports an isolated Windows desktop test build (`bin/bibleapp-windows-test/ScriptureFlow.exe`) with an internal HTTP loopback bridge so agents can inspect live React state, query the DOM, capture console/runtime logs, and drive in-app actions without touching production builds (`publish.ps1` / GitHub Pages).
+
+- **Compile-time isolation**: Gated behind `VITE_AGENT_TEST=true` (frontend `src/utils/agentTestBridge.ts`) and Cargo feature `agent-test` (backend `src-tauri/src/agent_test.rs`). Production builds strip all test bridge code.
+- **Default port**: `19877` (overridable via `--test-port=<port>` or disabled with `--no-test-server`).
+
+### Build & Launch Commands
+
+```powershell
+# Build isolated test binary into bin/bibleapp-windows-test/
+.\test-only.ps1
+
+# Build and launch immediately
+.\test-only.ps1 -Launch
+
+# Launch already-built test binary (optional custom port)
+.\bin\bibleapp-windows-test\launch_test.ps1 -Port 19877
+```
+
+### HTTP Endpoints (`http://127.0.0.1:19877`)
+
+- `GET /health` — Server status, app version, port, and `webviewReady` boolean.
+- `GET /state` — Live React state snapshot (active/loaded translations, current book/chapter/highlight range, search summary, study mode & drawer state, Strong's selection, EGW book, theme, nav history).
+- `GET /logs` — Captured `console.log`/`warn`/`error` and uncaught error ring buffer (append `?clear=1` to clear after reading).
+- `GET /dom?selector=<css>&limit=<n>` or `POST /dom` (`{"selector":"...","limit":25}`) — Query rendered DOM elements, text, visibility, and bounding rects.
+- `POST /navigate` — Jump to a passage: `{"reference":"John 3:16"}` or `{"bookIndex":42,"chapter":3,"verseStart":16,"verseEnd":16}`.
+- `POST /search` — Run a Bible search: `{"query":"grace"}` or `{"clear":true}`.
+- `POST /study` — Control study mode/drawer/lexicon: `{"studyMode":true,"orientation":"scripture-first","drawerOpen":true,"tab":"strongs","strongsId":"G26"}`.
+- `POST /translation` — Switch or compare translations: `{"id":"asv"}` or `{"compareId":"web"}`.
+- `POST /egw` — Open or close EGW reader: `{"bookAbbrev":"da","chapterNumber":1}` or `{"close":true}`.
+- `POST /theme` — Switch theme: `{"theme":"dark"}`.
+- `POST /click` — Click a DOM element: `{"selector":"button[aria-label='...']"}`.
+- `POST /type` — Type into an input/textarea: `{"selector":"input","value":"grace","submit":true}`.
+- `POST /eval` — Evaluate JS expression in the WebView: `{"code":"document.title"}`.
+- `POST /action` — Generic dispatcher: `{"action":"navBack"}` / `{"action":"navForward"}`.
+
+### Quick PowerShell Check Example
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:19877/health
+Invoke-RestMethod http://127.0.0.1:19877/state
+Invoke-RestMethod -Method POST http://127.0.0.1:19877/navigate -ContentType "application/json" -Body '{"reference":"John 3:16"}'
+Invoke-RestMethod -Method POST http://127.0.0.1:19877/search -ContentType "application/json" -Body '{"query":"grace"}'
+```

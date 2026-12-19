@@ -74,3 +74,16 @@ test('Lexicon parser splits outline and annotates linked Greek words and Strongs
   expect(greekWords.some((t) => t.strongsId === 'G575')).toBe(true);
   expect(greekWords.some((t) => t.strongsId === 'G1537')).toBe(true);
 });
+
+test('Strong\'s search normalizes case and leading zeros', () => {
+  const canonical = searchBible(kjvData as any, 'G26');
+  const zeroPadded = searchBible(kjvData as any, 'g0026');
+  expect(canonical.type).toBe('keyword');
+  expect(canonical.verses.length).toBeGreaterThan(0);
+  expect(zeroPadded.verses.length).toBe(canonical.verses.length);
+
+  const hebrewCanonical = searchBible(kjvData as any, 'H7225');
+  const hebrewZeroPadded = searchBible(kjvData as any, 'h07225');
+  expect(hebrewCanonical.verses.length).toBeGreaterThan(0);
+  expect(hebrewZeroPadded.verses.length).toBe(hebrewCanonical.verses.length);
+});

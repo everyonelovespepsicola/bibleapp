@@ -28,6 +28,7 @@ interface ChapterReaderProps {
   onClearCompareTranslations?: () => void;
   isCompareCard?: boolean;
   onCloseCompareCard?: () => void;
+  onOpenBookNavigator?: () => void;
   compareTranslationId?: string | null;
   onSelectCompareTranslation?: (id: string | null) => void;
   compareVerses?: Verse[];
@@ -54,6 +55,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   onClearCompareTranslations,
   isCompareCard = false,
   onCloseCompareCard,
+  onOpenBookNavigator,
   compareTranslationId,
   onSelectCompareTranslation,
   compareVerses,
@@ -292,9 +294,15 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       return inner;
     };
     const cleanHtml = serializeCleanHtml(container).replace(/\s+/g, ' ').trim();
+    const versionSuffix = activeTranslation?.abbreviation
+      ? ` ${activeTranslation.abbreviation}`
+      : '';
 
-    e.clipboardData.setData('text/plain', `${header} ${cleanText}`);
-    e.clipboardData.setData('text/html', `<span><b>${escapeHtml(header)}</b> ${cleanHtml}</span>`);
+    e.clipboardData.setData('text/plain', `${header} ${cleanText}${versionSuffix}`);
+    e.clipboardData.setData(
+      'text/html',
+      `<span><b>${escapeHtml(header)}</b> ${cleanHtml}${escapeHtml(versionSuffix)}</span>`
+    );
     e.preventDefault();
   };
 
@@ -332,10 +340,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       const matchIndex = match.index;
       // Preceding regular text (like punctuation, spaces, or words without tags)
       if (matchIndex > lastIndex) {
-        elements.push(sourceText.slice(lastIndex, matchIndex));
+        const gap = sourceText.slice(lastIndex, matchIndex);
+        const normalizedGap = elements.length === 0 ? gap.replace(/^\s+/, '') : gap;
+        if (normalizedGap) {
+          elements.push(normalizedGap);
+        }
       }
 
       const word = (match[1] || '').replace(/\*/g, '');
+      // Skip standalone Strong's tags that have no corresponding English word (e.g., untranslated particles like [G1161])
+      if (!word) {
+        lastIndex = regex.lastIndex;
+        continue;
+      }
+
       const strongsIds = Array.from(match[2].matchAll(/\[([HG]\d+)\]/g), (m) => m[1]);
       const primaryId = strongsIds[0];
 
@@ -352,9 +370,9 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
             });
           }}
           className="inline-flex items-baseline mx-0.5 px-1 py-0.5 rounded-md hover:bg-amber-500/20 text-slate-100 hover:text-amber-300 font-serif border-b border-dashed border-amber-500/40 hover:border-amber-400 transition cursor-pointer group"
-          title={`Click to inspect Strong's ${strongsIds.join(', ')}${word ? ` (${word})` : ''}`}
+          title={`Click to inspect Strong's ${strongsIds.join(', ')} (${word})`}
         >
-          {word && <span>{word}</span>}
+          <span>{word}</span>
           {strongsIds.map((id) => (
             <sup
               key={id}
@@ -404,7 +422,13 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
             </span>
             <span className="text-[10px] font-semibold uppercase tracking-wider text-amber-500/90">
-              {isStudyMode ? 'Study Mode' : 'Scripture'}
+              {activeTranslation?.id === 'kjv'
+                ? isStudyMode
+                  ? 'KJV - Lexicon'
+                  : 'KJV - King James Bible (1611)'
+                : isStudyMode
+                ? 'Study Mode'
+                : activeTranslation?.abbreviation || 'Scripture'}
             </span>
           </div>
           {onSelectChapter && (
@@ -423,26 +447,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
       <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
-        <div className="flex flex-wrap items-end sm:items-center justify-between gap-3 pb-3">
-        <div className="shrink-0 flex items-start justify-between gap-2">
-          <div>
-            <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
-              {isCompareCard && activeTranslation
-                ? `${activeTranslation.abbreviation} — ${activeTranslation.name}`
-                : isStudyMode
-                ? 'Interlinear Study Mode'
-                : 'Holy Scripture'}
-            </span>
-            <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight mt-1 whitespace-nowrap">
-              {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
-            </h1>
-            {isLlmTranslated && canTranslate && (
-              <div className="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-transparent border border-amber-500/30 text-[11px] font-medium text-amber-300">
-                <Languages className="w-3 h-3" />
-                <span>This chapter was transcribed/translated by LLM (Gemini Flash)</span>
-              </div>
-            )}
-          </div>
+        <div className="flex items-center justify-between gap-2 mb-1">
+          <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
+            {activeTranslation?.id === 'kjv'
+              ? isStudyMode
+                ? 'KJV - Lexicon'
+                : 'KJV - King James Bible (1611)'
+              : isCompareCard && activeTranslation
+              ? `${activeTranslation.abbreviation} — ${activeTranslation.name}`
+              : isStudyMode
+              ? 'Interlinear Study Mode'
+              : activeTranslation
+              ? `${activeTranslation.abbreviation} - ${activeTranslation.name}`
+              : 'Holy Scripture'}
+          </span>
           {isCompareCard && onCloseCompareCard && (
             <button
               type="button"
@@ -452,6 +470,23 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               aria-label={`Close ${activeTranslation?.abbreviation || 'compare'} card`}
             >
               <X className="w-4 h-4" />
+            </button>
+          )}
+        </div>
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-3">
+        <div className="shrink-0 flex items-center gap-2.5">
+          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-slate-100 tracking-tight whitespace-nowrap">
+            {bookName} <span className="text-amber-400 font-normal">{chapterNumber}</span>
+          </h1>
+          {onOpenBookNavigator && (
+            <button
+              type="button"
+              onClick={onOpenBookNavigator}
+              className="flex items-center justify-center p-2 rounded-full bg-slate-800/80 hover:bg-slate-700/80 text-slate-300 border border-slate-700/60 transition cursor-pointer shrink-0"
+              title="Browse Bible books & chapters"
+              aria-label="Browse Bible books & chapters"
+            >
+              <BookOpen className="w-4 h-4 text-amber-400" />
             </button>
           )}
         </div>
@@ -611,6 +646,12 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
         </div>
         </div>
         </div>
+        {isLlmTranslated && canTranslate && (
+          <div className="mb-2 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-transparent border border-amber-500/30 text-[11px] font-medium text-amber-300">
+            <Languages className="w-3 h-3" />
+            <span>This chapter was transcribed/translated by LLM (Gemini Flash)</span>
+          </div>
+        )}
         {onSelectChapter ? (
           <ChapterScrubber
             currentChapter={chapterNumber}

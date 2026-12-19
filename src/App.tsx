@@ -47,6 +47,11 @@ import { JsonImporterModal } from './components/JsonImporterModal';
 import { StudyDrawer } from './components/StudyDrawer';
 import { SwipeableBottomSheet } from './components/SwipeableBottomSheet';
 import {
+  registerAgentTestBridge,
+  type AgentActionHandler,
+  type AgentAppSnapshot,
+} from './utils/agentTestBridge';
+import {
   getAllTranslations,
   saveTranslation,
   deleteTranslation,
@@ -1151,6 +1156,44 @@ export function App() {
     }
   };
 
+  const handleSelectTranslation = async (id: string) => {
+    setIsTranslationMenuOpen(false);
+    const existing = translations.find((item) => item.id === id);
+    const loaded = await ensureTranslationLoaded(id);
+    const targetTrans = loaded || existing;
+    if (!targetTrans || targetTrans.books.length === 0) {
+      return;
+    }
+    const targetIdx = currentBook?.name
+      ? targetTrans.books.findIndex(
+          (b) => b.name.toLowerCase() === currentBook.name.toLowerCase()
+        )
+      : -1;
+    const nextBookIdx = targetIdx !== -1 ? targetIdx : 0;
+    const nextBook = targetTrans.books[nextBookIdx];
+    const maxChapter = nextBook?.chapters.length || 1;
+    const nextChapter =
+      targetIdx !== -1 ? Math.max(1, Math.min(currentChapter, maxChapter)) : 1;
+
+    if (nextBookIdx !== currentBookIndex) {
+      setCurrentBookIndex(nextBookIdx);
+    }
+    if (nextChapter !== currentChapter) {
+      setCurrentChapter(nextChapter);
+    }
+    if (targetIdx === -1) {
+      setHighlightRange(undefined);
+    }
+    setActiveTranslationId(id);
+    if (compareTranslationIds.includes(id)) {
+      setCompareTranslationIds((prev) => prev.filter((x) => x !== id));
+      setColumnOrder((prev) => prev.filter((c) => c !== `compare:${id}`));
+    }
+    if (submittedQuery.trim() && searchResult) {
+      setSearchResult(searchBible(targetTrans, submittedQuery.trim()));
+    }
+  };
+
   const handleImportSuccess = async (newTranslation: BibleTranslation) => {
     await saveTranslation(newTranslation);
     const updated = mergeAndSortTranslations(await getAllTranslations());
@@ -1201,6 +1244,213 @@ export function App() {
       setHighlightRange(undefined);
     }
   };
+
+  const agentBridgeRef = useRef<{
+    getSnapshot: () => AgentAppSnapshot;
+    dispatchAction: AgentActionHandler;
+  } | null>(null);
+
+  if (import.meta.env.VITE_AGENT_TEST === 'true') {
+    agentBridgeRef.current = {
+      getSnapshot: () => ({
+        isLoading,
+        activeTranslationId,
+        compareTranslationIds,
+        loadedTranslations: translations.map((t) => ({
+          id: t.id,
+          abbreviation: t.abbreviation,
+          name: t.name,
+          isLoaded: t.books.length > 0,
+          bookCount: t.books.length,
+        })),
+        primaryFocus,
+        viewMode,
+        currentBookIndex,
+        currentBookName: currentBook?.name ?? null,
+        currentChapter,
+        highlightRange,
+        searchQuery,
+        submittedQuery,
+        searchPage,
+        searchRootFilter,
+        searchResultSummary: searchResult
+          ? {
+              type: searchResult.type,
+              totalMatches: searchResult.verses.length,
+            }
+          : null,
+        isStudyMode,
+        studyLayoutOrientation,
+        columnOrder,
+        isStudyDrawerOpen,
+        studyDrawerTab,
+        selectedWord,
+        selectedStrongsId: selectedStrongsEntry?.number ?? null,
+        selectedVerseRef,
+        activeEgwBook,
+        theme,
+        bookmarksCount: bookmarks.length,
+        recentLookupsCount: recentLookups.length,
+        navHistory: {
+          index: navHistoryState.index,
+          length: navHistoryState.entries.length,
+          canGoBack: navHistoryState.index > 0,
+          canGoForward: navHistoryState.index < navHistoryState.entries.length - 1,
+        },
+      }),
+      dispatchAction: async (action, payload) => {
+        switch (action) {
+          case 'navigate': {
+            if (typeof payload.reference === 'string') {
+              const ref = parseVerseReference(payload.reference);
+              if (!ref) {
+                throw new Error(`Invalid reference: ${payload.reference}`);
+              }
+              setCurrentBookIndex(ref.matchedBookIndex);
+              setCurrentChapter(ref.chapter);
+              setHighlightRange(
+                ref.startVerse !== undefined
+                  ? { start: ref.startVerse, end: ref.endVerse ?? ref.startVerse }
+                  : undefined
+              );
+              setViewMode('reader');
+              setPrimaryFocus('bible');
+              return { navigatedTo: payload.reference };
+            }
+            if (typeof payload.bookIndex === 'number') {
+              setCurrentBookIndex(payload.bookIndex);
+              setCurrentChapter(typeof payload.chapter === 'number' ? payload.chapter : 1);
+              setHighlightRange(
+                typeof payload.verseStart === 'number'
+                  ? {
+                      start: payload.verseStart,
+                      end:
+                        typeof payload.verseEnd === 'number'
+                          ? payload.verseEnd
+                          : payload.verseStart,
+                    }
+                  : undefined
+              );
+              setViewMode('reader');
+              setPrimaryFocus('bible');
+              return { bookIndex: payload.bookIndex, chapter: payload.chapter ?? 1 };
+            }
+            throw new Error('navigate requires "reference" or "bookIndex"');
+          }
+          case 'search': {
+            if (payload.clear) {
+              setSearchQuery('');
+              setSubmittedQuery('');
+              setSearchResult(null);
+              return { cleared: true };
+            }
+            const q = String(payload.query || '').trim();
+            if (!q || !activeTranslation) {
+              throw new Error('search requires non-empty "query" and loaded translation');
+            }
+            setSearchQuery(q);
+            const ref = parseVerseReference(q);
+            const result = searchBible(activeTranslation, q);
+            setSearchResult(result);
+            setSubmittedQuery(q);
+            if (ref && result.type === 'reference' && ref.startVerse === undefined) {
+              setCurrentBookIndex(ref.matchedBookIndex);
+              setCurrentChapter(ref.chapter);
+              setHighlightRange(undefined);
+              setViewMode('reader');
+            } else {
+              setSearchPage(1);
+              setSearchRootFilter(null);
+              pendingSearchScrollTopRef.current = 0;
+              setViewMode('reader');
+              setStudyLayoutOrientation('scripture-first');
+              setStudyDrawerTab('search');
+              setIsStudyDrawerOpen(true);
+            }
+            return { query: q, type: result.type, totalMatches: result.verses.length };
+          }
+          case 'translation': {
+            if (typeof payload.id === 'string') {
+              await handleSelectTranslation(payload.id);
+              return { activeTranslationId: payload.id };
+            }
+            if (typeof payload.compareId === 'string') {
+              const cid = payload.compareId;
+              setCompareTranslationIds((prev) =>
+                prev.includes(cid) ? prev.filter((x) => x !== cid) : [...prev, cid]
+              );
+              return { toggledCompareId: cid };
+            }
+            throw new Error('translation requires "id" or "compareId"');
+          }
+          case 'study': {
+            if (typeof payload.studyMode === 'boolean') {
+              setIsStudyMode(payload.studyMode);
+            }
+            if (
+              payload.orientation === 'scripture-first' ||
+              payload.orientation === 'concordance-first'
+            ) {
+              setStudyLayoutOrientation(payload.orientation);
+              if (payload.orientation === 'concordance-first' && payload.drawerOpen !== false) {
+                setIsStudyDrawerOpen(true);
+              }
+            }
+            if (typeof payload.drawerOpen === 'boolean') {
+              setIsStudyDrawerOpen(payload.drawerOpen);
+            }
+            if (typeof payload.tab === 'string') {
+              setStudyDrawerTab(payload.tab as StudyDrawerTab);
+            }
+            if (typeof payload.strongsId === 'string') {
+              handleSelectRelatedStrongs(payload.strongsId);
+            }
+            return { updated: true };
+          }
+          case 'egw': {
+            if (payload.close) {
+              setActiveEgwBook(null);
+              setPrimaryFocus('bible');
+              return { closed: true };
+            }
+            if (typeof payload.bookAbbrev === 'string') {
+              const chapterNumber =
+                typeof payload.chapterNumber === 'number' ? payload.chapterNumber : 1;
+              setActiveEgwBook({ bookAbbrev: payload.bookAbbrev, chapterNumber });
+              setPrimaryFocus('egw');
+              return { bookAbbrev: payload.bookAbbrev, chapterNumber };
+            }
+            throw new Error('egw requires "bookAbbrev" or "close: true"');
+          }
+          case 'theme': {
+            if (typeof payload.theme === 'string') {
+              setTheme(payload.theme);
+              return { theme: payload.theme };
+            }
+            throw new Error('theme requires "theme"');
+          }
+          case 'navBack': {
+            handleNavBack();
+            return { navBack: true };
+          }
+          case 'navForward': {
+            handleNavForward();
+            return { navForward: true };
+          }
+          default:
+            throw new Error(`Unknown action: ${action}`);
+        }
+      },
+    };
+  }
+
+  useEffect(() => {
+    if (import.meta.env.VITE_AGENT_TEST !== 'true') return;
+    return registerAgentTestBridge(
+      () => agentBridgeRef.current!.getSnapshot(),
+      (action, payload) => agentBridgeRef.current!.dispatchAction(action, payload)
+    );
+  }, []);
 
   if (isLoading) {
     return (
@@ -1432,42 +1682,7 @@ export function App() {
                     return (
                     <div
                       key={t.id}
-                      onClick={async () => {
-                        setIsTranslationMenuOpen(false);
-                        const loaded = await ensureTranslationLoaded(t.id);
-                        const targetTrans = loaded || t;
-                        if (!targetTrans || targetTrans.books.length === 0) {
-                          return;
-                        }
-                        const targetIdx = currentBook?.name
-                          ? targetTrans.books.findIndex(
-                              (b) => b.name.toLowerCase() === currentBook.name.toLowerCase()
-                            )
-                          : -1;
-                        const nextBookIdx = targetIdx !== -1 ? targetIdx : 0;
-                        const nextBook = targetTrans.books[nextBookIdx];
-                        const maxChapter = nextBook?.chapters.length || 1;
-                        const nextChapter =
-                          targetIdx !== -1 ? Math.max(1, Math.min(currentChapter, maxChapter)) : 1;
-
-                        if (nextBookIdx !== currentBookIndex) {
-                          setCurrentBookIndex(nextBookIdx);
-                        }
-                        if (nextChapter !== currentChapter) {
-                          setCurrentChapter(nextChapter);
-                        }
-                        if (targetIdx === -1) {
-                          setHighlightRange(undefined);
-                        }
-                        setActiveTranslationId(t.id);
-                        if (compareTranslationIds.includes(t.id)) {
-                          setCompareTranslationIds((prev) => prev.filter((x) => x !== t.id));
-                          setColumnOrder((prev) => prev.filter((c) => c !== `compare:${t.id}`));
-                        }
-                        if (submittedQuery.trim() && searchResult) {
-                          setSearchResult(searchBible(targetTrans, submittedQuery.trim()));
-                        }
-                      }}
+                      onClick={() => void handleSelectTranslation(t.id)}
                       className={`px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 ${
                         activeTranslationId === t.id ? 'bg-amber-500/10 text-amber-300 font-semibold' : 'text-slate-300'
                       }`}
@@ -1780,6 +1995,7 @@ export function App() {
                 activeTranslationId={translationId}
                 isCompareCard
                 onCloseCompareCard={() => toggleCompareTranslation(translationId)}
+                onOpenBookNavigator={() => setIsNavigatorOpen(true)}
               />
             );
           };
@@ -1850,6 +2066,7 @@ export function App() {
                 compareTranslationIds={compareTranslationIds}
                 onToggleCompareTranslation={toggleCompareTranslation}
                 onClearCompareTranslations={clearCompareTranslations}
+                onOpenBookNavigator={() => setIsNavigatorOpen(true)}
               />
             );
           };

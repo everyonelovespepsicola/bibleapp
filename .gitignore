@@ -12,12 +12,13 @@ dist
 dist-ssr
 *.local
 
-# Tauri / Android / Publish build outputs
+# Tauri / Android / Publish / Test build outputs
 src-tauri/target/
 android/.gradle/
 android/build/
 android/app/build/
 publish/
+bin/
 *.exe
 *.msi
 *.apk
