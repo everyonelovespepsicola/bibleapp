@@ -3,6 +3,7 @@ import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen, Langu
 import type { Verse, BibleTranslation } from '../types/bible';
 import { findBookMeta } from '../utils/books';
 import { renderFormattedText, copyRichScripture, escapeHtml } from '../utils/clipboard';
+import { hasEgwCommentsForVerse } from '../utils/egwService';
 import { ChapterScrubber } from './ChapterScrubber';
 
 const TRANSLATABLE_BIBLE_IDS = new Set(['wlc', 'tr', 'byz', 'vulgate']);
@@ -686,6 +687,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       highlightRange?.start !== undefined &&
                       v.verse >= highlightRange.start &&
                       v.verse <= (highlightRange.end ?? highlightRange.start);
+                    const hasEgw = hasEgwCommentsForVerse(`${bookName} ${chapterNumber}:${v.verse}`);
                     return (
                     <div
                       key={v.verse}
@@ -694,22 +696,35 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       className={`flex items-baseline gap-3 p-3 rounded-xl transition ${
                         isHighlighted
                           ? 'bg-amber-500/15 text-amber-200 ring-1 ring-amber-400/40'
-                          : 'hover:bg-slate-800/40'
+                          : hasEgw
+                          ? 'hover:bg-slate-800/40'
+                          : ''
                       }`}
                     >
                       <span
-                        onClick={(e) => {
-                          if (onVerseSelect) {
-                            e.stopPropagation();
-                            onVerseSelect({
-                              bookName,
-                              chapter: chapterNumber,
-                              verse: v.verse,
-                              text: v.text,
-                            });
-                          }
-                        }}
-                        className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
+                        onClick={
+                          hasEgw && onVerseSelect
+                            ? (e) => {
+                                e.stopPropagation();
+                                onVerseSelect({
+                                  bookName,
+                                  chapter: chapterNumber,
+                                  verse: v.verse,
+                                  text: v.text,
+                                });
+                              }
+                            : undefined
+                        }
+                        className={`text-xs sm:text-sm font-sans font-bold w-7 text-right flex-shrink-0 ${
+                          hasEgw
+                            ? 'text-amber-400/80 hover:text-amber-300 cursor-pointer'
+                            : 'text-slate-100'
+                        }`}
+                        title={
+                          hasEgw
+                            ? `View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`
+                            : undefined
+                        }
                       >
                         {v.verse}
                       </span>{' '}
@@ -732,19 +747,28 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               {/* Right Column */}
               <div className="space-y-4">
                 {compareHasText ? (
-                  (compareVerses || []).map((cv) => (
+                  (compareVerses || []).map((cv) => {
+                    const hasEgw = hasEgwCommentsForVerse(`${bookName} ${chapterNumber}:${cv.verse}`);
+                    return (
                     <div
                       key={cv.verse}
-                      className="flex items-baseline gap-3 p-3 rounded-xl hover:bg-slate-800/40 transition"
+                      className={`flex items-baseline gap-3 p-3 rounded-xl transition ${
+                        hasEgw ? 'hover:bg-slate-800/40' : ''
+                      }`}
                     >
-                      <span className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 w-7 text-right flex-shrink-0">
+                      <span
+                        className={`text-xs sm:text-sm font-sans font-bold w-7 text-right flex-shrink-0 ${
+                          hasEgw ? 'text-amber-400/80' : 'text-slate-100'
+                        }`}
+                      >
                         {cv.verse}
                       </span>{' '}
                       <div className="flex-1 text-slate-200 selection:bg-amber-400 selection:text-slate-950">
                         {renderFormattedText(cv.text)}
                       </div>
                     </div>
-                  ))
+                    );
+                  })
                 ) : (
                   <div className="flex flex-col items-center justify-center p-10 text-center rounded-2xl bg-slate-900/50 border border-slate-800/80 font-sans">
                     <BookOpen className="w-8 h-8 text-slate-600 mb-3" />
@@ -761,6 +785,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 highlightRange?.start !== undefined &&
                 v.verse >= highlightRange.start &&
                 v.verse <= (highlightRange.end ?? highlightRange.start);
+              const hasEgw = hasEgwCommentsForVerse(`${bookName} ${chapterNumber}:${v.verse}`);
               const comparedVerse = compareVerses?.find((cv) => cv.verse === v.verse);
 
               return (
@@ -771,25 +796,37 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
                     isHighlighted
                       ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
-                      : 'hover:bg-slate-800/40'
+                      : hasEgw
+                      ? 'hover:bg-slate-800/40'
+                      : ''
                   }`}
                 >
                   {/* Left Column: Active Translation */}
                   <div className="flex items-baseline gap-3 md:border-r md:border-slate-800/80 md:pr-5">
                     <span
-                      onClick={(e) => {
-                        if (onVerseSelect) {
-                          e.stopPropagation();
-                          onVerseSelect({
-                            bookName,
-                            chapter: chapterNumber,
-                            verse: v.verse,
-                            text: v.text,
-                          });
-                        }
-                      }}
-                      className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
-                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
+                      onClick={
+                        hasEgw && onVerseSelect
+                          ? (e) => {
+                              e.stopPropagation();
+                              onVerseSelect({
+                                bookName,
+                                chapter: chapterNumber,
+                                verse: v.verse,
+                                text: v.text,
+                              });
+                            }
+                          : undefined
+                      }
+                      className={`text-xs sm:text-sm font-sans font-bold w-7 text-right flex-shrink-0 ${
+                        hasEgw
+                          ? 'text-amber-400/80 hover:text-amber-300 cursor-pointer'
+                          : 'text-slate-100'
+                      }`}
+                      title={
+                        hasEgw
+                          ? `View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`
+                          : undefined
+                      }
                     >
                       {v.verse}
                     </span>{' '}
@@ -830,6 +867,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   highlightRange?.start !== undefined &&
                   v.verse >= highlightRange.start &&
                   v.verse <= (highlightRange.end ?? highlightRange.start);
+                const hasEgw = hasEgwCommentsForVerse(`${bookName} ${chapterNumber}:${v.verse}`);
 
                 return (
                   <span
@@ -840,27 +878,45 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       if (window.getSelection()?.toString().trim()) return;
                       copySingleVerse(v.verse, v.text);
                     }}
-                    className={`inline group cursor-pointer transition rounded px-1 py-0.5 ${
+                    className={`inline group transition rounded px-1 py-0.5 ${
+                      hasEgw ? 'cursor-pointer ' : ''
+                    }${
                       isHighlighted
                         ? 'bg-amber-500/20 text-amber-200 font-medium ring-1 ring-amber-400/40'
-                        : 'hover:bg-slate-800/70'
+                        : hasEgw
+                        ? 'hover:bg-slate-800/70'
+                        : ''
                     }`}
-                    title={`Click to copy ${bookName} ${chapterNumber}:${v.verse} for PowerPoint/Word`}
+                    title={
+                      hasEgw
+                        ? `Click to copy ${bookName} ${chapterNumber}:${v.verse} for PowerPoint/Word`
+                        : undefined
+                    }
                   >
                     <sup
-                      onClick={(e) => {
-                        if (onVerseSelect) {
-                          e.stopPropagation();
-                          onVerseSelect({
-                            bookName,
-                            chapter: chapterNumber,
-                            verse: v.verse,
-                            text: v.text,
-                          });
-                        }
-                      }}
-                      className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 mr-1 selection:bg-amber-400 selection:text-slate-950 cursor-pointer"
-                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
+                      onClick={
+                        hasEgw && onVerseSelect
+                          ? (e) => {
+                              e.stopPropagation();
+                              onVerseSelect({
+                                bookName,
+                                chapter: chapterNumber,
+                                verse: v.verse,
+                                text: v.text,
+                              });
+                            }
+                          : undefined
+                      }
+                      className={`text-xs sm:text-sm font-sans font-bold mr-1 selection:bg-amber-400 selection:text-slate-950 ${
+                        hasEgw
+                          ? 'text-amber-400/80 hover:text-amber-300 cursor-pointer'
+                          : 'text-slate-100'
+                      }`}
+                      title={
+                        hasEgw
+                          ? `View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`
+                          : undefined
+                      }
                     >
                       {v.verse}
                     </sup>{' '}
@@ -879,6 +935,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               highlightRange?.start !== undefined &&
               v.verse >= highlightRange.start &&
               v.verse <= (highlightRange.end ?? highlightRange.start);
+            const hasEgw = hasEgwCommentsForVerse(`${bookName} ${chapterNumber}:${v.verse}`);
 
             return (
               <div
@@ -888,23 +945,35 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 className={`group flex items-baseline gap-3 p-3 rounded-xl transition duration-150 relative ${
                   isHighlighted
                     ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
-                    : 'hover:bg-slate-800/40'
+                    : hasEgw
+                    ? 'hover:bg-slate-800/40'
+                    : ''
                 }`}
               >
                 <span
-                  onClick={(e) => {
-                    if (onVerseSelect) {
-                      e.stopPropagation();
-                      onVerseSelect({
-                        bookName,
-                        chapter: chapterNumber,
-                        verse: v.verse,
-                        text: v.text,
-                      });
-                    }
-                  }}
-                  className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 selection:bg-amber-400 selection:text-slate-950 cursor-pointer"
-                  title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
+                  onClick={
+                    hasEgw && onVerseSelect
+                      ? (e) => {
+                          e.stopPropagation();
+                          onVerseSelect({
+                            bookName,
+                            chapter: chapterNumber,
+                            verse: v.verse,
+                            text: v.text,
+                          });
+                        }
+                      : undefined
+                  }
+                  className={`text-xs sm:text-sm font-sans font-bold w-7 text-right flex-shrink-0 selection:bg-amber-400 selection:text-slate-950 ${
+                    hasEgw
+                      ? 'text-amber-400/80 hover:text-amber-300 cursor-pointer'
+                      : 'text-slate-100'
+                  }`}
+                  title={
+                    hasEgw
+                      ? `View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`
+                      : undefined
+                  }
                 >
                   {v.verse}
                 </span>{' '}

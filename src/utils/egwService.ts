@@ -351,6 +351,88 @@ export function getEgwCommentsForVerseInIndex(
   );
 }
 
+interface LinkedRefLookup {
+  exactKeys: Set<string>;
+  rangeKeys: Array<{ book: string; chapter: string; start: number; end: number }>;
+}
+
+let cachedLookupSource: Record<string, EgwComment[]> | null | undefined = undefined;
+let cachedLookup: LinkedRefLookup | null = null;
+
+function addNormalizedRefToLookup(refNorm: string, lookup: LinkedRefLookup): void {
+  const rangeMatch = refNorm.match(/^(.+?)\s+(\d+):(\d+)-(\d+)$/);
+  if (rangeMatch) {
+    lookup.rangeKeys.push({
+      book: rangeMatch[1],
+      chapter: rangeMatch[2],
+      start: parseInt(rangeMatch[3], 10),
+      end: parseInt(rangeMatch[4], 10),
+    });
+  } else if (refNorm) {
+    lookup.exactKeys.add(refNorm);
+  }
+}
+
+function buildLinkedRefLookup(index: Record<string, any[]> | null): LinkedRefLookup {
+  const lookup: LinkedRefLookup = { exactKeys: new Set(), rangeKeys: [] };
+
+  for (const c of SAMPLE_EGW_COMMENTS) {
+    for (const v of c.targetVerses) {
+      addNormalizedRefToLookup(normalizeRef(v), lookup);
+    }
+  }
+
+  if (index) {
+    for (const [key, entries] of Object.entries(index)) {
+      if (!Array.isArray(entries) || entries.length === 0) continue;
+      addNormalizedRefToLookup(normalizeRef(key), lookup);
+    }
+  }
+
+  return lookup;
+}
+
+function lookupContainsRef(lookup: LinkedRefLookup, reference: string): boolean {
+  const norm = normalizeRef(reference);
+  if (!norm) return false;
+  if (lookup.exactKeys.has(norm)) return true;
+
+  if (lookup.rangeKeys.length === 0) return false;
+  const targetMatch = norm.match(/^(.+?)\s+(\d+):(\d+)$/);
+  if (!targetMatch) return false;
+  const [, targetBook, targetChapter, targetVerseStr] = targetMatch;
+  const targetVerse = parseInt(targetVerseStr, 10);
+
+  return lookup.rangeKeys.some(
+    (r) =>
+      r.book === targetBook &&
+      r.chapter === targetChapter &&
+      targetVerse >= r.start &&
+      targetVerse <= r.end
+  );
+}
+
+/**
+ * Pure check for whether any EGW commentary exists for a scripture reference in `index`.
+ */
+export function hasEgwCommentsForVerseInIndex(
+  index: Record<string, any[]> | null,
+  reference: string
+): boolean {
+  return lookupContainsRef(buildLinkedRefLookup(index), reference);
+}
+
+/**
+ * Fast O(1) check for whether any EGW commentary exists for a scripture reference.
+ */
+export function hasEgwCommentsForVerse(reference: string): boolean {
+  if (cachedLookup === null || cachedLookupSource !== memoryVerseIndex) {
+    cachedLookupSource = memoryVerseIndex;
+    cachedLookup = buildLinkedRefLookup(memoryVerseIndex);
+  }
+  return lookupContainsRef(cachedLookup, reference);
+}
+
 /**
  * Returns EGW commentary paragraphs for a scripture reference.
  * Synchronous version checks in-memory cache then falls back to SAMPLE_EGW_COMMENTS.

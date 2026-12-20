@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'fs';
 import path from 'path';
-import { searchEgwCommentsInIndex, getEgwCommentsForVerseInIndex } from '../src/utils/egwService';
+import { searchEgwCommentsInIndex, getEgwCommentsForVerseInIndex, hasEgwCommentsForVerseInIndex } from '../src/utils/egwService';
 
 describe('searchEgwCommentsInIndex', () => {
   it('resolves real book abbreviations, titles, and chapter numbers for "love world" in egw_verse_index.json', () => {
@@ -67,5 +67,34 @@ describe('searchEgwCommentsInIndex', () => {
     expect(sg1).toBeDefined();
     expect(sg1?.sourceBook).toBe('Spiritual Gifts, Vol. 1');
     expect(sg1?.year).toBe(1858);
+  });
+});
+
+describe('hasEgwCommentsForVerseInIndex', () => {
+  it('matches getEgwCommentsForVerseInIndex presence for linked and unlinked verses', () => {
+    const indexPath = path.resolve(process.cwd(), 'public/egw/egw_verse_index.json');
+    const raw = JSON.parse(fs.readFileSync(indexPath, 'utf-8')) as Record<string, any[]>;
+
+    expect(hasEgwCommentsForVerseInIndex(raw, 'John 3:16')).toBe(true);
+    expect(hasEgwCommentsForVerseInIndex(raw, 'John 3:1')).toBe(false);
+    expect(hasEgwCommentsForVerseInIndex(raw, 'Psalms 33:6')).toBe(true);
+    expect(hasEgwCommentsForVerseInIndex(raw, 'Matthew 1:23')).toBe(true); // via SAMPLE_EGW_COMMENTS fallback
+
+    for (let v = 1; v <= 36; v++) {
+      const ref = `John 3:${v}`;
+      expect(hasEgwCommentsForVerseInIndex(raw, ref)).toBe(
+        getEgwCommentsForVerseInIndex(raw, ref).length > 0
+      );
+    }
+  });
+
+  it('ignores empty arrays and supports verse ranges', () => {
+    const mockIndex = {
+      'John 3:1': [],
+      'John 3:14-16': [{ id: 'x', sourceAbbrev: 'DA', pageRef: '1.1', text: 'test' }],
+    };
+    expect(hasEgwCommentsForVerseInIndex(mockIndex, 'John 3:1')).toBe(false);
+    expect(hasEgwCommentsForVerseInIndex(mockIndex, 'John 3:15')).toBe(true);
+    expect(hasEgwCommentsForVerseInIndex(mockIndex, 'John 3:17')).toBe(false);
   });
 });
