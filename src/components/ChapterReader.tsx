@@ -235,6 +235,20 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     setTimeout(() => setCopiedVerse(null), 2000);
   };
 
+  const triggerVerseSelect = (v: Verse) => {
+    onVerseSelect?.({
+      bookName,
+      chapter: chapterNumber,
+      verse: v.verse,
+      text: v.text,
+    });
+  };
+
+  const handleLinkedVerseClick = (v: Verse) => {
+    if (window.getSelection()?.toString().trim()) return;
+    triggerVerseSelect(v);
+  };
+
   const copyWholePassage = async () => {
     await copyRichScripture(
       `${bookName} Chapter ${chapterNumber}`,
@@ -693,7 +707,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       key={v.verse}
                       id={`verse-${v.verse}`}
                       data-verse-number={v.verse}
+                      onClick={hasEgw && onVerseSelect ? () => handleLinkedVerseClick(v) : undefined}
                       className={`flex items-baseline gap-3 p-3 rounded-xl transition ${
+                        hasEgw ? 'cursor-pointer ' : ''
+                      }${
                         isHighlighted
                           ? 'bg-amber-500/15 text-amber-200 ring-1 ring-amber-400/40'
                           : hasEgw
@@ -706,12 +723,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                           hasEgw && onVerseSelect
                             ? (e) => {
                                 e.stopPropagation();
-                                onVerseSelect({
-                                  bookName,
-                                  chapter: chapterNumber,
-                                  verse: v.verse,
-                                  text: v.text,
-                                });
+                                triggerVerseSelect(v);
                               }
                             : undefined
                         }
@@ -793,7 +805,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   key={v.verse}
                   id={`verse-${v.verse}`}
                   data-verse-number={v.verse}
+                  onClick={hasEgw && onVerseSelect ? () => handleLinkedVerseClick(v) : undefined}
                   className={`group grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 p-3 rounded-xl transition duration-150 relative ${
+                    hasEgw ? 'cursor-pointer ' : ''
+                  }${
                     isHighlighted
                       ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
                       : hasEgw
@@ -808,12 +823,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         hasEgw && onVerseSelect
                           ? (e) => {
                               e.stopPropagation();
-                              onVerseSelect({
-                                bookName,
-                                chapter: chapterNumber,
-                                verse: v.verse,
-                                text: v.text,
-                              });
+                              triggerVerseSelect(v);
                             }
                           : undefined
                       }
@@ -875,6 +885,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     id={`verse-${v.verse}`}
                     data-verse-number={v.verse}
                     onClick={() => {
+                      if (hasEgw && onVerseSelect) {
+                        handleLinkedVerseClick(v);
+                        return;
+                      }
                       if (window.getSelection()?.toString().trim()) return;
                       copySingleVerse(v.verse, v.text);
                     }}
@@ -889,7 +903,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     }`}
                     title={
                       hasEgw
-                        ? `Click to copy ${bookName} ${chapterNumber}:${v.verse} for PowerPoint/Word`
+                        ? `View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`
                         : undefined
                     }
                   >
@@ -898,18 +912,13 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         hasEgw && onVerseSelect
                           ? (e) => {
                               e.stopPropagation();
-                              onVerseSelect({
-                                bookName,
-                                chapter: chapterNumber,
-                                verse: v.verse,
-                                text: v.text,
-                              });
+                              triggerVerseSelect(v);
                             }
                           : undefined
                       }
                       className={`text-xs sm:text-sm font-sans font-bold mr-1 selection:bg-amber-400 selection:text-slate-950 ${
                         hasEgw
-                          ? 'text-amber-400/80 hover:text-amber-300 cursor-pointer'
+                          ? 'px-1 py-0.5 -mx-0.5 rounded text-amber-400/80 hover:text-amber-300 cursor-pointer'
                           : 'text-slate-100'
                       }`}
                       title={
@@ -942,7 +951,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 key={v.verse}
                 id={`verse-${v.verse}`}
                 data-verse-number={v.verse}
+                onClick={hasEgw && onVerseSelect ? () => handleLinkedVerseClick(v) : undefined}
                 className={`group flex items-baseline gap-3 p-3 rounded-xl transition duration-150 relative ${
+                  hasEgw ? 'cursor-pointer ' : ''
+                }${
                   isHighlighted
                     ? 'bg-amber-500/15 border-l-4 border-amber-400 shadow-sm'
                     : hasEgw
@@ -955,12 +967,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     hasEgw && onVerseSelect
                       ? (e) => {
                           e.stopPropagation();
-                          onVerseSelect({
-                            bookName,
-                            chapter: chapterNumber,
-                            verse: v.verse,
-                            text: v.text,
-                          });
+                          triggerVerseSelect(v);
                         }
                       : undefined
                   }
@@ -982,7 +989,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 </div>
 
                 <button
-                  onClick={() => copySingleVerse(v.verse, v.text)}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    copySingleVerse(v.verse, v.text);
+                  }}
                   className="opacity-0 group-hover:opacity-100 transition p-1.5 text-slate-400 hover:text-amber-400 rounded-lg hover:bg-slate-800 absolute right-2 top-2"
                   title="Copy verse (PowerPoint/Word rich text)"
                 >
