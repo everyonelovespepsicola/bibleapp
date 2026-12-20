@@ -4,8 +4,6 @@ import {
   BookOpen,
   Upload,
   ChevronDown,
-  ChevronLeft,
-  ChevronRight,
   Library,
   Trash2,
   GraduationCap,
@@ -27,15 +25,11 @@ import egwBookMetaRaw from './utils/egwBookMeta.json';
 import { parseVerseReference, parseMultipleReferences } from './utils/referenceParser';
 import { searchBible, type SearchResult } from './utils/searchEngine';
 import {
-  createInitialNavHistory,
-  recordNavHistory,
-  updateCurrentSearchMeta,
-  stepNavBack,
-  stepNavForward,
-  type AppViewMode,
-  type NavHistoryEntry,
-  type NavHistoryState,
-} from './utils/navHistory';
+  createTabHistory,
+  pushTabHistory,
+  stepTabHistory,
+  type TabHistoryState,
+} from './utils/tabHistory';
 import { initLexiconWordMaps } from './utils/lexiconParser';
 import strongsKjvMap from './utils/strongsKjvMap.json';
 import { ChapterReader } from './components/ChapterReader';
@@ -125,6 +119,7 @@ export function App() {
   const [searchResult, setSearchResult] = useState<SearchResult | null>(null);
   const [searchPage, setSearchPage] = useState<number>(1);
   const [searchRootFilter, setSearchRootFilter] = useState<string | null>(null);
+  type AppViewMode = 'reader' | 'search' | 'egw-book';
   const [viewMode, setViewMode] = useState<AppViewMode>('reader');
   const [activeEgwBook, setActiveEgwBook] = useState<{
     bookAbbrev: string;
@@ -132,20 +127,25 @@ export function App() {
     pageRef?: string;
   } | null>(null);
 
-  const [navHistoryState, setNavHistoryState] = useState<NavHistoryState>(() =>
-    createInitialNavHistory({
-      viewMode: 'reader',
-      bookIndex: 0,
-      chapter: 1,
-      primaryFocus: 'bible',
-    })
+  type BibleHistoryEntry = {
+    bookIndex: number;
+    chapter: number;
+    highlightRange?: { start?: number; end?: number };
+  };
+  const [bibleHistory, setBibleHistory] = useState<TabHistoryState<BibleHistoryEntry>>(() =>
+    createTabHistory<BibleHistoryEntry>()
   );
-  const navHistory = navHistoryState.entries;
-  const navHistoryIndex = navHistoryState.index;
-  const isNavigatingHistoryRef = React.useRef<boolean>(false);
-  const latestSearchScrollTopRef = React.useRef<number>(0);
-  const pendingSearchScrollTopRef = React.useRef<number | null>(null);
-  const isRestoringSearchScrollRef = React.useRef<boolean>(false);
+  const isNavigatingBibleHistoryRef = React.useRef<boolean>(false);
+
+  type EgwReaderHistoryEntry = {
+    bookAbbrev: string;
+    chapterNumber: number;
+    pageRef?: string;
+  };
+  const [egwReaderHistory, setEgwReaderHistory] = useState<TabHistoryState<EgwReaderHistoryEntry>>(() =>
+    createTabHistory<EgwReaderHistoryEntry>()
+  );
+  const isNavigatingEgwReaderHistoryRef = React.useRef<boolean>(false);
 
   const [isDebugMenuOpen, setIsDebugMenuOpen] = useState<boolean>(false);
   const [crawlStatus, setCrawlStatus] = useState<string | null>(null);
@@ -274,121 +274,63 @@ export function App() {
   };
 
   useEffect(() => {
-    if (isNavigatingHistoryRef.current) {
-      isNavigatingHistoryRef.current = false;
+    if (isLoading) return;
+    if (isNavigatingBibleHistoryRef.current) {
+      isNavigatingBibleHistoryRef.current = false;
       return;
     }
-    setNavHistoryState((prev) =>
-      recordNavHistory(
+    setBibleHistory((prev) =>
+      pushTabHistory(
         prev,
         {
-          viewMode,
           bookIndex: currentBookIndex,
           chapter: currentChapter,
-          highlightRange,
-          primaryFocus,
-          activeEgwBook: activeEgwBook ? { ...activeEgwBook } : null,
-          ...(viewMode === 'search'
-            ? {
-                searchQuery,
-                submittedQuery,
-                searchPage,
-                searchRootFilter,
-                searchScrollTop: 0,
-              }
-            : {}),
+          highlightRange: highlightRange ? { ...highlightRange } : undefined,
         },
-        {
-          searchScrollTop: latestSearchScrollTopRef.current,
-        }
+        (a, b) =>
+          a.bookIndex === b.bookIndex &&
+          a.chapter === b.chapter &&
+          (a.highlightRange?.start ?? null) === (b.highlightRange?.start ?? null) &&
+          (a.highlightRange?.end ?? null) === (b.highlightRange?.end ?? null)
       )
     );
-  }, [
-    viewMode,
-    submittedQuery,
-    currentBookIndex,
-    currentChapter,
-    primaryFocus,
-    activeEgwBook?.bookAbbrev,
-    activeEgwBook?.chapterNumber,
-    activeEgwBook?.pageRef,
-  ]);
+  }, [isLoading, currentBookIndex, currentChapter, highlightRange?.start, highlightRange?.end]);
 
   useEffect(() => {
-    if (viewMode !== 'search') return;
-    setNavHistoryState((prev) =>
-      updateCurrentSearchMeta(prev, {
-        searchPage,
-        searchRootFilter,
-      })
+    if (!activeEgwBook) return;
+    if (isNavigatingEgwReaderHistoryRef.current) {
+      isNavigatingEgwReaderHistoryRef.current = false;
+      return;
+    }
+    setEgwReaderHistory((prev) =>
+      pushTabHistory(
+        prev,
+        { ...activeEgwBook },
+        (a, b) =>
+          a.bookAbbrev.toLowerCase() === b.bookAbbrev.toLowerCase() &&
+          a.chapterNumber === b.chapterNumber &&
+          (a.pageRef ?? '') === (b.pageRef ?? '')
+      )
     );
-  }, [viewMode, searchPage, searchRootFilter]);
+  }, [activeEgwBook?.bookAbbrev, activeEgwBook?.chapterNumber, activeEgwBook?.pageRef]);
 
-  useEffect(() => {
-    if (viewMode !== 'search' || pendingSearchScrollTopRef.current === null) return;
-    const targetScrollTop = pendingSearchScrollTopRef.current;
-    pendingSearchScrollTopRef.current = null;
-    isRestoringSearchScrollRef.current = true;
-
-    let raf2 = 0;
-    const raf1 = requestAnimationFrame(() => {
-      raf2 = requestAnimationFrame(() => {
-        const el = findScrollable('bible');
-        if (el) {
-          el.scrollTop = targetScrollTop;
-        }
-        latestSearchScrollTopRef.current = targetScrollTop;
-        isRestoringSearchScrollRef.current = false;
-      });
-    });
-
-    return () => {
-      cancelAnimationFrame(raf1);
-      cancelAnimationFrame(raf2);
-      isRestoringSearchScrollRef.current = false;
-    };
-  }, [viewMode, submittedQuery, searchPage, searchRootFilter, navHistoryIndex]);
-
-  const applyNavHistoryEntry = (entry: NavHistoryEntry) => {
-    isNavigatingHistoryRef.current = true;
+  const stepBibleHistory = (delta: -1 | 1) => {
+    const { state: nextState, entry } = stepTabHistory(bibleHistory, delta);
+    if (!entry) return;
+    isNavigatingBibleHistoryRef.current = true;
+    setBibleHistory(nextState);
     setCurrentBookIndex(entry.bookIndex);
     setCurrentChapter(entry.chapter);
     setHighlightRange(entry.highlightRange);
-    setPrimaryFocus(entry.primaryFocus);
-    setActiveEgwBook(entry.activeEgwBook ? { ...entry.activeEgwBook } : null);
-    setViewMode(entry.viewMode);
-
-    if (entry.viewMode === 'search') {
-      const query = entry.submittedQuery ?? entry.searchQuery ?? '';
-      setSearchQuery(entry.searchQuery ?? query);
-      setSubmittedQuery(query);
-      if (query && activeTranslation) {
-        setSearchResult(searchBible(activeTranslation, query));
-      }
-      setSearchPage(entry.searchPage ?? 1);
-      setSearchRootFilter(entry.searchRootFilter ?? null);
-      pendingSearchScrollTopRef.current = entry.searchScrollTop ?? 0;
-    }
+    setViewMode('reader');
   };
 
-  const handleNavBack = () => {
-    const { state: nextState, entry } = stepNavBack(
-      navHistoryState,
-      viewMode === 'search' ? latestSearchScrollTopRef.current : undefined
-    );
+  const stepEgwReaderHistory = (delta: -1 | 1) => {
+    const { state: nextState, entry } = stepTabHistory(egwReaderHistory, delta);
     if (!entry) return;
-    setNavHistoryState(nextState);
-    applyNavHistoryEntry(entry);
-  };
-
-  const handleNavForward = () => {
-    const { state: nextState, entry } = stepNavForward(
-      navHistoryState,
-      viewMode === 'search' ? latestSearchScrollTopRef.current : undefined
-    );
-    if (!entry) return;
-    setNavHistoryState(nextState);
-    applyNavHistoryEntry(entry);
+    isNavigatingEgwReaderHistoryRef.current = true;
+    setEgwReaderHistory(nextState);
+    setActiveEgwBook({ ...entry });
   };
 
   const isRandomJumpRef = React.useRef<boolean>(false);
@@ -912,12 +854,6 @@ export function App() {
     return el.querySelector<HTMLElement>('.overflow-y-auto') || el;
   };
 
-  const handleBiblePaneScroll = (e: React.UIEvent<HTMLElement>) => {
-    if (viewMode === 'search' && !isRestoringSearchScrollRef.current) {
-      latestSearchScrollTopRef.current = e.currentTarget.scrollTop;
-    }
-  };
-
   const getScrollRatio = (id: 'bible' | 'egw') => {
     const el = findScrollable(id);
     if (!el) return undefined;
@@ -1168,7 +1104,6 @@ export function App() {
 
   const updateSearchPage = (page: number) => {
     setSearchPage(page);
-    pendingSearchScrollTopRef.current = 0;
     if (searchHistoryIndex >= 0 && searchHistoryIndex < searchHistoryStack.length) {
       setSearchHistoryStack((prev) =>
         prev.map((entry, idx) => (idx === searchHistoryIndex ? { ...entry, page } : entry))
@@ -1206,7 +1141,6 @@ export function App() {
     } else {
       setSearchPage(1);
       setSearchRootFilter(null);
-      pendingSearchScrollTopRef.current = 0;
       setViewMode('reader');
       setStudyLayoutOrientation('scripture-first');
       setStudyDrawerTab('search');
@@ -1404,10 +1338,10 @@ export function App() {
         bookmarksCount: bookmarks.length,
         recentLookupsCount: recentLookups.length,
         navHistory: {
-          index: navHistoryState.index,
-          length: navHistoryState.entries.length,
-          canGoBack: navHistoryState.index > 0,
-          canGoForward: navHistoryState.index < navHistoryState.entries.length - 1,
+          index: bibleHistory.index,
+          length: bibleHistory.entries.length,
+          canGoBack: bibleHistory.index > 0,
+          canGoForward: bibleHistory.index < bibleHistory.entries.length - 1,
         },
       }),
       dispatchAction: async (action, payload) => {
@@ -1524,11 +1458,11 @@ export function App() {
             throw new Error('theme requires "theme"');
           }
           case 'navBack': {
-            handleNavBack();
+            stepBibleHistory(-1);
             return { navBack: true };
           }
           case 'navForward': {
-            handleNavForward();
+            stepBibleHistory(1);
             return { navForward: true };
           }
           default:
@@ -1634,26 +1568,6 @@ export function App() {
                 </div>
                 );
               })()}
-            </div>
-
-            {/* Back / Forward History Buttons (Desktop) */}
-            <div className="hidden lg:flex items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
-              <button
-                onClick={handleNavBack}
-                disabled={navHistoryIndex <= 0}
-                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
-                title="Back to previous view"
-              >
-                <ChevronLeft className="w-5 h-5" strokeWidth={2.75} />
-              </button>
-              <button
-                onClick={handleNavForward}
-                disabled={navHistoryIndex >= navHistory.length - 1}
-                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
-                title="Forward to next view"
-              >
-                <ChevronRight className="w-5 h-5" strokeWidth={2.75} />
-              </button>
             </div>
 
             {/* Random Bible + EGW Devotional Button */}
@@ -1856,26 +1770,8 @@ export function App() {
 
           </div>
 
-          {/* Search Bar Row (with Back/Forward on Mobile) */}
+          {/* Search Bar Row */}
           <div className="w-full lg:flex-1 lg:min-w-[260px] lg:max-w-xl flex items-center gap-2">
-            <div className="flex lg:hidden items-center h-10 bg-slate-800/80 border border-slate-700/80 rounded-xl p-0.5 shrink-0">
-              <button
-                onClick={handleNavBack}
-                disabled={navHistoryIndex <= 0}
-                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
-                title="Back to previous view"
-              >
-                <ChevronLeft className="w-5 h-5" strokeWidth={2.75} />
-              </button>
-              <button
-                onClick={handleNavForward}
-                disabled={navHistoryIndex >= navHistory.length - 1}
-                className="h-full px-2 rounded-lg text-amber-400 hover:bg-slate-700/80 disabled:text-slate-600 disabled:hover:bg-transparent transition cursor-pointer disabled:cursor-default flex items-center justify-center"
-                title="Forward to next view"
-              >
-                <ChevronRight className="w-5 h-5" strokeWidth={2.75} />
-              </button>
-            </div>
             <form
               onSubmit={handleSearchSubmit}
               className="flex-1 flex items-center relative"
@@ -2088,6 +1984,10 @@ export function App() {
                 translations={translations}
                 activeTranslationId={translationId}
                 onSwitchTranslation={(newId) => void replaceCompareTranslation(translationId, newId)}
+                canGoBack={bibleHistory.index > 0}
+                canGoForward={bibleHistory.index < bibleHistory.entries.length - 1}
+                onHistoryBack={() => stepBibleHistory(-1)}
+                onHistoryForward={() => stepBibleHistory(1)}
                 isCompareCard
                 onCloseCompareCard={() => toggleCompareTranslation(translationId)}
                 onOpenBookNavigator={() => setIsNavigatorOpen(true)}
@@ -2113,10 +2013,7 @@ export function App() {
                     chapter: currentChapter,
                   }}
                   currentPage={searchPage}
-                  onPageChange={(page) => {
-                    setSearchPage(page);
-                    pendingSearchScrollTopRef.current = 0;
-                  }}
+                  onPageChange={updateSearchPage}
                   selectedRootFilter={searchRootFilter}
                   onSelectRootFilter={setSearchRootFilter}
                   strongsLexicon={strongsLexicon}
@@ -2159,6 +2056,10 @@ export function App() {
                 translations={translations}
                 activeTranslationId={activeTranslationId}
                 onSwitchTranslation={(newId) => void handleSelectTranslation(newId)}
+                canGoBack={bibleHistory.index > 0}
+                canGoForward={bibleHistory.index < bibleHistory.entries.length - 1}
+                onHistoryBack={() => stepBibleHistory(-1)}
+                onHistoryForward={() => stepBibleHistory(1)}
                 compareTranslationIds={compareTranslationIds}
                 onToggleCompareTranslation={toggleCompareTranslation}
                 onClearCompareTranslations={clearCompareTranslations}
@@ -2199,6 +2100,15 @@ export function App() {
                 initialChapterNumber={activeEgwBook.chapterNumber}
                 initialPageRef={activeEgwBook.pageRef}
                 highlightQuery={submittedQuery}
+                canGoBack={egwReaderHistory.index > 0}
+                canGoForward={egwReaderHistory.index < egwReaderHistory.entries.length - 1}
+                onHistoryBack={() => stepEgwReaderHistory(-1)}
+                onHistoryForward={() => stepEgwReaderHistory(1)}
+                onChapterChange={(chapterNumber, pageRef) =>
+                  setActiveEgwBook((prev) =>
+                    prev ? { bookAbbrev: prev.bookAbbrev, chapterNumber, pageRef } : null
+                  )
+                }
                 onBackToBible={() => {
                   setActiveEgwBook(null);
                   setViewMode('reader');
@@ -2285,7 +2195,6 @@ export function App() {
                       <div
                         key={`mobile-${slideId}`}
                         data-scroll-container={slideId === 'bible' || slideId === 'egw' ? slideId : undefined}
-                        onScroll={slideId === 'bible' ? handleBiblePaneScroll : undefined}
                         className="w-full flex-shrink-0 snap-center h-full overflow-y-auto pb-16 relative"
                       >
                         {slideId === 'bible'
@@ -2389,7 +2298,6 @@ export function App() {
                         className={`flex-1 min-h-0 overflow-y-auto ${
                           isCenterSlot && cardId !== 'lexicon' ? 'pb-16' : ''
                         }`}
-                        onScroll={cardId === 'bible' ? handleBiblePaneScroll : undefined}
                       >
                         {cardId === 'bible'
                           ? renderBibleContent()

@@ -26,6 +26,11 @@ interface EgwBookReaderViewProps {
   onBackToBible: () => void;
   onOpenLibrary: () => void;
   onSelectScriptureRef?: (refString: string) => void;
+  onChapterChange?: (chapterNumber: number, pageRef?: string) => void;
+  canGoBack?: boolean;
+  canGoForward?: boolean;
+  onHistoryBack?: () => void;
+  onHistoryForward?: () => void;
 }
 
 export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
@@ -36,6 +41,11 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
   onBackToBible,
   onOpenLibrary,
   onSelectScriptureRef,
+  onChapterChange,
+  canGoBack = false,
+  canGoForward = false,
+  onHistoryBack,
+  onHistoryForward,
 }) => {
   const [currentChapterNum, setCurrentChapterNum] = useState<number>(initialChapterNumber);
   const [activePageRef, setActivePageRef] = useState<string | undefined>(initialPageRef);
@@ -51,6 +61,14 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
 
   const meta = (egwBookMetaRaw as any)[bookAbbrev.toLowerCase()];
   const displayTitle = meta?.title || bookAbbrev.toUpperCase();
+
+  const selectChapter = (chapNum: number, pageRef?: string) => {
+    setScrollTarget('top');
+    setCurrentChapterNum(chapNum);
+    setActivePageRef(pageRef);
+    setIsChapterPickerOpen(false);
+    onChapterChange?.(chapNum, pageRef);
+  };
 
   // Sync internal chapter & pageRef whenever incoming props change (e.g., opening a new book or comment)
   useEffect(() => {
@@ -268,26 +286,17 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                 onSelectChapter={(pos) => {
                   const target = chapters[pos - 1];
                   if (target) {
-                    setScrollTarget('top');
-                    setCurrentChapterNum(target.number);
-                    setActivePageRef(undefined);
-                    setIsChapterPickerOpen(false);
+                    selectChapter(target.number);
                   }
                 }}
                 onPrevChapter={() => {
                   if (prevCh) {
-                    setScrollTarget('top');
-                    setCurrentChapterNum(prevCh.number);
-                    setActivePageRef(undefined);
-                    setIsChapterPickerOpen(false);
+                    selectChapter(prevCh.number);
                   }
                 }}
                 onNextChapter={() => {
                   if (nextCh) {
-                    setScrollTarget('top');
-                    setCurrentChapterNum(nextCh.number);
-                    setActivePageRef(undefined);
-                    setIsChapterPickerOpen(false);
+                    selectChapter(nextCh.number);
                   }
                 }}
                 hasPrev={!!prevCh}
@@ -347,6 +356,39 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               </button>
             </div>
 
+            {(onHistoryBack || onHistoryForward) && (
+              <div className="flex items-center bg-slate-800/80 border border-slate-700/60 rounded-full p-0.5 shrink-0">
+                <button
+                  type="button"
+                  onClick={onHistoryBack}
+                  disabled={!canGoBack}
+                  className={`p-1.5 rounded-full transition ${
+                    canGoBack
+                      ? 'text-amber-300 hover:bg-slate-700/80 cursor-pointer active:scale-95'
+                      : 'text-slate-600 cursor-not-allowed'
+                  }`}
+                  title="Previous EGW passage (Back)"
+                  aria-label="Previous EGW passage (Back)"
+                >
+                  <ChevronLeft className="w-3.5 h-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={onHistoryForward}
+                  disabled={!canGoForward}
+                  className={`p-1.5 rounded-full transition ${
+                    canGoForward
+                      ? 'text-amber-300 hover:bg-slate-700/80 cursor-pointer active:scale-95'
+                      : 'text-slate-600 cursor-not-allowed'
+                  }`}
+                  title="Next EGW passage (Forward)"
+                  aria-label="Next EGW passage (Forward)"
+                >
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            )}
+
             {/* Book & Chapter Lookup */}
             <div className="flex items-center gap-1.5 shrink-0" ref={pickerRef}>
               <div className="relative">
@@ -402,10 +444,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
                       <button
                         key={c.number}
                         onClick={() => {
-                          setScrollTarget('top');
-                          setCurrentChapterNum(c.number);
-                          setActivePageRef(undefined);
-                          setIsChapterPickerOpen(false);
+                          selectChapter(c.number);
                         }}
                         className={`w-full text-left px-3 py-2 rounded-xl text-xs sm:text-sm flex items-center gap-3 transition cursor-pointer ${
                           isCurrent
@@ -454,26 +493,17 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               onSelectChapter={(pos) => {
                 const target = chapters[pos - 1];
                 if (target) {
-                  setScrollTarget('top');
-                  setCurrentChapterNum(target.number);
-                  setActivePageRef(undefined);
-                  setIsChapterPickerOpen(false);
+                  selectChapter(target.number);
                 }
               }}
               onPrevChapter={() => {
                 if (prevCh) {
-                  setScrollTarget('top');
-                  setCurrentChapterNum(prevCh.number);
-                  setActivePageRef(undefined);
-                  setIsChapterPickerOpen(false);
+                  selectChapter(prevCh.number);
                 }
               }}
               onNextChapter={() => {
                 if (nextCh) {
-                  setScrollTarget('top');
-                  setCurrentChapterNum(nextCh.number);
-                  setActivePageRef(undefined);
-                  setIsChapterPickerOpen(false);
+                  selectChapter(nextCh.number);
                 }
               }}
               hasPrev={!!prevCh}
@@ -557,9 +587,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               disabled={!resolvedPrev}
               onClick={() => {
                 if (resolvedPrev) {
-                  setScrollTarget('top');
-                  setCurrentChapterNum(resolvedPrev.number);
-                  setActivePageRef(undefined);
+                  selectChapter(resolvedPrev.number);
                 }
               }}
               className={`flex items-center space-x-2 px-4 py-2.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-medium transition ${
@@ -583,9 +611,7 @@ export const EgwBookReaderView: React.FC<EgwBookReaderViewProps> = ({
               disabled={!resolvedNext}
               onClick={() => {
                 if (resolvedNext) {
-                  setScrollTarget('top');
-                  setCurrentChapterNum(resolvedNext.number);
-                  setActivePageRef(undefined);
+                  selectChapter(resolvedNext.number);
                 }
               }}
               className={`flex items-center space-x-2 px-4 py-2.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-medium transition ${

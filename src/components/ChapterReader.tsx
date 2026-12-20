@@ -1,6 +1,6 @@
 import React from 'react';
 import { createPortal } from 'react-dom';
-import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen, Languages } from 'lucide-react';
+import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, ChevronLeft, ChevronRight, X, BookOpen, Languages } from 'lucide-react';
 import type { Verse, BibleTranslation } from '../types/bible';
 import { findBookMeta } from '../utils/books';
 import { renderFormattedText, copyRichScripture, escapeHtml } from '../utils/clipboard';
@@ -36,6 +36,10 @@ interface ChapterReaderProps {
   compareTranslationId?: string | null;
   onSelectCompareTranslation?: (id: string | null) => void;
   compareVerses?: Verse[];
+  canGoBack?: boolean;
+  canGoForward?: boolean;
+  onHistoryBack?: () => void;
+  onHistoryForward?: () => void;
 }
 
 export const ChapterReader: React.FC<ChapterReaderProps> = ({
@@ -64,6 +68,10 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   compareTranslationId,
   onSelectCompareTranslation,
   compareVerses,
+  canGoBack = false,
+  canGoForward = false,
+  onHistoryBack,
+  onHistoryForward,
 }) => {
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
@@ -619,9 +627,42 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
 
         {/* Controls Row: Single line on mobile, spread on desktop */}
           <div className="flex items-center gap-1.5 sm:contents overflow-x-auto no-scrollbar">
-          {/* Center Compare Button & Dropdown */}
-          {!isCompareCard && translations.length > 1 && (onToggleCompareTranslation || onSelectCompareTranslation) && (
+          {/* Bible Tab Back / Forward + Center Compare Button & Dropdown */}
+          {((onHistoryBack || onHistoryForward) || (!isCompareCard && translations.length > 1 && (onToggleCompareTranslation || onSelectCompareTranslation))) && (
             <div className="flex items-center gap-1.5 shrink-0">
+            {(onHistoryBack || onHistoryForward) && (
+              <div className="flex items-center bg-slate-800/80 border border-slate-700/60 rounded-full p-0.5 shrink-0">
+                <button
+                  type="button"
+                  onClick={onHistoryBack}
+                  disabled={!canGoBack}
+                  className={`p-1.5 rounded-full transition ${
+                    canGoBack
+                      ? 'text-amber-300 hover:bg-slate-700/80 cursor-pointer active:scale-95'
+                      : 'text-slate-600 cursor-not-allowed'
+                  }`}
+                  title="Previous Bible passage (Back)"
+                  aria-label="Previous Bible passage (Back)"
+                >
+                  <ChevronLeft className="w-3.5 h-3.5" />
+                </button>
+                <button
+                  type="button"
+                  onClick={onHistoryForward}
+                  disabled={!canGoForward}
+                  className={`p-1.5 rounded-full transition ${
+                    canGoForward
+                      ? 'text-amber-300 hover:bg-slate-700/80 cursor-pointer active:scale-95'
+                      : 'text-slate-600 cursor-not-allowed'
+                  }`}
+                  title="Next Bible passage (Forward)"
+                  aria-label="Next Bible passage (Forward)"
+                >
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            )}
+            {!isCompareCard && translations.length > 1 && (onToggleCompareTranslation || onSelectCompareTranslation) && (
             <div className="relative shrink-0" ref={compareMenuRef}>
               <button
                 onClick={() => setIsCompareMenuOpen((prev) => !prev)}
@@ -699,6 +740,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
               </div>
             )}
           </div>
+            )}
           {/* {canTranslate && (
             <button
               onClick={() => setIsLlmTranslated((prev) => !prev)}
