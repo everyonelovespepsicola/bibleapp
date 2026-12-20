@@ -1,4 +1,5 @@
 import React from 'react';
+import { createPortal } from 'react-dom';
 import { Copy, Check, AlignLeft, List, Columns2, ChevronDown, X, BookOpen, Languages } from 'lucide-react';
 import type { Verse, BibleTranslation } from '../types/bible';
 import { findBookMeta } from '../utils/books';
@@ -157,6 +158,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   }, [highlightRange?.start, bookName, chapterNumber]);
   const compareMenuRef = React.useRef<HTMLDivElement>(null);
   const translationDropdownRef = React.useRef<HTMLDivElement>(null);
+  const translationMenuListRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
     if (!isCompareMenuOpen) return;
@@ -172,7 +174,12 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   React.useEffect(() => {
     if (!isTranslationDropdownOpen) return;
     const handleClickOutside = (e: MouseEvent) => {
-      if (translationDropdownRef.current && !translationDropdownRef.current.contains(e.target as Node)) {
+      const target = e.target as Node;
+      if (
+        translationDropdownRef.current &&
+        !translationDropdownRef.current.contains(target) &&
+        (!translationMenuListRef.current || !translationMenuListRef.current.contains(target))
+      ) {
         setIsTranslationDropdownOpen(false);
       }
     };
@@ -515,7 +522,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                 </span>
               </button>
 
-              {isTranslationDropdownOpen && (() => {
+              {isTranslationDropdownOpen && typeof document !== 'undefined' && (() => {
                 const rect = translationDropdownRef.current?.getBoundingClientRect();
                 const style: React.CSSProperties = rect
                   ? {
@@ -525,8 +532,9 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                       maxHeight: `${Math.max(180, Math.min(380, window.innerHeight - rect.bottom - 16))}px`,
                     }
                   : {};
-                return (
+                return createPortal(
                   <div
+                    ref={translationMenuListRef}
                     style={style}
                     role="listbox"
                     aria-label="Available Translations"
@@ -559,7 +567,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         </button>
                       );
                     })}
-                  </div>
+                  </div>,
+                  document.body
                 );
               })()}
             </div>
