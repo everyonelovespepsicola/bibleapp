@@ -1,7 +1,10 @@
 import { test, expect } from 'vitest';
 import { parseVerseReference, parseMultipleReferences } from './src/utils/referenceParser';
 import { searchBible } from './src/utils/searchEngine';
+import { groupVersesIntoParagraphs } from '../src/utils/paragraphs';
 import kjvData from './public/kjv.json';
+import asvData from '../public/asv.json';
+import webData from '../public/web.json';
 
 test('Parse verse references with colon and space and abbreviations', () => {
   const q1 = parseVerseReference('john 3:4-10');
@@ -86,4 +89,27 @@ test('Strong\'s search normalizes case and leading zeros', () => {
   const hebrewZeroPadded = searchBible(kjvData as any, 'h07225');
   expect(hebrewCanonical.verses.length).toBeGreaterThan(0);
   expect(hebrewZeroPadded.verses.length).toBe(hebrewCanonical.verses.length);
+});
+
+test('groupVersesIntoParagraphs falls back to KJV paragraph breaks when translation lacks them', () => {
+  const kjvGen1 = (kjvData as any).books[0].chapters[0].verses;
+  const asvGen1 = (asvData as any).books[0].chapters[0].verses;
+  const webGen1 = (webData as any).books[0].chapters[0].verses;
+  const translations = [kjvData as any, asvData as any, webData as any];
+
+  const kjvParas = groupVersesIntoParagraphs(kjvGen1, 'Genesis', 1, translations);
+  const asvParas = groupVersesIntoParagraphs(asvGen1, 'Genesis', 1, translations);
+  const webParas = groupVersesIntoParagraphs(webGen1, 'Genesis', 1, translations);
+
+  // ASV has no own isParagraphStart, so it borrows KJV's paragraph structure
+  expect(asvParas.length).toBe(kjvParas.length);
+  expect(asvParas.map((p) => p.map((v) => v.verse))).toEqual(
+    kjvParas.map((p) => p.map((v) => v.verse))
+  );
+
+  // WEB keeps its own native paragraph structure
+  expect(webParas.length).toBeGreaterThan(1);
+  expect(webParas.map((p) => p[0].verse)).toEqual(
+    webGen1.filter((v: any, i: number) => i === 0 || v.isParagraphStart).map((v: any) => v.verse)
+  );
 });

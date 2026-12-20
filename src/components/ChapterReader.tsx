@@ -4,6 +4,7 @@ import type { Verse, BibleTranslation } from '../types/bible';
 import { findBookMeta } from '../utils/books';
 import { renderFormattedText, copyRichScripture, escapeHtml } from '../utils/clipboard';
 import { hasEgwCommentsForVerse } from '../utils/egwService';
+import { groupVersesIntoParagraphs } from '../utils/paragraphs';
 import { ChapterScrubber } from './ChapterScrubber';
 
 const TRANSLATABLE_BIBLE_IDS = new Set(['wlc', 'tr', 'byz', 'vulgate']);
@@ -325,21 +326,11 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     e.preventDefault();
   };
 
-  // Group verses into paragraphs based on isParagraphStart
-  const paragraphs: Verse[][] = [];
-  let currentParagraph: Verse[] = [];
-
-  verses.forEach((v, idx) => {
-    if (v.isParagraphStart && idx > 0 && currentParagraph.length > 0) {
-      paragraphs.push(currentParagraph);
-      currentParagraph = [v];
-    } else {
-      currentParagraph.push(v);
-    }
-  });
-  if (currentParagraph.length > 0) {
-    paragraphs.push(currentParagraph);
-  }
+  // Group verses into paragraphs based on isParagraphStart (with KJV fallback template)
+  const paragraphs = React.useMemo(
+    () => groupVersesIntoParagraphs(verses, bookName, chapterNumber, translations),
+    [verses, bookName, chapterNumber, translations]
+  );
 
   // Helper to render interactive words in Study Mode
   const renderVerseContent = (v: Verse) => {
