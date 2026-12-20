@@ -789,7 +789,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         }
                       }}
                       className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 cursor-pointer"
-                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber} (v. ${v.verse})`}
+                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                     >
                       {v.verse}
                     </span>{' '}
@@ -860,7 +860,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         }
                       }}
                       className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 mr-1 selection:bg-amber-400 selection:text-slate-950 cursor-pointer"
-                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber} (v. ${v.verse})`}
+                      title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                     >
                       {v.verse}
                     </sup>{' '}
@@ -904,7 +904,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                     }
                   }}
                   className="text-xs sm:text-sm font-sans font-bold text-amber-400/80 hover:text-amber-300 w-7 text-right flex-shrink-0 selection:bg-amber-400 selection:text-slate-950 cursor-pointer"
-                  title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber} (v. ${v.verse})`}
+                  title={`View Ellen G. White Notes & Comments for ${bookName} ${chapterNumber}:${v.verse}`}
                 >
                   {v.verse}
                 </span>{' '}

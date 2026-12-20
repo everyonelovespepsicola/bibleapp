@@ -2,7 +2,6 @@ import React from 'react';
 import type { EgwComment } from '../types/egw';
 import { BookOpen, Bookmark, Sparkles, Copy, Check, ChevronRight } from 'lucide-react';
 import { renderEgwTextWithScriptures } from '../utils/egwScriptureLinks';
-import { extractVerseNumbersForChapter, parseBookAndChapter } from '../utils/egwService';
 
 interface EgwNotesBodyProps {
   reference: string;
@@ -20,50 +19,6 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
   onSelectScriptureRef,
 }) => {
   const [copiedId, setCopiedId] = React.useState<string | null>(null);
-  const [selectedVerseFilter, setSelectedVerseFilter] = React.useState<number | 'all'>('all');
-
-  React.useEffect(() => {
-    setSelectedVerseFilter('all');
-  }, [reference]);
-
-  const parsedChapter = React.useMemo(() => parseBookAndChapter(reference), [reference]);
-  const chapterLabel = React.useMemo(
-    () => reference.replace(/:\d+(?:-\d+)?$/, '').trim() || reference,
-    [reference]
-  );
-  const clickedVerseNum = React.useMemo(() => {
-    const m = reference.match(/:(\d+)(?:-\d+)?$/);
-    return m ? parseInt(m[1], 10) : null;
-  }, [reference]);
-
-  const verseGroups = React.useMemo(() => {
-    if (!parsedChapter) return [];
-    const counts = new Map<number, number>();
-    for (const c of comments) {
-      const nums = extractVerseNumbersForChapter(
-        c.targetVerses,
-        parsedChapter.book,
-        parsedChapter.chapter
-      );
-      for (const n of nums) {
-        counts.set(n, (counts.get(n) || 0) + 1);
-      }
-    }
-    return Array.from(counts.entries())
-      .sort((a, b) => a[0] - b[0])
-      .map(([verse, count]) => ({ verse, count }));
-  }, [comments, parsedChapter]);
-
-  const visibleComments = React.useMemo(() => {
-    if (selectedVerseFilter === 'all' || !parsedChapter) return comments;
-    return comments.filter((c) =>
-      extractVerseNumbersForChapter(
-        c.targetVerses,
-        parsedChapter.book,
-        parsedChapter.chapter
-      ).includes(selectedVerseFilter)
-    );
-  }, [comments, parsedChapter, selectedVerseFilter]);
 
   const copyParagraph = async (e: React.MouseEvent, c: EgwComment) => {
     e.stopPropagation();
@@ -89,7 +44,7 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
         <div className="flex items-center justify-between text-xs text-amber-400 font-semibold mb-1">
           <span className="flex items-center gap-1.5 uppercase tracking-wider">
             <Bookmark className="w-3.5 h-3.5" />
-            {chapterLabel ? `${chapterLabel} Chapter Notes` : 'Scripture Reference'}
+            Scripture Reference
           </span>
           <span className="text-slate-400 font-mono text-[11px]">{reference}</span>
         </div>
@@ -108,7 +63,7 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
           </div>
           <h4 className="text-sm font-semibold text-slate-300">No Direct Excerpts Indexed Yet</h4>
           <p className="text-xs text-slate-400 mt-1.5 max-w-xs mx-auto leading-relaxed">
-            As additional pre-1929 Ellen G. White public domain volumes are indexed into the local offline library, matching paragraphs referencing <span className="text-amber-400">{chapterLabel || reference}</span> will automatically appear here.
+            As additional pre-1929 Ellen G. White public domain volumes are indexed into the local offline library, matching paragraphs referencing <span className="text-amber-400">{reference}</span> will automatically appear here.
           </p>
         </div>
       ) : (
@@ -116,60 +71,13 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-1.5 text-xs font-bold uppercase tracking-wider text-amber-400">
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Ellen G. White Paragraphs ({visibleComments.length})</span>
+              <span>Ellen G. White Paragraphs ({comments.length})</span>
             </div>
-            <span className="text-[11px] text-slate-500">
-              {selectedVerseFilter === 'all'
-                ? `${chapterLabel} (All Verses)`
-                : `${chapterLabel}:${selectedVerseFilter}`}
-            </span>
+            <span className="text-[11px] text-slate-500">Exhaustive Verse Notes</span>
           </div>
 
-          {verseGroups.length > 1 && (
-            <div className="flex flex-wrap gap-1.5">
-              <button
-                type="button"
-                onClick={() => setSelectedVerseFilter('all')}
-                className={`px-2 py-1 rounded-lg text-[11px] font-semibold border transition cursor-pointer ${
-                  selectedVerseFilter === 'all'
-                    ? 'bg-amber-500 text-slate-950 border-amber-400'
-                    : 'bg-slate-800/70 text-slate-300 border-slate-700 hover:border-amber-500/40'
-                }`}
-              >
-                All {chapterLabel} ({comments.length})
-              </button>
-              {verseGroups.map(({ verse, count }) => {
-                const isActive = selectedVerseFilter === verse;
-                const isClickedVerse = clickedVerseNum === verse;
-                return (
-                  <button
-                    key={verse}
-                    type="button"
-                    onClick={() => setSelectedVerseFilter(isActive ? 'all' : verse)}
-                    className={`px-2 py-1 rounded-lg text-[11px] font-mono transition border cursor-pointer ${
-                      isActive
-                        ? 'bg-amber-500 text-slate-950 border-amber-400 font-bold'
-                        : isClickedVerse
-                        ? 'bg-amber-500/15 text-amber-300 border-amber-500/50 hover:bg-amber-500/25'
-                        : 'bg-slate-800/50 text-slate-400 border-slate-700/80 hover:text-slate-200 hover:border-slate-600'
-                    }`}
-                  >
-                    v.{verse} ({count})
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
-          {visibleComments.map((c) => {
+          {comments.map((c) => {
             const citationCode = `${c.sourceAbbrev} ${c.pageRef}`;
-            const chapterVerses = parsedChapter
-              ? extractVerseNumbersForChapter(
-                  c.targetVerses,
-                  parsedChapter.book,
-                  parsedChapter.chapter
-                )
-              : [];
 
             return (
               <div
@@ -205,35 +113,6 @@ export const EgwNotesBody: React.FC<EgwNotesBodyProps> = ({
                     </button>
                   )}
                 </div>
-
-                {chapterVerses.length > 0 && (
-                  <div className="flex flex-wrap gap-1.5">
-                    {chapterVerses.map((vNum) => {
-                      const refStr = `${chapterLabel}:${vNum}`;
-                      const isClicked = clickedVerseNum === vNum;
-                      return (
-                        <button
-                          key={vNum}
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            onSelectScriptureRef?.(refStr);
-                          }}
-                          className={`px-2 py-0.5 rounded text-[11px] font-mono border transition ${
-                            onSelectScriptureRef ? 'cursor-pointer hover:border-amber-400' : ''
-                          } ${
-                            isClicked
-                              ? 'bg-amber-500/20 text-amber-300 border-amber-500/50 font-semibold'
-                              : 'bg-slate-900/60 text-slate-300 border-slate-700/80'
-                          }`}
-                          title={`Jump to ${refStr}`}
-                        >
-                          {refStr}
-                        </button>
-                      );
-                    })}
-                  </div>
-                )}
 
                 {/* Full Paragraph Text with Quote and Ending Reference Code */}
                 <div className="font-serif text-[1.05rem] leading-[1.8] text-slate-200 border-l-2 border-amber-500/50 pl-3.5 py-0.5">

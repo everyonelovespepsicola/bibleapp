@@ -196,43 +196,6 @@ import egwBookMetaRaw from './egwBookMeta.json';
 
 const EGW_BOOK_META = egwBookMetaRaw as Record<string, { title: string; abbrev: string; year: number }>;
 
-function normalizeIndexItem(
-  item: any,
-  fallbackId: string,
-  fallbackVerses: string[]
-): EgwComment {
-  const rawBookKey = String(item.sourceAbbrev || item.book || '').trim();
-  const pageRef = String(item.pageRef || item.refcode || '').trim();
-  const meta = EGW_BOOK_META[rawBookKey.toLowerCase()];
-  const sourceAbbrev = meta?.abbrev || rawBookKey.toUpperCase() || 'EGW';
-  const sourceBook =
-    meta?.title ||
-    (item.sourceBook && item.sourceBook !== sourceAbbrev ? item.sourceBook : undefined) ||
-    item.sourceBook ||
-    sourceAbbrev ||
-    'Ellen G. White';
-  const year = meta?.year ?? item.year ?? 1890;
-  const chapterNumber =
-    typeof item.chapterNumber === 'number' && item.chapterNumber > 0
-      ? item.chapterNumber
-      : 1;
-
-  return {
-    id: item.id || fallbackId,
-    sourceBook,
-    sourceAbbrev,
-    year,
-    pageRef,
-    paragraphText: item.paragraphText || item.text || item.excerpt || '',
-    targetVerses:
-      Array.isArray(item.targetVerses) && item.targetVerses.length > 0
-        ? [...item.targetVerses]
-        : [...fallbackVerses],
-    chapterNumber,
-    chapterTitle: item.chapterTitle,
-  };
-}
-
 /**
  * Pure search helper across an EGW verse index map for keywords/phrases.
  * Setting limit = 0 returns all matching paragraphs without cap.
@@ -263,7 +226,33 @@ export function searchEgwCommentsInIndex(
         const uniqueKey = item.id || `${rawBookKey.toLowerCase()}-${pageRef}`;
         if (!seen.has(uniqueKey)) {
           seen.add(uniqueKey);
-          results.push(normalizeIndexItem(item, uniqueKey, [verse]));
+          const meta = EGW_BOOK_META[rawBookKey.toLowerCase()];
+          const sourceAbbrev = meta?.abbrev || rawBookKey.toUpperCase() || 'EGW';
+          const sourceBook =
+            meta?.title ||
+            (item.sourceBook && item.sourceBook !== sourceAbbrev ? item.sourceBook : undefined) ||
+            item.sourceBook ||
+            sourceAbbrev ||
+            'Ellen G. White';
+          const year = meta?.year ?? item.year ?? 1890;
+          const chapterNumber =
+            typeof item.chapterNumber === 'number' && item.chapterNumber > 0
+              ? item.chapterNumber
+              : 1;
+          results.push({
+            id: uniqueKey,
+            sourceBook,
+            sourceAbbrev,
+            year,
+            pageRef,
+            paragraphText: text,
+            targetVerses:
+              Array.isArray(item.targetVerses) && item.targetVerses.length > 0
+                ? item.targetVerses
+                : [verse],
+            chapterNumber,
+            chapterTitle: item.chapterTitle,
+          });
           if (limit > 0 && results.length >= limit) return results;
         }
       }
@@ -279,38 +268,6 @@ export function searchEgwCommentsInIndex(
  */
 export function searchEgwComments(query: string, limit = 0): EgwComment[] {
   return searchEgwCommentsInIndex(memoryVerseIndex, query, limit);
-}
-
-export function parseBookAndChapter(ref: string): { book: string; chapter: number } | null {
-  const norm = normalizeRef(ref);
-  const m = norm.match(/^(.+?)\s+(\d+)(?::.*)?$/);
-  if (!m) return null;
-  const chapter = parseInt(m[2], 10);
-  if (!Number.isFinite(chapter) || chapter <= 0) return null;
-  return { book: m[1], chapter };
-}
-
-export function extractVerseNumbersForChapter(
-  verses: string[],
-  targetBook: string,
-  targetChapter: number
-): number[] {
-  const nums = new Set<number>();
-  for (const v of verses) {
-    const norm = normalizeRef(v);
-    const m = norm.match(/^(.+?)\s+(\d+):(\d+)(?:-(\d+))?$/);
-    if (!m) continue;
-    if (m[1] !== targetBook || parseInt(m[2], 10) !== targetChapter) continue;
-    const start = parseInt(m[3], 10);
-    const end = m[4] ? parseInt(m[4], 10) : start;
-    if (Number.isFinite(start)) {
-      const cappedEnd = Math.min(end, start + 200);
-      for (let n = start; n <= cappedEnd; n++) {
-        nums.add(n);
-      }
-    }
-  }
-  return Array.from(nums).sort((a, b) => a - b);
 }
 
 function matchesVerseOrRange(indexKeyNorm: string, targetNorm: string): boolean {
@@ -348,8 +305,32 @@ export function getEgwCommentsForVerseInIndex(
         for (let idx = 0; idx < (entries || []).length; idx++) {
           const item: any = entries[idx];
           const rawBookKey = String(item.sourceAbbrev || item.book || '').trim();
-          const fallbackId = `${rawBookKey.toLowerCase()}-${item.pageRef || item.refcode || idx}`;
-          const comment = normalizeIndexItem(item, fallbackId, [reference]);
+          const meta = EGW_BOOK_META[rawBookKey.toLowerCase()];
+          const sourceAbbrev = meta?.abbrev || rawBookKey.toUpperCase() || 'EGW';
+          const sourceBook =
+            meta?.title ||
+            (item.sourceBook && item.sourceBook !== sourceAbbrev ? item.sourceBook : undefined) ||
+            item.sourceBook ||
+            sourceAbbrev ||
+            'Ellen G. White';
+          const year = meta?.year ?? item.year ?? 1890;
+          const comment: EgwComment = {
+            id: item.id || `${rawBookKey.toLowerCase()}-${item.pageRef || item.refcode || idx}`,
+            sourceBook,
+            sourceAbbrev,
+            year,
+            pageRef: String(item.pageRef || item.refcode || '').trim(),
+            paragraphText: item.paragraphText || item.text || item.excerpt || '',
+            targetVerses:
+              Array.isArray(item.targetVerses) && item.targetVerses.length > 0
+                ? item.targetVerses
+                : [reference],
+            chapterNumber:
+              typeof item.chapterNumber === 'number' && item.chapterNumber > 0
+                ? item.chapterNumber
+                : 1,
+            chapterTitle: item.chapterTitle,
+          };
 
           if (!seenIds.has(comment.id)) {
             seenIds.add(comment.id);
@@ -376,77 +357,6 @@ export function getEgwCommentsForVerseInIndex(
  */
 export function getEgwCommentsForVerse(reference: string): EgwComment[] {
   return getEgwCommentsForVerseInIndex(memoryVerseIndex, reference);
-}
-
-/**
- * Pure lookup helper returning all unique EGW commentary paragraphs referencing
- * any verse in the same book & chapter as `reference`, sorted in canonical verse order.
- */
-export function getEgwCommentsForChapterInIndex(
-  index: Record<string, any[]> | null,
-  reference: string
-): EgwComment[] {
-  const target = parseBookAndChapter(reference);
-  if (!target) return [];
-
-  const commentsById = new Map<string, EgwComment>();
-
-  if (index) {
-    for (const [key, entries] of Object.entries(index)) {
-      const parsedKey = parseBookAndChapter(key);
-      if (!parsedKey || parsedKey.book !== target.book || parsedKey.chapter !== target.chapter) {
-        continue;
-      }
-
-      for (let idx = 0; idx < (entries || []).length; idx++) {
-        const item: any = entries[idx];
-        const rawBookKey = String(item.sourceAbbrev || item.book || '').trim();
-        const fallbackId = `${rawBookKey.toLowerCase()}-${item.pageRef || item.refcode || idx}`;
-        const comment = normalizeIndexItem(item, fallbackId, [key]);
-
-        const existing = commentsById.get(comment.id);
-        if (!existing) {
-          const norms = new Set(comment.targetVerses.map(normalizeRef));
-          if (!norms.has(normalizeRef(key))) {
-            comment.targetVerses.push(key);
-          }
-          commentsById.set(comment.id, comment);
-        } else {
-          const existingNorms = new Set(existing.targetVerses.map(normalizeRef));
-          if (!existingNorms.has(normalizeRef(key))) {
-            existing.targetVerses.push(key);
-          }
-        }
-      }
-    }
-  }
-
-  if (commentsById.size === 0) {
-    for (const c of SAMPLE_EGW_COMMENTS) {
-      const matchesChapter = c.targetVerses.some((v) => {
-        const parsed = parseBookAndChapter(v);
-        return parsed && parsed.book === target.book && parsed.chapter === target.chapter;
-      });
-      if (matchesChapter) {
-        commentsById.set(c.id, { ...c, targetVerses: [...c.targetVerses] });
-      }
-    }
-  }
-
-  return Array.from(commentsById.values()).sort((a, b) => {
-    const aVerses = extractVerseNumbersForChapter(a.targetVerses, target.book, target.chapter);
-    const bVerses = extractVerseNumbersForChapter(b.targetVerses, target.book, target.chapter);
-    const aMin = aVerses[0] ?? Number.MAX_SAFE_INTEGER;
-    const bMin = bVerses[0] ?? Number.MAX_SAFE_INTEGER;
-    return aMin - bMin;
-  });
-}
-
-/**
- * Returns all EGW commentary paragraphs referencing any verse in the chapter of `reference`.
- */
-export function getEgwCommentsForChapter(reference: string): EgwComment[] {
-  return getEgwCommentsForChapterInIndex(memoryVerseIndex, reference);
 }
 
 /**
