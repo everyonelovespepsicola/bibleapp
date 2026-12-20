@@ -3,6 +3,7 @@ import {
   escapeHtml,
   toHtmlFormatted,
   toCleanPlainText,
+  buildRichScriptureClipboard,
   buildGroupedScriptureClipboard,
 } from '../src/utils/clipboard';
 
@@ -40,5 +41,26 @@ describe('clipboard HTML escaping and italics formatting', () => {
     expect(html).toContain('<i style="font-style: italic;">is</i>');
     expect(html).toContain('<b style="color: #b45309;">1 John 4:8</b>');
     expect(html).toContain('<b style="color: #b45309;">Genesis 1:1</b>');
+  });
+
+  it('appends the translation abbreviation when building single-verse and passage clipboard output', () => {
+    const { html, plain } = buildRichScriptureClipboard(
+      'Hebrews 9:16',
+      [
+        {
+          verse: 16,
+          text: 'For where a testament *is*, there must also of necessity be the death of the testator.',
+        },
+      ],
+      undefined,
+      'KJV'
+    );
+
+    expect(plain).toBe(
+      'Hebrews 9:16 16 For where a testament is, there must also of necessity be the death of the testator. KJV'
+    );
+    expect(html).toContain('<b style="color: #b45309;">Hebrews 9:16</b>');
+    expect(html).toContain('<i style="font-style: italic;">is</i>');
+    expect(html).toContain('the death of the testator. KJV</p>');
   });
 });

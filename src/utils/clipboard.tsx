@@ -99,23 +99,28 @@ export function toCleanPlainText(text: string): string {
 }
 
 /**
- * Copies both HTML (for PowerPoint, Word, Google Slides) and Plain text
- * to the clipboard using the modern Clipboard API.
+ * Builds both rich HTML (for PowerPoint, Word, Google Slides) and plain text
+ * representations for a single verse or multi-verse passage.
  */
-export async function copyRichScripture(
+export function buildRichScriptureClipboard(
   referenceTitle: string,
   verses: { verse: number; text: string }[],
-  paragraphs?: { verse: number; text: string }[][]
-): Promise<void> {
-  // 1. Generate Rich HTML for PowerPoint / Word
+  paragraphs?: { verse: number; text: string }[][],
+  translationAbbreviation?: string
+): { html: string; plain: string } {
+  const abbrSuffix = translationAbbreviation?.trim()
+    ? ` ${translationAbbreviation.trim()}`
+    : '';
+  const htmlSuffix = abbrSuffix ? escapeHtml(abbrSuffix) : '';
+
   let html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;">`;
   const titleHtml = `<b style="color: #b45309;">${escapeHtml(referenceTitle)}</b> `;
 
-  // Clean plain text version (standard space after reference header, no extra blank line)
   let plain = `${referenceTitle} `;
 
   if (paragraphs && paragraphs.length > 0) {
     paragraphs.forEach((para, pIdx) => {
+      const isLast = pIdx === paragraphs.length - 1;
       const paraHtml = para
         .map(
           (v) =>
@@ -126,19 +131,40 @@ export async function copyRichScripture(
         .map((v) => `${v.verse} ${toCleanPlainText(v.text)}`)
         .join(' ');
 
-      html += `<p style="margin-bottom: 10pt;">${pIdx === 0 ? titleHtml : ''}${paraHtml}</p>`;
-      plain += `${paraPlain}${pIdx < paragraphs.length - 1 ? '\n\n' : ''}`;
+      html += `<p style="margin-bottom: 10pt;">${pIdx === 0 ? titleHtml : ''}${paraHtml}${isLast ? htmlSuffix : ''}</p>`;
+      plain += `${paraPlain}${isLast ? abbrSuffix : '\n\n'}`;
     });
   } else {
     verses.forEach((v, vIdx) => {
+      const isLast = vIdx === verses.length - 1;
       const verseHtmlText = toHtmlFormatted(v.text);
       const versePlainText = toCleanPlainText(v.text);
 
-      html += `<p style="margin-bottom: 6pt;">${vIdx === 0 ? titleHtml : ''}<sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}</p>`;
-      plain += `${vIdx > 0 ? '\n' : ''}${v.verse} ${versePlainText}`;
+      html += `<p style="margin-bottom: 6pt;">${vIdx === 0 ? titleHtml : ''}<sup style="font-size: 10pt; font-weight: bold; color: #b45309;">${v.verse}</sup> ${verseHtmlText}${isLast ? htmlSuffix : ''}</p>`;
+      plain += `${vIdx > 0 ? '\n' : ''}${v.verse} ${versePlainText}${isLast ? abbrSuffix : ''}`;
     });
   }
   html += `</div>`;
+
+  return { html, plain };
+}
+
+/**
+ * Copies both HTML (for PowerPoint, Word, Google Slides) and Plain text
+ * to the clipboard using the modern Clipboard API.
+ */
+export async function copyRichScripture(
+  referenceTitle: string,
+  verses: { verse: number; text: string }[],
+  paragraphs?: { verse: number; text: string }[][],
+  translationAbbreviation?: string
+): Promise<void> {
+  const { html, plain } = buildRichScriptureClipboard(
+    referenceTitle,
+    verses,
+    paragraphs,
+    translationAbbreviation
+  );
 
   try {
     if (navigator.clipboard && window.ClipboardItem) {

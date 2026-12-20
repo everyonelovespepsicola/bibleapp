@@ -228,9 +228,12 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   };
 
   const copySingleVerse = async (verseNum: number, text: string) => {
-    await copyRichScripture(`${bookName} ${chapterNumber}:${verseNum}`, [
-      { verse: verseNum, text },
-    ]);
+    await copyRichScripture(
+      `${bookName} ${chapterNumber}:${verseNum}`,
+      [{ verse: verseNum, text }],
+      undefined,
+      activeTranslation?.abbreviation
+    );
     setCopiedVerse(verseNum);
     setTimeout(() => setCopiedVerse(null), 2000);
   };
@@ -255,7 +258,8 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       verses.map((v) => ({ verse: v.verse, text: v.text })),
       layoutMode === 'paragraph'
         ? paragraphs.map((p) => p.map((v) => ({ verse: v.verse, text: v.text })))
-        : undefined
+        : undefined,
+      activeTranslation?.abbreviation
     );
   };
 
