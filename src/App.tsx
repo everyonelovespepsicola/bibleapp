@@ -668,6 +668,12 @@ export function App() {
   const [egwHistoryStack, setEgwHistoryStack] = useState<Array<{ ref: string; text: string }>>([]);
   const [egwHistoryIndex, setEgwHistoryIndex] = useState<number>(-1);
 
+  // History stack for navigating backwards/forwards through docked Bible searches
+  const [searchHistoryStack, setSearchHistoryStack] = useState<
+    Array<{ query: string; result: SearchResult; page: number; rootFilter: string | null }>
+  >([]);
+  const [searchHistoryIndex, setSearchHistoryIndex] = useState<number>(-1);
+
   // Modals & Panels
   const [isImporterOpen, setIsImporterOpen] = useState(false);
   const [isNavigatorOpen, setIsNavigatorOpen] = useState(false);
@@ -1146,14 +1152,49 @@ export function App() {
     }
   };
 
-  const handleSearchSubmit = (e?: React.FormEvent) => {
-    if (e) e.preventDefault();
-    const query = searchQuery.trim();
-    if (!query || !activeTranslation) return;
+  const stepSearchHistory = (delta: -1 | 1) => {
+    const nextIdx = searchHistoryIndex + delta;
+    if (nextIdx < 0 || nextIdx >= searchHistoryStack.length) return;
+    const item = searchHistoryStack[nextIdx];
+    if (!item) return;
+    const refreshedResult = activeTranslation ? searchBible(activeTranslation, item.query) : item.result;
+    setSearchQuery(item.query);
+    setSubmittedQuery(item.query);
+    setSearchResult(refreshedResult);
+    setSearchPage(item.page);
+    setSearchRootFilter(item.rootFilter);
+    setSearchHistoryIndex(nextIdx);
+  };
+
+  const updateSearchPage = (page: number) => {
+    setSearchPage(page);
+    pendingSearchScrollTopRef.current = 0;
+    if (searchHistoryIndex >= 0 && searchHistoryIndex < searchHistoryStack.length) {
+      setSearchHistoryStack((prev) =>
+        prev.map((entry, idx) => (idx === searchHistoryIndex ? { ...entry, page } : entry))
+      );
+    }
+  };
+
+  const updateSearchRootFilter = (rootId: string | null) => {
+    setSearchRootFilter(rootId);
+    if (searchHistoryIndex >= 0 && searchHistoryIndex < searchHistoryStack.length) {
+      setSearchHistoryStack((prev) =>
+        prev.map((entry, idx) =>
+          idx === searchHistoryIndex ? { ...entry, rootFilter: rootId, page: 1 } : entry
+        )
+      );
+    }
+  };
+
+  const executeBibleSearch = (rawQuery: string): SearchResult | null => {
+    const query = rawQuery.trim();
+    if (!query || !activeTranslation) return null;
 
     const ref = parseVerseReference(query);
     const result = searchBible(activeTranslation, query);
 
+    setSearchQuery(query);
     setSearchResult(result);
     setSubmittedQuery(query);
 
@@ -1170,7 +1211,23 @@ export function App() {
       setStudyLayoutOrientation('scripture-first');
       setStudyDrawerTab('search');
       setIsStudyDrawerOpen(true);
+
+      const nextStack =
+        searchHistoryIndex >= 0 ? searchHistoryStack.slice(0, searchHistoryIndex + 1) : [];
+      const last = nextStack[nextStack.length - 1];
+      if (!last || last.query.toLowerCase() !== query.toLowerCase()) {
+        const updatedStack = [...nextStack, { query, result, page: 1, rootFilter: null }];
+        setSearchHistoryStack(updatedStack);
+        setSearchHistoryIndex(updatedStack.length - 1);
+      }
     }
+
+    return result;
+  };
+
+  const handleSearchSubmit = (e?: React.FormEvent) => {
+    if (e) e.preventDefault();
+    executeBibleSearch(searchQuery);
   };
 
   const scrollToVerseInVisibleBible = (verseNum: number) => {
@@ -1403,26 +1460,8 @@ export function App() {
             if (!q || !activeTranslation) {
               throw new Error('search requires non-empty "query" and loaded translation');
             }
-            setSearchQuery(q);
-            const ref = parseVerseReference(q);
-            const result = searchBible(activeTranslation, q);
-            setSearchResult(result);
-            setSubmittedQuery(q);
-            if (ref && result.type === 'reference' && ref.startVerse === undefined) {
-              setCurrentBookIndex(ref.matchedBookIndex);
-              setCurrentChapter(ref.chapter);
-              setHighlightRange(undefined);
-              setViewMode('reader');
-            } else {
-              setSearchPage(1);
-              setSearchRootFilter(null);
-              pendingSearchScrollTopRef.current = 0;
-              setViewMode('reader');
-              setStudyLayoutOrientation('scripture-first');
-              setStudyDrawerTab('search');
-              setIsStudyDrawerOpen(true);
-            }
-            return { query: q, type: result.type, totalMatches: result.verses.length };
+            const result = executeBibleSearch(q);
+            return { query: q, type: result?.type, totalMatches: result?.verses.length ?? 0 };
           }
           case 'translation': {
             if (typeof payload.id === 'string') {
@@ -2192,6 +2231,10 @@ export function App() {
               canGoForwardEgw={egwHistoryIndex < egwHistoryStack.length - 1}
               onEgwHistoryBack={handleEgwHistoryBack}
               onEgwHistoryForward={handleEgwHistoryForward}
+              canGoBackSearch={searchHistoryIndex > 0}
+              canGoForwardSearch={searchHistoryIndex < searchHistoryStack.length - 1}
+              onSearchHistoryBack={() => stepSearchHistory(-1)}
+              onSearchHistoryForward={() => stepSearchHistory(1)}
               activeTab={studyDrawerTab}
               onTabChange={setStudyDrawerTab}
               onSelectScriptureRef={handleSelectScriptureRef}
@@ -2202,12 +2245,9 @@ export function App() {
               searchResult={searchResult}
               searchRawQuery={submittedQuery}
               searchPage={searchPage}
-              onSearchPageChange={(page) => {
-                setSearchPage(page);
-                pendingSearchScrollTopRef.current = 0;
-              }}
+              onSearchPageChange={updateSearchPage}
               searchRootFilter={searchRootFilter}
-              onSearchRootFilterChange={setSearchRootFilter}
+              onSearchRootFilterChange={updateSearchRootFilter}
               strongsLexicon={strongsLexicon}
               onSelectVerseFromSearch={(v) => handleSelectVerseFromSearch(v, true)}
               onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
@@ -2415,6 +2455,10 @@ export function App() {
           canGoForwardEgw={egwHistoryIndex < egwHistoryStack.length - 1}
           onEgwHistoryBack={handleEgwHistoryBack}
           onEgwHistoryForward={handleEgwHistoryForward}
+          canGoBackSearch={searchHistoryIndex > 0}
+          canGoForwardSearch={searchHistoryIndex < searchHistoryStack.length - 1}
+          onSearchHistoryBack={() => stepSearchHistory(-1)}
+          onSearchHistoryForward={() => stepSearchHistory(1)}
           activeTab={studyDrawerTab}
           onTabChange={setStudyDrawerTab}
           currentVerseReference={selectedVerseRef}
@@ -2426,12 +2470,9 @@ export function App() {
           searchResult={searchResult}
           searchRawQuery={submittedQuery}
           searchPage={searchPage}
-          onSearchPageChange={(page) => {
-            setSearchPage(page);
-            pendingSearchScrollTopRef.current = 0;
-          }}
+          onSearchPageChange={updateSearchPage}
           searchRootFilter={searchRootFilter}
-          onSearchRootFilterChange={setSearchRootFilter}
+          onSearchRootFilterChange={updateSearchRootFilter}
           strongsLexicon={strongsLexicon}
           onSelectVerseFromSearch={(v) => {
             handleSelectVerseFromSearch(v, false);

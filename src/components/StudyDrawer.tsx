@@ -28,6 +28,10 @@ interface StudyDrawerProps {
   canGoForwardEgw?: boolean;
   onEgwHistoryBack?: () => void;
   onEgwHistoryForward?: () => void;
+  canGoBackSearch?: boolean;
+  canGoForwardSearch?: boolean;
+  onSearchHistoryBack?: () => void;
+  onSearchHistoryForward?: () => void;
 
   // EGW Notes tab props
   activeTab?: StudyDrawerTab;
@@ -71,6 +75,10 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   canGoForwardEgw = false,
   onEgwHistoryBack,
   onEgwHistoryForward,
+  canGoBackSearch = false,
+  canGoForwardSearch = false,
+  onSearchHistoryBack,
+  onSearchHistoryForward,
   activeTab = 'strongs',
   onTabChange,
   currentVerseReference = '',
@@ -193,18 +201,38 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
       {/* Top Bar: Navigation / Close */}
       <div className="shrink-0 z-20 bg-slate-900 sm:bg-slate-900/95 sm:backdrop-blur-md px-4 sm:px-6 py-3 border-b border-slate-800 flex items-center justify-between">
         <div className="flex items-center space-x-2">
-          {(activeTab === 'strongs' || (activeTab === 'egw' && !readingChapterTarget)) && (() => {
-            const isStrongsTab = activeTab === 'strongs';
-            const backEnabled = isStrongsTab ? canGoBack : canGoBackEgw;
-            const fwdEnabled = isStrongsTab ? canGoForward : canGoForwardEgw;
-            const handleBack = isStrongsTab ? onHistoryBack : onEgwHistoryBack;
-            const handleFwd = isStrongsTab ? onHistoryForward : onEgwHistoryForward;
-            const backTitle = isStrongsTab ? 'Previous Word (Back)' : 'Previous Verse Notes (Back)';
-            const fwdTitle = isStrongsTab ? 'Next Word (Forward)' : 'Next Verse Notes (Forward)';
+          {(activeTab === 'strongs' || activeTab === 'search' || (activeTab === 'egw' && !readingChapterTarget)) && (() => {
+            const navConfig = {
+              strongs: {
+                backEnabled: canGoBack,
+                fwdEnabled: canGoForward,
+                onBack: onHistoryBack,
+                onFwd: onHistoryForward,
+                backTitle: 'Previous Word (Back)',
+                fwdTitle: 'Next Word (Forward)',
+              },
+              egw: {
+                backEnabled: canGoBackEgw,
+                fwdEnabled: canGoForwardEgw,
+                onBack: onEgwHistoryBack,
+                onFwd: onEgwHistoryForward,
+                backTitle: 'Previous Verse Notes (Back)',
+                fwdTitle: 'Next Verse Notes (Forward)',
+              },
+              search: {
+                backEnabled: canGoBackSearch,
+                fwdEnabled: canGoForwardSearch,
+                onBack: onSearchHistoryBack,
+                onFwd: onSearchHistoryForward,
+                backTitle: 'Previous Search (Back)',
+                fwdTitle: 'Next Search (Forward)',
+              },
+            }[activeTab];
+            const { backEnabled, fwdEnabled, onBack, onFwd, backTitle, fwdTitle } = navConfig;
             return (
               <div className="flex items-center space-x-1 mr-1">
                 <button
-                  onClick={handleBack}
+                  onClick={onBack}
                   disabled={!backEnabled}
                   className={`p-1.5 rounded-lg border transition ${
                     backEnabled
@@ -218,7 +246,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
                 </button>
 
                 <button
-                  onClick={handleFwd}
+                  onClick={onFwd}
                   disabled={!fwdEnabled}
                   className={`p-1.5 rounded-lg border transition ${
                     fwdEnabled
