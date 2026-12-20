@@ -635,6 +635,21 @@ export function App() {
     setCompareTranslationIds([]);
     setColumnOrder((prev) => prev.filter((c) => !c.startsWith('compare:')));
   };
+  const replaceCompareTranslation = async (oldId: string, newId: string) => {
+    if (oldId === newId) return;
+    const loaded = await ensureTranslationLoaded(newId);
+    if (!loaded || loaded.books.length === 0) return;
+
+    if (compareTranslationIds.includes(newId)) {
+      swapCards(`compare:${oldId}` as CardId, `compare:${newId}` as CardId);
+      return;
+    }
+
+    setCompareTranslationIds((prev) => prev.map((id) => (id === oldId ? newId : id)));
+    setColumnOrder((prev) =>
+      prev.map((c) => (c === (`compare:${oldId}` as CardId) ? (`compare:${newId}` as CardId) : c))
+    );
+  };
   const [strongsLexicon, setStrongsLexicon] = useState<Record<string, StrongsEntry>>({});
   const [selectedStrongsEntry, setSelectedStrongsEntry] = useState<StrongsEntry | null>(null);
   const [selectedWord, setSelectedWord] = useState<string>('');
@@ -2033,6 +2048,7 @@ export function App() {
                 onVerseSelect={handleVerseSelect}
                 translations={translations}
                 activeTranslationId={translationId}
+                onSwitchTranslation={(newId) => void replaceCompareTranslation(translationId, newId)}
                 isCompareCard
                 onCloseCompareCard={() => toggleCompareTranslation(translationId)}
                 onOpenBookNavigator={() => setIsNavigatorOpen(true)}
@@ -2103,6 +2119,7 @@ export function App() {
                 onVerseSelect={handleVerseSelect}
                 translations={translations}
                 activeTranslationId={activeTranslationId}
+                onSwitchTranslation={(newId) => void handleSelectTranslation(newId)}
                 compareTranslationIds={compareTranslationIds}
                 onToggleCompareTranslation={toggleCompareTranslation}
                 onClearCompareTranslations={clearCompareTranslations}

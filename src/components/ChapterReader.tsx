@@ -25,6 +25,7 @@ interface ChapterReaderProps {
   onVerseSelect?: (verse: { bookName: string; chapter: number; verse: number; text: string }) => void;
   translations?: BibleTranslation[];
   activeTranslationId?: string;
+  onSwitchTranslation?: (translationId: string) => void;
   compareTranslationIds?: string[];
   onToggleCompareTranslation?: (id: string) => void;
   onClearCompareTranslations?: () => void;
@@ -52,6 +53,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   onVerseSelect,
   translations = [],
   activeTranslationId,
+  onSwitchTranslation,
   compareTranslationIds = [],
   onToggleCompareTranslation,
   onClearCompareTranslations,
@@ -65,6 +67,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
   const [copiedVerse, setCopiedVerse] = React.useState<number | null>(null);
   const [layoutMode, setLayoutMode] = React.useState<'paragraph' | 'verse'>('paragraph');
   const [isCompareMenuOpen, setIsCompareMenuOpen] = React.useState<boolean>(false);
+  const [isTranslationDropdownOpen, setIsTranslationDropdownOpen] = React.useState<boolean>(false);
   const [isHeaderOutOfView, setIsHeaderOutOfView] = React.useState<boolean>(false);
   const [isLlmTranslated, setIsLlmTranslated] = React.useState<boolean>(false);
   const [llmCache, setLlmCache] = React.useState<Record<string, BibleTranslation>>({});
@@ -153,6 +156,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     return () => clearTimeout(timer);
   }, [highlightRange?.start, bookName, chapterNumber]);
   const compareMenuRef = React.useRef<HTMLDivElement>(null);
+  const translationDropdownRef = React.useRef<HTMLDivElement>(null);
 
   React.useEffect(() => {
     if (!isCompareMenuOpen) return;
@@ -164,6 +168,35 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
     document.addEventListener('mousedown', handleClickOutside);
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, [isCompareMenuOpen]);
+
+  React.useEffect(() => {
+    if (!isTranslationDropdownOpen) return;
+    const handleClickOutside = (e: MouseEvent) => {
+      if (translationDropdownRef.current && !translationDropdownRef.current.contains(e.target as Node)) {
+        setIsTranslationDropdownOpen(false);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsTranslationDropdownOpen(false);
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isTranslationDropdownOpen]);
+
+  const formatTranslationTitle = (t: BibleTranslation) => {
+    const fallbackYear: Record<string, string> = {
+      kjv: '1611',
+      byz: 'Majority',
+      web: '2000',
+      wycliffe: '2010',
+    };
+    const yearSuffix = !/\(\d{4}\)$/.test(t.name) && fallbackYear[t.id] ? ` (${fallbackYear[t.id]})` : '';
+    return `${t.name}${yearSuffix}`;
+  };
 
   const compareTranslation = compareTranslationId
     ? translations.find((t) => t.id === compareTranslationId)
@@ -458,19 +491,93 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
       {/* Chapter Header & Controls (Sticky on Desktop, Scrolls on Mobile) */}
       <div ref={chapterHeaderRef} className="sm:sticky sm:top-0 sm:z-20 sm:bg-slate-950/90 sm:backdrop-blur-md -mx-4 px-4 sm:-mx-6 sm:px-6 pt-4 pb-2 mb-6">
         <div className="flex items-center justify-between gap-2 mb-1">
-          <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
-            {activeTranslation?.id === 'kjv'
-              ? isStudyMode
-                ? 'KJV - Lexicon'
-                : 'KJV - King James Bible (1611)'
-              : isCompareCard && activeTranslation
-              ? `${activeTranslation.abbreviation} — ${activeTranslation.name}`
-              : isStudyMode
-              ? 'Interlinear Study Mode'
-              : activeTranslation
-              ? `${activeTranslation.abbreviation} - ${activeTranslation.name}`
-              : 'Holy Scripture'}
-          </span>
+          {onSwitchTranslation && translations.length > 0 ? (
+            <div className="relative" ref={translationDropdownRef}>
+              <button
+                type="button"
+                onClick={() => setIsTranslationDropdownOpen((prev) => !prev)}
+                className="flex items-center gap-1.5 text-left group cursor-pointer"
+                title="Switch Bible translation for this card"
+                aria-expanded={isTranslationDropdownOpen}
+                aria-haspopup="listbox"
+              >
+                <span className="text-xs font-semibold uppercase tracking-wider text-amber-500 group-hover:text-amber-400 transition">
+                  {activeTranslation?.id === 'kjv'
+                    ? isStudyMode && !isCompareCard
+                      ? 'KJV - Lexicon'
+                      : 'KJV - King James Bible (1611)'
+                    : activeTranslation
+                    ? `${activeTranslation.abbreviation} — ${formatTranslationTitle(activeTranslation)}`
+                    : 'Holy Scripture'}
+                </span>
+                <span className="w-5 h-5 rounded-full bg-slate-800/90 group-hover:bg-slate-700 border border-slate-700/80 flex items-center justify-center text-amber-400 transition shrink-0">
+                  <ChevronDown className={`w-3 h-3 transition-transform ${isTranslationDropdownOpen ? 'rotate-180' : ''}`} />
+                </span>
+              </button>
+
+              {isTranslationDropdownOpen && (() => {
+                const rect = translationDropdownRef.current?.getBoundingClientRect();
+                const style: React.CSSProperties = rect
+                  ? {
+                      position: 'fixed',
+                      top: `${rect.bottom + 6}px`,
+                      left: `${Math.max(8, Math.min(rect.left, window.innerWidth - 280))}px`,
+                      maxHeight: `${Math.max(180, Math.min(380, window.innerHeight - rect.bottom - 16))}px`,
+                    }
+                  : {};
+                return (
+                  <div
+                    style={style}
+                    role="listbox"
+                    aria-label="Available Translations"
+                    className="fixed w-68 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl py-2 z-50 overflow-y-auto"
+                  >
+                    <div className="px-3 py-1.5 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
+                      Available Translations
+                    </div>
+                    {translations.map((t) => {
+                      const isCurrent = activeTranslationId === t.id;
+                      return (
+                        <button
+                          key={t.id}
+                          type="button"
+                          role="option"
+                          aria-selected={isCurrent}
+                          onClick={() => {
+                            setIsTranslationDropdownOpen(false);
+                            onSwitchTranslation(t.id);
+                          }}
+                          className={`w-full text-left px-3 py-2 text-xs flex items-center justify-between cursor-pointer hover:bg-slate-800 transition ${
+                            isCurrent ? 'bg-amber-500/15 text-amber-300 font-semibold' : 'text-slate-300'
+                          }`}
+                        >
+                          <div className="truncate pr-2">
+                            <span className="font-bold mr-1.5">{t.abbreviation}:</span>
+                            <span>{formatTranslationTitle(t)}</span>
+                          </div>
+                          {isCurrent && <Check className="w-3.5 h-3.5 text-amber-400 shrink-0" />}
+                        </button>
+                      );
+                    })}
+                  </div>
+                );
+              })()}
+            </div>
+          ) : (
+            <span className="text-xs font-semibold uppercase tracking-wider text-amber-500">
+              {activeTranslation?.id === 'kjv'
+                ? isStudyMode
+                  ? 'KJV - Lexicon'
+                  : 'KJV - King James Bible (1611)'
+                : isCompareCard && activeTranslation
+                ? `${activeTranslation.abbreviation} — ${activeTranslation.name}`
+                : isStudyMode
+                ? 'Interlinear Study Mode'
+                : activeTranslation
+                ? `${activeTranslation.abbreviation} - ${activeTranslation.name}`
+                : 'Holy Scripture'}
+            </span>
+          )}
           {isCompareCard && onCloseCompareCard && (
             <button
               type="button"
@@ -552,12 +659,6 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                   {translations
                     .filter((t) => t.id !== activeTranslationId)
                     .map((t) => {
-                      const fallbackYear: Record<string, string> = {
-                        kjv: '1611',
-                        web: '2000',
-                        wycliffe: '2010',
-                      };
-                      const yearSuffix = !/\(\d{4}\)$/.test(t.name) && fallbackYear[t.id] ? ` (${fallbackYear[t.id]})` : '';
                       const isSelected = onToggleCompareTranslation
                         ? compareTranslationIds.includes(t.id)
                         : compareTranslationId === t.id;
@@ -579,7 +680,7 @@ export const ChapterReader: React.FC<ChapterReaderProps> = ({
                         >
                           <div className="truncate pr-2">
                             <span className="font-bold mr-1.5">{t.abbreviation}:</span>
-                            <span>{t.name}{yearSuffix}</span>
+                            <span>{formatTranslationTitle(t)}</span>
                           </div>
                           {isSelected && <Check className="w-3.5 h-3.5 text-amber-400 shrink-0" />}
                         </button>
