@@ -39,6 +39,7 @@ interface SearchResultsViewProps {
   selectedRootFilter?: string | null;
   onSelectRootFilter?: (rootId: string | null) => void;
   compact?: boolean;
+  translationAbbreviation?: string;
 }
 
 const PAGE_SIZE = 250; // Verses per page
@@ -57,6 +58,7 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   selectedRootFilter: controlledRootFilter,
   onSelectRootFilter,
   compact = false,
+  translationAbbreviation,
 }) => {
   const [internalPage, setInternalPage] = useState(1);
   const [internalRootFilter, setInternalRootFilter] = useState<string | null>(null);
@@ -195,17 +197,20 @@ export const SearchResultsView: React.FC<SearchResultsViewProps> = ({
   }, [displayedVerses, currentPage]);
 
   const copyVerse = async (verse: FlatVerse) => {
-    await copyRichScripture(verse.reference, [
-      { verse: verse.verse, text: verse.text },
-    ]);
+    await copyRichScripture(
+      verse.reference,
+      [{ verse: verse.verse, text: verse.text }],
+      undefined,
+      translationAbbreviation
+    );
   };
 
   const copyAllResults = async () => {
-    await copyGroupedScriptures(displayedVerses);
+    await copyGroupedScriptures(displayedVerses, translationAbbreviation);
   };
 
   const copyCurrentPageResults = async () => {
-    await copyGroupedScriptures(paginatedVerses);
+    await copyGroupedScriptures(paginatedVerses, translationAbbreviation);
   };
 
   const handlePageChange = (page: number) => {

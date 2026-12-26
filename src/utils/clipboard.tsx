@@ -149,23 +149,7 @@ export function buildRichScriptureClipboard(
   return { html, plain };
 }
 
-/**
- * Copies both HTML (for PowerPoint, Word, Google Slides) and Plain text
- * to the clipboard using the modern Clipboard API.
- */
-export async function copyRichScripture(
-  referenceTitle: string,
-  verses: { verse: number; text: string }[],
-  paragraphs?: { verse: number; text: string }[][],
-  translationAbbreviation?: string
-): Promise<void> {
-  const { html, plain } = buildRichScriptureClipboard(
-    referenceTitle,
-    verses,
-    paragraphs,
-    translationAbbreviation
-  );
-
+async function writeClipboardPayload(html: string, plain: string): Promise<void> {
   try {
     if (navigator.clipboard && window.ClipboardItem) {
       const blobHtml = new Blob([html], { type: 'text/html' });
@@ -185,6 +169,25 @@ export async function copyRichScripture(
   }
 }
 
+/**
+ * Copies both HTML (for PowerPoint, Word, Google Slides) and Plain text
+ * to the clipboard using the modern Clipboard API.
+ */
+export async function copyRichScripture(
+  referenceTitle: string,
+  verses: { verse: number; text: string }[],
+  paragraphs?: { verse: number; text: string }[][],
+  translationAbbreviation?: string
+): Promise<void> {
+  const { html, plain } = buildRichScriptureClipboard(
+    referenceTitle,
+    verses,
+    paragraphs,
+    translationAbbreviation
+  );
+  await writeClipboardPayload(html, plain);
+}
+
 export interface GroupedVerseInput {
   bookName: string;
   chapter: number;
@@ -197,8 +200,14 @@ export interface GroupedVerseInput {
  * each group with its own reference header (e.g. "Mark 1:1-4" or "1 John 4:8").
  */
 export function buildGroupedScriptureClipboard(
-  verses: GroupedVerseInput[]
+  verses: GroupedVerseInput[],
+  translationAbbreviation?: string
 ): { html: string; plain: string } {
+  const abbrSuffix = translationAbbreviation?.trim()
+    ? ` ${translationAbbreviation.trim()}`
+    : '';
+  const htmlSuffix = abbrSuffix ? escapeHtml(abbrSuffix) : '';
+
   const groups: GroupedVerseInput[][] = [];
 
   for (const v of verses) {
@@ -219,7 +228,9 @@ export function buildGroupedScriptureClipboard(
   let html = `<div style="font-family: Georgia, 'Times New Roman', serif; font-size: 16pt; color: #1e293b; line-height: 1.6;">`;
   const plainBlocks: string[] = [];
 
-  for (const group of groups) {
+  for (let i = 0; i < groups.length; i++) {
+    const group = groups[i];
+    const isLast = i === groups.length - 1;
     const first = group[0];
     const last = group[group.length - 1];
     const header =
@@ -237,32 +248,19 @@ export function buildGroupedScriptureClipboard(
       .map((v) => `${v.verse} ${toCleanPlainText(v.text)}`)
       .join(' ');
 
-    html += `<p style="margin-bottom: 10pt;"><b style="color: #b45309;">${escapeHtml(header)}</b> ${groupHtml}</p>`;
-    plainBlocks.push(`${header} ${groupPlain}`);
+    html += `<p style="margin-bottom: 10pt;"><b style="color: #b45309;">${escapeHtml(header)}</b> ${groupHtml}${isLast ? htmlSuffix : ''}</p>`;
+    plainBlocks.push(`${header} ${groupPlain}${isLast ? abbrSuffix : ''}`);
   }
 
   html += `</div>`;
   return { html, plain: plainBlocks.join('\n\n') };
 }
 
-export async function copyGroupedScriptures(verses: GroupedVerseInput[]): Promise<void> {
+export async function copyGroupedScriptures(
+  verses: GroupedVerseInput[],
+  translationAbbreviation?: string
+): Promise<void> {
   if (verses.length === 0) return;
-  const { html, plain } = buildGroupedScriptureClipboard(verses);
-
-  try {
-    if (navigator.clipboard && window.ClipboardItem) {
-      const blobHtml = new Blob([html], { type: 'text/html' });
-      const blobText = new Blob([plain], { type: 'text/plain' });
-      const item = new ClipboardItem({
-        'text/html': blobHtml,
-        'text/plain': blobText,
-      });
-      await navigator.clipboard.write([item]);
-    } else {
-      await navigator.clipboard.writeText(plain);
-    }
-  } catch (err) {
-    console.warn('ClipboardItem not supported or denied, falling back to writeText:', err);
-    await navigator.clipboard.writeText(plain);
-  }
+  const { html, plain } = buildGroupedScriptureClipboard(verses, translationAbbreviation);
+  await writeClipboardPayload(html, plain);
 }

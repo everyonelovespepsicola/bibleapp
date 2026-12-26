@@ -2029,6 +2029,7 @@ export function App() {
                       pageRef: comment.pageRef,
                     });
                   }}
+                  translationAbbreviation={activeTranslation?.abbreviation}
                 />
               );
             }
@@ -2160,6 +2161,7 @@ export function App() {
               onSearchRootFilterChange={updateSearchRootFilter}
               strongsLexicon={strongsLexicon}
               onSelectVerseFromSearch={(v) => handleSelectVerseFromSearch(v, true)}
+              translationAbbreviation={activeTranslation?.abbreviation}
               onOpenFullBookReader={(bookAbbrev, chapterNumber, pageRef) => {
                 setPrimaryFocus('egw');
                 setActiveEgwBook({
@@ -2382,6 +2384,7 @@ export function App() {
           searchRootFilter={searchRootFilter}
           onSearchRootFilterChange={updateSearchRootFilter}
           strongsLexicon={strongsLexicon}
+          translationAbbreviation={activeTranslation?.abbreviation}
           onSelectVerseFromSearch={(v) => {
             handleSelectVerseFromSearch(v, false);
             setIsStudyDrawerOpen(false);

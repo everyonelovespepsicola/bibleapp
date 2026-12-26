@@ -63,4 +63,23 @@ describe('clipboard HTML escaping and italics formatting', () => {
     expect(html).toContain('<i style="font-style: italic;">is</i>');
     expect(html).toContain('the death of the testator. KJV</p>');
   });
+
+  it('appends the translation abbreviation at the end of grouped scripture clipboard output', () => {
+    const { html, plain } = buildGroupedScriptureClipboard(
+      [
+        { bookName: 'Mark', chapter: 1, verse: 1, text: 'The beginning of the gospel.' },
+        { bookName: 'Mark', chapter: 1, verse: 2, text: 'As it *is* written.' },
+        { bookName: 'Genesis', chapter: 1, verse: 1, text: 'In the beginning.' },
+      ],
+      'KJV'
+    );
+
+    expect(plain).toBe(
+      'Mark 1:1-2 1 The beginning of the gospel. 2 As it is written.\n\n' +
+        'Genesis 1:1 1 In the beginning. KJV'
+    );
+    expect(html).toContain('<b style="color: #b45309;">Mark 1:1-2</b>');
+    expect(html).toContain('As it <i style="font-style: italic;">is</i> written.</p>');
+    expect(html).toContain('In the beginning. KJV</p>');
+  });
 });

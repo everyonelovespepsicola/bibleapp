@@ -56,6 +56,7 @@ interface StudyDrawerProps {
   onSearchRootFilterChange?: (rootId: string | null) => void;
   strongsLexicon?: Record<string, StrongsEntry>;
   onSelectVerseFromSearch?: (verse: FlatVerse) => void;
+  translationAbbreviation?: string;
 }
 
 export const StudyDrawer: React.FC<StudyDrawerProps> = ({
@@ -97,6 +98,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
   onSearchRootFilterChange,
   strongsLexicon,
   onSelectVerseFromSearch,
+  translationAbbreviation,
 }) => {
   // Reading chapter state for EGW books
   const [showAllOtherEntries, setShowAllOtherEntries] = useState<boolean>(false);
@@ -447,6 +449,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
               verses={concordanceVerses}
               onSelectVerse={(v) => onSelectVerseFromConcordance?.(v)}
               embedded
+              translationAbbreviation={translationAbbreviation}
             />
           ) : (
             <>
@@ -568,6 +571,7 @@ export const StudyDrawer: React.FC<StudyDrawerProps> = ({
               }}
               onOpenEgwComment={handleOpenChapter}
               compact
+              translationAbbreviation={translationAbbreviation}
             />
           ) : (
             <div className="h-full flex flex-col items-center justify-center p-8 text-center bg-slate-900/40">

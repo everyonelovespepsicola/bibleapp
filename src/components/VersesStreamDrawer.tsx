@@ -17,6 +17,7 @@ interface VersesStreamDrawerProps {
   onFlipBackToScriptureFirst?: () => void;
   onClose?: () => void;
   embedded?: boolean;
+  translationAbbreviation?: string;
 }
 
 const PAGE_SIZE = 50; // Snappy side-drawer pagination
@@ -29,6 +30,7 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   onFlipBackToScriptureFirst,
   onClose,
   embedded = false,
+  translationAbbreviation,
 }) => {
   const [rawCurrentPage, setCurrentPage] = useState(1);
 
@@ -51,13 +53,16 @@ export const VersesStreamDrawer: React.FC<VersesStreamDrawerProps> = ({
   }, [verses, currentPage]);
 
   const copyVerse = async (verse: FlatVerse) => {
-    await copyRichScripture(verse.reference, [
-      { verse: verse.verse, text: verse.text },
-    ]);
+    await copyRichScripture(
+      verse.reference,
+      [{ verse: verse.verse, text: verse.text }],
+      undefined,
+      translationAbbreviation
+    );
   };
 
   const copyAll = async () => {
-    await copyGroupedScriptures(verses);
+    await copyGroupedScriptures(verses, translationAbbreviation);
   };
 
   return (
